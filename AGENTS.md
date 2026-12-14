@@ -14,8 +14,9 @@ Read `docs/EDITORIAL_MISSION.md` before editing copy, layout or content.
 - Needs: laptop; EcoFlow-type portable power station; compatible solar panel; internet/mobile data; electric bicycle for local mobility, errands and deliveries; dependable phone and headphones; food, clothes, shoes and other essentials; flexible financial help.
 - Laptop and portable power are the primary work-enabling needs.
 - Confirm current specifications, shipping route, customs, costs and practical suitability with Rainer before anyone purchases or sends an item.
-- Do not add unverified payment handles, crypto addresses, Zelle details, target amounts, progress bars, donor counts or fundraising totals.
-- If there is no current verified total in the ledger, say so plainly instead of showing zero or a fabricated goal.
+- The current homepage carries forward the previous public page's $2,000 first-stage target. Treat it strictly as an initial goal, not a supplier quote or verified full budget; keep the explanatory qualifier visible.
+- Do not add unverified payment handles, crypto addresses, Zelle details, donor counts, progress bars or raised totals.
+- Show amounts received or percentages only when supported by the current transparency ledger.
 - No claims that Rainer is living in extreme conditions beyond what he has stated. No invented imagery, testimonials, receipts, donations, purchases or personal details.
 - Future help to others is an aspiration, not a promise or condition of support.
 
