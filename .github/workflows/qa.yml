@@ -31,6 +31,9 @@ jobs:
             node --check "$file"
           done
 
+      - name: Test deterministic Companion behavior
+        run: node --test tests/*.test.mjs
+
       - name: Validate Wrangler configuration
         run: node -e "JSON.parse(require('node:fs').readFileSync('wrangler.jsonc', 'utf8'))"
 
