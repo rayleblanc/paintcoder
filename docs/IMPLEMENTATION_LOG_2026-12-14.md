@@ -10,7 +10,7 @@
 - Existing hosting is Cloudflare Workers static assets, not Pages.
 - Do not create a paid domain or duplicate Pages project.
 - Current deployed asset mode uses `serve_directly: true`; a Worker entry point and reproducible Wrangler config are not yet present in the repository.
-- GitHub-to-Cloudflare deployment automation has not been proven. Do not promise automatic deploys until a real pipeline is configured and tested.
+- Cloudflare Workers Builds is configured to watch `rayleblanc/paintcoder` on `main`, with preview builds enabled. The config reports `grant_id: null`, and the build history showed only a manual build. Automatic GitHub push/PR builds are not yet proven; verify the Cloudflare GitHub App installation/authorization.
 
 ## Cloudflare Worker configuration names
 The following names are registered on the existing `paintcoder` Worker. Values for credentials are placeholders and must be replaced by the owner before contact functionality can work:
@@ -47,7 +47,7 @@ At present all five were registered as `secret_text` bindings, including the val
 - The contact form still needs a server-side Worker endpoint and Turnstile verification if we want to keep provider credentials out of the public HTML. Current secret bindings are not consumed by code.
 - `PUBLIC_SITE_URL`, `CONTACT_SUBJECT` and `TURNSTILE_SITE_KEY` are currently secret bindings, not plain-text bindings. Convert them when the Worker source/config is implemented.
 - The live Worker still serves its current static assets directly. These GitHub branch edits are not live until merged and deployed.
-- No reproducible Worker source, Wrangler configuration, or GitHub Actions deployment workflow has been added yet.
+- A reproducible assets-only Wrangler configuration and `.assetsignore` have now been added. The Cloudflare GitHub App authorization and automated preview/production build path still need verification.
 - `assets/me.jpg`, `assets/og.png`, and the QR assets are absent. Do not invent a portrait, proof photo, payment QR or social preview image. Owner-supplied photographs are required.
 - The public homepage still needs a final conversion-focused redesign once authentic photos and payment/contact details are available.
 - Wall and ledger pages should be checked for no-JS content coverage; only the first wall update currently has an HTML fallback.
