@@ -1,0 +1,48 @@
+const PRIORITY = ["crypto", "shipping", "needs", "story", "contact"];
+
+export function normalizeCompanionText(value) {
+  return String(value || "")
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLocaleLowerCase()
+    .replace(/[^a-z0-9]+/g, " ")
+    .trim();
+}
+
+export function matchCompanionIntent(message, faqIntents) {
+  const query = normalizeCompanionText(message);
+  if (!query) return null;
+  for (const intent of PRIORITY) {
+    const terms = Array.isArray(faqIntents && faqIntents[intent]) ? faqIntents[intent] : [];
+    for (const rawTerm of terms) {
+      const term = normalizeCompanionText(rawTerm);
+      if (!term) continue;
+      if ((" " + query + " ").includes(" " + term + " ")) return intent;
+    }
+  }
+  return null;
+}
+
+const ACTIONS = {
+  story: [["story", "/#story"], ["needs", "/#needs"]],
+  needs: [["needs", "/#needs"], ["help", "/ways-to-help"]],
+  shipping: [["contact", "/#contact"], ["help", "/ways-to-help"]],
+  crypto: [["help", "/ways-to-help"]],
+  contact: [["contact", "/#contact"]]
+};
+
+export function buildCompanionResponse(intent, locale, knowledge) {
+  const lang = locale === "es" ? "es" : "en";
+  const answers = knowledge && knowledge.answers && knowledge.answers[lang];
+  const reply = answers && answers[intent] || (lang === "es"
+    ? "No tengo una respuesta confirmada para eso. Puedes escribirme mediante el formulario de contacto."
+    : "I don't have a confirmed answer for that. You can reach me through the contact form.");
+  const labels = knowledge && knowledge.action_labels && knowledge.action_labels[lang] || {};
+  const paths = ACTIONS[intent] || [["contact", "/#contact"]];
+  const actions = paths.map(([key, href]) => ({
+    type: "navigate",
+    label: labels[key] || (lang === "es" ? "Contactar" : "Contact"),
+    href: lang === "es" ? href.replace("/#", "/es/#").replace("/ways-to-help", "/es/como-ayudar") : href
+  }));
+  return { reply, intent: intent || "unknown", actions };
+}
