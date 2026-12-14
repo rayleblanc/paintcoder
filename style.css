@@ -101,3 +101,14 @@
  .photo-preview{grid-template-columns:1fr}
  .photo-item img{width:100%;aspect-ratio:4/3;object-fit:contain;background:#e9e1d2}
 }
+
+
+/* Documentary hero: show the owner's real photograph without slowing the page with external media. */
+.support-first .help-hero{grid-template-columns:minmax(0,1.12fr) minmax(280px,.88fr)}
+.support-first .hero-visual{display:grid;gap:12px;min-width:0}
+.support-first .hero-photo{margin:0;overflow:hidden;border:1px solid var(--line);background:var(--card)}
+.support-first .hero-photo img{display:block;width:100%;aspect-ratio:4/3;max-height:420px;object-fit:cover;object-position:center 42%}
+.support-first .hero-photo figcaption{padding:9px 13px;color:var(--muted);font-size:.7rem;letter-spacing:.05em}
+.support-first .hero-visual .reality-card{padding:17px 19px}
+@media(max-width:760px){.support-first .help-hero{grid-template-columns:1fr;gap:20px}.support-first .hero-visual{order:-1}.support-first .hero-photo img{aspect-ratio:16/10;max-height:280px}.support-first .hero-visual .reality-card{grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}.support-first .hero-visual .reality-card>.eyebrow,.support-first .hero-visual .reality-card>.small{grid-column:1/-1}}
+@media(max-width:390px){.support-first .hero-visual .reality-card{grid-template-columns:1fr}.support-first .hero-visual .reality-card>.eyebrow,.support-first .hero-visual .reality-card>.small{grid-column:auto}}
