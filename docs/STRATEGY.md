@@ -38,13 +38,13 @@ Post on the wall every few days: a photo, a small build, a purchase, a thank-you
 ### Reddit / Indie Hackers (EN)
 **Title:** I'm a house painter in Cuba building software from my phone on 3 hours of power a day
 
-I'm Rainer, 36, from Nueva Gerona, Isla de la Juventud. I paint houses and teach myself to code with AI tools, all from an Android phone. I get about 3 hours of electricity a day and roughly 200 KB of usable internet. I'm building Bvelt, a local-SEO tool for U.S. contractors. What would change everything is a laptop and a portable power station. I made a small page with my story, a public ledger and ways to help (shipping items to Cuba, Bitcoin/USDT, Zelle). Feedback on the product is as welcome as support. https://paintcoder.raybg.workers.dev
+I'm Rainer, 36, from Nueva Gerona, Isla de la Juventud. I paint houses and teach myself to code with AI tools, all from an Android phone. I get about 3 hours of electricity a day and about 200 kb/s internet connection. I'm building Bvelt, a local-SEO tool for U.S. contractors. What would change everything is a laptop and a portable power station. I made a small page with my story, a public ledger and ways to help (shipping items to Cuba and verified help options). Feedback on the product is as welcome as support. https://paintcoder.raybg.workers.dev
 
 ### Painting / contractor groups (EN)
 I'm a house painter in Cuba (Nueva Gerona). I paint during the day and build a local-SEO tool for contractors at night, from my phone. I need a laptop and a power station to do this properly. Here's my story, photos of my work and a public log of everything I receive: https://paintcoder.raybg.workers.dev
 
 ### X opener
-I paint houses in Cuba. At night, when the power comes on, I build software on my phone. 3 hours of electricity a day. ~200 KB of internet. I'm trying to get a laptop so I can do this for a living. Thread on what I've built and how you can help https://paintcoder.raybg.workers.dev
+I paint houses in Cuba. At night, when the power comes on, I build software on my phone. 3 hours of electricity a day. ~200 kb/s internet connection. I'm trying to get a laptop so I can do this for a living. Thread on what I've built and how you can help https://paintcoder.raybg.workers.dev
 
 ### Email to a creator or journalist (EN)
 Subject: A house painter in Cuba building software from his phone
