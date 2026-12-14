@@ -41,7 +41,7 @@ jobs:
         run: npx --yes wrangler@4 d1 execute paintcoder-content --local --command "CREATE TABLE IF NOT EXISTS comment_rate_limits (ip_hash TEXT PRIMARY KEY, window_started_at INTEGER NOT NULL, hits INTEGER NOT NULL);"
 
       - name: Set temporary local-only Worker secret
-        run: printf 'RATE_LIMIT_HMAC_KEY=paintcoder-ci-only-test-secret\n' > .dev.vars
+        run: printf 'RATE_LIMIT_HMAC_KEY=paintcoder-ci-only-test-secret\nCOMPANION_ENABLED=false\n' > .dev.vars
 
       - name: Start local Worker with isolated D1
         run: |
