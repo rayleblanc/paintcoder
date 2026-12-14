@@ -187,3 +187,11 @@ See docs/STRATEGY.md and docs/SEO_GEO_DONOR_RESEARCH.md for the full plan and ev
 - Donor psychology: trust, specific use of funds, identity, transparent status, consistent updates and shareability matter. Be candid, not manipulative. No fake crisis, false scarcity, invented receipts, false charity status, false social proof or guaranteed outcomes.
 - Primary audiences are diaspora/relatives and people who already send packages to Cuba, especially US/Florida, Canada, Spain and EU. Product Hunt is not a primary channel for a personal support request.
 - Before public social publishing, approve exact copy, image, account and destination. Use social connectors directly after OAuth; never publish to Bvelt business profiles.
+
+
+## Latest verified release — 2026-12-14
+- Main branch has no open pull requests. No PR is waiting to be merged.
+- Latest production build succeeded for commit `2f24515f77bfca7344c885864ada9d8648c3204c`.
+- Cloudflare deployment `e51ba4ab-3d98-4f35-b4be-1d2eb0638071` serves Worker version `12613d72-a7b0-4a5f-b937-bab907616fac` at 100% traffic; its D1 binding points to production database `paintcoder-content` (`f65c5f13-5bf7-411f-9521-53489b583d71`).
+- Production D1 currently contains 1 seeded post, 0 post images, 0 comments and 1 unused first-run setup key. Preview D1 contains 3 posts and 2 photos; those photos are not on Production.
+- Build success is not the same as complete product QA. Browser/Android visual review, first-run admin setup/login, post CRUD, media upload, comments moderation and production Forminit end-to-end remain to be checked. Web reader could not access workers.dev. Do not claim these checks passed.
