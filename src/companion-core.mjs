@@ -24,11 +24,11 @@ export function matchCompanionIntent(message, faqIntents) {
 }
 
 const ACTIONS = {
-  story: [["story", "/#story"], ["needs", "/#needs"]],
-  needs: [["needs", "/#needs"], ["help", "/ways-to-help"]],
-  shipping: [["contact", "/#contact"], ["help", "/ways-to-help"]],
-  crypto: [["help", "/ways-to-help"]],
-  contact: [["contact", "/#contact"]]
+  story: [["story", "/#story", "/es/#historia"], ["needs", "/#needs", "/es/#necesidades"]],
+  needs: [["needs", "/#needs", "/es/#necesidades"], ["help", "/ways-to-help", "/es/como-ayudar"]],
+  shipping: [["contact", "/#contact", "/es/#contacto"], ["help", "/ways-to-help", "/es/como-ayudar"]],
+  crypto: [["help", "/ways-to-help", "/es/como-ayudar"]],
+  contact: [["contact", "/#contact", "/es/#contacto"]]
 };
 
 export function buildCompanionResponse(intent, locale, knowledge) {
@@ -38,11 +38,11 @@ export function buildCompanionResponse(intent, locale, knowledge) {
     ? "No tengo una respuesta confirmada para eso. Puedes escribirme mediante el formulario de contacto."
     : "I don't have a confirmed answer for that. You can reach me through the contact form.");
   const labels = knowledge && knowledge.action_labels && knowledge.action_labels[lang] || {};
-  const paths = ACTIONS[intent] || [["contact", "/#contact"]];
-  const actions = paths.map(([key, href]) => ({
+  const paths = ACTIONS[intent] || [["contact", "/#contact", "/es/#contacto"]];
+  const actions = paths.map(([key, enHref, esHref]) => ({
     type: "navigate",
     label: labels[key] || (lang === "es" ? "Contactar" : "Contact"),
-    href: lang === "es" ? href.replace("/#", "/es/#").replace("/ways-to-help", "/es/como-ayudar") : href
+    href: lang === "es" ? esHref : enHref
   }));
   return { reply, intent: intent || "unknown", actions };
 }
