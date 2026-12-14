@@ -125,3 +125,15 @@ Do not merge or claim the project is complete until:
 - No production deploy, merge or production Worker setting change performed.
 - Cloudflare Preview build succeeded with npx wrangler preview on commit 2c25eda64cc3fd8265f4ca74d6444603ebc7ea27. Stable Preview: https://feature-paintcoder-editorial-blog-paintcoder.raybg.workers.dev.
 - Remaining verification: visual browser QA, D1 binding behavior during runtime, first-run admin setup, admin CRUD, photo upload, comment moderation, bilingual Forminit delivery tests, responsive Android QA, security headers and production rollback-state check.
+
+
+## Continuation QA — 2026-12-14
+
+- Reviewed the merged support-first release on `main` and the isolated `finish/paintcoder-ready-20261214` branch. No production deployment or public content publication was performed in this continuation.
+- Added a backward-compatible admin password migration: new setup uses PBKDF2-HMAC-SHA-256 (210,000 iterations, per-password random salt); a valid legacy salted SHA-256 login upgrades the stored hash and salt without changing the owner's password.
+- Restored the branch Worker from the current `main` Worker before applying the reply and password changes. The final branch Worker is approximately 32.7 KB, with one `setupAdmin` handler; the accidental intermediate oversized commit was corrected on the same isolated branch and is not deployed.
+- Added separate owner replies through `comment_replies`; the Preview D1 schema already contains this table. Read-only Preview counts showed no comments or replies to clean up. Preview D1 contains three posts and two stored photos; those photos remain private pending consent/redaction review.
+- Found that the Worker contains 301 redirects for `/support.html` and `/es/apoyar.html`, but Wrangler Static Assets did not route those paths through the Worker. Added both paths to `assets.run_worker_first` so the redirects can execute on the next Preview build.
+- Live production fetch still returned the legacy support-page content and old TRON-only crypto wording, while GitHub `main` contains newer copy. Treat this as a deployment/static-asset mismatch to verify in Preview before any future release.
+- The preview Worker deployment inspected during this pass predates the latest branch commit and is not valid evidence for the PBKDF2 or reply changes. Rebuild/redeploy Preview from this branch, run syntax/build checks, then test admin setup/login, comment moderation/reply lifecycle, mobile photo upload and both Forminit languages.
+- Remaining owner-dependent items: provide 3–4 authentic photos; approve/redact the two existing Preview photos; configure any public direct-contact handles; test a real Forminit message delivery. No wallet address or payment recipient details were published.
