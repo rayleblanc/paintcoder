@@ -1,58 +1,32 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow">
-<title>Paintcoder — phone publishing</title>
-<link rel="stylesheet" href="/style.css">
-</head>
-<body>
-<div class="w">
-<nav><b>Paintcoder · Admin</b><a href="/">Site</a><a href="/wall.html">Wall</a></nav>
-<p id="msg" class="meta" role="status" aria-live="polite"></p>
-<section id="setup">
-<h1>Connect this phone</h1>
-<p>Use a fine-grained GitHub token limited to this repository, with Contents read/write permission. The token is kept only for this browser session and is removed when the session ends.</p>
-<label for="t-in">GitHub token</label>
-<input id="t-in" type="password" autocomplete="off" autocapitalize="none">
-<p><button class="btn" id="t-save" type="button">Connect</button></p>
-<p class="meta">Never share this token or paste it into a public post. Revoke it in GitHub if this phone is lost.</p>
-</section>
-<section id="tools" hidden>
-<h1>Publish an update</h1>
-<form id="f-post">
-<label for="p-en">Text in English</label>
-<textarea id="p-en" maxlength="3000" placeholder="What happened? What did you build, receive or learn?"></textarea>
-<label for="p-es">Texto en español (opcional)</label>
-<textarea id="p-es" maxlength="3000"></textarea>
-<label for="p-img">Photos (up to 4)</label>
-<input id="p-img" type="file" accept="image/*" multiple>
-<p class="meta">Choose from your gallery or camera. Images are resized and re-encoded before upload to reduce data use and strip original EXIF metadata.</p>
-<div id="photo-preview" class="card" hidden></div>
-<label for="p-alt">Describe the photos (alt text)</label>
-<input id="p-alt" maxlength="180" placeholder="Example: Rainer painting an interior wall in Nueva Gerona">
-<button class="btn" id="p-go" type="submit">Publish update</button>
-</form>
-<h2>Recent posts</h2><ul id="posts" class="posts"></ul>
-<h2>Progress</h2>
-<form id="f-site">
-<label for="s-raised">Amount received (USD)</label><input id="s-raised" type="number" min="0" step="any" inputmode="decimal">
-<label for="s-goal">Goal (USD)</label><input id="s-goal" type="number" min="1" step="any" inputmode="decimal">
-<label for="s-sup">Number of supporters</label><input id="s-sup" type="number" min="0" step="1" inputmode="numeric">
-<button class="btn" type="submit">Save progress</button>
-</form>
-<h2>Transparency ledger</h2>
-<form id="f-led">
-<label for="l-type">Entry type</label><select id="l-type"><option value="in">Received</option><option value="out">Spent</option></select>
-<label for="l-date">Date</label><input id="l-date" type="date">
-<label for="l-amt">Amount or item</label><input id="l-amt" type="text" required>
-<label for="l-who">From (received) / What (spent)</label><input id="l-who" type="text">
-<label for="l-note">Note (received) / Proof link (spent)</label><input id="l-note" type="text">
-<button class="btn" type="submit">Add ledger entry</button>
-</form>
-<p><button class="btn alt sm" id="t-out" type="button">Disconnect this phone</button></p>
-</section>
-</div>
-<script src="/js/admin.js"></script>
-</body></html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Paintcoder — Private studio</title><link rel="stylesheet" href="/style.css"></head>
+<body><div class="site-shell admin-shell"><nav class="site-nav"><a class="wordmark" href="/">paintcoder<span>.</span></a><div class="nav-links"><a href="/">View site ↗</a></div></nav>
+<main class="admin-main"><p class="eyebrow">PRIVATE STUDIO</p><h1 class="admin-title">Your publishing desk.</h1><p class="archive-deck">Write a story, add photographs, review comments and manage contact links — from your phone.</p>
+<p id="admin-status" class="notice" role="status" aria-live="polite" hidden></p>
+<section id="setup-panel" class="admin-card" hidden><h2>First-time setup</h2><p class="muted small">Use the one-time setup key supplied by the site owner. Create a password of at least 24 characters and save it in a password manager.</p><form id="setup-form"><label for="setup-token">One-time setup key</label><input id="setup-token" name="setup_token" autocomplete="off" required><label for="new-admin-password">Create private password</label><input id="new-admin-password" name="password" type="password" minlength="24" maxlength="160" autocomplete="new-password" required><button class="button" type="submit">Secure the studio →</button></form></section>
+<section id="login-panel" class="admin-card" hidden><h2>Sign in</h2><form id="login-form"><label for="admin-password">Private password</label><input id="admin-password" name="password" type="password" autocomplete="current-password" required><button class="button" type="submit">Open the studio →</button></form><p class="muted small">This area is private. Your password is never stored in this page.</p></section>
+<div id="studio" hidden>
+<div class="admin-toolbar"><span class="eyebrow">PUBLISHING STUDIO</span><button id="logout-button" class="text-button" type="button">Sign out</button></div>
+<section class="admin-card"><h2 id="post-form-title">New story</h2><form id="post-form">
+<input type="hidden" name="id" id="post-id">
+<label for="title-en">Title (English)</label><input id="title-en" name="title_en" maxlength="140" required>
+<label for="title-es">Título (español)</label><input id="title-es" name="title_es" maxlength="140">
+<label for="slug">URL slug</label><input id="slug" name="slug" maxlength="80" placeholder="leave blank to create automatically">
+<label for="excerpt-en">Short introduction (English)</label><textarea id="excerpt-en" name="excerpt_en" rows="2" maxlength="280"></textarea>
+<label for="excerpt-es">Introducción breve (español)</label><textarea id="excerpt-es" name="excerpt_es" rows="2" maxlength="280"></textarea>
+<label for="body-en">Story (English)</label><textarea id="body-en" name="body_en" rows="8" required></textarea>
+<label for="body-es">Historia (español)</label><textarea id="body-es" name="body_es" rows="8"></textarea>
+<label for="category">Category</label><select id="category" name="category"><option value="journal">Journal</option><option value="painting">Painting</option><option value="technology">Technology</option><option value="projects">Projects</option><option value="life">Life</option><option value="notes">Notes</option></select>
+<label for="photos">Photographs (up to 4)</label><input id="photos" name="photos" type="file" accept="image/*" multiple>
+<p class="muted small">Photos are resized and converted on your phone before upload. Keep each compressed image under 1.8 MB.</p>
+<div id="photo-preview" class="photo-preview" hidden></div>
+<label for="alt-en">Photo description (English)</label><input id="alt-en" name="alt_en" maxlength="180">
+<label for="alt-es">Descripción de las fotos (español)</label><input id="alt-es" name="alt_es" maxlength="180">
+<label for="post-status">Publishing status</label><select id="post-status" name="status"><option value="published">Publish now</option><option value="draft">Save as draft</option></select>
+<div class="form-actions"><button class="button" type="submit">Save story →</button><button class="text-button" id="clear-post" type="button">Clear</button></div>
+</form></section>
+<section class="admin-card"><h2>Your stories</h2><div id="admin-posts" class="admin-list"><p class="muted">Loading stories…</p></div></section>
+<section class="admin-card"><h2>Comments</h2><p class="muted small">New comments stay private until you approve them. You can also hide a published comment later.</p><label for="comment-filter">Show comments</label><select id="comment-filter"><option value="pending">Waiting for approval</option><option value="approved">Published</option><option value="hidden">Hidden</option><option value="all">All comments</option></select><div id="admin-comments" class="admin-list"><p class="muted">Loading comments…</p></div></section>
+<section class="admin-card"><h2>Contact links</h2><p class="muted small">Only links you save here appear publicly. WhatsApp number should include country code.</p><form id="settings-form"><label for="whatsapp">WhatsApp number</label><input id="whatsapp" name="whatsapp" inputmode="tel" placeholder="Country code + number"><label for="telegram">Telegram username or link</label><input id="telegram" name="telegram" placeholder="username or https://t.me/username"><label for="email">Public email address</label><input id="email" name="email" type="email" autocomplete="email"><button class="button" type="submit">Save contact links →</button></form></section>
+</div></main>
+<footer class="site-footer"><a class="wordmark" href="/">paintcoder<span>.</span></a><p class="muted small">Private publishing tools. Keep your password to yourself.</p></footer></div><script src="/js/admin.js" defer></script></body></html>

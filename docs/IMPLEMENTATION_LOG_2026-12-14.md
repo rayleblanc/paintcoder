@@ -111,3 +111,17 @@ Do not merge or claim the project is complete until:
 - This was detected from the live deployment list and build logs. At 03:54:11 UTC, production was rolled back to the previous main deployment version `bcd3c789-a001-445a-8f5c-462bc70f541d`, using a new 100% deployment. Cloudflare's deployment list confirmed the rollback as the latest active deployment.
 - The temporary production version included the feature-branch Forminit changes and repository metadata before the expanded `.assetsignore` was present. The rollback restored the prior main version; the current preview build uses the hardened asset ignore rules.
 - The incident was not a merge: GitHub `main` remains at `abe3bf36455ad131657f04a82c57c61b81d4dd05`. PR #2 remains open. Never use the production build trigger for a feature branch again.
+
+## Editorial blog redesign — 2026-12-14
+
+- Approved visual direction: AC (editorial journal + creator notebook).
+- Created isolated branch feature/paintcoder-editorial-blog from fix/forminit-contact; no changes to main.
+- Created free D1 databases: production paintcoder-content and preview paintcoder-content-preview. Both have the blog schema and a bilingual initial journal note.
+- Worker API stores posts, compressed photos, comments and approved contact links in D1. New posts are server-rendered at /posts/:slug and /es/posts/:slug; sitemap is generated from published content.
+- Admin panel replaces browser-held GitHub token with a one-time setup key and password-based signed session. The owner chooses a 24+ character password; only a salted hash and Worker-generated HMAC keys are stored in the private D1 pc_setup table. No credentials are committed.
+- Public comments are pending by default; the owner must approve them.
+- Forminit form ID ujh1gi1e8xa and the existing SDK handler are retained.
+- Old support/campaign content is preserved at /support.html and /es/apoyar.html; homepage becomes the personal blog.
+- No production deploy, merge or production Worker setting change performed.
+- Cloudflare Preview build succeeded with npx wrangler preview on commit 2c25eda64cc3fd8265f4ca74d6444603ebc7ea27. Stable Preview: https://feature-paintcoder-editorial-blog-paintcoder.raybg.workers.dev.
+- Remaining verification: visual browser QA, D1 binding behavior during runtime, first-run admin setup, admin CRUD, photo upload, comment moderation, bilingual Forminit delivery tests, responsive Android QA, security headers and production rollback-state check.

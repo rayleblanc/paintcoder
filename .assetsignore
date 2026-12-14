@@ -1,7 +1,8 @@
-# Keep project documentation and build configuration out of the public asset manifest.
+# Keep project documentation and server-side source out of public assets.
 /*.md
 /docs/
 /src/
+/migrations/
 /wrangler.jsonc
 /.assetsignore
 /.gitignore
