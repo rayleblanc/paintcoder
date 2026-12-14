@@ -120,7 +120,7 @@ Read `AGENTS.md`, `docs/EDITORIAL_MISSION.md`, `docs/PHOTO_STORY_NOTES.md`, `doc
 
 
 ## Distribution connectors and live release state
-- PR #4 is merged into `main`; PR #2 is closed; no open PRs were found. Latest successful Workers Build is commit `2f24515f77bfca7344c885864ada9d8648c3204c`; Production Worker version `12613d72-a7b0-4a5f-b937-bab907616fac` receives 100% traffic.
+- PR #4 is merged into `main`; PR #2 is closed; no open PRs were found. Latest successful production Workers Build is commit `2f24515f77bfca7344c885864ada9d8648c3204c`; Production Worker version `12613d72-a7b0-4a5f-b937-bab907616fac` receives 100% traffic.
 - Windsor.ai social actions are available but no Paintcoder social account is connected. The only connected social accounts are Bvelt Google Business Profiles; never publish Paintcoder's personal appeal there. Facebook Page, Instagram and Threads OAuth links are available through the connector. Facebook OAuth should be completed in Chrome/Safari, not the ChatGPT Android in-app browser.
 - Once an appropriate account is connected, ChatGPT can publish directly through Windsor.ai after the owner approves the exact caption/media/target. Canva can create editable campaign assets; it does not publish to social accounts itself.
 - Gmail can be used for approved one-to-one outreach. Resend's only verified domain is `bvelt.app`; do not use it as Paintcoder sender identity. No Paintcoder GA4 property is connected. Search Console currently returns zero query/page and sitemap rows in its 30-day available history.
@@ -138,3 +138,11 @@ Read `AGENTS.md`, `docs/EDITORIAL_MISSION.md`, `docs/PHOTO_STORY_NOTES.md`, `doc
 - Priority queries: how to help someone in Cuba; send a package to Cuba from [country]; ship a laptop to Cuba; send a solar generator/power station to Cuba; send an EcoFlow to Cuba; shipping to Isla de la Juventud; send money/remittances to Cuba; envíos a Cuba desde [país]; enviar laptop/generador/panel solar a Cuba; agencia de envíos a Isla de la Juventud.
 - Priority audiences: Cuban diaspora and relatives in the US/Florida, Canada, Spain and EU; people already sending packages/remittances; people with spare electronics or renewable-energy equipment; personal networks and creator/tech communities. Product Hunt is not a good primary donor audience for a personal support request.
 - Donor trust requires a concrete, itemized plan, real photographs with privacy checks, consistent updates, a clear personal identity, honest non-charity status, direct questions answered and visible evidence when items arrive. Never use false urgency, fabricated poverty, invented testimonials, fake progress bars or guaranteed outcomes.
+
+
+## Latest verified release — 2026-12-14
+- Main branch has no open pull requests. No PR is waiting to be merged.
+- Latest production build succeeded for commit `2f24515f77bfca7344c885864ada9d8648c3204c`.
+- Cloudflare deployment `e51ba4ab-3d98-4f35-b4be-1d2eb0638071` serves Worker version `12613d72-a7b0-4a5f-b937-bab907616fac` at 100% traffic; its D1 binding points to production database `paintcoder-content` (`f65c5f13-5bf7-411f-9521-53489b583d71`).
+- Production D1 currently contains 1 seeded post, 0 post images, 0 comments and 1 unused first-run setup key. Preview D1 contains 3 posts and 2 photos; those photos are not on Production.
+- Build success is not the same as complete product QA. Browser/Android visual review, first-run admin setup/login, post CRUD, media upload, comments moderation and production Forminit end-to-end remain to be checked. Web reader could not access workers.dev. Do not claim these checks passed.
