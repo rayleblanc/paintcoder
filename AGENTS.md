@@ -96,7 +96,8 @@ Read `docs/EDITORIAL_MISSION.md` before editing copy, layout or content.
 - Active correction branch: `fix/paintcoder-support-first`.
 - Draft PR #4: https://github.com/rayleblanc/paintcoder/pull/4 (targets `fix/forminit-contact`).
 - PR #2 (`fix/forminit-contact` into `main`) is still open and remains a prerequisite. PR #3 was merged into `fix/forminit-contact`, not into `main`.
-- Preview D1 currently contains three published stories and two uploaded photos with bilingual alt text/captions and story copy. Production D1 currently contains only the initial seed story and no photo records. Do not copy Preview content/photos to Production without explicit approval.
-- Latest correction code is on the active branch. Cloudflare Preview auto-build is queued/initializing; the latest branch head has not yet completed a verified Preview build.
-- Production remains on the previously confirmed known-good Worker version `bcd3c789-a001-445a-8f5c-462bc70f541d` at 100% traffic. No production deployment or merge was performed for this correction.
-- Human Android visual QA and end-to-end Forminit EN/ES delivery tests remain pending.
+- Stable Preview URL: https://fix-paintcoder-support-first-paintcoder.raybg.workers.dev (uses the separate Preview D1 database).
+- Latest application-code commit `8d5f3c4e3fcce62e1853dd8955ee1cfeaaa552ef` completed a successful `npx wrangler preview` build. The later commit `3dcda23cde05ad46dbc9bf4d7a1fd3ea767148ee` only updated photo privacy documentation; no app code changed after the successful build.
+- Preview D1 contains three published stories and two uploaded photos with bilingual alt text/captions and story copy. Production D1 currently contains only the initial seed story and no photo records. Do not copy Preview content/photos to Production without explicit approval.
+- Production remains on known-good Worker version `bcd3c789-a001-445a-8f5c-462bc70f541d` at 100% traffic. No production deployment or merge was performed for this correction.
+- Human Android visual QA, first-run admin/API smoke tests, comment moderation, contact-link tests and Forminit EN/ES delivery tests remain pending.
