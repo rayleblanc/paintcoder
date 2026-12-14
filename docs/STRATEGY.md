@@ -38,21 +38,21 @@ Post on the wall every few days: a photo, a small build, a purchase, a thank-you
 ### Reddit / Indie Hackers (EN)
 **Title:** I'm a house painter in Cuba building software from my phone on 3 hours of power a day
 
-I'm Rainer, 36, from Nueva Gerona, Isla de la Juventud. I paint houses and teach myself to code with AI tools, all from an Android phone. I get about 3 hours of electricity a day and roughly 200 KB of usable internet. I'm building Bvelt, a local-SEO tool for U.S. contractors. What would change everything is a laptop and a portable power station. I made a small page with my story, a public ledger and ways to help (shipping items to Cuba, Bitcoin/USDT, Zelle). Feedback on the product is as welcome as support. https://paintcoder.pages.dev
+I'm Rainer, 36, from Nueva Gerona, Isla de la Juventud. I paint houses and teach myself to code with AI tools, all from an Android phone. I get about 3 hours of electricity a day and roughly 200 KB of usable internet. I'm building Bvelt, a local-SEO tool for U.S. contractors. What would change everything is a laptop and a portable power station. I made a small page with my story, a public ledger and ways to help (shipping items to Cuba, Bitcoin/USDT, Zelle). Feedback on the product is as welcome as support. https://paintcoder.raybg.workers.dev
 
 ### Painting / contractor groups (EN)
-I'm a house painter in Cuba (Nueva Gerona). I paint during the day and build a local-SEO tool for contractors at night, from my phone. I need a laptop and a power station to do this properly. Here's my story, photos of my work and a public log of everything I receive: https://paintcoder.pages.dev
+I'm a house painter in Cuba (Nueva Gerona). I paint during the day and build a local-SEO tool for contractors at night, from my phone. I need a laptop and a power station to do this properly. Here's my story, photos of my work and a public log of everything I receive: https://paintcoder.raybg.workers.dev
 
 ### X opener
-I paint houses in Cuba. At night, when the power comes on, I build software on my phone. 3 hours of electricity a day. ~200 KB of internet. I'm trying to get a laptop so I can do this for a living. Thread on what I've built and how you can help https://paintcoder.pages.dev
+I paint houses in Cuba. At night, when the power comes on, I build software on my phone. 3 hours of electricity a day. ~200 KB of internet. I'm trying to get a laptop so I can do this for a living. Thread on what I've built and how you can help https://paintcoder.raybg.workers.dev
 
 ### Email to a creator or journalist (EN)
 Subject: A house painter in Cuba building software from his phone
 
-Hi [name], I'm Rainer, 36, a house painter in Nueva Gerona, Cuba. I'm teaching myself to code with AI from an Android phone, with about 3 hours of electricity a day, and building a local-SEO tool for U.S. contractors. I'm trying to get a laptop and a power station. I thought the story might interest you. Everything is verifiable on my site (photos, code on GitHub, a public ledger): https://paintcoder.pages.dev. Happy to answer anything or send video.
+Hi [name], I'm Rainer, 36, a house painter in Nueva Gerona, Cuba. I'm teaching myself to code with AI from an Android phone, with about 3 hours of electricity a day, and building a local-SEO tool for U.S. contractors. I'm trying to get a laptop and a power station. I thought the story might interest you. Everything is verifiable on my site (photos, code on GitHub, a public ledger): https://paintcoder.raybg.workers.dev. Happy to answer anything or send video.
 
 ### Facebook/WhatsApp (ES)
-Soy Rainer, de Nueva Gerona, Isla de la Juventud. Pinto casas y aprendo a programar desde mi móvil, con 3 horas de corriente al día. Necesito una laptop y una estación de energía para poder vivir de esto. Si puedes mandar algo a Cuba, aportar lo que puedas o compartir esto, me ayudas más de lo que crees. Todo se registra públicamente: https://paintcoder.pages.dev/es/
+Soy Rainer, de Nueva Gerona, Isla de la Juventud. Pinto casas y aprendo a programar desde mi móvil, con 3 horas de corriente al día. Necesito una laptop y una estación de energía para poder vivir de esto. Si puedes mandar algo a Cuba, aportar lo que puedas o compartir esto, me ayudas más de lo que crees. Todo se registra públicamente: https://paintcoder.raybg.workers.dev/es/
 
 ## Metrics and when to change something
 Track visits (Cloudflare Web Analytics is free and cookieless), messages, gifts and money in the ledger.
