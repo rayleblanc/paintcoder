@@ -232,7 +232,8 @@ async function renderSitemap(env) {
     '<url><loc>' + base + '/wall.html</loc></url>',
     '<url><loc>' + base + '/ways-to-help.html</loc><xhtml:link rel="alternate" hreflang="en" href="' + base + '/ways-to-help.html"/><xhtml:link rel="alternate" hreflang="es" href="' + base + '/es/como-ayudar.html"/></url>',
     '<url><loc>' + base + '/es/como-ayudar.html</loc><xhtml:link rel="alternate" hreflang="en" href="' + base + '/ways-to-help.html"/><xhtml:link rel="alternate" hreflang="es" href="' + base + '/es/como-ayudar.html"/></url>',
-    '<url><loc>' + base + '/log.html</loc></url>'
+    '<url><loc>' + base + '/log.html</loc><xhtml:link rel="alternate" hreflang="en" href="' + base + '/log.html"/><xhtml:link rel="alternate" hreflang="es" href="' + base + '/es/transparencia.html"/></url>',
+    '<url><loc>' + base + '/es/transparencia.html</loc><xhtml:link rel="alternate" hreflang="en" href="' + base + '/log.html"/><xhtml:link rel="alternate" hreflang="es" href="' + base + '/es/transparencia.html"/></url>'
   ];
   posts.forEach(function (post) {
     urls.push('<url><loc>' + base + '/posts/' + html(post.slug) + '</loc><xhtml:link rel="alternate" hreflang="en" href="' + base + '/posts/' + html(post.slug) + '"/><xhtml:link rel="alternate" hreflang="es" href="' + base + '/es/posts/' + html(post.slug) + '"/></url>');
