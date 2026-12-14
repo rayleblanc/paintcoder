@@ -13,7 +13,7 @@ Public site: https://paintcoder.raybg.workers.dev
 
 ## Publish from Android
 Open https://paintcoder.raybg.workers.dev/admin/:
-1. Sign in with the private password configured as the Cloudflare Worker secret ADMIN_PASSWORD.
+1. On first use, enter the one-time setup key supplied privately and create a password of at least 24 characters. Save it in a password manager. Later visits use that password to sign in.
 2. Write the English and Spanish versions of a story.
 3. Select up to four photos. The browser resizes and re-encodes them before upload.
 4. Choose Publish now or Save as draft.
@@ -27,7 +27,7 @@ No GitHub token or manual repository edit is required for normal publishing.
 - Preview D1: paintcoder-content-preview.
 - Photos are stored in D1, not R2. Each compressed image must remain below 1.8 MB.
 - Public comments are moderated. Visitor emails are not collected in the comment form.
-- Admin sessions use signed HttpOnly cookies. Keep Worker secrets out of GitHub.
+- Admin sessions use signed HttpOnly cookies. The one-time setup key is deleted after setup; only a salted password hash and server-side HMAC keys remain in the private D1 pc_setup table. No credentials are committed to GitHub.
 - Forminit messages remain private and are not copied into public posts.
 
 ## Preserved pages
