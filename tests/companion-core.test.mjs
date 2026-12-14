@@ -1,5 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import { matchCompanionIntent, normalizeCompanionText, buildCompanionResponse } from "../src/companion-core.mjs";
 
 const intents = {
@@ -47,4 +48,16 @@ test("unknown intent returns a contact route, not an invented answer", () => {
   assert.equal(result.intent, "unknown");
   assert.match(result.reply, /don't have a confirmed answer/i);
   assert.equal(result.actions[0].href, "/#contact");
+});
+
+test("public knowledge has bilingual answers and exact wallet networks", () => {
+  const knowledge = JSON.parse(readFileSync(new URL("../data/companion-knowledge.json", import.meta.url), "utf8"));
+  for (const locale of ["en", "es"]) {
+    for (const intent of ["story", "needs", "shipping", "crypto", "contact"]) {
+      assert.ok(knowledge.answers[locale][intent], locale + " answer missing: " + intent);
+    }
+  }
+  assert.equal(knowledge.wallets.btc.network, "Bitcoin (native only)");
+  assert.equal(knowledge.wallets.usdt.network, "BNB Smart Chain BEP-20 only");
+  assert.ok(knowledge.faq_intents.shipping.includes("aduana"));
 });
