@@ -1,1 +1,415 @@
-PLACEHOLDER
+/*!
+ * Paintcoder Companion — presence layer (C1+)
+ * Deterministic host first. No LLM on load.
+ * Canonical plan: docs/PAINTCODER_COMPANION_SPEC.md
+ */
+(function () {
+  'use strict';
+
+  var BTC = 'bc1q39rtf7w2jm5c2ttag28rykxvgt6p6l4q86etqj';
+  var USDT = '0x533Fb6fb014421852184DB97e6b6E5Ae2f08D207';
+  var STORAGE_KEY = 'pc_companion_v1';
+
+  function isEs() {
+    return (document.documentElement.lang || '').toLowerCase().indexOf('es') === 0 ||
+      location.pathname.indexOf('/es') === 0;
+  }
+
+  function pageKind() {
+    var p = location.pathname.replace(/\/+$/, '') || '/';
+    if (p === '/' || p === '/es' || p === '/es/') return 'home';
+    if (p.indexOf('ways-to-help') !== -1 || p.indexOf('como-ayudar') !== -1 || p.indexOf('apoyar') !== -1) return 'help';
+    if (p.indexOf('wall') !== -1 || p.indexOf('novedades') !== -1) return 'wall';
+    if (p.indexOf('log') !== -1 || p.indexOf('transparencia') !== -1) return 'log';
+    return 'other';
+  }
+
+  function loadState() {
+    try {
+      return JSON.parse(sessionStorage.getItem(STORAGE_KEY) || '{}') || {};
+    } catch (_) {
+      return {};
+    }
+  }
+
+  function saveState(state) {
+    try {
+      sessionStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+    } catch (_) {}
+  }
+
+  /* Copy: calm, specific, agency-preserving. No pity, no pressure. */
+  var copy = {
+    en: {
+      launcher: 'Guide',
+      launcherAria: 'Open Paintcoder guide',
+      title: 'Paintcoder guide',
+      close: 'Close',
+      intro: 'I can walk you through the story, the real priorities, or the safest ways to help — at your pace.',
+      chips: {
+        story: 'The short story',
+        needs: 'What helps most',
+        crypto: 'Crypto (BTC / USDT)',
+        contact: 'Contact Rainer'
+      },
+      answers: {
+        story: 'I\'m Rainer, 36, in Nueva Gerona, Isla de la Juventud, Cuba. I paint houses to support myself and teach myself software — often from an Android phone — with limited electricity and a slow connection. This site is a personal request for practical help (equipment, power, connectivity, everyday essentials). It is not a charity campaign.',
+        needs: 'Highest-impact items right now: a capable laptop and a reliable portable power station. After that: solar charging, better internet/data, local transport, a dependable phone, and everyday essentials. Exact models and shipping routes should be confirmed before anyone buys.',
+        crypto: 'Bitcoin on the native Bitcoin network only, and USDT on BNB Smart Chain (BEP-20 only). Always double-check the asset and network before sending — most transfers cannot be reversed. A small test transfer is a good idea.',
+        contact: 'A short private message is the best next step: a question, an offer of a specific item, or simply what you can do. There is a contact form on the homepage.'
+      },
+      actions: {
+        needs: 'See needs',
+        help: 'Ways to help',
+        contact: 'Contact form',
+        copyBtc: 'Copy BTC address',
+        copyUsdt: 'Copy USDT (BEP-20)',
+        story: 'Read the story'
+      },
+      proactive: {
+        home: 'There is a short, real story here — and a clear list of what would actually help.',
+        help: 'Not sure where to start? I can point you to the highest-impact options or the crypto details.',
+        exit: 'If you want it later: the practical help guide is one click away.'
+      },
+      openGuide: 'Open guide',
+      dismiss: 'Not now',
+      copied: 'Copied',
+      copyFail: 'Select and copy manually',
+      placeholder: 'Ask a short question…',
+      send: 'Send',
+      freeTextHint: 'For anything complex, the contact form reaches me directly.',
+      networkBtc: 'Bitcoin network only',
+      networkUsdt: 'BEP-20 · BNB Smart Chain only',
+      noMatch: 'I can answer the common questions with the chips above. For anything more specific, the contact form is the reliable path.'
+    },
+    es: {
+      launcher: 'Guía',
+      launcherAria: 'Abrir la guía de Paintcoder',
+      title: 'Guía Paintcoder',
+      close: 'Cerrar',
+      intro: 'Puedo guiarte por la historia, las prioridades reales o las formas más seguras de ayudar — a tu ritmo.',
+      chips: {
+        story: 'La historia breve',
+        needs: 'Qué ayuda más',
+        crypto: 'Crypto (BTC / USDT)',
+        contact: 'Contactar a Rainer'
+      },
+      answers: {
+        story: 'Soy Rainer, 36 años, en Nueva Gerona, Isla de la Juventud, Cuba. Pinto casas para mantenerme y aprendo desarrollo de software — a menudo desde un teléfono Android — con pocas horas de electricidad y una conexión lenta. Este sitio es una solicitud personal de ayuda práctica (equipo, energía, conectividad, lo esencial del día a día). No es una campaña de caridad.',
+        needs: 'Lo de mayor impacto ahora: una laptop capaz y una estación de energía portátil fiable. Después: carga solar, mejor internet/datos, transporte local, un teléfono fiable y lo esencial del día a día. Hay que confirmar modelo y envío antes de comprar.',
+        crypto: 'Bitcoin solo en la red Bitcoin nativa, y USDT en BNB Smart Chain (solo BEP-20). Verifica siempre el activo y la red antes de enviar: casi ninguna transferencia se puede revertir. Una prueba pequeña tiene sentido.',
+        contact: 'Un mensaje privado breve es el mejor siguiente paso: una pregunta, una oferta concreta o simplemente lo que puedas hacer. En la portada hay un formulario de contacto.'
+      },
+      actions: {
+        needs: 'Ver necesidades',
+        help: 'Cómo ayudar',
+        contact: 'Formulario',
+        copyBtc: 'Copiar dirección BTC',
+        copyUsdt: 'Copiar USDT (BEP-20)',
+        story: 'Leer la historia'
+      },
+      proactive: {
+        home: 'Hay una historia real y corta aquí — y una lista clara de lo que realmente ayudaría.',
+        help: '¿No sabes por dónde empezar? Puedo señalarte las opciones de mayor impacto o los datos de crypto.',
+        exit: 'Si quieres volver más tarde: la guía práctica está a un clic.'
+      },
+      openGuide: 'Abrir guía',
+      dismiss: 'Ahora no',
+      copied: 'Copiado',
+      copyFail: 'Copia manualmente',
+      placeholder: 'Escribe una pregunta breve…',
+      send: 'Enviar',
+      freeTextHint: 'Para dudas complejas, el formulario de contacto me llega directamente.',
+      networkBtc: 'Solo red Bitcoin',
+      networkUsdt: 'Solo BEP-20 · BNB Smart Chain',
+      noMatch: 'Puedo responder las preguntas habituales con los botones de arriba. Para algo más específico, el formulario de contacto es el camino seguro.'
+    }
+  };
+
+  function t() {
+    return isEs() ? copy.es : copy.en;
+  }
+
+  function el(tag, className, attrs) {
+    var node = document.createElement(tag);
+    if (className) node.className = className;
+    if (attrs) {
+      Object.keys(attrs).forEach(function (key) {
+        if (key === 'text') node.textContent = attrs[key];
+        else node.setAttribute(key, attrs[key]);
+      });
+    }
+    return node;
+  }
+
+  async function copyText(value, button, labels) {
+    var original = button.textContent;
+    try {
+      await navigator.clipboard.writeText(value);
+      button.textContent = labels.copied;
+    } catch (_) {
+      button.textContent = labels.copyFail;
+    }
+    window.setTimeout(function () {
+      button.textContent = original;
+    }, 2000);
+  }
+
+  function buildActions(kind, labels) {
+    var row = el('div', 'pc-comp-actions');
+    function linkBtn(href, text) {
+      var a = el('a', 'pc-comp-action', { href: href, text: text });
+      row.appendChild(a);
+    }
+    function copyBtn(label, value) {
+      var b = el('button', 'pc-comp-action pc-comp-action-copy', { type: 'button', text: label });
+      b.addEventListener('click', function () {
+        copyText(value, b, labels);
+      });
+      row.appendChild(b);
+    }
+    if (kind === 'story') {
+      linkBtn(isEs() ? '/es/#story' : '/#story', labels.actions.story);
+      linkBtn(isEs() ? '/es/#needs' : '/#needs', labels.actions.needs);
+    } else if (kind === 'needs') {
+      linkBtn(isEs() ? '/es/#needs' : '/#needs', labels.actions.needs);
+      linkBtn(isEs() ? '/es/como-ayudar' : '/ways-to-help', labels.actions.help);
+    } else if (kind === 'crypto') {
+      copyBtn(labels.actions.copyBtc, BTC);
+      copyBtn(labels.actions.copyUsdt, USDT);
+      var note = el('p', 'pc-comp-net-note');
+      note.innerHTML = '<span>' + labels.networkBtc + '</span> · <span>' + labels.networkUsdt + '</span>';
+      row.appendChild(note);
+      linkBtn(isEs() ? '/es/como-ayudar' : '/ways-to-help', labels.actions.help);
+    } else if (kind === 'contact') {
+      linkBtn(isEs() ? '/es/#contact' : '/#contact', labels.actions.contact);
+    }
+    return row;
+  }
+
+  function showAnswer(panelBody, kind, labels) {
+    var existing = panelBody.querySelector('.pc-comp-answer');
+    if (existing) existing.remove();
+    var box = el('div', 'pc-comp-answer');
+    var p = el('p', '', { text: labels.answers[kind] || labels.noMatch });
+    box.appendChild(p);
+    if (labels.answers[kind]) {
+      box.appendChild(buildActions(kind, labels));
+    }
+    panelBody.appendChild(box);
+    if (box.scrollIntoView) {
+      try { box.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); } catch (_) {}
+    }
+  }
+
+  function setActiveChip(panelBody, activeKey) {
+    var chips = panelBody.querySelectorAll('.pc-comp-chip');
+    for (var i = 0; i < chips.length; i++) {
+      if (chips[i].getAttribute('data-kind') === activeKey) {
+        chips[i].classList.add('is-active');
+      } else {
+        chips[i].classList.remove('is-active');
+      }
+    }
+  }
+
+  function openPanel(root, state) {
+    root.classList.add('is-open');
+    var panel = root.querySelector('.pc-comp-panel');
+    if (panel) panel.setAttribute('aria-hidden', 'false');
+    var launcher = root.querySelector('.pc-comp-launcher');
+    if (launcher) {
+      launcher.setAttribute('aria-expanded', 'true');
+      launcher.classList.remove('pc-comp-attention');
+    }
+    var proactive = root.querySelector('.pc-comp-proactive');
+    if (proactive) proactive.remove();
+    state.opened = true;
+    state.proactiveDismissed = true;
+    saveState(state);
+  }
+
+  function closePanel(root) {
+    root.classList.remove('is-open');
+    var panel = root.querySelector('.pc-comp-panel');
+    if (panel) panel.setAttribute('aria-hidden', 'true');
+    var launcher = root.querySelector('.pc-comp-launcher');
+    if (launcher) launcher.setAttribute('aria-expanded', 'false');
+  }
+
+  function showProactive(root, text, labels, state) {
+    if (state.proactiveDismissed || state.opened) return;
+    if (root.querySelector('.pc-comp-proactive')) return;
+
+    var bubble = el('div', 'pc-comp-proactive');
+    bubble.setAttribute('role', 'dialog');
+    bubble.setAttribute('aria-label', labels.title);
+
+    var p = el('p', 'pc-comp-proactive-text', { text: text });
+    bubble.appendChild(p);
+
+    var actions = el('div', 'pc-comp-proactive-actions');
+    var openBtn = el('button', 'pc-comp-proactive-open', { type: 'button', text: labels.openGuide });
+    var dismissBtn = el('button', 'pc-comp-proactive-dismiss', { type: 'button', text: labels.dismiss });
+    actions.appendChild(openBtn);
+    actions.appendChild(dismissBtn);
+    bubble.appendChild(actions);
+    root.appendChild(bubble);
+
+    openBtn.addEventListener('click', function () {
+      bubble.remove();
+      openPanel(root, state);
+    });
+    dismissBtn.addEventListener('click', function () {
+      bubble.remove();
+      state.proactiveDismissed = true;
+      saveState(state);
+    });
+  }
+
+  function routeFreeText(raw) {
+    var q = String(raw || '').toLowerCase().trim();
+    if (!q) return null;
+    if (/\b(btc|bitcoin|usdt|crypto|wallet|address|dirección|billetera|red|network|bep.?20)\b/.test(q)) return 'crypto';
+    if (/\b(need|needs|laptop|power|solar|internet|phone|help most|prioridad|necesidad|necesito|ayuda más|estación|carga)\b/.test(q)) return 'needs';
+    if (/\b(story|who|where|cuba|isla|quién|quiénes|historia|quién eres|dónde|viv[eo]|pintor|painter)\b/.test(q)) return 'story';
+    if (/\b(contact|email|telegram|message|escribir|contacto|mensaje|hablar|formulario)\b/.test(q)) return 'contact';
+    return null;
+  }
+
+  function mount() {
+    if (document.getElementById('pc-companion-root')) return;
+
+    var labels = t();
+    var state = loadState();
+    var kind = pageKind();
+
+    var root = el('div', 'pc-companion');
+    root.id = 'pc-companion-root';
+
+    var launcher = el('button', 'pc-comp-launcher', {
+      type: 'button',
+      text: labels.launcher,
+      'aria-label': labels.launcherAria,
+      'aria-expanded': 'false',
+      'aria-controls': 'pc-comp-panel'
+    });
+
+    var panel = el('div', 'pc-comp-panel');
+    panel.id = 'pc-comp-panel';
+    panel.setAttribute('aria-hidden', 'true');
+    panel.setAttribute('role', 'dialog');
+    panel.setAttribute('aria-label', labels.title);
+
+    var head = el('div', 'pc-comp-head');
+    head.appendChild(el('div', 'pc-comp-title', { text: labels.title }));
+    var closeBtn = el('button', 'pc-comp-close', { type: 'button', text: labels.close });
+    head.appendChild(closeBtn);
+    panel.appendChild(head);
+
+    var body = el('div', 'pc-comp-body');
+    body.appendChild(el('p', 'pc-comp-intro', { text: labels.intro }));
+
+    var chips = el('div', 'pc-comp-chips');
+    ['story', 'needs', 'crypto', 'contact'].forEach(function (key) {
+      var chip = el('button', 'pc-comp-chip', {
+        type: 'button',
+        text: labels.chips[key],
+        'data-kind': key
+      });
+      chip.addEventListener('click', function () {
+        setActiveChip(body, key);
+        showAnswer(body, key, labels);
+      });
+      chips.appendChild(chip);
+    });
+    body.appendChild(chips);
+
+    body.appendChild(el('p', 'pc-comp-hint', { text: labels.freeTextHint }));
+
+    var form = el('form', 'pc-comp-form');
+    var input = el('input', 'pc-comp-input', {
+      type: 'text',
+      placeholder: labels.placeholder,
+      maxlength: '200',
+      autocomplete: 'off',
+      'aria-label': labels.placeholder
+    });
+    var send = el('button', 'pc-comp-send', { type: 'submit', text: labels.send });
+    form.appendChild(input);
+    form.appendChild(send);
+    body.appendChild(form);
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var q = (input.value || '').trim();
+      if (!q) return;
+      var matched = routeFreeText(q);
+      setActiveChip(body, matched || '');
+      if (matched) {
+        showAnswer(body, matched, labels);
+      } else {
+        showAnswer(body, 'nomatch', labels);
+      }
+      input.value = '';
+    });
+
+    panel.appendChild(body);
+    root.appendChild(launcher);
+    root.appendChild(panel);
+    document.body.appendChild(root);
+
+    launcher.addEventListener('click', function () {
+      if (root.classList.contains('is-open')) closePanel(root);
+      else openPanel(root, state);
+    });
+    closeBtn.addEventListener('click', function () {
+      closePanel(root);
+    });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && root.classList.contains('is-open')) {
+        closePanel(root);
+      }
+    });
+
+    if (!state.opened && !state.proactiveDismissed) {
+      window.setTimeout(function () {
+        if (!state.opened && !state.proactiveDismissed) {
+          launcher.classList.add('pc-comp-attention');
+        }
+      }, 2200);
+    }
+
+    var delay = kind === 'help' ? 4500 : 7000;
+    window.setTimeout(function () {
+      if (state.proactiveDismissed || state.opened) return;
+      if (kind === 'home') showProactive(root, labels.proactive.home, labels, state);
+      else if (kind === 'help') showProactive(root, labels.proactive.help, labels, state);
+    }, delay);
+
+    var scrolledDeep = false;
+    window.addEventListener('scroll', function () {
+      if (scrolledDeep || state.proactiveDismissed || state.opened) return;
+      var doc = document.documentElement;
+      var depth = (window.scrollY + window.innerHeight) / Math.max(doc.scrollHeight, 1);
+      if (depth > 0.55 && (kind === 'home' || kind === 'help')) {
+        scrolledDeep = true;
+        showProactive(root, kind === 'help' ? labels.proactive.help : labels.proactive.home, labels, state);
+      }
+    }, { passive: true });
+
+    document.addEventListener('mouseout', function (e) {
+      if (state.proactiveDismissed || state.opened) return;
+      if (e.clientY > 12) return;
+      if (e.relatedTarget || e.toElement) return;
+      showProactive(root, labels.proactive.exit, labels, state);
+    });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', mount);
+  } else {
+    mount();
+  }
+})();
