@@ -167,6 +167,12 @@ The latest live `get_connectors(include_not_yet_connected=true)` check returned:
 - Resend: only `bvelt.app` was verified in last recorded audit. Never send Paintcoder messages through Bvelt's domain.
 - Gmail: can support individually addressed, owner-approved replies/outreach.
 - Automations: can be used for recurring checks after cadence is chosen.
+- **Bing Webmaster Tools — not connected:** Windsor.ai exposes a `bing_webmaster` data connector, but it is manual and requires a verified site URL plus a sensitive API key entered in its secure form. Bing Webmaster Tools itself is free; its sitemap, URL inspection and IndexNow features can help discovery in Bing/Copilot. Never ask the owner to paste an API key in chat.
+- **Metricool — available plugin, not installed/connected in the latest directory check:** Free plan: one brand, up to 20 planned posts/month and 30 days of analytics; no LinkedIn/X. Its supported network list includes Facebook, Instagram, Threads, Pinterest, TikTok and YouTube. It was already suggested to the owner on 2026-12-14; do not repeat the install suggestion. Optional only if a unified scheduler materially simplifies operations.
+- **vidIQ — plugin suggestion surfaced 2026-12-14; connection not confirmed:** Free plan includes 150 AI credits/month and limited keyword/video research. MCP research/AI actions consume credits; use only the free allowance and stop before any paid upgrade. Useful for YouTube topic/title/thumbnail research; Windsor already handles publishing/replies.
+- **OpenSEO hosted — not suitable for ongoing $0 use:** free signup is only $0.50 one-time usage; hosted plans start at $10/month. Search Console data is free there, but ongoing keyword/backlink/rank research is paid. Do not subscribe.
+- **Reddit, Quora and Nextdoor via Windsor:** Reddit's discovered actions manage Reddit Ads, not organic posts; Quora and Nextdoor returned no write actions. Do not connect expecting free organic publishing. Reddit participation remains manual and subject to each community's rules.
+- Windsor.ai lists 350+ sources, but most are analytics, CRM, commerce or paid-ad integrations—not free organic distribution. Do not connect irrelevant sources or paid-ad accounts merely because they are listed.
 - Figma, Linear, PostHog, Datadog and Cloudflare Docs may support design, task tracking, product analytics, monitoring and technical research; use only when materially relevant.
 - Recheck connectors live before assuming an account remains connected or that a write action is still available.
 
