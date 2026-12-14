@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "updated": "2026-12-14",
+  "profile": {
+    "name": "Rainer",
+    "age": 36,
+    "location": "Nueva Gerona, Isla de la Juventud, Cuba",
+    "work": ["House painting", "Self-taught software development"],
+    "devices": ["Android phone"],
+    "conditions_note": "Approximately three hours of electricity on a typical day and about 200 kb/s internet; estimates, not guarantees.",
+    "not_claiming": ["Extreme poverty", "Starvation", "Registered charity status", "Tax-deductible donations"]
+  },
+  "priorities": [
+    "Capable laptop for software and practical work",
+    "Portable power station",
+    "Compatible solar charging",
+    "Internet / mobile data",
+    "Local transport (e.g. electric bicycle)",
+    "Phone / headphones",
+    "Everyday essentials",
+    "Flexible financial help via verified routes"
+  ],
+  "wallets": {
+    "btc": {
+      "address": "bc1q39rtf7w2jm5c2ttag28rykxvgt6p6l4q86etqj",
+      "network": "Bitcoin (native only)"
+    },
+    "usdt": {
+      "address": "0x533Fb6fb014421852184DB97e6b6E5Ae2f08D207",
+      "network": "BNB Smart Chain BEP-20 only"
+    }
+  },
+  "rules": [
+    "Never invent facts, hardship, or received amounts",
+    "Confirm shipping before anyone buys",
+    "Personal support request, not a charity",
+    "No LLM call on page load"
+  ]
+}
