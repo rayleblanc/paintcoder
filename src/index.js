@@ -117,7 +117,6 @@ async function adminApi(request, env, url) {
     return json({ ok: true, id: id, slug: slug, status: status });
   }
   var postMatch = path.match(/^\/admin\/api\/posts\/([A-Za-z0-9_-]+)$/);
-  var postMatch = path.match(/^\/admin\/api\/posts\/([A-Za-z0-9_-]+)$/);
   if (postMatch && request.method === 'GET') {
     var detail = await env.DB.prepare('SELECT * FROM posts WHERE id = ?').bind(postMatch[1]).first();
     if (!detail) return json({ error: 'Not found' }, 404);
