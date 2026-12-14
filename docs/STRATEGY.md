@@ -49,7 +49,8 @@ Nationality alone does not determine conversion. These are hypotheses; update th
 ## Money and payment methods
 - Do not display Zelle as a direct option: it requires U.S. bank accounts for both sender and recipient.
 - Do not display an unverified crypto address or a wallet that Rainer cannot control and access.
-- OFAC authorizes certain donative remittances to Cuban nationals under conditions; provider and transaction must also be permitted.
+- OFAC authorizes certain donative remittances to Cuban nationals under conditions; provider and transaction must also be permitted. Since September 30, 2026, direct and indirect financial transactions involving entities on the Cuba Restricted List are prohibited under the updated rules; donors and providers must check the full payment chain.
+- GoFundMe cannot pay out to Cuba. Any supported-country organizer must personally qualify and disclose a transfer plan; never use borrowed identity or account details.
 - Western Union's U.S. Cuba page describes only non-commercial family remittances; do not recommend it as a generic donor route.
 - GoFundMe cannot pay out directly to Cuba. Do not create a fundraiser with borrowed identity, address, tax ID or bank account. A supported-country organizer must qualify personally and explain the transfer arrangement; donor processing from Cuba may also be blocked.
 - Add a payment method only after ownership, provider terms, recipient access, fees, donor eligibility and compliance are verified.
