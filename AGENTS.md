@@ -149,7 +149,8 @@ The latest live `get_connectors(include_not_yet_connected=true)` check returned:
 - **Facebook Organic — connected:** Page `Things I Think`, account ID `847820485088678`. Available actions include text/link posts, photo posts, multi-photo posts, Reels/video, scheduled-post listing, Messenger `send_message`, update/delete and photo upload.
 - **YouTube — connected:** account `rainerblanco405@gmail.com`, account ID `198962`. Available actions include video upload, playlist management, metadata/thumbnail updates, comment moderation and public replies to comments.
 - **Google Business Profile — connected accounts are Bvelt/Bvelt Pro only.** Never use these for Paintcoder.
-- Instagram, LinkedIn Organic and Threads currently return no connected Paintcoder account in this check. TikTok Organic also returns no connected account.
+- Instagram, LinkedIn Organic, Threads and TikTok Organic currently return no connected Paintcoder account. Their OAuth connection flows are available. Instagram should be a Business or Creator account; TikTok needs video-first content; LinkedIn is optional and should be used only if the owner wants a public professional identity for this appeal.
+- **Pinterest Organic — not yet connected, but available through the general Windsor.ai connector:** live action discovery returned `create_board` and `create_pin`. It can create a public board and publish an image Pin with a public image URL, alt text, description and destination link. This is a useful evergreen visual-search channel; a free Pinterest Business account is available. Connect via Windsor OAuth when the owner is ready.
 - A connector may expose write actions even when no account is connected; that does not mean publishing is ready.
 - Facebook's current action list includes Messenger replies but does not expose a general public Page-comment reply action in the checked list. Do not promise public comment replies there until the connector exposes a supported action.
 - YouTube supports public replies to top-level comments and moderation. These actions consume YouTube API quota.
@@ -197,6 +198,10 @@ The latest live `get_connectors(include_not_yet_connected=true)` check returned:
 
 ### P4 — Prepare and run a measured social campaign
 - Facebook Page `Things I Think` and YouTube `rainerblanco405@gmail.com` are connected. Audit their existing content, profile identity and audience context before campaign launch; do not assume account name alone proves brand alignment.
+- Next new social channel to connect: **Pinterest Business** (free account) via Windsor `pinterest_organic`; create boards such as `A Personal Story from Cuba`, `Practical Ways to Help`, `Power & Connectivity`, and `Learning to Build Software`, then publish original Pins linking to the matching Paintcoder pages. Do not create generic spam Pins.
+- Next optional connection: Instagram Business/Creator, then Threads. TikTok only if the owner can supply short real footage and is comfortable publishing it. LinkedIn is lower priority and should be an honest personal profile, not a fabricated organization.
+- Use Metricool only if the owner wants a single scheduler: Free allows 20 posts/month for one brand; it is not necessary if Windsor.ai is sufficient. Do not upgrade.
+- vidIQ Free can support YouTube keyword/topic research with a limited 150-credit monthly allowance; check credit cost before using AI actions and never purchase credits.
 - Create a small batch of truthful English-first assets with Spanish variants. Use real owner-approved photos only; no generated hardship imagery.
 - Plan distinct Facebook feed posts and YouTube videos/Shorts; YouTube requires actual video media, not just a caption. Do not promise that a still image can be published as a proper video.
 - For each publication, present copy, media, account and visibility to owner for approval; then publish through Windsor.ai and verify the returned post/video ID/URL.
@@ -205,7 +210,8 @@ The latest live `get_connectors(include_not_yet_connected=true)` check returned:
 
 ### P5 — Measurement and iteration
 - Connect/create a Paintcoder GA4 property only if the owner wants event-level analytics and the setup remains free.
-- Check Search Console, Cloudflare analytics, Forminit and social metrics on a recurring basis. Do not interpret zero rows as proof of zero indexing/visitors without further verification.
+- Add the Paintcoder site to free Bing Webmaster Tools, verify ownership, submit the sitemap and enable IndexNow where supported. Consider Windsor's `bing_webmaster` connector only if the owner wants its API reporting and can enter the API key securely.
+- Check Search Console, Bing Webmaster Tools, Cloudflare analytics, Forminit and social metrics on a recurring basis. Do not interpret zero rows as proof of zero indexing/visitors without further verification.
 - Track qualified contact, concrete offers, product delivery, verified support and referral source.
 - Update strategy based on real evidence; keep hypotheses separate from results.
 
