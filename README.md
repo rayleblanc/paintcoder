@@ -66,6 +66,12 @@ Open `/admin/`: enter the private one-time setup key on first use and create a p
 - Mobile layout: one column for need cards and story cards; consistent image ratios; even spacing; no oversized featured card that looks lopsided with one or two posts.
 - English primary; Spanish must contain equivalent information and calls to action.
 
+## Connected services and current baseline
+- GitHub is connected for repository work; Cloudflare Workers Builds/Preview and both D1 databases are connected.
+- Forminit form `ujh1gi1e8xa` is active; its 30-day health check returned no errors/warnings. One test-like `Hola` submission from the Preview URL exists; do not count it as a donor lead.
+- Google Search Console property `https://paintcoder.raybg.workers.dev/` is connected, but the last 28 days returned zero query/page rows and zero sitemap rows. This does not prove the site is unindexed; verify property, sitemap and URL indexing.
+- Resend has a verified `bvelt.app` domain only; do not use it as Paintcoder's sender domain.
+
 ## Data and privacy
 - Production D1: `paintcoder-content`; Preview D1: `paintcoder-content-preview`.
 - Photos are stored in D1, not R2. Each compressed image must stay below 1.8 MB.
@@ -76,6 +82,7 @@ Open `/admin/`: enter the private one-time setup key on first use and create a p
 ## Pages
 - `/` and `/es/`: support-first bilingual homepage and personal story.
 - `/ways-to-help.html` and `/es/como-ayudar.html`: bilingual donor guide covering direct purchases, shipping to the Isle of Youth, payment limitations and donor FAQs.
+- `/log.html` and `/es/transparencia.html`: bilingual transparency ledger; `/js/ledger.js` loads verified entries from `/data/ledger.json`.
 - `/wall.html`: visual updates archive.
 - `/log.html`: transparency record.
 - `/admin/`: private publishing and moderation.
