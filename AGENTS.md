@@ -287,3 +287,6 @@ See [`docs/SEO_GEO_INDEXING_STATUS_2026-12-14.md`](docs/SEO_GEO_INDEXING_STATUS_
 
 
 Live crawl follow-up: English/Spanish homepages and post routes have matching canonical URLs. Production help, updates and transparency pages redirect from `.html` to extensionless paths but still expose the old `.html` canonical, and the production sitemap includes five redirected `.html` URLs. PR #5 corrects the canonical metadata and dynamic sitemap (including the Spanish updates archive); keep this as a release priority. This live fetch is not a Google URL Inspection test.
+
+
+IndexNow: PR branch adds the public root key file `2697781011f5d3094e4efc860f688afc.txt` and `.github/workflows/indexnow.yml`. It is prepared but **not submitted**; after an approved merge and successful Production deploy, the workflow waits for the key file and submits the 10 canonical URLs. It is triggered by public-content pushes and supports manual dispatch; D1-only mobile-admin post publications are not yet wired to IndexNow. See the SEO/GEO status report.
