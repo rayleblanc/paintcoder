@@ -41,9 +41,10 @@ No R2 is used. D1 Free currently documents 500 MB per database, 5 GB total accou
 
 ## Admin security
 The panel does not call GitHub or store a GitHub token in the browser.
-- ADMIN_PASSWORD: Cloudflare Worker secret.
-- SESSION_SECRET: Cloudflare Worker secret used to HMAC-sign session cookies.
-- RATE_LIMIT_SECRET: Cloudflare Worker secret used to HMAC IPs before rate-limit storage.
+- A one-time setup key gates the first admin registration and is deleted after use.
+- The owner creates a password of at least 24 characters; only a salted SHA-256 hash is stored.
+- Random session-signing and rate-limit HMAC keys are generated inside the Worker and stored in the private D1 pc_setup table.
+- Raw passwords, raw IP addresses and session cookies are never stored in D1.
 - Cookie: HttpOnly, Secure, SameSite=Strict, Path=/admin, seven-day expiry.
 - Login attempts: 10 per 15 minutes per HMAC-derived IP bucket.
 - Comment submissions: 3 per 10 minutes per HMAC-derived IP bucket.
