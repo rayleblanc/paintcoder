@@ -336,3 +336,8 @@ This is a discovery shortlist, not a guarantee or endorsement. Verify the exact 
 - Similarweb: optional research integration for competitor/search audience intelligence; no Paintcoder account connected yet and free access/limits must be checked before relying on it.
 - Automations: can schedule recurring checks/briefings after the owner chooses cadence; not a social distribution channel.
 - Figma/Linear/PostHog/Datadog/Cloudflare Docs: useful for design/product/code/analytics operations, not direct donor acquisition or organic social distribution.
+
+
+### Spanish caption drafts (pending privacy approval)
+1. **Una jornada en una obra.** Texto: "Esta es una imagen de una jornada de trabajo. La pintura y los trabajos manuales relacionados son mi forma de ganarme la vida hoy. Quiero mostrar el trabajo que hay detrás de mi situación actual, sin fingir que ya tengo otra fuente de ingresos ni una historia de éxito terminada. Construir un futuro más estable empieza por el trabajo que puedo hacer ahora." Texto alternativo: "Rainer se toma una foto en una obra mientras otra persona trabaja junto a una pared."
+2. **Construir software desde un teléfono Android.** Texto: "Esta captura muestra parte de mi proceso de aprendizaje y desarrollo: usar Google AI Studio en un teléfono para trabajar en una aplicación de gestión de negocios. Es un trabajo en progreso, no un producto terminado ni una prueba de ingresos. La comparto para mostrar el tipo de trabajo que intento hacer posible con mejores equipos y electricidad más estable." Texto alternativo: "Vista previa de una aplicación de gestión de negocios que se desarrolla en Google AI Studio desde un teléfono Android."
