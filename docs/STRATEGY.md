@@ -106,3 +106,12 @@ Nationality alone does not determine conversion. These are hypotheses; update th
 
 ## Sources and evidence
 See docs/SEO_GEO_DONOR_RESEARCH.md for research, audience hypotheses, donor questions, vendor caveats, payment rules and source links.
+
+
+## 2026-12-14 corrections and current opportunities
+- The story should say plainly that Rainer is 36, wants a home, reliable electricity, tools for a small business/apps and eventually a family; he is not claiming extreme poverty or starvation. Do not use pity or false urgency.
+- Payment routes remain open: cryptocurrency by private wallet request (confirm exact asset/network), Zelle, Cash App and remittance services by private discussion. Do not publish unverified addresses or promise all providers work directly to Cuba.
+- Cubamax currently advertises direct air-cargo flights from Miami to Isla de la Juventud. Reporting says a weekly cargo corridor launched 2026-07-08 with IBC Airways, Aerovaradero, Cubamax and ServiEntrega. Ask for next flight, exact item acceptance, battery restrictions, customs, insurance, fees and last-mile delivery.
+- Ogbesa has two concrete EcoFlow product listings with home delivery to the Isle; Cuballama lists EcoFlow/panels but destination must be selected and confirmed; Cubamax has a December 2026 Isla shipping offer; ITG/Fast AM are conditional options; HolaCuba's listed Delta 2 excludes the Isle.
+- No public wallet or home address. Direct contact is the coordination point.
+- Photos are in Preview D1 only and must be redacted/consented before Production; details and caption drafts in SEO/GEO research doc.
