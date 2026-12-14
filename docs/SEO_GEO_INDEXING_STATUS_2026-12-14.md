@@ -49,3 +49,15 @@ Google's supported workflow is to inspect the exact canonical URL, run the live 
 4. Add and verify the site in free Bing Webmaster Tools; submit the sitemap and configure IndexNow.
 5. Keep public page copy first-person, factual, specific, and consistent across HTML, JSON-LD, sitemap, and `llms.txt`. Keep personal-support identity distinct from a charity or commercial service. Never invent donation totals, proof, outcomes, urgency, or credentials.
 6. Monitor Search Console page/query rows, Bing crawl/index reports, Cloudflare Web Analytics and qualified Forminit enquiries. Report actual results, not estimated ranking or AI citation claims.
+
+## Live production crawl audit
+
+A live fetch of the deployed site confirmed:
+
+- English and Spanish homepages return directly and expose matching self-canonical URLs.
+- The two bilingual post routes return directly and expose clean extensionless canonicals.
+- The public help, updates and transparency pages resolve from their legacy `.html` URLs to extensionless routes, but the deployed HTML metadata still reports the old `.html` canonical. This creates a redirect/canonical mismatch that should be corrected by the PR #5 release.
+- The currently served production sitemap contains 9 URLs, including 5 legacy `.html` page URLs that redirect. The PR branch's dynamic sitemap switches those to the final extensionless URLs and adds the Spanish updates route.
+- Production `robots.txt` allows general crawlers and the major AI search/answer crawlers; private admin routes are disallowed. The PR branch keeps search/answer crawlers allowed while blocking selected model-training crawlers.
+
+The live crawl was performed against the public production hostname; it is not a Search Console live URL test and does not establish Google's indexed state.
