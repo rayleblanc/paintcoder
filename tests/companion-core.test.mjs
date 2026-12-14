@@ -7,7 +7,7 @@ const intents = {
   needs: ["laptop", "power", "necesidades"],
   shipping: ["shipping", "battery", "envío", "aduana"],
   crypto: ["btc", "bitcoin", "usdt", "bep-20"],
-  contact: ["contact", "mensaje", "formulario"]
+  contact: ["contact", "mensaje", "formulario", "escribir"]
 };
 
 test("normalizes accents and punctuation", () => {
