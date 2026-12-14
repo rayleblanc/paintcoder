@@ -198,3 +198,29 @@ Do not copy either image from Preview D1 into Production until privacy checks ar
 - Cuballama's current Envíos page (https://www.cuballama.com/envios/) shows EcoFlow Delta 3 Classic Express around $749.99, EcoFlow Delta 3 around $849.99, and solar panel listings from roughly $139.99–$229.99. Category pages: https://www.cuballama.com/envios/es-ES/categorias/ecoflows and https://www.cuballama.com/envios/es-CA/categorias/paneles-solares/. Prices are dynamic; destination coverage must be checked per product.
 - DimeCuba's current shop page (https://www.dimecuba.com/envios) has a destination selector and current EcoFlow products, but the general parcel page still says Isla de la Juventud is excluded while recent support articles say its product/delivery service reaches the island. Use the specific product's destination selector and get written confirmation before paying. Its laptop product page at https://www.dimecuba.com/envios/packages/producto/109 is only a shipping service (not a laptop), listed from $80.
 - Cubamax currently advertises direct air-cargo flights to Isla de la Juventud and a December special offer. This is cargo service, distinct from Cubana de Aviación passenger flights HAV–GER. Do not assume that a passenger flight means a product can travel as cargo or baggage.
+
+
+## Donor psychology and audience validation — 2026-12-14
+This is an individual support appeal, not a registered charity. The following U.S. survey findings are directional context, not a guarantee about any particular visitor:
+- YouGov's October 2026 survey found cause affinity was the leading reported motivation among recent donors (60%). Clear evidence of how funds are used would encourage 39%; 52% said distrust would make them less likely to give; 48% were discouraged by pressure or guilt. 27% said a small one-off contribution would encourage them, and 22% valued choosing how their contribution is used. Source: https://yougov.com/en-us/articles/55814-why-americans-donate-to-charity-and-why-they-dont
+- Give.org's 2026 Donor Trust Report reports that 67.7% say trust is essential before donating, while only 18.3% report high trust. Accurate information and transparency about fees/use of funds are major trust signals. Source: https://give.org/donor-trust-report
+- Give.org's 2024 research found 57.4% selected donating items as one of the most impactful ways to help, with direct giving to individuals also increasing in perceived impact. Source: https://give.org/docs/default-source/donor-trust-library/infographic_1_v2.pdf
+- Research in *Humanities and Social Sciences Communications* (2025) found positive associations between perceived financial transparency, donor trust and perceived performance. Source: https://www.nature.com/articles/s41599-025-04640-2
+
+### Implications for Paintcoder
+1. Lead with the real person, location and concrete goal. Do not dramatize, imply starvation, or compare suffering.
+2. Offer a direct purchase or item route beside money. This reduces the trust burden and lets supporters choose a tangible contribution.
+3. Keep the first ask small and specific: laptop, power, connectivity, essential goods. Explain why each matters and what it will not guarantee.
+4. Do not use guilt, countdowns, fake scarcity, inflated progress bars, recurring-donation pressure, fabricated testimonials or AI-generated "proof".
+5. Make the next step low-friction: a short contact form, WhatsApp/Telegram when configured, private payment confirmation, and a clear "ask before buying" instruction.
+6. Show real photos and honest progress, then log only received items/money and verifiable expenses. A failure or delay can be an update too.
+7. Ask once, give space, and never repeatedly pressure someone who declines.
+
+### Primary audience hypotheses to test
+- **Cuban diaspora and people with family/community ties to Cuba** (especially Florida, Spain and Canada): strongest practical fit for direct shipping, equipment purchases and introductions to trusted logistics providers.
+- **People familiar with power resilience and off-grid equipment**: can identify a right-sized power station/solar panel or donate used equipment.
+- **Tradespeople, painters, contractors and small business owners**: understand the value of reliable tools, transport and physical work; may offer a used laptop, tools or referrals.
+- **Independent software builders and tech communities**: may relate to learning and building with limited tools; the ask should remain personal support, not a software-product pitch.
+- **People who know Cuba shipping and import logistics**: a verified route, quote or direct seller contact can be more valuable than a small cash contribution.
+
+Test these segments with real conversations and referral-source tracking. Do not create mass-generated location pages or scrape/DM lists. Prioritize communities where the personal story and direct item ask are relevant and posting is permitted.
