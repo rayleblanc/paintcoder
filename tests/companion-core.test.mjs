@@ -35,3 +35,16 @@ test("returns localized, allowlisted navigation actions", () => {
   assert.equal(result.reply, "Confirma primero el envío.");
   assert.ok(result.actions.every(action => action.href.startsWith("/es/")));
 });
+
+test("Spanish actions use the real translated anchors", () => {
+  const knowledge = { answers: { es: { story: "Historia." } }, action_labels: { es: { story: "Historia", needs: "Necesidades" } } };
+  const result = buildCompanionResponse("story", "es", knowledge);
+  assert.deepEqual(result.actions.map(action => action.href), ["/es/#historia", "/es/#necesidades"]);
+});
+
+test("unknown intent returns a contact route, not an invented answer", () => {
+  const result = buildCompanionResponse(null, "en", { answers: { en: {} }, action_labels: { en: { contact: "Contact" } } });
+  assert.equal(result.intent, "unknown");
+  assert.match(result.reply, /don't have a confirmed answer/i);
+  assert.equal(result.actions[0].href, "/#contact");
+});
