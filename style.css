@@ -87,3 +87,17 @@
 .shipping-directory-details[open]>summary::after{content:"−"}
 .shipping-directory-details .shipping-directory{padding-top:24px;border-top:0}
 @media(max-width:700px){.shipping-directory-details>summary{font-size:1.05rem}}
+
+/* Photographs: preserve portrait framing on mobile and keep each image within the reader's viewport. */
+.article-body figure{margin:26px auto 34px;max-width:100%}
+.article-body img{width:100%;height:auto;max-height:min(72svh,680px);object-fit:contain;object-position:center;background:#e9e1d2}
+.article-body figcaption{max-width:680px;margin:9px auto 0;line-height:1.5}
+.photo-preview{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+.photo-item{min-width:0}
+.photo-item label{display:block;font-size:.7rem;font-weight:700;margin-top:8px}
+.photo-item textarea{width:100%;min-height:58px;padding:8px;font-size:.76rem;line-height:1.4}
+@media(max-width:700px){
+ .article-body img{max-height:68svh}
+ .photo-preview{grid-template-columns:1fr}
+ .photo-item img{width:100%;aspect-ratio:4/3;object-fit:contain;background:#e9e1d2}
+}
