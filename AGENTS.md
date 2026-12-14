@@ -20,7 +20,7 @@ Paintcoder is a personal, bilingual editorial blog by Rainer, a house painter an
 - D1 database binding: DB.
   - Production database: paintcoder-content (f65c5f13-5bf7-411f-9521-53489b583d71).
   - Preview database: paintcoder-content-preview (7cb82445-9cb8-40e0-989a-b53ff21c08cd).
-- D1 stores post text, publication status, image metadata and compressed image BLOBs, comments, rate-limit hashes and public contact settings.
+- D1 stores post text, publication status, image metadata and compressed image BLOBs, comments, rate-limit hashes, public contact settings and the private pc_setup authentication state.
 - Image uploads must be JPEG/WebP/PNG and no larger than 1.8 MB each. The browser should resize/re-encode before upload. D1's documented maximum BLOB/row size is 2 MB.
 - Do not add R2, paid services, card-required services or external image hosts.
 - D1 free limits (check current official docs before changing design): 500 MB per database, 5 GB account storage, 5 million rows read/day and 100,000 rows written/day. Workers Free includes 100,000 requests/day. Keep queries indexed and pages lightweight.
