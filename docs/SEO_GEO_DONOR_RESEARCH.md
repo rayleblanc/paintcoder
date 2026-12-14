@@ -95,6 +95,10 @@ The page lists a special destination rate for Isla de la Juventud on Cuba Expres
 https://ogbesamultiservices.com/tienda/
 Lists EcoFlow portable stations and solar kits with displayed prices and shipping included. Exact coverage to Nueva Gerona / Isla de la Juventud was not independently confirmed. Treat as a possible direct-purchase route only after the seller confirms destination, item, stock, warranty, delivery and total in writing.
 
+### Ogbesa delivery coverage
+https://ogbesamultiservices.com/cobertura/
+The coverage table explicitly lists Isla de la Juventud as home delivery and estimates 15–20 days air / 30–45 days sea, with possible delays.
+
 ### Fast AM Services
 https://fastamservices.com/productos/
 Lists solar panels and electric mobility products, including electric bicycles. Its page says availability and delivery are confirmed by its team and notes battery transport restrictions. Exact destination coverage and final price for Nueva Gerona were not confirmed.
