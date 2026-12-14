@@ -142,5 +142,6 @@ function sel(e,b){var r=document.createRange();r.selectNode(e);var s=getSelectio
 var s=document.getElementById('share');if(s){s.onclick=function(){if(navigator.share){navigator.share({title:document.title,url:location.href})}else if(navigator.clipboard){navigator.clipboard.writeText(location.href);s.textContent='Enlace copiado ✓'}}}
 </script>
 <script src="/js/site.js" defer></script>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "e5ce9297b1714a8cab73292cdc87c9bb"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
