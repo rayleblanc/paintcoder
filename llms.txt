@@ -46,3 +46,7 @@
 - Cloudflare Workers Static Assets, Worker API and D1.
 - No R2, paid services or card-required services.
 - See README.md and AGENTS.md for architecture, publishing and deployment constraints.
+
+- Cryptocurrency wallet details are available by private request after confirming the asset and exact network. Zelle, Cash App and remittance options can also be discussed privately; confirm current receiving details before sending.
+- Cubamax advertises direct air cargo from Miami to Isla de la Juventud; ask about the next flight, exact item acceptance, battery rules, fees and final delivery.
+- The site is a candid personal support request from a 36-year-old in Nueva Gerona, not an extreme-poverty claim, charity, course or painting-services business.
