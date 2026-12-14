@@ -15,7 +15,7 @@ Rainer lives in Nueva Gerona, Isla de la Juventud, Cuba. He paints houses to ear
 7. **Everyday essentials** — food, clothes, shoes and basic personal needs.
 8. **Flexible financial support** — to address whichever of the above is most urgent and feasible at the time.
 
-The laptop and portable power station are the primary work-enabling priorities. Do not invent costs or totals. Confirm specifications, delivery constraints and current prices before publishing a monetary target or recommending a purchase.
+The laptop and portable power station are the primary work-enabling priorities. The homepage carries forward the previously published $2,000 first-stage target as an initial goal, not a supplier quote or verified full budget. Do not show raised amounts or a progress percentage without a current ledger record. Confirm specifications, delivery constraints and current prices before presenting itemized costs or recommending a purchase.
 
 ## Narrative approach
 - Lead with the human situation and the concrete reason for the request.
