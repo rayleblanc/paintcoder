@@ -142,7 +142,6 @@ Read `AGENTS.md`, `docs/EDITORIAL_MISSION.md`, `docs/PHOTO_STORY_NOTES.md`, `doc
 
 ## Latest verified release — 2026-12-14
 - Main branch has no open pull requests. No PR is waiting to be merged.
-- Latest production build succeeded for commit `2f24515f77bfca7344c885864ada9d8648c3204c`.
-- Cloudflare deployment `e51ba4ab-3d98-4f35-b4be-1d2eb0638071` serves Worker version `12613d72-a7b0-4a5f-b937-bab907616fac` at 100% traffic; its D1 binding points to production database `paintcoder-content` (`f65c5f13-5bf7-411f-9521-53489b583d71`).
+- Latest verified Cloudflare production deployment is `8b668d4a-6738-49f0-b9dd-96bd8a0cf0ba`, serving Worker version `f3b1c731-1a30-48de-afe9-9c122121ebcf` at 100% traffic (created 2026-12-14 05:43:32 UTC). Its D1 binding points to production database `paintcoder-content` (`f65c5f13-5bf7-411f-9521-53489b583d71`).
 - Production D1 currently contains 1 seeded post, 0 post images, 0 comments and 1 unused first-run setup key. Preview D1 contains 3 posts and 2 photos; those photos are not on Production.
 - Build success is not the same as complete product QA. Browser/Android visual review, first-run admin setup/login, post CRUD, media upload, comments moderation and production Forminit end-to-end remain to be checked. Web reader could not access workers.dev. Do not claim these checks passed.
