@@ -165,3 +165,12 @@ See docs/STRATEGY.md and docs/SEO_GEO_DONOR_RESEARCH.md for the full plan and ev
 - The user is 36 and wants a home, reliable electricity, a viable small business/apps and eventually a family. Do not frame the story as extreme poverty, starvation, imminent danger or a course/painting-services offer.
 - See `docs/STRATEGY.md` and `docs/SEO_GEO_DONOR_RESEARCH.md` for current audiences, vendor links, donor questions and photo-caption/redaction guidance.
 
+
+
+## Connected distribution tools — verified 2026-12-14
+- Windsor.ai social publishing actions are available, but only Google Business Profile accounts belonging to Bvelt are connected. No Paintcoder Facebook Page, Instagram, Threads, LinkedIn, TikTok or YouTube account is connected. Never post the personal appeal to a Bvelt business profile.
+- Facebook Page, Instagram and Threads can be connected via Windsor.ai OAuth. Facebook's consent flow must be opened in Chrome/Safari (not inside the ChatGPT Android in-app browser) and the correct Page must be selected before Finish. After connection, re-run `get_connectors` and verify account identity.
+- Publishing actions require the exact caption/media/target to be shown and the user to confirm before execution. Facebook supports scheduled posts; Instagram image publishing requires a public JPEG URL and an appropriate Business/Creator account.
+- Canva is connected and can create editable social campaign assets, but it is not a social publishing connection. Use it for design assets; Windsor.ai publishes after social accounts are linked.
+- Gmail can support individually addressed outreach after recipients and message are approved. Resend currently has only `bvelt.app` verified, not a Paintcoder sender domain; do not send Paintcoder outreach through Bvelt's domain.
+- Search Console is connected for Paintcoder but returned zero Search Analytics rows and zero sitemap rows within the available 30-day window. GA4 has no Paintcoder property connected (only Bvelt, ekorosales-gardens and localflowpro-20e3d). Cloudflare Web Analytics beacon is installed on public pages.
