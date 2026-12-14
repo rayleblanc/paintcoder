@@ -72,3 +72,13 @@
   .support-first .reality-card>.small{grid-column:auto}
   .support-first .reality-stat{display:grid;grid-template-columns:minmax(105px,.8fr) minmax(0,1.2fr);align-items:center;gap:8px}
 }
+
+/* Real photographs: full frame, no crop, captions under each picture. */
+.support-first .life-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.support-first .life-card{background:var(--card);border:1px solid var(--line);min-width:0}
+.support-first .life-card figure{margin:0}
+.support-first .life-card img{display:block;width:100%;height:auto}
+.support-first .life-card figcaption{margin:0;padding:14px 16px 18px;font-size:.92rem;line-height:1.6;color:#514b45}
+.support-first .life-card figcaption strong{display:block;font:500 1.2rem/1.3 var(--serif);color:var(--ink);letter-spacing:-.02em;margin-bottom:6px}
+.support-first .life-grid .life-card:last-child{grid-column:1/-1;max-width:560px}
+@media(max-width:760px){.support-first .life-grid{grid-template-columns:1fr}.support-first .life-grid .life-card:last-child{max-width:none}}
