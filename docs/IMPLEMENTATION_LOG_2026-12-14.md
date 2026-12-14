@@ -123,4 +123,5 @@ Do not merge or claim the project is complete until:
 - Forminit form ID ujh1gi1e8xa and the existing SDK handler are retained.
 - Old support/campaign content is preserved at /support.html and /es/apoyar.html; homepage becomes the personal blog.
 - No production deploy, merge or production Worker setting change performed.
-- Remaining verification: Worker build/preview, D1 binding behavior in preview, first-run admin setup, admin CRUD, photo upload, comment moderation, bilingual contact tests, responsive Android QA, security headers and production rollback-state check.
+- Cloudflare Preview build succeeded with npx wrangler preview on commit 2c25eda64cc3fd8265f4ca74d6444603ebc7ea27. Stable Preview: https://feature-paintcoder-editorial-blog-paintcoder.raybg.workers.dev.
+- Remaining verification: visual browser QA, D1 binding behavior during runtime, first-run admin setup, admin CRUD, photo upload, comment moderation, bilingual Forminit delivery tests, responsive Android QA, security headers and production rollback-state check.
