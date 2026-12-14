@@ -77,3 +77,13 @@
 .comment-reply{margin:14px 0 0 16px;padding:12px 15px;border-left:3px solid var(--terra);background:var(--card)}
 .comment-reply b{font-size:.82rem}.comment-reply time{font-size:.68rem;color:var(--muted);margin-left:8px}.comment-reply p{margin:6px 0 0}
 .comment-admin-item{display:block}.comment-admin-info{margin-bottom:12px}.comment-admin-info p{margin:8px 0}.comment-admin-item>label{display:block;font-size:.78rem;font-weight:700}.comment-reply-input{display:block;width:100%;margin-top:6px;padding:11px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:3px;min-height:82px;resize:vertical}.comment-admin-item>.muted{display:block;margin:6px 0 10px}
+
+/* Keep the preliminary planning figure secondary to the real needs and evidence. */
+.goal-amount{font-size:clamp(1.9rem,3.8vw,2.65rem);letter-spacing:-.035em;color:var(--ink);margin:5px 0 10px}
+.shipping-directory-details{border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:28px 0;padding:18px 0}
+.shipping-directory-details>summary{cursor:pointer;font:500 1.15rem/1.4 var(--serif);color:var(--ink);list-style:none;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.shipping-directory-details>summary::-webkit-details-marker{display:none}
+.shipping-directory-details>summary::after{content:"+";font:400 1.4rem/1 sans-serif;color:var(--terra)}
+.shipping-directory-details[open]>summary::after{content:"−"}
+.shipping-directory-details .shipping-directory{padding-top:24px;border-top:0}
+@media(max-width:700px){.shipping-directory-details>summary{font-size:1.05rem}}
