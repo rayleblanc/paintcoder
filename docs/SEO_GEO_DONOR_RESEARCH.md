@@ -160,7 +160,7 @@ Cubamax currently advertises direct air-cargo flights from Miami to Isla de la J
 
 ### Payment language to preserve
 The public donor guide should keep several routes open without pretending they all work as a universal checkout:
-- **Crypto:** the user uses Trust Wallet and can receive USDT on TRON (TRC20). No public wallet address was supplied. Ask privately for the current address and confirm the exact token/network before any transfer. Never publish a placeholder or invent an address.
+- **Crypto:** the user uses MetaMask or SafePal and can receive USDT or USDC through MetaMask or SafePal; the exact network is confirmed privately. No public wallet address was supplied. Ask privately for the current address and confirm the exact token/network before any transfer. Never publish a placeholder or invent an address.
 - **Zelle and Cash App:** keep both available for private discussion. They are not advertised as direct Cuba remittance products; the donor and Rainer can privately establish whether a workable account arrangement exists. Never publish a third party's account details without permission.
 - **Other remittance providers or arrangements:** keep the conversation open and confirm current availability with both sides before any transfer. Do not provide instructions for evading provider controls or conceal the identity of a recipient.
 - **Direct purchase:** encourage paying a store or shipping company directly when that is easier. Confirm exact item, destination, stock, battery acceptance, final price and last-mile delivery first.
