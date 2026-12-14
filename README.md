@@ -9,7 +9,7 @@ Current public URL: https://paintcoder.raybg.workers.dev
 - **Primary audience: ordinary U.S. citizens**, with a long shot at a retiree, a wealthy person or a creator who amplifies the story. The Cuban diaspora is secondary (best at logistics). This is an assumption to test: what really moves donations is reach, not nationality.
 - **Payment status:** crypto addresses are withheld while being verified. Ask privately about other arrangements; Zelle details, if available, are shared through a U.S. contact.
 - **Shipping:** Rainer explains it personally to each sender; no address is published.
-- **Contact:** bilingual Web3Forms form. It becomes live after the free Access Key is added to both home pages and delivery is tested. **Proof:** the wall (photos) and the public ledger.
+- **Contact:** bilingual Forminit form (Form ID `ujh1gi1e8xa`). Code is connected; inbox delivery still needs one English and one Spanish live test. **Proof:** the wall (photos) and the public ledger.
 - Details and ready-to-post drafts: [`docs/STRATEGY.md`](docs/STRATEGY.md). Rules for AI agents: [`AGENTS.md`](AGENTS.md).
 
 ## Deploy on the existing Cloudflare Worker (free)
@@ -17,7 +17,7 @@ The live public URL is `https://paintcoder.raybg.workers.dev`. The existing Work
 
 ## Before launch
 - [ ] Only add cryptocurrency addresses after verifying the wallet and exact network. Do not show placeholders as payment options.
-- [ ] Contact form: follow [docs/CONTACT_SETUP.md](docs/CONTACT_SETUP.md), replace `PASTE_YOUR_WEB3FORMS_ACCESS_KEY_HERE` in both home pages, then test delivery to the intended inbox.
+- [ ] Contact form: follow [docs/CONTACT_SETUP.md](docs/CONTACT_SETUP.md), then test one English and one Spanish submission and confirm both appear in Forminit.
 - [ ] Send a tiny test transaction to each address and confirm it arrives.
 - [ ] Upload `assets/me.jpg` (real photo painting a house), `assets/og.png` (1200x630) and the QR images (`qr-bep20.png`, `qr-trc20.png`, `qr-btc.png`, exported from your wallet app).
 - [ ] Open the site on your phone with your real connection and check it loads fast.
@@ -31,7 +31,7 @@ The live public URL is `https://paintcoder.raybg.workers.dev`. The existing Work
 Fallback: edit `data/wall.json` and upload images to `assets/wall/` with the GitHub app or website.
 
 ## Contact form setup
-See [docs/CONTACT_SETUP.md](docs/CONTACT_SETUP.md). The Web3Forms free plan is designed for direct browser submissions; no Cloudflare secret is needed.
+See [docs/CONTACT_SETUP.md](docs/CONTACT_SETUP.md). Forminit receives direct browser submissions through its official SDK; no API key or Cloudflare Worker endpoint is required.
 
 ## Optional: live chat
 A real-time chat widget (for example Tawk.to, free) can be added later, loaded only when a visitor taps "Chat", so the page stays light. The current default is the message form; it is not live until a valid provider key is configured and tested.
