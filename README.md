@@ -30,6 +30,10 @@ Improve Rainer's real living and working conditions in Nueva Gerona through prac
 
 See `AGENTS.md` and `docs/STRATEGY.md` for full plan and evidence.
 
+## Experience direction
+
+Paintcoder is evolving from a static personal support page into an open journey people can discover, understand, explore, follow and support. The experience has three areas: **The Story**, **The Journey**, and **Make It Happen**. The visitor path is Discover → Understand → Explore → Follow → Participate → See what happened. This is not a social network; progress and outcomes must be authentic and evidence-based. The canonical strategy and staged implementation roadmap are in [`docs/PAINTCODER_EXPERIENCE_PLAN.md`](docs/PAINTCODER_EXPERIENCE_PLAN.md). Read it before redesigning or adding engagement/conversion features.
+
 ## Paintcoder Companion
 
 Phased implementation plan, API budget rules and secret names: [`docs/PAINTCODER_COMPANION_SPEC.md`](docs/PAINTCODER_COMPANION_SPEC.md). Presence and static answers ship before any LLM. Do not treat it as a generic chatbot.
