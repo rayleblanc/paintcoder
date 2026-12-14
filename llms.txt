@@ -1,0 +1,24 @@
+# Paintcoder
+
+> Paintcoder is the personal fundraising and build-log site of Rainer, a 36-year-old house painter and self-taught developer from Nueva Gerona, Isla de la Juventud, Cuba. He builds software with AI tools from an Android phone, with about 3 hours of electricity a day and roughly 200 KB of usable internet. He is asking for shipped items first (a laptop and a portable power station are the most wanted) and also accepts crypto and Zelle.
+
+## Key facts
+- Person: Rainer, 36, house painter and self-taught developer, Nueva Gerona, Cuba.
+- Project he is building: Bvelt (https://bvelt.app), a local-SEO tool for U.S. contractors.
+- Code: https://github.com/rayleblanc
+- Most wanted: laptop and portable power station (EcoFlow type). Also: phone, solar panel, headphones, e-bike, food, clothes, shoes. Contact Rainer for shipping instructions.
+- Money: USDT (BEP20 and TRC20) and Bitcoin to the addresses on the home page; other coins on request; Zelle through a U.S. contact (details shared privately because the account can change). PayPal, Stripe, GoFundMe and GitHub Sponsors generally do not work for people in Cuba.
+- Goals: $600 laptop and power; $2,000 take-off; $5,000 stable runway.
+- Every donation, gift and expense is logged publicly.
+- Contact: form on the home page, email, Telegram.
+
+## Pages
+- [Home (English)](https://paintcoder.pages.dev/): story, goals, how to help, contact, FAQ
+- [Inicio (Español)](https://paintcoder.pages.dev/es/): historia, metas, cómo ayudar, contacto, preguntas
+- [The wall](https://paintcoder.pages.dev/wall.html): photos and updates
+- [Transparency](https://paintcoder.pages.dev/log.html): donations, gifts and expenses
+
+## Machine-readable data
+- [site.json](https://paintcoder.pages.dev/data/site.json): goal, raised, supporters
+- [wall.json](https://paintcoder.pages.dev/data/wall.json): all posts
+- [ledger.json](https://paintcoder.pages.dev/data/ledger.json): received and spent
