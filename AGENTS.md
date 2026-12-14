@@ -15,10 +15,46 @@ Read `docs/EDITORIAL_MISSION.md` before editing copy, layout or content.
 - Laptop and portable power are the primary work-enabling needs.
 - Confirm current specifications, shipping route, customs, costs and practical suitability with Rainer before anyone purchases or sends an item.
 - The current homepage carries forward the previous public page's $2,000 first-stage target. Treat it strictly as an initial goal, not a supplier quote or verified full budget; keep the explanatory qualifier visible.
+- The $2,000 first-stage target is a qualified initial goal carried forward from the previous page, not a supplier quote or complete verified budget.
 - Do not add unverified payment handles, crypto addresses, Zelle details, donor counts, progress bars or raised totals.
 - Show amounts received or percentages only when supported by the current transparency ledger.
 - No claims that Rainer is living in extreme conditions beyond what he has stated. No invented imagery, testimonials, receipts, donations, purchases or personal details.
 - Future help to others is an aspiration, not a promise or condition of support.
+
+## Plan and measurable objectives
+
+### North-star objective
+Improve Rainer's real living and working conditions in Nueva Gerona through practical in-kind support, verified financial help where a lawful and usable route exists, and wider reach. Help should be a bridge toward greater self-reliance, not a promise of income or success.
+
+### First-stage priorities
+1. A capable laptop.
+2. A dependable portable power station.
+3. Compatible solar charging and internet/mobile data.
+4. Transport (electric bicycle), phone/headphones and everyday essentials: food, clothing and shoes.
+5. Flexible support only through a verified payment route.
+
+The public $2,000 first-stage target is carried forward from the previous site. It is an initial goal, not a supplier quote or a complete verified budget. Do not publish raised totals or percentages without ledger evidence.
+
+### Main audiences to test
+- Cuban diaspora and people with practical shipping knowledge for Cuba.
+- U.S./Canadian painters, contractors and tradespeople who understand tools and work equipment.
+- Independent software builders, AI-tool and open-source communities who may offer equipment, advice or amplification.
+- Individual supporters and retirees reached through trusted introductions.
+- Creators, journalists and community leaders as distribution partners.
+
+These are hypotheses, not demographic facts. Change the priority based on actual qualified messages, offers and fulfilled support.
+
+### Milestones
+1. Public readiness: bilingual support-first homepages and donor guides; Forminit active; no unverified payment methods; truthful needs and $2,000 qualifier.
+2. Search readiness: verify Search Console property, sitemap, canonical/hreflang and indexing; monitor real queries and impressions; no thin AI-generated pages.
+3. Operational readiness: production admin setup; verify post/photo lifecycle, comment moderation, contact links, backups and both Forminit languages.
+4. First practical support: confirm exact equipment and written delivery/customs costs to Nueva Gerona; publish only genuine arrivals and ledger entries.
+5. Self-reliance: use better tools and connectivity to improve the chance of earning from work; never promise a particular outcome.
+
+### Free distribution and measurement
+Prioritize diaspora/logistics networks for physical goods, trade communities for tools and equipment, builder communities for technical support, and credible creators/journalists for reach. Use free Search Console, Cloudflare analytics and Forminit inbox data. Measure qualified offers, item arrivals, verified support and actual search impressions—not page views alone.
+
+See docs/STRATEGY.md and docs/SEO_GEO_DONOR_RESEARCH.md for the full plan and evidence.
 
 ## 3. Editorial and visual direction
 - Direction: **A + B — visual diary + documentary editorial**. Do not use the former A + C creator-notebook framing as the primary identity.
@@ -64,6 +100,7 @@ Read `docs/EDITORIAL_MISSION.md` before editing copy, layout or content.
 
 ## 8. Repository map
 - `index.html`, `es/index.html`: support-first bilingual homepage.
+- `ways-to-help.html`, `es/como-ayudar.html`: donor guide, shipping routes, payment caveats and FAQs.
 - `wall.html`: visual updates archive; `log.html`: transparency.
 - `support.html`, `es/apoyar.html`: legacy pages; amounts/payment wording are not canonical without owner review.
 - `src/index.js`: Worker API, D1 operations, image delivery, SSR articles and sitemap.
@@ -73,6 +110,8 @@ Read `docs/EDITORIAL_MISSION.md` before editing copy, layout or content.
 - `js/contact.js`: existing Forminit handler.
 - `style.css`: design system/responsive layout.
 - `docs/EDITORIAL_MISSION.md`: canonical mission and photo standards.
+- `docs/STRATEGY.md`: audience, distribution, conversion and milestones.
+- `docs/SEO_GEO_DONOR_RESEARCH.md`: donor psychology, search intent, GEO, vendor research and payment constraints.
 - `docs/PHOTO_STORY_NOTES.md`: verified captions, story context and limits for the currently uploaded Preview photos.
 - `docs/PAINTCODER_BLOG_REDESIGN.md`: architecture and QA.
 - `docs/IMPLEMENTATION_LOG_2026-12-14.md`: implementation history.
@@ -86,7 +125,7 @@ Read `docs/EDITORIAL_MISSION.md` before editing copy, layout or content.
 - Prioritize low-data pages, responsive image dimensions, lazy loading below the fold and minimal external requests.
 
 ## 10. Deployment safety — mandatory
-- Never merge or deploy production without owner's explicit approval.
+- The owner explicitly authorized the final production release for this support-first version on 2026-12-14. This is not blanket authorization for future unrelated releases. Merge/deploy only after the current QA gates pass and the production target is confirmed.
 - Never call Cloudflare production manual-build endpoint with a feature branch.
 - Use dedicated Worker Preview only; Preview must use `paintcoder-content-preview`, never production D1.
 - After preview, inspect Cloudflare deployment state and confirm production still points to known-good main version.
