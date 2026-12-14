@@ -21,16 +21,19 @@
 <form id="setup-form">
 <label for="setup-token">Clave de configuración</label><input id="setup-token" name="setup_token" autocomplete="off" required>
 <label for="new-admin-password">Crea tu contraseña privada</label><input id="new-admin-password" name="password" type="password" minlength="24" maxlength="160" autocomplete="new-password" required>
-<button class="button" type="submit">Proteger el panel →</button>
+<div id="totp-enrollment" hidden><p class="muted small">Añade esta clave a una aplicación de autenticación (Aegis, Google Authenticator, 2FAS, etc.). Guárdala como “Paintcoder”.</p><label for="totp-secret">Clave de autenticación</label><input id="totp-secret" readonly><button id="copy-totp-secret" class="text-button" type="button">Copiar clave</button><label for="totp-code">Código de 6 dígitos</label><input id="totp-code" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6}" maxlength="6"><p class="muted small">La clave solo se muestra durante la configuración inicial. Confirma el código generado por tu aplicación.</p></div>
+<button class="button" id="setup-submit" type="submit">Continuar →</button></form>
+<div id="recovery-panel" hidden><h3>Códigos de recuperación</h3><p class="muted small">Guárdalos fuera del teléfono. Cada código funciona una sola vez. No volverán a mostrarse.</p><pre id="recovery-codes"></pre><button id="recovery-saved" class="button" type="button">Ya los guardé →</button></div>
 </form>
 </section>
 <section id="login-panel" class="admin-card" hidden>
 <h2>Iniciar sesión</h2>
 <form id="login-form">
 <label for="admin-password">Contraseña privada</label><input id="admin-password" name="password" type="password" autocomplete="current-password" required>
+<label for="admin-code">Código de autenticación o recuperación</label><input id="admin-code" name="code" inputmode="numeric" autocomplete="one-time-code" required>
 <button class="button" type="submit">Entrar al panel →</button>
 </form>
-<p class="muted small">Tu contraseña no se guarda en esta página.</p>
+<p class="muted small">El acceso requiere tu contraseña y un código temporal de tu aplicación de autenticación. Los códigos de recuperación son de un solo uso.</p>
 </section>
 <div id="studio" hidden>
 <div class="admin-toolbar"><span class="eyebrow">ESTUDIO DE PUBLICACIÓN</span><button id="logout-button" class="text-button" type="button">Cerrar sesión</button></div>
