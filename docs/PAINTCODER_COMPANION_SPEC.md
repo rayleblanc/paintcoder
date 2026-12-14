@@ -146,11 +146,11 @@ If there is **no** Cloudflare connector, prepare `wrangler.jsonc` + code that re
 
 **Exit:** base site trustworthy enough to add a feature.
 
-### Phase C1 — Presence layer (no LLM) `[ ]` — implementation committed; release QA pending
+### Phase C1 — Presence layer (no LLM) `[ ]` — deployed; live smoke QA pending
 
 Ship value with **zero** AI cost.
 
-**Implementation status (2026-12-14):** C1 code is committed to `main` through `85e51495c0098f2044c7922ca917842210e189c5`; GitHub Actions run #60 passed browser/Worker syntax, Wrangler validation and a no-deploy build. Production is still on Worker version 78 and does not yet serve these changes. Keep C1 open until the live mobile/keyboard smoke test and owner-approved deployment are complete.
+**Implementation status (2026-12-14):** C1 code is committed to `main` through `85e51495c0098f2044c7922ca917842210e189c5`; GitHub Actions run #60 passed browser/Worker syntax, Wrangler validation and a no-deploy build. Cloudflare Workers Builds automatically deployed the code from main to Worker version 87 (100% traffic) at 2026-12-14 22:57:33 UTC. The build succeeded. Keep C1 open until the live mobile/keyboard smoke test is complete. Important: every push to main auto-deploys; use feature branches and PRs for future work.
 
 - [x] Add `js/companion.js` + responsive support-first CSS in `style.css`.
 - [x] Include script on English and Spanish homepages and both help pages; wall remains intentionally optional.
@@ -166,18 +166,20 @@ Ship value with **zero** AI cost.
 
 **Exit:** visitor can be guided and copy wallets without any LLM.
 
-### Phase C2 — Knowledge module + static API `[ ]`
+### Phase C2 — Knowledge module + static API `[ ]` — deployed; live smoke QA pending
 
-- [ ] Extract knowledge to `data/companion-knowledge.json` or `src/companion/knowledge.js` (one source of truth).
-- [ ] Implement `POST /api/companion` that:
-  - Validates origin/same-site as appropriate.
-  - Rate-limits.
-  - Matches FAQ / intents without LLM when possible.
-  - Returns structured actions.
-- [ ] Wire free-text box to API only when message is non-empty; still prefer FAQ match first.
-- [ ] Degraded mode messages in EN/ES if service disabled.
+- [x] Extract bilingual intents and canonical static answers to `data/companion-knowledge.json`; C1 chip copy remains as its offline fallback.
+- [x] Implement `POST /api/companion` that:
+  - [x] Validates same-origin, JSON content type, 4 KB body and 500-character message cap.
+  - [x] Rate-limits to 8 requests / 10 minutes per IP hash, with a separate HMAC scope using the existing D1 table.
+  - [x] Matches FAQ / intents without LLM.
+  - [x] Returns structured, allowlisted navigation actions.
+- [x] Wire free-text box to API only after explicit non-empty submission; FAQ matching runs before any model (no model exists in C2).
+- [x] Degraded mode messages in EN/ES if the endpoint or rate-limit service is unavailable.
 
 **Exit:** endpoint live; many questions answered with 0 model tokens.
+
+**Implementation status (2026-12-14):** C2 is committed and automatically deployed to production in Worker version 87 (100% traffic), via build `0eec5785-40ba-45e5-a2a1-6d8fb638451a`. GitHub Actions run #79 passed. The API is deterministic only: no AI binding, provider keys, chat-history persistence or raw-message logging. Keep C2 open until the live POST smoke tests (EN/ES, unknown intent, invalid origin, oversized body and 429) pass.
 
 ### Phase C3 — LLM router with hard limits `[ ]`
 
