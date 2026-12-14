@@ -71,6 +71,30 @@ Summary:
 - GitHub Actions runs #84, #88 and #89 passed. Run #89 validates the final branch head, including the HTTP suite and static regressions that all four public entry points load the Companion stylesheet/script and that dialog focus is keyboard-accessible. Release QA still pending: visual verification on a physical mobile device and one controlled live check on the production origin. Cloudflare's generated Preview URL for version 90 is **not isolated**: version metadata shows its `DB` binding points to production D1 (`f65c5f13-5bf7-411f-9521-53489b583d71`). Wrangler's `preview_database_id` is used by `wrangler dev`, not by the deployed version binding. Do not send test POSTs to that Preview URL.
 - Commit `fadf3d9e0a4cf0c0ef805aa8f98028a58302e5b9` adds `/tests/` to `.assetsignore`; its production build completed successfully as version 88. Later docs-only builds produced versions 89 and 90. The ignore rule keeps tests out of the static asset manifest.
 
+## 5A. Product experience direction — canonical strategy
+
+Paintcoder is not merely a biography with wallets. It is an **evolving personal journey people can discover, understand, explore, follow and support**. Financial and practical help remains the primary outcome; the experience earns attention and trust without turning the site into a social network.
+
+Canonical detailed plan: **[docs/PAINTCODER_EXPERIENCE_PLAN.md](docs/PAINTCODER_EXPERIENCE_PLAN.md)**. Read it before redesigning pages, changing conversion flows, adding progress features, or proposing new engagement mechanics.
+
+The experience has three top-level areas:
+1. **The Story** — person, starting point, circumstances, values and ambitious but honest future goal.
+2. **The Journey** — chronological real updates, owner-approved photos, milestones, setbacks, lessons and documented outcomes.
+3. **Make It Happen** — prioritized needs, what each enables, and ways to help financially or practically.
+
+The visitor path is: **Discover → Understand → Explore → Follow → Participate → See what happened.** The Companion connects these areas but is not the product itself.
+
+Strategic rules:
+- Use curiosity, visible progress, personal relevance, trust and visitor agency; never fake scarcity, popularity, testimonials, donor counts, urgency or outcomes.
+- An ambitious “million-dollar future from a small Cuban island” headline may be tested as a clearly stated aspiration, never as a current achievement or guarantee. Compare it with a direct stability/work-focused headline when traffic supports a meaningful test.
+- Show progress only from confirmed facts. Separate planned, in-progress, completed, owner-reported and unknown. Wallet copy is not proof of payment.
+- Use authentic owner-approved photos only; keep updates meaningful rather than frequent for frequency's sake.
+- Offer private questions, suggestions, practical offers and opportunities. No public feed, follower counts, likes, or Facebook-clone mechanics.
+- Keep the experience bilingual, accessible, fast on slow connections, mobile-first, and within zero-budget/no-card constraints.
+- Measure useful aggregate actions without raw messages, PII, fingerprinting or invasive tracking.
+
+Delivery order and acceptance criteria live in the experience plan. Do not create parallel strategy documents; update that plan and this handoff when decisions change.
+
 ## 6. Execution plan (ordered)
 
 ### P0 — Source of truth
