@@ -159,7 +159,20 @@ Cubamax currently advertises direct air-cargo flights from Miami to Isla de la J
 - ITG Envíos and Fast AM remain conditional; verify exact item, destination and batteries.
 
 ### Payment language to preserve
-The page should keep cryptocurrency, Zelle, Cash App and remittance options open for private discussion. Crypto wallet address is shared only after confirming the asset and exact network; do not publish or invent wallet details. Zelle/Cash App/remittance availability is case- and provider-dependent; invite a private message and confirm the actual receiving route before sending. Do not give instructions to evade financial controls or provider restrictions.
+The public donor guide should keep several routes open without pretending they all work as a universal checkout:
+- **Crypto:** the user uses Trust Wallet and can receive USDT on TRON (TRC20). No public wallet address was supplied. Ask privately for the current address and confirm the exact token/network before any transfer. Never publish a placeholder or invent an address.
+- **Zelle and Cash App:** keep both available for private discussion. They are not advertised as direct Cuba remittance products; the donor and Rainer can privately establish whether a workable account arrangement exists. Never publish a third party's account details without permission.
+- **Other remittance providers or arrangements:** keep the conversation open and confirm current availability with both sides before any transfer. Do not provide instructions for evading provider controls or conceal the identity of a recipient.
+- **Direct purchase:** encourage paying a store or shipping company directly when that is easier. Confirm exact item, destination, stock, battery acceptance, final price and last-mile delivery first.
+- Paintcoder is a personal support request, not a registered charity. Do not imply tax deductibility, investment returns or repayment.
+
+### Direct purchase and logistics routes — checked 2026-12-14
+- **Cubamax:** https://cubamax.com/es — the current site explicitly advertises direct air-cargo shipments to Isla de la Juventud and has a portable-energy category. The cargo flight is not a passenger flight. Confirm current schedule, cargo capacity, battery restrictions, item acceptance, customs, insurance, rates and last-mile delivery with Cubamax.
+- **DimeCuba:** https://www.dimecuba.com/envios — the current catalogue shows EcoFlow DELTA 3 and lets a buyer choose the destination. Its current support article says deliveries reach all Cuba including Isla de la Juventud, but a separate parcel-service landing page still says the Isle is excluded. Treat the exact item and delivery as unconfirmed until the destination selector and support team confirm in writing. The laptop shipping service https://www.dimecuba.com/envios/packages/producto/109 is shipping-only (not a laptop) and lists a starting price of $80; sender/address requirements apply.
+- **Cuballama:** https://www.cuballama.com/envios/ — current page advertises home delivery in Cuba and energy equipment (EcoFlow, solar panels, generators), but says some restrictions apply. Ask whether the exact product can be delivered to Nueva Gerona before purchase.
+- **Ogbesa:** EcoFlow River 2 https://ogbesamultiservices.com/tienda/p/831a765d-7274-44d5-9e71-47e78ebf7ed1/ and Delta 3 Classic https://ogbesamultiservices.com/tienda/p/e3916545-2767-4589-858e-c64caebcc433/. Its coverage table https://ogbesamultiservices.com/cobertura/ lists home delivery to Isla de la Juventud. Published prices are seller listings and can change; reconfirm stock and final total.
+- **ITG Envíos:** https://itgenvios.com/paqueteria/cuba — a possible Cuba shipping route with an Isla-specific option. Confirm exact item and destination.
+- **Passenger flights:** published aggregators currently list direct Cubana de Aviación flights between Havana (HAV) and Nueva Gerona (GER), around 35 minutes. Schedule aggregators disagree with some older/local information, and Cuba's domestic operation is unstable. Never promise a passenger flight or use it as proof of cargo availability. Airline: https://www.cubana.cu/ ; published timetable: https://www.directflights.com/HAV-GER.
 
 ## User photo review — Preview D1 only (not Production)
 Two images are stored in the Preview database; Production `post_images` is empty.
@@ -168,3 +181,13 @@ Two images are stored in the Preview database; Production `post_images` is empty
 2. Google AI Studio / LocalFlow AI screenshot: the image shows an Android browser with Google AI Studio, code/editor content, the LocalFlow AI app preview, and a dashboard showing Naples, Florida. Crop/redact the browser URL and code/editor pane. Confirm the dashboard location and visible business data are synthetic or otherwise safe to publish. Suggested factual title: "Building software from an Android phone". Suggested story: "This screenshot shows part of my learning and development process: using Google AI Studio on a phone to work on a business-management app. It is work in progress, not a finished product and not evidence of income. I am sharing it to show the kind of work I am trying to make possible with better equipment and more reliable electricity." Alt text after redaction: "Preview of a business-management app being developed in Google AI Studio on an Android phone."
 
 Do not copy either image from Preview D1 into Production until privacy checks are resolved and the user approves the edited versions.
+
+
+## Publishing, inbox and measurement — connector audit 2026-12-14
+- Windsor.ai has write actions for Instagram, Facebook Pages, Threads, LinkedIn, TikTok and YouTube, but no personal Paintcoder social accounts are connected. Existing connected Google Business Profiles belong to Bvelt; do not cross-post this personal appeal there.
+- To publish directly from ChatGPT after authorization: connect the personal Facebook Page and/or Instagram account through Windsor.ai. Exact copy/media must be reviewed and approved before each publication. Canva is connected for editable creative assets; it is not itself a social publisher.
+- Forminit form `ujh1gi1e8xa` is active. One test-like Preview submission ("Hola", from the ChatGPT/Preview test) is in the inbox; it is not a real supporter lead. The 30-day form check returned no errors/warnings.
+- Gmail is connected and can be used for individual, owner-approved replies when a real sender email is provided. Resend currently has only `bvelt.app` verified; do not send Paintcoder campaigns from that domain.
+- Search Console property `https://paintcoder.raybg.workers.dev/` returned zero query/page rows and zero sitemap rows for the last 28 days. The free Windsor plan serves cached results and does not permit on-demand refresh. This is not evidence that the site is unindexed. No Paintcoder GA4 property is connected.
+- Two uploaded photos remain in Preview D1 only. The worksite selfie shows a third-party worker and a visible social tag; the AI Studio screenshot exposes a browser URL/editor and a dashboard with a location. Redact/obtain consent before publication.
+
