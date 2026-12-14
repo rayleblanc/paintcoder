@@ -46,4 +46,4 @@ Open `/admin/`: enter the private one-time setup key on first use and create a p
 - `/support.html` and `/es/apoyar.html`: retained legacy pages; their amounts/payment wording are not canonical without owner review.
 
 ## Development and release safety
-Read `AGENTS.md`, `docs/EDITORIAL_MISSION.md`, and `docs/PAINTCODER_BLOG_REDESIGN.md` before changes. Never deploy a feature branch to production. Use the dedicated Cloudflare Preview environment and its separate D1 database. Verify Android layout, photo upload, comments, contact settings and Forminit delivery before release. No merge or production deployment without the owner's explicit approval.
+Read `AGENTS.md`, `docs/EDITORIAL_MISSION.md`, `docs/PHOTO_STORY_NOTES.md`, and `docs/PAINTCODER_BLOG_REDESIGN.md` before changes. Never deploy a feature branch to production. Use the dedicated Cloudflare Preview environment and its separate D1 database. Verify Android layout, photo upload, comments, contact settings and Forminit delivery before release. No merge or production deployment without the owner's explicit approval.
