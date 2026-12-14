@@ -348,3 +348,8 @@ https://www.fastamservices.com/productos/
 - Current catalogue lists an Infinity EB 400 electric bicycle at $869.99 (400 W motor, estimated 50–60 km range) and a portable 220 W solar panel at $234.99 before shipping. It also lists EcoFlow DELTA 3 and other power products.
 - The seller says products are for delivery in Cuba, but the public catalogue does not confirm delivery to Nueva Gerona / Isla de la Juventud specifically. Confirm the exact municipality, final delivery, stock, battery acceptance and full cost before directing a donor to checkout.
 - Filtered mobility catalogue: https://www.fastamservices.com/productos/?category=vehicle
+
+
+### Cuballama connectivity and food support
+- Mobile data top-ups: https://www.cuballama.com/recargas-a-cuba — the current page lists Cubacel promotions with data bonuses; the active offers change. This is a mobile recharge/data plan, not fixed broadband. The recipient phone number and exact offer should be confirmed privately.
+- Food combos / market: https://www.cuballama.com/ — the homepage lists meal combos and home delivery, but the exact destination coverage for Isla de la Juventud should be confirmed before purchase.
