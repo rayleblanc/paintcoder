@@ -79,6 +79,7 @@
       copyFail: 'Select and copy manually',
       placeholder: 'Ask a short question…',
       send: 'Send',
+      asking: 'Thinking…',
       freeTextHint: 'For anything complex, the contact form reaches me directly.',
       networkBtc: 'Bitcoin network only',
       networkUsdt: 'BEP-20 · BNB Smart Chain only',
@@ -123,6 +124,7 @@
       copyFail: 'Copia manualmente',
       placeholder: 'Escribe una pregunta breve…',
       send: 'Enviar',
+      asking: 'Un momento…',
       freeTextHint: 'Para dudas complejas, el formulario de contacto me llega directamente.',
       networkBtc: 'Solo red Bitcoin',
       networkUsdt: 'Solo BEP-20 · BNB Smart Chain',
@@ -221,6 +223,30 @@
       } else {
         chips[i].classList.remove('is-active');
       }
+    }
+  }
+
+  function showApiAnswer(panelBody, payload, labels) {
+    var existing = panelBody.querySelector('.pc-comp-answer');
+    if (existing) existing.remove();
+    var box = el('div', 'pc-comp-answer');
+    box.setAttribute('role', 'status');
+    box.setAttribute('aria-live', 'polite');
+    box.appendChild(el('p', '', { text: payload.reply || labels.noMatch }));
+    var actions = Array.isArray(payload.actions) ? payload.actions : [];
+    if (actions.length) {
+      var row = el('div', 'pc-comp-actions');
+      actions.forEach(function (action) {
+        if (!action || action.type !== 'navigate' || typeof action.href !== 'string' ||
+            action.href.charAt(0) !== '/' || action.href.indexOf('//') === 0 ||
+            typeof action.label !== 'string') return;
+        row.appendChild(el('a', 'pc-comp-action', { href: action.href, text: action.label }));
+      });
+      if (row.childNodes.length) box.appendChild(row);
+    }
+    panelBody.appendChild(box);
+    if (box.scrollIntoView) {
+      try { box.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); } catch (_) {}
     }
   }
 
@@ -348,7 +374,7 @@
     var input = el('input', 'pc-comp-input', {
       type: 'text',
       placeholder: labels.placeholder,
-      maxlength: '200',
+      maxlength: '500',
       autocomplete: 'off',
       'aria-label': labels.placeholder
     });
@@ -357,18 +383,32 @@
     form.appendChild(send);
     body.appendChild(form);
 
-    form.addEventListener('submit', function (e) {
+    form.addEventListener('submit', async function (e) {
       e.preventDefault();
       var q = (input.value || '').trim();
-      if (!q) return;
-      var matched = routeFreeText(q);
-      setActiveChip(body, matched || '');
-      if (matched) {
-        showAnswer(body, matched, labels);
-      } else {
-        showAnswer(body, 'nomatch', labels);
-      }
+      if (!q || send.disabled) return;
       input.value = '';
+      send.disabled = true;
+      send.textContent = labels.asking;
+      try {
+        var response = await fetch('/api/companion', {
+          method: 'POST',
+          credentials: 'omit',
+          cache: 'no-store',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ message: q, locale: isEs() ? 'es' : 'en', page: kind })
+        });
+        var payload = await response.json();
+        if (!response.ok || !payload || !payload.ok) throw new Error('Companion unavailable');
+        setActiveChip(body, payload.intent || '');
+        showApiAnswer(body, payload, labels);
+      } catch (_) {
+        setActiveChip(body, '');
+        showAnswer(body, 'nomatch', labels);
+      } finally {
+        send.disabled = false;
+        send.textContent = labels.send;
+      }
     });
 
     panel.appendChild(body);
