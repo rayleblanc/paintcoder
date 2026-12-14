@@ -290,3 +290,6 @@ Live crawl follow-up: English/Spanish homepages and post routes have matching ca
 
 
 IndexNow: PR branch adds the public root key file `2697781011f5d3094e4efc860f688afc.txt` and `.github/workflows/indexnow.yml`. It is prepared but **not submitted**; after an approved merge and successful Production deploy, the workflow waits for the key file and submits the 10 canonical URLs. It is triggered by public-content pushes and supports manual dispatch; D1-only mobile-admin post publications are not yet wired to IndexNow. See the SEO/GEO status report.
+
+
+PR Preview SEO QA: the preview sitemap has 10 canonical production URLs (no `.html` aliases); the preview help guide uses the extensionless canonical and production Open Graph URL. Homepage `WebSite`/`Person` and bilingual help-page `FAQPage` JSON-LD parsed successfully; dynamic post rendering emits `BlogPosting` JSON-LD. The preview is not production and must never be submitted to search engines.
