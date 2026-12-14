@@ -1,3 +1,4 @@
+import { matchCompanionIntent, buildCompanionResponse } from './companion-core.mjs';
 const JSON_HEADERS = { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' };
 const MAX_IMAGE_BYTES = 1800000;
 const SESSION_SECONDS = 12 * 60 * 60;
@@ -28,8 +29,8 @@ function sessionCookie(token) { return 'pc_admin=' + token + '; Path=/admin; Htt
 async function issueSession(env) { var sessionSecret=env.SESSION_SIGNING_KEY||await secretValue(env,'sess_key'); if(!sessionSecret)throw new Error('Admin session secret is not configured'); var version=Number(await secretValue(env,'session_version')||0),payload=base64url(new TextEncoder().encode(JSON.stringify({exp:Math.floor(Date.now()/1000)+SESSION_SECONDS,v:version}))); return payload+'.'+base64url(await hmac(sessionSecret,payload)); }
 function ipAddress(request) { return request.headers.get('CF-Connecting-IP') || 'unknown'; }
 async function ipKey(env, request, prefix) { var secret=env.RATE_LIMIT_HMAC_KEY||await secretValue(env,'rate_key'); if(!secret)throw new Error('Rate-limit secret is not configured'); return base64url(await hmac(secret,prefix+':'+ipAddress(request))); }
-async function rateLimit(env, request, table, maxHits, windowSeconds) {
-  var key = await ipKey(env, request, table), now = Math.floor(Date.now() / 1000);
+async function rateLimit(env, request, table, maxHits, windowSeconds, scope) {
+  var key = await ipKey(env, request, scope || table), now = Math.floor(Date.now() / 1000);
   var row = await env.DB.prepare('SELECT hits, window_started_at FROM ' + table + ' WHERE ip_hash = ?').bind(key).first();
   if (row && now - row.window_started_at < windowSeconds && row.hits >= maxHits) return false;
   if (!row || now - row.window_started_at >= windowSeconds) await env.DB.prepare('INSERT INTO ' + table + ' (ip_hash, window_started_at, hits) VALUES (?, ?, 1) ON CONFLICT(ip_hash) DO UPDATE SET window_started_at = excluded.window_started_at, hits = 1').bind(key, now).run();
@@ -278,7 +279,47 @@ async function adminApi(request, env, url) {
   }
   return json({ error: 'Not found' }, 404);
 }
+async function companionApi(request, env) {
+  if (request.method !== 'POST') return json({ error: 'Method not allowed' }, 405, { Allow: 'POST' });
+  if (!sameOrigin(request)) return json({ error: 'Origin rejected' }, 403);
+  if (!(request.headers.get('Content-Type') || '').toLowerCase().includes('application/json')) return json({ error: 'JSON required' }, 415);
+
+  var raw;
+  try { raw = await request.text(); } catch (_) { return json({ error: 'Invalid request' }, 400); }
+  if (new TextEncoder().encode(raw).byteLength > 4096) return json({ error: 'Request is too large' }, 413);
+
+  var body;
+  try { body = JSON.parse(raw); } catch (_) { return json({ error: 'Invalid JSON' }, 400); }
+  if (!body || typeof body !== 'object' || Array.isArray(body)) return json({ error: 'Invalid request' }, 400);
+
+  var message = typeof body.message === 'string' ? body.message.trim() : '';
+  if (!message || message.length > 500) return json({ error: 'Message must be 1–500 characters.' }, 400);
+  var locale = body.locale === 'es' ? 'es' : 'en';
+
+  try {
+    if (!await rateLimit(env, request, 'comment_rate_limits', 8, 600, 'companion')) {
+      return json({ error: locale === 'es' ? 'Has enviado varias preguntas. Espera unos minutos e inténtalo de nuevo.' : 'You have sent several questions. Please wait a few minutes and try again.' }, 429);
+    }
+  } catch (_) {
+    return json({ error: locale === 'es' ? 'La guía automática no está disponible ahora. Usa el formulario de contacto.' : 'The guide is unavailable right now. Please use the contact form.' }, 503);
+  }
+
+  try {
+    var assetUrl = new URL('/data/companion-knowledge.json', request.url);
+    var knowledgeResponse = await env.ASSETS.fetch(new Request(assetUrl.toString(), { method: 'GET' }));
+    if (!knowledgeResponse.ok) throw new Error('Knowledge asset unavailable');
+    var knowledge = await knowledgeResponse.json();
+    if (!knowledge || !knowledge.faq_intents || !knowledge.answers) throw new Error('Knowledge asset invalid');
+    var intent = matchCompanionIntent(message, knowledge.faq_intents);
+    var result = buildCompanionResponse(intent, locale, knowledge);
+    return json({ ok: true, reply: result.reply, intent: result.intent, actions: result.actions, degraded: !intent });
+  } catch (_) {
+    return json({ error: locale === 'es' ? 'No puedo responder ahora. Puedes escribirme directamente desde el formulario.' : 'I cannot answer right now. You can reach me through the contact form.' }, 503);
+  }
+}
+
 async function publicApi(request, env, url) {
+  if (url.pathname === '/api/companion') return await companionApi(request, env);
   if (url.pathname === '/api/posts' && request.method === 'GET') return json({ posts: await postList(env, 50) }, 200, { 'Cache-Control': 'public, max-age=60' });
   if (url.pathname === '/api/settings' && request.method === 'GET') return json(await publicSettings(env), 200, { 'Cache-Control': 'public, max-age=300' });
   var match = url.pathname.match(/^\/api\/posts\/([a-z0-9-]+)$/);
