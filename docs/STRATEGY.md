@@ -41,7 +41,7 @@ Nationality alone does not determine conversion. These are hypotheses; update th
 ## Physical goods and logistics
 - Contact before purchase/shipping. Never publish the home address.
 - ITG Envíos currently lists a special Isla de la Juventud rate on its Cuba Express page; ask about exact items, lithium batteries, customs, insurance and final home delivery cost.
-- Ogbesa lists EcoFlow stations and solar kits with displayed delivery-included prices; exact coverage to Nueva Gerona must be confirmed.
+- Ogbesa's published coverage table includes home delivery to Isla de la Juventud. Its current listings include EcoFlow River 2 ($280 sea / $300 air) and Delta 3 Classic ($640 sea / $700 air); prices and stock must be reconfirmed before purchase.
 - Fast AM Services lists solar and electric mobility equipment; its team must confirm availability and delivery to the Isle of Youth.
 - Treat all vendor pages as independent options, not endorsements or guaranteed routes.
 - Reconfirm price, stock, warranty, delivery, customs and battery restrictions at purchase time.
