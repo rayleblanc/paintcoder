@@ -139,21 +139,29 @@ See docs/STRATEGY.md and docs/SEO_GEO_DONOR_RESEARCH.md for the full plan and ev
 - After preview, inspect Cloudflare deployment state and confirm production still points to known-good main version.
 - A successful build is not proof of browser rendering, Android layout, upload, comments, contact settings or Forminit delivery.
 - Do not claim completion until static checks, API smoke tests, Android layout/photo upload, moderation, contact links and English/Spanish Forminit tests are verified.
-## Current handoff status — 2026-12-14
-- Active correction branch: `fix/paintcoder-support-first`.
-- Draft PR #4: https://github.com/rayleblanc/paintcoder/pull/4 (targets `fix/forminit-contact`).
-- PR #2 (`fix/forminit-contact` into `main`) is still open and remains a prerequisite. PR #3 was merged into `fix/forminit-contact`, not into `main`.
-- Stable Preview URL: https://fix-paintcoder-support-first-paintcoder.raybg.workers.dev (uses the separate Preview D1 database).
-- Latest application-code commit `8d5f3c4e3fcce62e1853dd8955ee1cfeaaa552ef` completed a successful `npx wrangler preview` build. The later commit `3dcda23cde05ad46dbc9bf4d7a1fd3ea767148ee` only updated photo privacy documentation; no app code changed after the successful build.
-- Preview D1 contains three published stories and two uploaded photos with bilingual alt text/captions and story copy. Production D1 currently contains only the initial seed story and no photo records. Do not copy Preview content/photos to Production without explicit approval.
-- Production remains on known-good Worker version `bcd3c789-a001-445a-8f5c-462bc70f541d` at 100% traffic. No production deployment or merge was performed for this correction.
-- Human Android visual QA, first-run admin/API smoke tests, comment moderation, contact-link tests and Forminit EN/ES delivery tests remain pending.
+## 11. Deployment safety — mandatory
+- PR #4 is merged to `main`; PR #2 is closed as superseded; PR #3 is merged into its stacked branch. There are no open Paintcoder PRs at this handoff.
+- The support-first release is active on Cloudflare Worker `paintcoder`: deployment `f997d88a-06eb-41b7-a372-10d6c38a44f0`, version `61bbeab7-b062-47c1-b76e-c0320969a1d2`, 100% traffic, created 2026-12-14 05:34 UTC.
+- Later editorial/payment/logistics corrections were committed to `main` after this deployment and are not confirmed live. Preview-build and verify before the next production deployment.
+- Production D1 `paintcoder-content`: one seed post, zero image rows. Preview D1 `paintcoder-content-preview`: three posts and two images. Never copy Preview images to Production as-is.
+- Preview photo 1 exposes an identifiable coworker and visible `@YADIEL HERNANDEZ` tag. Obtain consent or blur/crop the coworker and remove the tag before publication.
+- Preview photo 2 shows Google AI Studio browser URL, editor/code and a Naples, Florida business dashboard. Crop/redact the URL and editor; verify dashboard data is synthetic or safe before publication.
+- Use the Preview Worker and Preview D1 for all pre-release testing. Confirm actual Cloudflare bindings and deployment state after every release.
+- A successful build is not proof of browser rendering, Android layout, photo upload, comments, contact settings or Forminit delivery.
+- Do not claim completion until static checks, API smoke tests, Android visual QA, moderation, contact links and English/Spanish Forminit tests pass.
+- Do not expose production setup keys, home address, wallet address or third-party payment details in code, docs, public pages, screenshots or logs.
 
+## 12. Current handoff and connected services — 2026-12-14
+- Default branch is `main`; no PR is open. PR #4 merged the support-first release. PR #2 was closed as superseded; PR #3 merged into its earlier stacked branch.
+- The live Worker version is `61bbeab7-b062-47c1-b76e-c0320969a1d2` at 100% traffic. Main contains later content changes that still need Preview build and QA before deployment.
+- Forminit `ujh1gi1e8xa` is active and must remain unchanged. The current one-entry inbox contains a test-like `Hola` submission from the Preview URL, not a confirmed supporter lead. No delivery errors/warnings were returned in the 30-day check.
+- Windsor.ai social publishing actions exist for Instagram, Facebook Pages, Threads, LinkedIn, TikTok and YouTube, but no personal Paintcoder account is connected. Existing GBP accounts are Bvelt only; never post Paintcoder content to them. The owner must authorize the relevant personal account; show exact copy/media and obtain approval before posting.
+- Canva is connected and can create editable campaign assets. It does not publish directly to social accounts here. Prepare the campaign brief and assets; use Windsor.ai for publication after account authorization and approval.
+- Search Console is connected for Paintcoder but last 28-day Search Analytics and sitemap reads returned zero rows; free-tier data is cached and cannot be refreshed on demand. This does not prove non-indexing.
+- GA4 is connected for Bvelt/LocalFlowPro and another property, not Paintcoder. Resend has only `bvelt.app` verified; never use it as Paintcoder's sender domain. Gmail can send individual owner-approved replies; Forminit can read and organize inbound contact messages.
+- Keep USDT TRC20 via Trust Wallet as a private-on-request option. Keep Zelle, Cash App and remittance methods open for private coordination. No public wallet address or third-party payment handle is currently supplied. Never invent one.
+- Cubamax advertises direct air-cargo service to Isla de la Juventud. Distinguish cargo flights from Cubana passenger flights HAV–GER; passenger schedules can change and must be reconfirmed.
+- The donor guide includes direct links to Cubamax, DimeCuba, Cuballama, ITG and Ogbesa. Verify the exact item, battery, route, final cost and home delivery with the seller before describing it as deliverable.
+- The user is 36 and wants a home, reliable electricity, a viable small business/apps and eventually a family. Do not frame the story as extreme poverty, starvation, imminent danger or a course/painting-services offer.
+- See `docs/STRATEGY.md` and `docs/SEO_GEO_DONOR_RESEARCH.md` for current audiences, vendor links, donor questions and photo-caption/redaction guidance.
 
-## Support, payment and content guardrails (2026-12-14)
-- Paintcoder is a candid personal support request, not a course, painting-services page, software portfolio or extreme-poverty appeal. User is 36 and wants a home, reliable electricity, a viable small business/apps and eventually a family. Do not invent starvation, imminent danger, income, donors, receipts or guarantees.
-- Keep crypto, Zelle, Cash App and remittance options open. Crypto wallet details are private-on-request only; require exact asset and network confirmation. Never invent wallet addresses or publish third-party payment handles. Keep private contact as the route for current payment arrangements.
-- Current logistics research and the direct Miami–Isla cargo route are documented in README.md and docs/SEO_GEO_DONOR_RESEARCH.md. Verify the exact item, battery, customs, route, schedule, cost and final delivery before claiming a shipment is possible.
-- Two photos remain in Preview D1 only. Photo 1 exposes an identifiable worker and @YADIEL HERNANDEZ tag; require consent or blur/crop before production. Photo 2 reveals Google AI Studio URL/editor/code and a Naples, Florida dashboard; crop/redact and verify dashboard data is safe before production. Never move these photos to Production as-is.
-- Windsor.ai social connectors currently show only Bvelt Google Business Profile accounts; no Paintcoder Facebook, Instagram, Threads, LinkedIn, TikTok or YouTube account is connected. Never post a personal support appeal to Bvelt profiles. Connect the user's personal/appropriate channels before direct publishing; show exact copy/media and obtain approval before publish.
-- Search Console is connected but Paintcoder returned zero query/page rows in last 28 days. Do not claim search traction. Forminit `ujh1gi1e8xa` remains active and healthy; keep it intact.
