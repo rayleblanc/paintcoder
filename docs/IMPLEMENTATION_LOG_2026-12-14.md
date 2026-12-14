@@ -26,7 +26,7 @@ At present all five were registered as `secret_text` bindings, including the val
 - Created a Cloudflare Web Analytics site for `paintcoder.raybg.workers.dev`, with auto-install disabled.
 - Added its first-party Cloudflare beacon to English homepage, Spanish homepage, wall and transparency pages on this branch.
 - The beacon token is public embed configuration, not a secret.
-- Windsor.ai Search Console currently has only the `sc-domain:bvelt.app` property connected; it does not have Paintcoder data.
+- Windsor.ai Search Console now lists both `https://paintcoder.raybg.workers.dev/` and `sc-domain:bvelt.app`. The Paintcoder property returned zero rows for the last 28 days, so search-performance conclusions are not yet possible.
 - Windsor.ai GA4 currently exposes properties named `localflowpro-20e3d`, `Bvelt` and `ekorosales-gardens`; none is Paintcoder. Do not query these unrelated properties as if they represented Paintcoder.
 - To analyze Paintcoder search performance, connect a Google Search Console property for `https://paintcoder.raybg.workers.dev/` through Windsor.ai. To use GA4, create a separate Paintcoder property first; Cloudflare Web Analytics is the lighter free baseline.
 
@@ -36,15 +36,15 @@ At present all five were registered as `secret_text` bindings, including the val
 3. Removed highly personal family/medical detail from the public story while preserving the actual work and project narrative.
 4. Corrected the $500 contribution claim so it no longer claims to fund the entire $600 first milestone.
 5. Removed visible placeholder crypto wallet addresses and placeholder QR references from the home pages. Crypto is described as under verification; do not publish addresses until the owner confirms them.
-6. Added message categories for questions, practical offers, feedback, critical feedback, press/creator inquiries and other messages. Added clear privacy expectations. The Web3Forms key remains a placeholder; the form is not production-ready until a real key is added and tested.
+6. Added message categories for questions, practical offers, feedback, critical feedback, press/creator inquiries and other messages. The follow-up Forminit integration now uses Form ID `ujh1gi1e8xa`, the official browser SDK and a private inbox; live delivery is still unverified.
 7. Added a static HTML fallback for the initial wall update; JS clears that fallback before rendering the JSON archive to prevent duplicate content.
 8. Added Cloudflare Web Analytics beacon to public content pages, not the admin panel.
 9. Improved the Android admin form with photo previews, remove/reorder controls, alt text, client-side JPEG resizing/re-encoding, upload retry for transient errors, Havana-local dates, and session-only GitHub token storage.
 10. Updated README/AGENTS with the actual Worker hosting and session-token behavior.
 
 ## Important QA items still open
-- The contact form still submits to Web3Forms directly and contains `YOUR_WEB3FORMS_KEY`; it must not be advertised as working until a real key is installed and an end-to-end delivery test succeeds. Cloudflare secret placeholders alone do not create an API endpoint.
-- The contact form still needs a server-side Worker endpoint and Turnstile verification if we want to keep provider credentials out of the public HTML. Current secret bindings are not consumed by code.
+- The contact form has been switched to Forminit on branch `fix/forminit-contact`. No live test message has been sent; verify one English and one Spanish submission in the Forminit inbox before claiming delivery works.
+- Forminit's browser SDK needs no Worker endpoint, API key or Turnstile integration for this static form. Do not add a proxy unless a concrete requirement appears.
 - `PUBLIC_SITE_URL`, `CONTACT_SUBJECT` and `TURNSTILE_SITE_KEY` are currently secret bindings, not plain-text bindings. Convert them when the Worker source/config is implemented.
 - The live Worker still serves its current static assets directly. These GitHub branch edits are not live until merged and deployed.
 - A reproducible assets-only Wrangler configuration and `.assetsignore` have now been added. The Cloudflare GitHub App authorization and automated preview/production build path still need verification.
@@ -71,3 +71,16 @@ Do not merge or claim the project is complete until:
 - all HTML/JS/JSON and structured data validate;
 - Worker source/config can reproduce the live asset deployment;
 - a controlled deploy and production smoke test pass.
+
+
+## Forminit contact integration follow-up
+
+- Created the public Forminit form `Paintcoder Contact` (ID `ujh1gi1e8xa`). Current settings: active, public, unrestricted Authorized domains.
+- Added the Forminit browser SDK and submission handler to the English and Spanish home pages on branch `fix/forminit-contact`.
+- Mapped name, email, topic and message to valid Forminit field names; retained the hidden honeypot as `_gotcha`; removed the old Web3Forms access-key/from-name configuration.
+- Preserved the existing visual layout, labels, topic choices, status messages and manual-reply model. Added an in-flight guard and only report success when Forminit returns a submission hash.
+- Updated README, AGENTS and contact setup documentation. Photo publishing remains in the existing Android admin workflow (up to four compressed photos per post).
+- Forminit inbox currently has zero submissions. No live test was sent. The branch must be previewed and then tested by the owner before production release.
+- Cloudflare Web Analytics site for `paintcoder.raybg.workers.dev` exists; the current deployed Worker is active and has a preview version. Cloudflare account build configuration lookup by Worker name returned no build configuration, so automated GitHub-triggered production deploy remains unverified.
+- Windsor.ai Search Console lists the Paintcoder Worker hostname but returned zero search-performance rows for the last 28 days. GA4 properties available are `Bvelt`, `localflowpro-20e3d` and `ekorosales-gardens`; none is Paintcoder. Do not mix their data.
+- Canva search found no existing Paintcoder designs. Figma account connection is active, but no Paintcoder design file was supplied or located; do not create a new design or change the site's visual system without a concrete design task.
