@@ -1,1 +1,104 @@
-SEE_FILE
+# AGENTS.md — Paintcoder: mission, operating rules and continuation plan
+
+> **Read this file first whenever a new AI, developer or collaborator enters Paintcoder.** It is the canonical handoff and decision record. If another document conflicts with this one, follow this file and update the conflicting document rather than creating another parallel plan.
+>
+> Last consolidated: 2026-12-14. This document records verified connector state and the owner's decisions; re-check live service state before any release or external publication.
+>
+> **Paintcoder Companion:** full phased plan lives only in [`docs/PAINTCODER_COMPANION_SPEC.md`](docs/PAINTCODER_COMPANION_SPEC.md). Presence-first host (not a generic chatbot). Mark phases `[DONE]` there and append the Completed log — do not invent parallel companion plans.
+>
+> **Note (2026-12-14):** A failed large push briefly corrupted this file on `main`. This version restores mission, plan and Companion wiring. Detailed SEO release evidence remains in `docs/SEO_GEO_INDEXING_STATUS_2026-12-14.md` and related docs.
+
+## 1. Mission — do not change the product identity
+
+Paintcoder is a **personal support page and visual diary** for Rainer, who lives in Nueva Gerona, Isla de la Juventud, Cuba. It explains his real circumstances, makes practical needs understandable, invites direct contact and records authentic updates and verified support.
+
+It is **not** a charity, a painting-services storefront, a painting/coding course, a vibecoder portfolio, a software-agency landing page or a generic maker blog.
+
+**North-star objective:** help improve Rainer's real living and working conditions through useful equipment, practical goods, reliable connectivity, appropriate financial support and a wider network of people willing to help. The aim is a bridge toward greater self-reliance, not a promise of employment, income or success.
+
+## 2. Audience, voice and truth
+
+- Primary acquisition hypothesis: people in the US and Canada who already help individuals; Europe (especially Spain) secondary. Cuban supporters remain welcome.
+- English primary; Spanish complete equivalent.
+- Direct, dignified, specific. No pity, guilt, sensationalism or false urgency.
+- Facts only: age 36, Cuba, paints houses, teaches himself software (often from Android). Electricity/internet limits only if still accurate. No invented hardship, charity status, tax deductibility, donor counts or testimonials.
+- Location is Nueva Gerona, Isla de la Juventud, Cuba — never invent another country.
+
+## 3. Needs and support routes
+
+Priorities: (1) capable laptop, (2) portable power station, (3) solar/charging, (4) connectivity, (5) local transport e.g. electric bicycle, (6) phone/headphones, (7) everyday essentials, (8) flexible financial help.
+
+- $2,000 first-stage figure is a historical initial goal, not a verified full budget. No progress bars without ledger proof.
+- Crypto: publish only owner-confirmed addresses and exact networks. BTC native; USDT BEP-20 only if that is what the live help pages state.
+- Zelle, Cash App, remittances: private coordination; do not invent handles.
+- Shipping: directory and caveats in `docs/SEO_GEO_DONOR_RESEARCH.md`. Confirm before anyone buys. Never promise last-mile to the Isle without confirmation.
+- Not a registered charity; not tax-deductible.
+
+## 4. Architecture map
+
+- Repo: `rayleblanc/paintcoder`, branch `main`.
+- Live: `https://paintcoder.raybg.workers.dev`
+- Stack: Workers + Static Assets + D1 + plain HTML/CSS/JS. Zero paid services by default.
+- Production D1: `paintcoder-content` (`f65c5f13-5bf7-411f-9521-53489b583d71`). Preview D1: `paintcoder-content-preview` (`7cb82445-9cb8-40e0-989a-b53ff21c08cd`). Never point Preview at Production.
+- Key paths: `src/index.js`, `admin/`, `js/`, `style.css`, bilingual HTML, `ways-to-help.html` / `es/como-ayudar.html`, transparency pages, `docs/*`.
+
+## 5. Companion (visitor host)
+
+Canonical plan: **`docs/PAINTCODER_COMPANION_SPEC.md`** (phases **C0–C5**).
+
+Summary:
+- **Presence first, LLM second.** Deterministic proactive prompts; model only after explicit engagement.
+- C0 preflight → C1 zero-cost presence UI → C2 knowledge + static `/api/companion` → C3 multi-provider LLM with hard budgets → C4 measure → C5 only with evidence.
+- Free-tier discipline: no AI on page load; rate limit; daily AI budget; max two providers per request; circuit breaker; static fallback.
+- Prefer Groq/Gemini free, then OpenRouter `:free`, Workers AI (10k Neurons/day) last.
+- Secrets (AI creates **names** via Cloudflare connector when available; owner only pastes values):
+  - `COMPANION_GROQ_API_KEY`
+  - `COMPANION_GEMINI_API_KEY`
+  - `COMPANION_OPENROUTER_API_KEY`
+  - `COMPANION_DAILY_AI_BUDGET`
+  - `COMPANION_ENABLED`
+- When a phase finishes: mark `[DONE]` and append the Completed log in the Companion spec. Do not re-implement finished phases. Do not create parallel companion plan files.
+
+## 6. Execution plan (ordered)
+
+### P0 — Source of truth
+Read this file, README, live Worker/D1 state before editing. Do not guess deployment state.
+
+### P1 — Verify site before new features
+Live EN/ES pages, contact, admin, SEO basics, mobile, low-bandwidth.
+
+### P2 — Owner operations on Android
+Admin login, photo publish, comments, contact settings. No private data leaks.
+
+### P3 — Donor clarity and logistics
+Laptop + power first; shipping directory honest; no invented payment handles.
+
+### P4 — Measured social
+Facebook Page and YouTube connected via Windsor when available. Owner approves every post. No mass unsolicited messages. No paid ads by default.
+
+### P5 — Measurement
+Search Console / Bing / Cloudflare analytics as available. Track qualified contact and real help, not vanity alone.
+
+### P-Companion — Visitor host
+Execute `docs/PAINTCODER_COMPANION_SPEC.md` in phase order. C1 may ship before C3 if C0 is green.
+
+### P6 — Release and handoff
+QA, Preview vs Production D1, explicit approval for material production releases. Close work with commit/deploy references.
+
+## 7. Rules for every AI/developer
+
+1. Start here; then README and relevant `docs/*`, especially **`docs/PAINTCODER_COMPANION_SPEC.md`** for the host.
+2. Inspect live connector and Cloudflare state; do not trust old claims.
+3. Prefer connected tools (GitHub, Cloudflare, Forminit, Windsor) over asking the owner to do manual work he cannot do offline.
+4. Owner is on Android with limited power and slow internet — mobile-first, low-bandwidth workflows.
+5. Zero-budget / no card unless owner explicitly approves a paid dependency.
+6. Never invent facts, hardship, addresses, payment handles, or indexing success.
+7. Never print secrets, setup keys, or private admin material.
+8. Do not use Bvelt business accounts for Paintcoder content.
+9. Prefer smallest shippable slice; mark completed plan items done to avoid loops.
+
+## 8. Release notes pointer
+
+Detailed SEO/GEO indexing verification, IndexNow, and production deploy IDs for 2026-12-14 are in `docs/SEO_GEO_INDEXING_STATUS_2026-12-14.md` and the implementation log. Re-check live state before claiming what is deployed.
+
+Admin first-run setup may still be required on Production (`setup_required`). Never read or share the one-time setup key in chat.
