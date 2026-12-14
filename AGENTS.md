@@ -69,7 +69,7 @@ Summary:
 - C2 adds `POST /api/companion`, bilingual deterministic FAQ answers from `data/companion-knowledge.json`, a 4 KB request-body cap, 500-character message cap, same-origin JSON validation, and 8 requests / 10 minutes per IP hash using the existing D1 rate-limit table with a separate HMAC scope. It does not call an LLM and does not log visitor messages or raw IPs. The frontend only calls it after explicit free-text submission; chips still work locally.
 - No Workers AI binding or provider secrets are configured. Keep AI disabled until C2 is smoke-tested and there is evidence to justify it.
 - Release QA still pending: test the live Companion on mobile/keyboard and exercise `/api/companion` with representative EN/ES questions, unknown input, invalid origin, oversized body and rate limit. The active version 87 had no `/api/companion` requests in the first 15 minutes after deployment, so successful CI/build is not a visitor smoke test.
-- Commit `fadf3d9e0a4cf0c0ef805aa8f98028a58302e5b9` adds `/tests/` to `.assetsignore`; its production build is queued. Verify the test file is no longer served after that build completes.
+- Commit `fadf3d9e0a4cf0c0ef805aa8f98028a58302e5b9` adds `/tests/` to `.assetsignore`; its production build completed successfully as Worker version 88 (build `0bb56fde-fce1-4cc0-9be0-b5efe6e201fc`). The subsequent documentation-only build is active as version 89. The ignore rule keeps tests out of the current static asset manifest; public-path verification remains part of smoke QA.
 
 ## 6. Execution plan (ordered)
 
