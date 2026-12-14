@@ -1,0 +1,64 @@
+const BASE = process.env.COMPANION_BASE_URL || "http://127.0.0.1:8787";
+const endpoint = BASE + "/api/companion";
+
+async function request(message, options = {}) {
+  const headers = {
+    "Content-Type": options.contentType || "application/json",
+    Origin: options.origin || BASE,
+    "CF-Connecting-IP": options.ip || "198.51.100.20"
+  };
+  return fetch(endpoint, {
+    method: options.method || "POST",
+    headers,
+    body: options.rawBody !== undefined ? options.rawBody : JSON.stringify({
+      message,
+      locale: options.locale || "en"
+    })
+  });
+}
+
+function assert(condition, message) {
+  if (!condition) throw new Error(message);
+}
+
+const english = await request("bitcoin");
+assert(english.status === 200, "English FAQ should return HTTP 200; got " + english.status);
+const englishBody = await english.json();
+assert(englishBody.ok && englishBody.intent === "crypto", "English crypto intent was not matched");
+assert(Array.isArray(englishBody.actions), "English response must include actions");
+
+const spanish = await request("¿Cómo funciona el envío y la aduana?", { locale: "es", ip: "198.51.100.21" });
+assert(spanish.status === 200, "Spanish FAQ should return HTTP 200; got " + spanish.status);
+const spanishBody = await spanish.json();
+assert(spanishBody.intent === "shipping", "Spanish shipping intent was not matched");
+assert(spanishBody.actions.every(action => action.href.startsWith("/es/")), "Spanish actions must use localized routes");
+
+const unknown = await request("What will the weather be tomorrow?", { ip: "198.51.100.22" });
+assert(unknown.status === 200, "Unknown question should degrade gracefully with HTTP 200");
+const unknownBody = await unknown.json();
+assert(unknownBody.intent === "unknown" && unknownBody.degraded === true, "Unknown question must use the honest fallback");
+
+const rejectedOrigin = await request("bitcoin", { origin: "https://attacker.example", ip: "198.51.100.23" });
+assert(rejectedOrigin.status === 403, "Cross-origin request must be rejected; got " + rejectedOrigin.status);
+
+const wrongContentType = await request("bitcoin", { contentType: "text/plain", ip: "198.51.100.24" });
+assert(wrongContentType.status === 415, "Non-JSON request must be rejected; got " + wrongContentType.status);
+
+const invalidJson = await request("", { rawBody: "{", ip: "198.51.100.25" });
+assert(invalidJson.status === 400, "Invalid JSON must be rejected; got " + invalidJson.status);
+
+const oversized = await request("", { rawBody: JSON.stringify({ message: "x".repeat(5000) }), ip: "198.51.100.26" });
+assert(oversized.status === 413, "Oversized request must be rejected; got " + oversized.status);
+
+const overlong = await request("x".repeat(501), { ip: "198.51.100.27" });
+assert(overlong.status === 400, "Messages over 500 characters must be rejected; got " + overlong.status);
+
+const limitedIp = "198.51.100.28";
+for (let i = 0; i < 8; i++) {
+  const response = await request("bitcoin", { ip: limitedIp });
+  assert(response.status === 200, "Request " + (i + 1) + " of 8 should pass; got " + response.status);
+}
+const rateLimited = await request("bitcoin", { ip: limitedIp });
+assert(rateLimited.status === 429, "Ninth request in the rate window must return HTTP 429; got " + rateLimited.status);
+
+console.log("Companion HTTP smoke tests passed: EN, ES, unknown fallback, origin, content type, JSON, size, message length and rate limit.");
