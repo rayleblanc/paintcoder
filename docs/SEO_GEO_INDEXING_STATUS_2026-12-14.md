@@ -1,0 +1,51 @@
+# Paintcoder — SEO/GEO indexing check
+
+## Verified Search Console state
+
+Checked 2026-12-14 through the connected Google Search Console reporting connector for the exact property `https://paintcoder.raybg.workers.dev/`.
+
+- Sitemap: `https://paintcoder.raybg.workers.dev/sitemap.xml`
+- Submitted URLs reported by Search Console: **9**
+- Sitemap errors: **0**
+- Sitemap warnings: **0**
+- Last submitted: **2026-12-14 08:36:48 UTC**
+- Last downloaded by Google: **2026-12-14 09:38:20 UTC**
+- Search Analytics, last 28 days: no query or page rows returned.
+
+Interpretation:
+- Google successfully fetched the sitemap. The earlier “Could not fetch” condition is no longer the current Search Console state.
+- A successful sitemap fetch is not proof that its URLs have been indexed.
+- The connector's `indexed` sitemap field is explicitly deprecated. Do not interpret its returned value as a current indexed-URL count.
+- Empty Search Analytics rows mean no reportable rows were returned for this period; they do not prove that no URL is indexed or that no visitor exists.
+- A prior URL Inspection check recorded the homepage as indexed and the manual request-indexing quota as exhausted. That prior result should be rechecked in Search Console after the next quota reset.
+
+## Request-indexing status
+
+No new Google URL Inspection request was submitted in this check. The connected Windsor.ai Search Console connector exposes read/report operations, not the URL Inspection “Request indexing” action. The manual request quota was previously exhausted. Do not claim that any URL was newly submitted for indexing unless the Search Console UI confirms it.
+
+Google's supported workflow is to inspect the exact canonical URL, run the live test, then choose **Request indexing** if the URL is eligible. For multiple pages, submit a sitemap with accurate `lastmod` values. Requests are not guarantees of indexing.
+
+## Repository and release findings
+
+- Production Worker is still running the pre-PR #5 release.
+- PR #5 CI run 12 completed successfully.
+- The PR branch's dynamic sitemap uses extensionless canonical URLs, includes the Spanish updates archive, includes bilingual alternates, and adds `lastmod` to published post URLs using their actual update/publication timestamps.
+- The currently deployed/main sitemap artifact still contains legacy `.html` paths in several entries. The PR branch corrects these to the extensionless routes.
+- The PR branch's `robots.txt` disallows private admin routes and permits dedicated answer/search crawlers (OAI-SearchBot, Claude-SearchBot, PerplexityBot). It blocks some model-training crawlers; that distinction is intentional and should not be confused with blocking search discovery.
+- Do not merge or deploy PR #5 solely because its CI passed. Its owner-dependent Production admin setup, secrets activation, and final Android/mobile checks remain release gates. The owner must authorize the material production release.
+
+## Bing / IndexNow
+
+- Bing Webmaster Tools is not yet connected/verified for this property.
+- IndexNow is a free discovery protocol supported by Bing and participating engines. It requires generating a key, hosting the exact UTF-8 key file at the site's root, and POSTing only URLs that are newly published, changed, or deleted.
+- No IndexNow key has been generated or submitted. Do not claim Bing or IndexNow submission.
+- Once Bing ownership is verified and the key is installed, submit the canonical URL set and wire future publish/update/delete events to IndexNow. Keep the implementation on the existing Worker/Cloudflare stack and avoid paid services.
+
+## Next SEO/GEO actions
+
+1. Complete the approved PR #5 release gates and deploy the clean canonical URL/sitemap changes.
+2. Re-submit `/sitemap.xml` in Search Console after deployment; verify its fetched timestamp and errors.
+3. After quota reset, use URL Inspection on the English and Spanish homepages and the primary help pages. Run live tests before requesting indexing; prioritize the homepage and the two language variants of the practical help guide.
+4. Add and verify the site in free Bing Webmaster Tools; submit the sitemap and configure IndexNow.
+5. Keep public page copy first-person, factual, specific, and consistent across HTML, JSON-LD, sitemap, and `llms.txt`. Keep personal-support identity distinct from a charity or commercial service. Never invent donation totals, proof, outcomes, urgency, or credentials.
+6. Monitor Search Console page/query rows, Bing crawl/index reports, Cloudflare Web Analytics and qualified Forminit enquiries. Report actual results, not estimated ranking or AI citation claims.
