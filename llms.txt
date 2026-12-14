@@ -33,12 +33,12 @@
 ## Public pages
 - [Home — English](https://paintcoder.raybg.workers.dev/)
 - [Inicio — Español](https://paintcoder.raybg.workers.dev/es/)
-- [Ways to help — English](https://paintcoder.raybg.workers.dev/ways-to-help.html)
-- [Cómo ayudar — Español](https://paintcoder.raybg.workers.dev/es/como-ayudar.html)
-- [Updates — English](https://paintcoder.raybg.workers.dev/wall.html)
-- [Novedades — Español](https://paintcoder.raybg.workers.dev/es/novedades.html)
-- [Transparency log — English](https://paintcoder.raybg.workers.dev/log.html)
-- [Registro de transparencia — Español](https://paintcoder.raybg.workers.dev/es/transparencia.html)
+- [Ways to help — English](https://paintcoder.raybg.workers.dev/ways-to-help)
+- [Cómo ayudar — Español](https://paintcoder.raybg.workers.dev/es/como-ayudar)
+- [Updates — English](https://paintcoder.raybg.workers.dev/wall)
+- [Novedades — Español](https://paintcoder.raybg.workers.dev/es/novedades)
+- [Transparency log — English](https://paintcoder.raybg.workers.dev/log)
+- [Registro de transparencia — Español](https://paintcoder.raybg.workers.dev/es/transparencia)
 
 ## Contact
 - Telegram: https://t.me/Rainer90
