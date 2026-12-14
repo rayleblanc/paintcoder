@@ -6,7 +6,8 @@
   "workers_dev": true,
   "preview_urls": true,
   "previews": {
-    "d1_databases": [
+    "ai": { "binding": "AI" },
+  "d1_databases": [
       {
         "binding": "DB",
         "database_name": "paintcoder-content-preview",
