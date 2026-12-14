@@ -148,3 +148,12 @@ See docs/STRATEGY.md and docs/SEO_GEO_DONOR_RESEARCH.md for the full plan and ev
 - Preview D1 contains three published stories and two uploaded photos with bilingual alt text/captions and story copy. Production D1 currently contains only the initial seed story and no photo records. Do not copy Preview content/photos to Production without explicit approval.
 - Production remains on known-good Worker version `bcd3c789-a001-445a-8f5c-462bc70f541d` at 100% traffic. No production deployment or merge was performed for this correction.
 - Human Android visual QA, first-run admin/API smoke tests, comment moderation, contact-link tests and Forminit EN/ES delivery tests remain pending.
+
+
+## Support, payment and content guardrails (2026-12-14)
+- Paintcoder is a candid personal support request, not a course, painting-services page, software portfolio or extreme-poverty appeal. User is 36 and wants a home, reliable electricity, a viable small business/apps and eventually a family. Do not invent starvation, imminent danger, income, donors, receipts or guarantees.
+- Keep crypto, Zelle, Cash App and remittance options open. Crypto wallet details are private-on-request only; require exact asset and network confirmation. Never invent wallet addresses or publish third-party payment handles. Keep private contact as the route for current payment arrangements.
+- Current logistics research and the direct Miami–Isla cargo route are documented in README.md and docs/SEO_GEO_DONOR_RESEARCH.md. Verify the exact item, battery, customs, route, schedule, cost and final delivery before claiming a shipment is possible.
+- Two photos remain in Preview D1 only. Photo 1 exposes an identifiable worker and @YADIEL HERNANDEZ tag; require consent or blur/crop before production. Photo 2 reveals Google AI Studio URL/editor/code and a Naples, Florida dashboard; crop/redact and verify dashboard data is safe before production. Never move these photos to Production as-is.
+- Windsor.ai social connectors currently show only Bvelt Google Business Profile accounts; no Paintcoder Facebook, Instagram, Threads, LinkedIn, TikTok or YouTube account is connected. Never post a personal support appeal to Bvelt profiles. Connect the user's personal/appropriate channels before direct publishing; show exact copy/media and obtain approval before publish.
+- Search Console is connected but Paintcoder returned zero query/page rows in last 28 days. Do not claim search traction. Forminit `ujh1gi1e8xa` remains active and healthy; keep it intact.
