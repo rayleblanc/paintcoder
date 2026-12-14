@@ -30,7 +30,7 @@
 <h2>Iniciar sesión</h2>
 <form id="login-form">
 <label for="admin-password">Contraseña privada</label><input id="admin-password" name="password" type="password" autocomplete="current-password" required>
-<label for="admin-code">Código de autenticación o recuperación</label><input id="admin-code" name="code" inputmode="numeric" autocomplete="one-time-code" required>
+<label for="admin-code">Código de autenticación o recuperación</label><input id="admin-code" name="code" inputmode="text" autocomplete="off" maxlength="12" required>
 <button class="button" type="submit">Entrar al panel →</button>
 </form>
 <p class="muted small">El acceso requiere tu contraseña y un código temporal de tu aplicación de autenticación. Los códigos de recuperación son de un solo uso.</p>
