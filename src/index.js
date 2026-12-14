@@ -65,6 +65,25 @@ async function renderPost(env, slug, lang) {
   var page = '<!doctype html><html lang="' + (isEs ? 'es' : 'en') + '"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>' + html(pageTitle) + '</title><meta name="description" content="' + html(description) + '"><link rel="canonical" href="https://paintcoder.raybg.workers.dev' + path + '"><meta property="og:type" content="article"><meta property="og:site_name" content="Paintcoder"><meta property="og:title" content="' + html(pageTitle) + '"><meta property="og:description" content="' + html(description) + '"><meta name="theme-color" content="#F6F3EC"><link rel="stylesheet" href="/style.css"><script type="application/ld+json">' + structured + '</script></head><body><div class="site-shell"><nav class="site-nav"><a class="wordmark" href="' + (isEs ? '/es/' : '/') + '">paintcoder<span>.</span></a><div class="nav-links"><a href="' + (isEs ? '/es/' : '/') + '">' + copy.home + '</a><a href="/wall.html">' + copy.journal + '</a><a href="' + (isEs ? '/posts/' + post.slug : '/es/posts/' + post.slug) + '" hreflang="' + (isEs ? 'en' : 'es') + '">' + (isEs ? 'English' : 'Español') + '</a></div></nav><main class="article-main"><a class="back-link" href="/wall.html">← ' + copy.back + '</a><p class="eyebrow">' + html(post.category) + ' · ' + html((post.published_at || '').slice(0, 10)) + '</p><h1 class="article-title">' + html(title) + '</h1><p class="article-deck">' + html(description) + '</p><div class="article-body">' + images + paragraphs(body) + '</div><section class="comments-section"><h2>' + copy.conversation + '</h2><div id="comments-list">' + (comments || '<p class="muted">' + copy.empty + '</p>') + '</div><form id="comment-form" class="comment-form" data-slug="' + html(post.slug) + '"><h3>' + copy.form + '</h3><label>' + copy.name + '<input name="name" maxlength="60" required></label><label>' + copy.message + '<textarea name="message" maxlength="1200" required></textarea></label><label class="trap" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label><button class="button" type="submit">' + copy.submit + '</button><p id="comment-status" class="muted" role="status">' + copy.note + '</p></form></section></main><footer class="site-footer"><a class="wordmark" href="' + (isEs ? '/es/' : '/') + '">paintcoder<span>.</span></a><div class="contact-links">' + contactLinks(settings, lang) + '</div><p>© Paintcoder · ' + (isEs ? 'Un diario personal en evolución.' : 'A personal journal in progress.') + '</p></footer></div><script src="/js/post.js" defer></script></body></html>';
   return new Response(page, { headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'public, max-age=60' } });
 }
+async function setupAdmin(request, env) {
+  if (!sameOrigin(request)) return json({ error: 'Origin rejected' }, 403);
+  if (await secretValue(env, 'admin_password_hash')) return json({ error: 'Admin setup has already been completed' }, 409);
+  var body; try { body = await request.json(); } catch (_) { return json({ error: 'Invalid request' }, 400); }
+  var supplied = String(body.setup_token || ''), expected = await secretValue(env, 'setup_token');
+  if (!expected || !constantTimeEqual(supplied, expected)) return json({ error: 'Invalid one-time setup key' }, 403);
+  var password = String(body.password || '');
+  if (password.length < 24 || password.length > 160) return json({ error: 'Use a password with at least 24 characters.' }, 400);
+  var saltBytes = crypto.getRandomValues(new Uint8Array(16)), sessionBytes = crypto.getRandomValues(new Uint8Array(32)), rateBytes = crypto.getRandomValues(new Uint8Array(32));
+  var salt = base64url(saltBytes), session = base64url(sessionBytes), rate = base64url(rateBytes), hash = await sha256hex(salt + ':' + password);
+  await env.DB.batch([
+    env.DB.prepare('INSERT OR REPLACE INTO admin_secrets(key,value) VALUES (?,?)').bind('admin_password_hash',hash),
+    env.DB.prepare('INSERT OR REPLACE INTO admin_secrets(key,value) VALUES (?,?)').bind('admin_password_salt',salt),
+    env.DB.prepare('INSERT OR REPLACE INTO admin_secrets(key,value) VALUES (?,?)').bind('session_secret',session),
+    env.DB.prepare('INSERT OR REPLACE INTO admin_secrets(key,value) VALUES (?,?)').bind('rate_limit_secret',rate),
+    env.DB.prepare("DELETE FROM admin_secrets WHERE key = 'setup_token'")
+  ]);
+  return json({ ok: true }, 200, { 'Set-Cookie': sessionCookie(await issueSession(env)) });
+}
 async function login(request, env) {
   if (!sameOrigin(request)) return json({ error: 'Origin rejected' }, 403);
   var storedHash = await secretValue(env, 'admin_password_hash'), salt = await secretValue(env, 'admin_password_salt');
@@ -79,6 +98,8 @@ async function login(request, env) {
 }
 async function adminApi(request, env, url) {
   var path = url.pathname;
+  if (path === '/admin/api/status' && request.method === 'GET') return json({ setup_required: !(await secretValue(env, 'admin_password_hash')) });
+  if (path === '/admin/api/setup' && request.method === 'POST') return setupAdmin(request, env);
   if (path === '/admin/api/login' && request.method === 'POST') return login(request, env);
   if (path === '/admin/api/logout' && request.method === 'POST') {
     if (!sameOrigin(request)) return json({ error: 'Origin rejected' }, 403);
