@@ -18,7 +18,7 @@ Get him out of survival mode through shipped items first, money second.
 3. **In-kind first.** He believes laptop/EcoFlow gifts will work better than money. Money is still welcome.
 4. **Payment status**: crypto addresses are not displayed while being verified. Any Zelle details, if available, are shared privately through a U.S. contact; never imply a method is available until confirmed.
 5. **Shipping logistics**: Rainer explains them personally to each sender. The site does not publish a delivery address.
-6. **Contact**: bilingual Web3Forms form. It sends directly from the browser; its Access Key is public and belongs in both HTML forms. Free-plan submissions must not be proxied through a Worker. See docs/CONTACT_SETUP.md. No LLM chatbot.
+6. **Contact**: bilingual Forminit form (Form ID `ujh1gi1e8xa`). It sends directly from the browser using the official SDK; no API key or Worker proxy is needed. The code is wired, but delivery is not verified until an English and Spanish test appear in the inbox. See docs/CONTACT_SETUP.md. No LLM chatbot.
 7. **Wall**: photos and posts published from `/admin/` on his phone, shown on `/wall.html` and as "Latest" on the home pages.
 
 ## Hard constraints (do not break)
@@ -32,7 +32,7 @@ Get him out of survival mode through shipped items first, money second.
 8. **Commitments the page makes** (keep them true): he answers every message himself; every donation, gift and expense is logged; he posts photos of work and purchases.
 
 ## Files
-- docs/CONTACT_SETUP.md — exact free Web3Forms setup, Access Key placement and test steps.
+- docs/CONTACT_SETUP.md — Forminit form ID, field mapping, inbox workflow and live-test steps.
 - `index.html`, `es/index.html` — main pages (hero, live progress, most wanted, story, goals, how to help, contact, latest wall posts, proof, FAQ, JSON-LD).
 - `wall.html` — all posts (bilingual). `log.html` — ledger (received/spent).
 - `data/site.json`, `data/wall.json`, `data/ledger.json` — live content (also machine-readable for AI crawlers).
@@ -42,7 +42,7 @@ Get him out of survival mode through shipped items first, money second.
 - `docs/STRATEGY.md` — distribution plan, psychology, post drafts, metrics.
 
 ## Placeholders to replace before launch
-`YOUR_WEB3FORMS_KEY` remains in both index files until the real form key is configured. Cryptocurrency addresses are intentionally not displayed while they are unverified. If the final domain is not `https://paintcoder.raybg.workers.dev`, find/replace that string everywhere. `REPO` in `js/admin.js` must match the GitHub repo.
+No Forminit API key is required. The form ID is public configuration; test delivery before claiming the contact flow is live. Cryptocurrency addresses are intentionally not displayed while they are unverified. If the final domain is not `https://paintcoder.raybg.workers.dev`, find/replace that string everywhere. `REPO` in `js/admin.js` must match the GitHub repo.
 
 ## Day-to-day updates
 Use `/admin/` on the phone: new post (text EN/ES + up to 4 photos, resized and re-encoded on the phone), progress (raised, goal, supporters), ledger entries. Each save is a commit to the configured branch. Do not claim it is live until the GitHub-to-Cloudflare deployment path has been verified.
