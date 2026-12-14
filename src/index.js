@@ -9,14 +9,16 @@ function randomId() { return crypto.randomUUID().replace(/-/g, ''); }
 function base64url(bytes) { var s = ''; for (var i = 0; i < bytes.length; i++) s += String.fromCharCode(bytes[i]); return btoa(s).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/g, ''); }
 function fromBase64url(value) { var s = value.replace(/-/g, '+').replace(/_/g, '/'); while (s.length % 4) s += '='; var raw = atob(s), out = new Uint8Array(raw.length); for (var i = 0; i < raw.length; i++) out[i] = raw.charCodeAt(i); return out; }
 async function hmac(secret, value) { var key = await crypto.subtle.importKey('raw', new TextEncoder().encode(secret), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']); return new Uint8Array(await crypto.subtle.sign('HMAC', key, new TextEncoder().encode(value))); }
+async function secretValue(env, key) { var row = await env.DB.prepare('SELECT value FROM admin_secrets WHERE key = ?').bind(key).first(); return row && row.value ? row.value : ''; }
+async function sha256hex(value) { var bytes = new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(value))); var out = ''; for (var i = 0; i < bytes.length; i++) out += bytes[i].toString(16).padStart(2, '0'); return out; }
 function constantTimeEqual(a, b) { if (typeof a !== 'string' || typeof b !== 'string' || a.length !== b.length) return false; var diff = 0; for (var i = 0; i < a.length; i++) diff |= a.charCodeAt(i) ^ b.charCodeAt(i); return diff === 0; }
 function cookie(request, name) { var raw = request.headers.get('Cookie') || ''; var parts = raw.split(';'); for (var i = 0; i < parts.length; i++) { var p = parts[i].trim(); if (p.indexOf(name + '=') === 0) return p.slice(name.length + 1); } return ''; }
 function sameOrigin(request) { var origin = request.headers.get('Origin'); return !!origin && origin === new URL(request.url).origin; }
-async function verifyAdmin(request, env) { if (!env.SESSION_SECRET) return false; var token = cookie(request, 'pc_admin'); var split = token.split('.'); if (split.length !== 2) return false; try { var payload = new TextDecoder().decode(fromBase64url(split[0])); var data = JSON.parse(payload); if (!data.exp || data.exp < Math.floor(Date.now() / 1000)) return false; var expected = base64url(await hmac(env.SESSION_SECRET, split[0])); return constantTimeEqual(expected, split[1]); } catch (_) { return false; } }
+async function verifyAdmin(request, env) { var sessionSecret = await secretValue(env, 'session_secret'); if (!sessionSecret) return false; var token = cookie(request, 'pc_admin'); var split = token.split('.'); if (split.length !== 2) return false; try { var payload = new TextDecoder().decode(fromBase64url(split[0])); var data = JSON.parse(payload); if (!data.exp || data.exp < Math.floor(Date.now() / 1000)) return false; var expected = base64url(await hmac(sessionSecret, split[0])); return constantTimeEqual(expected, split[1]); } catch (_) { return false; } }
 function sessionCookie(token) { return 'pc_admin=' + token + '; Path=/admin; HttpOnly; Secure; SameSite=Strict; Max-Age=' + SESSION_SECONDS; }
-async function issueSession(env) { var payload = base64url(new TextEncoder().encode(JSON.stringify({ exp: Math.floor(Date.now() / 1000) + SESSION_SECONDS }))); return payload + '.' + base64url(await hmac(env.SESSION_SECRET, payload)); }
+async function issueSession(env) { var sessionSecret = await secretValue(env, 'session_secret'); if (!sessionSecret) throw new Error('Admin session secret is not configured'); var payload = base64url(new TextEncoder().encode(JSON.stringify({ exp: Math.floor(Date.now() / 1000) + SESSION_SECONDS }))); return payload + '.' + base64url(await hmac(sessionSecret, payload)); }
 function ipAddress(request) { return request.headers.get('CF-Connecting-IP') || 'unknown'; }
-async function ipKey(env, request, prefix) { var secret = env.RATE_LIMIT_SECRET || env.SESSION_SECRET || 'paintcoder-rate-limit-v1'; return base64url(await hmac(secret, prefix + ':' + ipAddress(request))); }
+async function ipKey(env, request, prefix) { var secret = await secretValue(env, 'rate_limit_secret') || await secretValue(env, 'session_secret') || 'paintcoder-rate-limit-v1'; return base64url(await hmac(secret, prefix + ':' + ipAddress(request))); }
 async function rateLimit(env, request, table, maxHits, windowSeconds) {
   var key = await ipKey(env, request, table), now = Math.floor(Date.now() / 1000);
   var row = await env.DB.prepare('SELECT hits, window_started_at FROM ' + table + ' WHERE ip_hash = ?').bind(key).first();
@@ -65,10 +67,12 @@ async function renderPost(env, slug, lang) {
 }
 async function login(request, env) {
   if (!sameOrigin(request)) return json({ error: 'Origin rejected' }, 403);
-  if (!env.ADMIN_PASSWORD || !env.SESSION_SECRET) return json({ error: 'Admin access is not configured yet' }, 503);
+  var storedHash = await secretValue(env, 'admin_password_hash'), salt = await secretValue(env, 'admin_password_salt');
+  if (!storedHash || !salt || !await secretValue(env, 'session_secret')) return json({ error: 'Admin access is not configured yet' }, 503);
   if (!await rateLimit(env, request, 'admin_login_attempts', 10, 900)) return json({ error: 'Too many attempts. Try again later.' }, 429);
   var body; try { body = await request.json(); } catch (_) { return json({ error: 'Invalid request' }, 400); }
-  if (!constantTimeEqual(String(body.password || ''), env.ADMIN_PASSWORD)) return json({ error: 'Incorrect password' }, 401);
+  var candidate = await sha256hex(salt + ':' + String(body.password || ''));
+  if (!constantTimeEqual(candidate, storedHash)) return json({ error: 'Incorrect password' }, 401);
   var key = await ipKey(env, request, 'admin_login_attempts');
   await env.DB.prepare('DELETE FROM admin_login_attempts WHERE ip_hash = ?').bind(key).run();
   return json({ ok: true }, 200, { 'Set-Cookie': sessionCookie(await issueSession(env)) });
