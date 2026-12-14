@@ -1,0 +1,38 @@
+name: Paintcoder QA
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Syntax and Cloudflare dry-run
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Check Worker module syntax
+        run: node --input-type=module --check < src/index.js
+
+      - name: Check browser JavaScript syntax
+        run: |
+          for file in js/*.js; do
+            node --check "$file"
+          done
+
+      - name: Validate Wrangler configuration
+        run: node -e "JSON.parse(require('node:fs').readFileSync('wrangler.jsonc', 'utf8'))"
+
+      - name: Build Worker and Static Assets without deploying
+        run: npx --yes wrangler@4 deploy --dry-run --outdir /tmp/paintcoder-dry-run
