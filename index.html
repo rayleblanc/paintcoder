@@ -100,18 +100,16 @@
 <h2>Write to me</h2>
 <p>I read messages personally. Questions, offers, suggestions, feedback and criticism are welcome. Messages stay private unless you explicitly agree to share them.</p>
 <p id="contact-status" class="card" role="status" aria-live="polite" hidden></p>
-<form id="contact-form" action="https://api.web3forms.com/submit" method="POST">
-<input type="hidden" name="access_key" value="PASTE_YOUR_WEB3FORMS_ACCESS_KEY_HERE">
-<input type="hidden" name="from_name" value="Paintcoder website">
+<form id="contact-form" action="https://forminit.com/f/ujh1gi1e8xa" method="POST" enctype="multipart/form-data">
 <label for="c-topic">What is your message about?</label>
-<select id="c-topic" name="subject" required><option value="Question">A question</option><option value="Offer">Offering an item or practical help</option><option value="Feedback">Feedback or suggestion</option><option value="Critical feedback">Critical feedback</option><option value="Press">Press or creator inquiry</option><option value="Other">Something else</option></select>
-<input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+<select id="c-topic" name="fi-select-topic" required><option value="Question">A question</option><option value="Offer">Offering an item or practical help</option><option value="Feedback">Feedback or suggestion</option><option value="Critical feedback">Critical feedback</option><option value="Press">Press or creator inquiry</option><option value="Other">Something else</option></select>
+<input type="checkbox" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
 <label for="c-n">Name</label>
-<input id="c-n" name="name" autocomplete="name">
+<input id="c-n" name="fi-sender-fullName" autocomplete="name">
 <label for="c-e">Your email</label>
-<input id="c-e" name="email" type="email" required autocomplete="email">
+<input id="c-e" name="fi-sender-email" type="email" required autocomplete="email">
 <label for="c-m">Message</label>
-<textarea id="c-m" name="message" required></textarea>
+<textarea id="c-m" name="fi-text-message" required></textarea>
 <button class="btn" type="submit">Send message</button>
 </form>
 
@@ -147,6 +145,7 @@ function sel(e,b){var r=document.createRange();r.selectNode(e);var s=getSelectio
 var s=document.getElementById('share');if(s){s.onclick=function(){if(navigator.share){navigator.share({title:document.title,url:location.href})}else if(navigator.clipboard){navigator.clipboard.writeText(location.href);s.textContent='Link copied ✓'}}}
 </script>
 <script src="/js/site.js" defer></script>
+<script src="https://forminit.com/sdk/v1/forminit.js" defer></script>
 <script src="/js/contact.js" defer></script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "e5ce9297b1714a8cab73292cdc87c9bb"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
