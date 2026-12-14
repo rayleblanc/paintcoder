@@ -30,7 +30,7 @@
     var data=new FormData(form);
     for(var key of ['fi-sender-fullName']){
       var value=data.get(key);
-      if(typeof value==='string')data.set(key,value.replace(/[\\u2018\\u2019]/g,"'"));
+      if(typeof value==='string')data.set(key,value.replace(/[‘’]/g,"'"));
     }
 
     var button=form.querySelector('button[type="submit"]');
