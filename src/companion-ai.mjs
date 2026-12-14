@@ -34,7 +34,7 @@ async function isCooling(env, provider) {
   return !!(row && Number(row.value) > Math.floor(Date.now() / 1000));
 }
 function systemPrompt(knowledge, locale) {
-  var facts = JSON.stringify({ profile: knowledge.profile || {}, needs: knowledge.needs || {}, shipping: knowledge.answers && knowledge.answers[locale] && knowledge.answers[locale].shipping, crypto: knowledge.wallets || {}, charity: knowledge.charity || {} });
+  var facts = JSON.stringify({ profile: knowledge.profile || {}, priorities: knowledge.priorities || [], wallets: knowledge.wallets || {}, answers: knowledge.answers && knowledge.answers[locale] || {}, rules: knowledge.rules || [] });
   return SYSTEM_BASE + '\nVerified public facts (JSON; source of truth): ' + facts;
 }
 async function requestProvider(provider, env, messages) {
