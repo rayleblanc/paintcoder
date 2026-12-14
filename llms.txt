@@ -19,7 +19,7 @@
 - ITG Envíos currently lists a special Isla de la Juventud destination rate for its Cuba Express service; confirm item acceptance, customs and final delivery cost directly.
 - Ogbesa's published coverage table includes home delivery to Isla de la Juventud. Its current EcoFlow listings include River 2 ($280 sea / $300 air) and Delta 3 Classic ($640 sea / $700 air); reconfirm prices and stock before purchase.
 - Fast AM Services lists solar and electric mobility products; availability and delivery must be confirmed directly.
-- The owner uses Trust Wallet and can receive USDT on TRON (TRC20); the current wallet address is shared privately after the donor confirms the exact asset/network.
+- The owner uses MetaMask or SafePal and can receive USDT or USDC through MetaMask or SafePal; the exact network is confirmed privately; the current wallet address is shared privately after the donor confirms the exact asset/network.
 - Zelle, Cash App and remittance services remain open for private discussion; do not assume a universal direct-to-Cuba route or publish third-party account details.
 - Cubamax advertises direct air-cargo flights to Isla de la Juventud. This is separate from passenger flights between Havana and Nueva Gerona.
 - DimeCuba lists EcoFlow equipment and a laptop-shipping service (shipping only, not a laptop); its pages conflict about delivery to the Isle, so confirm the exact item/destination in writing.
