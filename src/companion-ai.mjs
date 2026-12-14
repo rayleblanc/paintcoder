@@ -9,9 +9,14 @@ function extractText(provider, data) {
   if (provider === 'cloudflare') return text(data && (data.response || data.result && data.result.response || data.choices && data.choices[0] && data.choices[0].message && data.choices[0].message.content));
   return text(data && data.choices && data.choices[0] && data.choices[0].message && data.choices[0].message.content);
 }
-function providerOrder(env) {
+function isComplexQuestion(value) {
+  var q = text(value).toLowerCase();
+  return q.length > 180 || /\b(compare|comparison|explain why|legal|tax|customs|battery|shipping|international|multiple|several|complicated|technical|strategy|plan|contrato|aduana|bater[ií]a|impuestos|legal|comparar|explica por qu[eé]|varias|complejo|estrategia)\b/.test(q);
+}
+function providerOrder(env, message) {
   var requested = text(env.COMPANION_PROVIDER_ORDER).split(',').map(function (x) { return x.trim().toLowerCase(); }).filter(function (x) { return PROVIDERS.includes(x); });
-  return requested.length ? requested : PROVIDERS.slice();
+  if (requested.length) return requested;
+  return isComplexQuestion(message) ? ['gemini', 'groq', 'cloudflare', 'openrouter'] : PROVIDERS.slice();
 }
 async function reserveDaily(env, provider) {
   var day = new Date().toISOString().slice(0, 10).replace(/-/g, '');
@@ -41,7 +46,7 @@ async function requestProvider(provider, env, messages) {
     model = env.COMPANION_GROQ_MODEL || 'openai/gpt-oss-20b'; body = { model: model, messages: messages, temperature: 0.3, max_tokens: 180, stream: false };
   } else if (provider === 'gemini') {
     key = env.COMPANION_GEMINI_API_KEY; if (!key) return null;
-    model = env.COMPANION_GEMINI_MODEL || 'gemini-3.5-flash-lite'; url = 'https://generativelanguage.googleapis.com/v1beta/models/' + encodeURIComponent(model) + ':generateContent'; headers['x-goog-api-key'] = key;
+    model = env.COMPANION_GEMINI_MODEL || (isComplexQuestion(messages[1] && messages[1].content) ? 'gemini-3.8-flash' : 'gemini-3.5-flash-lite'); url = 'https://generativelanguage.googleapis.com/v1beta/models/' + encodeURIComponent(model) + ':generateContent'; headers['x-goog-api-key'] = key;
     body = { systemInstruction: { parts: [{ text: messages[0].content }] }, contents: [{ role: 'user', parts: [{ text: messages[1].content }] }], generationConfig: { temperature: 0.3, maxOutputTokens: 180 } };
   } else if (provider === 'openrouter') {
     key = env.COMPANION_OPENROUTER_API_KEY; if (!key) return null;
@@ -67,7 +72,7 @@ export async function generateCompanionAnswer(env, message, locale, knowledge) {
   if (env.COMPANION_ENABLED !== 'true') return null;
   var safeMessage = redact(message).slice(0, 500);
   var messages = [{ role: 'system', content: systemPrompt(knowledge, locale) }, { role: 'user', content: safeMessage }];
-  var tried = 0, order = providerOrder(env);
+  var tried = 0, order = providerOrder(env, safeMessage);
   for (var i = 0; i < order.length && tried < 2; i++) {
     var provider = order[i];
     var configured = provider === 'cloudflare' ? !!env.AI : !!env['COMPANION_' + provider.toUpperCase() + '_API_KEY'];
@@ -89,4 +94,4 @@ export async function generateCompanionAnswer(env, message, locale, knowledge) {
   return null;
 }
 
-export const companionAiInternals = { redact: redact, extractText: extractText, providerOrder: providerOrder };
+export const companionAiInternals = { redact: redact, extractText: extractText, providerOrder: providerOrder, isComplexQuestion: isComplexQuestion };
