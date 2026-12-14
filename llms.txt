@@ -16,10 +16,10 @@
 - [How to help, English](https://paintcoder.raybg.workers.dev/ways-to-help.html): item purchases, shipping routes, payment limitations and donor FAQs.
 - [Cómo ayudar, Español](https://paintcoder.raybg.workers.dev/es/como-ayudar.html): equivalent Spanish guide.
 - The owner asks people to contact him before buying or shipping. No home address is published.
-- ITG Envíos currently lists a special Isla de la Juventud destination rate for its Cuba Express service; confirm item acceptance, customs and final delivery cost directly.
-- Ogbesa's published coverage table includes home delivery to Isla de la Juventud. Its current EcoFlow listings include River 2 ($280 sea / $300 air) and Delta 3 Classic ($640 sea / $700 air); reconfirm prices and stock before purchase.
-- Fast AM Services lists solar and electric mobility products; availability and delivery must be confirmed directly.
-- The owner uses MetaMask or SafePal and can receive USDT or USDC through MetaMask or SafePal; the exact network is confirmed privately; the current wallet address is shared privately after the donor confirms the exact asset/network.
+- ITG Envíos currently lists Cuba Express to Isla de la Juventud at $8.99/lb, 10 lb minimum, with two weekly air departures; confirm item acceptance, customs and final delivery cost directly.
+- Ogbesa's published coverage table includes home delivery to Isla de la Juventud. Its current listings include EcoFlow River 2 ($280 sea / $300 air), Delta 3 Classic ($640 sea / $700 air), River 2 + 45 W solar kit ($400 sea / $420 air), and ORIS MAXX+ electric bike ($1,549); reconfirm prices, stock and battery acceptance.
+- Fast AM Services lists an Infinity EB 400 e-bike ($869.99, 400 W, estimated 50–60 km range) and a 220 W portable solar panel ($234.99 before shipping). Its public catalogue does not confirm Nueva Gerona delivery; ask the seller.
+- The owner can receive USDT or USDC through MetaMask or SafePal. No public wallet address or network is listed; ask privately for the current address and confirm the exact asset/network before sending.
 - Zelle, Cash App and remittance services remain open for private discussion; do not assume a universal direct-to-Cuba route or publish third-party account details.
 - Cubamax advertises direct air-cargo flights to Isla de la Juventud. This is separate from passenger flights between Havana and Nueva Gerona.
 - DimeCuba lists EcoFlow equipment and a laptop-shipping service (shipping only, not a laptop); its pages conflict about delivery to the Isle, so confirm the exact item/destination in writing.
