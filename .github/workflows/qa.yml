@@ -37,5 +37,34 @@ jobs:
       - name: Validate Wrangler configuration
         run: node -e "JSON.parse(require('node:fs').readFileSync('wrangler.jsonc', 'utf8'))"
 
+      - name: Prepare isolated local D1 for Companion HTTP tests
+        run: npx --yes wrangler@4 d1 execute paintcoder-content --local --command "CREATE TABLE IF NOT EXISTS comment_rate_limits (ip_hash TEXT PRIMARY KEY, window_started_at INTEGER NOT NULL, hits INTEGER NOT NULL);"
+
+      - name: Set temporary local-only Worker secret
+        run: printf 'RATE_LIMIT_HMAC_KEY=paintcoder-ci-only-test-secret\n' > .dev.vars
+
+      - name: Start local Worker with isolated D1
+        run: |
+          npx --yes wrangler@4 dev --local --ip 127.0.0.1 --port 8787 > /tmp/paintcoder-wrangler.log 2>&1 &
+          echo $! > /tmp/paintcoder-wrangler.pid
+          for attempt in {1..30}; do
+            if curl --fail --silent http://127.0.0.1:8787/ >/dev/null; then
+              exit 0
+            fi
+            sleep 2
+          done
+          cat /tmp/paintcoder-wrangler.log
+          exit 1
+
+      - name: Smoke-test Companion HTTP contract
+        run: node scripts/companion-smoke.mjs
+
+      - name: Stop local Worker
+        if: always()
+        run: |
+          if [ -f /tmp/paintcoder-wrangler.pid ]; then
+            kill "$(cat /tmp/paintcoder-wrangler.pid)" 2>/dev/null || true
+          fi
+
       - name: Build Worker and Static Assets without deploying
         run: npx --yes wrangler@4 deploy --dry-run --outdir /tmp/paintcoder-dry-run

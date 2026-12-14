@@ -266,6 +266,9 @@
     state.opened = true;
     state.proactiveDismissed = true;
     saveState(state);
+    if (panel) {
+      try { panel.focus({ preventScroll: true }); } catch (_) { panel.focus(); }
+    }
   }
 
   function closePanel(root) {
@@ -273,7 +276,10 @@
     var panel = root.querySelector('.pc-comp-panel');
     if (panel) panel.setAttribute('aria-hidden', 'true');
     var launcher = root.querySelector('.pc-comp-launcher');
-    if (launcher) launcher.setAttribute('aria-expanded', 'false');
+    if (launcher) {
+      launcher.setAttribute('aria-expanded', 'false');
+      launcher.focus();
+    }
   }
 
   function showProactive(root, text, labels, state) {
@@ -332,6 +338,7 @@
     panel.setAttribute('aria-hidden', 'true');
     panel.setAttribute('role', 'dialog');
     panel.setAttribute('aria-label', labels.title);
+    panel.setAttribute('tabindex', '-1');
 
     var head = el('div', 'pc-comp-head');
     head.appendChild(el('div', 'pc-comp-title', { text: labels.title }));
