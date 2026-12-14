@@ -117,7 +117,7 @@ The public site's $2,000 first-stage target is carried forward from the previous
 - Admin URL: `/admin/`. The owner must be able to publish from Android without editing GitHub or code.
 - Normal publishing should support create/edit/draft/publish, up to four compressed photos, delete posts, moderate comments and configure WhatsApp/Telegram/email.
 - Same-origin API under `/admin/api/*`.
-- First-run setup uses a one-time D1 key and owner password (minimum 24 characters). Store only a salted PBKDF2-HMAC-SHA-256 password hash (210,000 iterations); generate session/rate-limit HMAC keys server-side. Delete one-time key after setup.
+- First-run setup uses a one-time D1 key and owner password (minimum 24 characters). Store only a salted PBKDF2-HMAC-SHA-256 password hash (100,000 iterations); generate session/rate-limit HMAC keys server-side. Delete one-time key after setup.
 - Existing legacy salted SHA-256 hashes are verified only for backward compatibility, then upgraded to PBKDF2 on the next successful login. Do not downgrade or reset the owner's password as part of this migration.
 - Sessions: HMAC-signed, HttpOnly, Secure, SameSite=Strict, scoped to `/admin`, seven-day expiry. Login rate-limited; mutations require same-origin Origin header.
 - Never commit setup keys, passwords, cookies or tokens. Never expose private `pc_setup` rows through public APIs.
