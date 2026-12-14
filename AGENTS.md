@@ -189,6 +189,9 @@ See docs/STRATEGY.md and docs/SEO_GEO_DONOR_RESEARCH.md for the full plan and ev
 - Before public social publishing, approve exact copy, image, account and destination. Use social connectors directly after OAuth; never publish to Bvelt business profiles.
 
 
+## Mobile layout regression rule
+- At widths below 760px, featured journal cards must collapse to one column; `.story-card-featured` must reset its desktop two-column grid. Keep story images on a consistent 4:3 crop and stack the reality stats vertically. This specifically fixes the earlier mobile asymmetry when only two photos were present.
+
 ## Latest verified release — 2026-12-14
 - Main branch has no open pull requests. No PR is waiting to be merged.
 - Last content-changing production release: Worker version `f3b1c731-1a30-48de-afe9-9c122121ebcf`, 100% traffic, created 2026-12-14 05:43:32 UTC. Later Worker deployments observed at 05:44:11 and 05:45:43 were triggered by README/AGENTS/docs-only commits; the public application files were unchanged. The latest deployment inspected at 05:45:43 was version `17e59cfb-c884-47e4-9f48-1c42864e9ad7`, 100% traffic. Docs-only commits on `main` may create another identical Worker version; inspect Cloudflare before reporting the current deployment ID.
