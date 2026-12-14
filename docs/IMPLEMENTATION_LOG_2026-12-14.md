@@ -183,3 +183,11 @@ Do not merge or claim the project is complete until:
 - Confirmed preview is fail-closed: `/admin/api/posts` and `/admin/api/comments` return HTTP 401 without a session. `/admin/api/status` now returns `setup_required:true` because the Preview D1 contains a legacy password hash/salt but no TOTP enrollment; no owner login was attempted and no credentials were guessed.
 - Added server-side file signature checks for JPEG/PNG/WebP, maximum four photos, 1.8 MB per photo and 5 MB combined. This is in addition to same-origin checks and authenticated admin APIs.
 - The Production Worker has not been redeployed; its three secrets are provisioned but inactive until the finish-branch Worker code is released. Production D1 and public content were not changed. Do not call this a completed penetration test: a successful owner login/enrollment, recovery-code exercise and full browser-based upload test remain release-gate checks.
+
+
+## Contact configuration — owner-approved
+
+- Set the public Telegram contact to https://t.me/Rainer90 and public email to brainer397@gmail.com in both Production and Preview D1 `site_settings`. Explicitly blanked WhatsApp.
+- The deployed Worker reads `/api/settings` dynamically from D1; no Worker code deployment is required for public contact links. Verify live API and public page before closing.
+- Removed WhatsApp from the private admin contact form on the finish branch; it now saves/loads only Telegram and email.
+- Forminit activity for the existing form reports a successful notification to masked recipient `r***@gmail.com`. The available Forminit connector exposes form metadata and inbox/activity, but no notification-recipient edit action. The new public mailto address is set; Forminit notification routing remains unverified and must not be represented as configured for brainer397@gmail.com until updated in Forminit and tested.
