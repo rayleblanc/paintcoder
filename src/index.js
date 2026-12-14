@@ -14,6 +14,7 @@ async function sha256hex(value) { var bytes = new Uint8Array(await crypto.subtle
 async function passwordHash(password, saltText) { var salt = fromBase64url(saltText); var key = await crypto.subtle.importKey('raw', new TextEncoder().encode(password), 'PBKDF2', false, ['deriveBits']); var bits = new Uint8Array(await crypto.subtle.deriveBits({ name: 'PBKDF2', salt: salt, iterations: 100000, hash: 'SHA-256' }, key, 256)); return 'pbkdf2-sha256$100000$' + saltText + '$' + base64url(bits); }
 async function verifyPassword(password, storedHash, legacySalt) { if (storedHash.indexOf('pbkdf2-sha256$') === 0) { var parts = storedHash.split('$'); if (parts.length !== 4 || parts[1] !== '100000') return false; try { return constantTimeEqual(await passwordHash(password, parts[2]), storedHash); } catch (_) { return false; } } return constantTimeEqual(await sha256hex(legacySalt + ':' + password), storedHash); }
 function constantTimeEqual(a, b) { if (typeof a !== 'string' || typeof b !== 'string' || a.length !== b.length) return false; var diff = 0; for (var i = 0; i < a.length; i++) diff |= a.charCodeAt(i) ^ b.charCodeAt(i); return diff === 0; }
+function validImageSignature(type,bytes) { if(type==='image/jpeg')return bytes.length>=3&&bytes[0]===255&&bytes[1]===216&&bytes[2]===255; if(type==='image/png')return bytes.length>=8&&bytes[0]===137&&bytes[1]===80&&bytes[2]===78&&bytes[3]===71&&bytes[4]===13&&bytes[5]===10&&bytes[6]===26&&bytes[7]===10; if(type==='image/webp')return bytes.length>=12&&bytes[0]===82&&bytes[1]===73&&bytes[2]===70&&bytes[3]===70&&bytes[8]===87&&bytes[9]===69&&bytes[10]===66&&bytes[11]===80; return false; }
 function base32Encode(bytes) { var alphabet='ABCDEFGHIJKLMNOPQRSTUVWXYZ234567', out='', buffer=0, bits=0; for(var i=0;i<bytes.length;i++){buffer=(buffer<<8)|bytes[i];bits+=8;while(bits>=5){out+=alphabet[(buffer>>(bits-5))&31];bits-=5;}} if(bits)out+=alphabet[(buffer<<(5-bits))&31]; return out; }
 function base32Decode(value) { var alphabet='ABCDEFGHIJKLMNOPQRSTUVWXYZ234567', out=[], buffer=0, bits=0, text=String(value||'').replace(/=+$/,'').toUpperCase(); for(var i=0;i<text.length;i++){var n=alphabet.indexOf(text[i]);if(n<0)throw new Error('Invalid authenticator secret');buffer=(buffer<<5)|n;bits+=5;if(bits>=8){out.push((buffer>>(bits-8))&255);bits-=8;}} return new Uint8Array(out); }
 async function totpCounter(secret, code, now) { if(!/^\d{6}$/.test(String(code||'')))return null; var key=await crypto.subtle.importKey('raw',base32Decode(secret),{name:'HMAC',hash:'SHA-1'},false,['sign']); var center=Math.floor((now||Date.now())/30000); for(var delta=-1;delta<=1;delta++){var counter=center+delta;if(counter<0)continue;var msg=new Uint8Array(8),high=Math.floor(counter/4294967296),low=counter>>>0;msg[0]=(high>>>24)&255;msg[1]=(high>>>16)&255;msg[2]=(high>>>8)&255;msg[3]=high&255;msg[4]=(low>>>24)&255;msg[5]=(low>>>16)&255;msg[6]=(low>>>8)&255;msg[7]=low&255;var mac=new Uint8Array(await crypto.subtle.sign('HMAC',key,msg)),offset=mac[mac.length-1]&15;var binary=((mac[offset]&127)<<24)|(mac[offset+1]<<16)|(mac[offset+2]<<8)|mac[offset+3];var expected=String(binary%1000000).padStart(6,'0');if(constantTimeEqual(expected,String(code)))return counter;}return null; }
@@ -152,7 +153,7 @@ async function login(request, env) {
 }
 async function adminApi(request, env, url) {
   var path = url.pathname;
-  if (path === '/admin/api/status' && request.method === 'GET') return json({ setup_required: !(await secretValue(env, 'pw_hash')) });
+  if (path === '/admin/api/status' && request.method === 'GET') { var configured=await Promise.all(['pw_hash','pw_salt','totp_secret','sess_key','rate_key'].map(function(key){return secretValue(env,key);})); return json({setup_required:configured.some(function(value){return !value;})}); }
   if (path === '/admin/api/setup' && request.method === 'POST') return setupAdmin(request, env);
   if (path === '/admin/api/setup/confirm' && request.method === 'POST') return confirmAdminSetup(request, env);
   if (path === '/admin/api/login' && request.method === 'POST') return login(request, env);
@@ -185,12 +186,16 @@ async function adminApi(request, env, url) {
     var statements = [];
     if (existing) statements.push(env.DB.prepare('UPDATE posts SET slug=?,title_en=?,title_es=?,excerpt_en=?,excerpt_es=?,body_en=?,body_es=?,category=?,status=?,published_at=?,updated_at=? WHERE id=?').bind(slug,titleEn,titleEs,excerptEn,excerptEs,bodyEn,bodyEs,category,status,publishedAt,now,id));
     else statements.push(env.DB.prepare('INSERT INTO posts (id,slug,title_en,title_es,excerpt_en,excerpt_es,body_en,body_es,category,status,published_at,created_at,updated_at) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)').bind(id,slug,titleEn,titleEs,excerptEn,excerptEs,bodyEn,bodyEs,category,status,publishedAt,now,now));
-    var files = form.getAll('photos').filter(function (f) { return f && typeof f.arrayBuffer === 'function' && f.size > 0; }).slice(0, 4);
+    var files = form.getAll('photos').filter(function (f) { return f && typeof f.arrayBuffer === 'function' && f.size > 0; });
+    if (files.length > 4) return json({error:'A story can contain at most four photos.'},413);
+    var totalPhotoBytes=files.reduce(function(total,file){return total+file.size;},0);
+    if(totalPhotoBytes>5*1024*1024)return json({error:'The combined photo upload must stay under 5 MB.'},413);
     if (files.length) {
       for (var i = 0; i < files.length; i++) if (!/^image\/(jpeg|webp|png)$/.test(files[i].type) || files[i].size > MAX_IMAGE_BYTES) return json({ error: 'Each photo must be JPEG, WebP or PNG under 1.8 MB after compression' }, 413);
       statements.push(env.DB.prepare('DELETE FROM post_images WHERE post_id = ?').bind(id));
       for (var j = 0; j < files.length; j++) {
         var file = files[j], bytes = new Uint8Array(await file.arrayBuffer());
+        if(!validImageSignature(file.type,bytes))return json({error:'The uploaded file content does not match its image type.'},415);
         statements.push(env.DB.prepare('INSERT INTO post_images (id,post_id,mime_type,alt_en,alt_es,data,size_bytes,sort_order,created_at) VALUES (?,?,?,?,?,?,?,?,?)').bind(randomId(),id,file.type,String(form.get('alt_en_' + j) || form.get('alt_en') || '').slice(0,180),String(form.get('alt_es_' + j) || form.get('alt_es') || '').slice(0,180),bytes,bytes.byteLength,j,now));
       }
     }
