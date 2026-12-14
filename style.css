@@ -39,3 +39,12 @@ input,textarea,select{display:block;width:100%;padding:.7rem;border:1px solid va
 textarea{min-height:6rem}
 ul.posts{padding-left:1.1rem}
 ul.posts li{margin:.4rem 0}
+
+/* Paintcoder polish: mobile-first image and interaction states */
+header>img{display:block;width:100%;max-height:28rem;aspect-ratio:4/3;object-fit:cover;margin:1.1rem 0 1.4rem;border:1px solid var(--line)}
+.btn{transition:transform .12s ease,filter .12s ease}
+.btn:hover{filter:brightness(1.06)}
+.btn:active{transform:translateY(1px)}
+.card{box-shadow:0 8px 28px rgba(0,0,0,.06)}
+@media(max-width:480px){body{font-size:16px}.w{padding:0 1rem}h1{font-size:1.8rem}.lead{font-size:1.04rem}nav{gap:.75rem;font-size:.9rem}.btn{padding:.78rem 1rem}}
+@media(prefers-reduced-motion:reduce){.btn{transition:none}}
