@@ -3,7 +3,7 @@
 Context for any AI agent (Claude, Gemini/AI Studio, ChatGPT, Codex, etc.) that continues this project. Update this file whenever a decision changes.
 
 ## What this is
-Paintcoder is a static, ultra-light fundraising + build-log site for **Rainer** (36, house painter and self-taught "vibecoder", Nueva Gerona, Isla de la Juventud, Cuba). He lives with his mother, has about two teeth left, works only from an Android phone, has ~3 hours of electricity a day and ~200 KB of usable, expensive internet.
+Paintcoder is a static, ultra-light fundraising + build-log site for **Rainer** (36, house painter and self-taught "vibecoder", Nueva Gerona, Isla de la Juventud, Cuba). He lives with his mother, has about two teeth left, works only from an Android phone, has ~3 hours of electricity a day and about 200 kb/s usable internet connection.
 
 ## Objective
 Get him out of survival mode through shipped items first, money second.
@@ -22,7 +22,7 @@ Get him out of survival mode through shipped items first, money second.
 7. **Wall**: photos and posts published from `/admin/` on his phone, shown on `/wall.html` and as "Latest" on the home pages.
 
 ## Hard constraints (do not break)
-1. **Weight**: public pages under ~40 KB, no frameworks, no web fonts, no trackers, no third-party scripts (the only external call is the contact form POST). Cloudflare Pages static hosting, no build step.
+1. **Weight**: public pages under ~40 KB, no frameworks, no web fonts, no trackers, no third-party scripts (the only external call is the contact form POST). Cloudflare Worker static assets at https://paintcoder.raybg.workers.dev; no build step currently.
 2. **Static + JSON**: content that changes lives in `data/*.json` (`site.json`, `wall.json`, `ledger.json`) and is rendered by `js/site.js`. No backend.
 3. **Editable from an Android phone** (the `/admin/` panel or GitHub web editor/app).
 4. **Bilingual**: English primary (`/`), Spanish `/es/`. Keep them in sync. `wall.html`, `log.html` are bilingual.
@@ -41,7 +41,7 @@ Get him out of survival mode through shipped items first, money second.
 - `docs/STRATEGY.md` — distribution plan, psychology, post drafts, metrics.
 
 ## Placeholders to replace before launch
-`YOUR_USDT_BEP20_ADDRESS`, `YOUR_USDT_TRC20_ADDRESS`, `YOUR_BTC_ADDRESS`, `YOUR_EMAIL`, `YOUR_TELEGRAM`, `YOUR_WEB3FORMS_KEY` in both index files. If the final domain is not `https://paintcoder.pages.dev`, find/replace that string everywhere. `REPO` in `js/admin.js` must match the GitHub repo.
+`YOUR_USDT_BEP20_ADDRESS`, `YOUR_USDT_TRC20_ADDRESS`, `YOUR_BTC_ADDRESS`, `YOUR_EMAIL`, `YOUR_TELEGRAM`, `YOUR_WEB3FORMS_KEY` in both index files. If the final domain is not `https://paintcoder.raybg.workers.dev`, find/replace that string everywhere. `REPO` in `js/admin.js` must match the GitHub repo.
 
 ## Day-to-day updates
 Use `/admin/` on the phone: new post (text EN/ES + up to 4 photos, auto-shrunk to about 100–200 KB each), progress (raised, goal, supporters), ledger entries. Each save is a commit and Cloudflare redeploys in about a minute.
