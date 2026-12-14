@@ -5,3 +5,42 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 
 .photo-item{min-width:0}.photo-controls{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}.photo-controls button{font-size:.65rem;padding:3px 0}
+
+/* Support-first visual system: A (visual diary) + B (documentary editorial). */
+.support-first{max-width:1080px;--paper:#f4f0e8;--ink:#292521;--muted:#746d65;--line:#ded6ca;--card:#fffdf9;--terra:#8e4938;--blue:#385d72}
+.support-first .site-nav{min-height:76px}
+.support-first .help-hero{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(245px,.65fr);gap:clamp(24px,5vw,64px);align-items:center;padding:clamp(42px,7vw,82px) 0 64px;border-bottom:1px solid var(--line)}
+.support-first .hero-copy h1{font:500 clamp(2.75rem,6.3vw,5.5rem)/.99 var(--serif);letter-spacing:-.055em;max-width:760px;margin:0}
+.support-first .hero-deck{max-width:690px;margin:24px 0;font:400 clamp(1.08rem,1.8vw,1.3rem)/1.62 var(--serif);color:#514b45}
+.support-first .hero-actions{margin:26px 0 18px}
+.support-first .honesty-note{max-width:650px;color:var(--muted);font-size:.8rem;border-left:3px solid var(--terra);padding-left:13px;margin:20px 0 0}
+.support-first .reality-card,.support-first .progress-card{background:var(--card);border:1px solid var(--line);padding:24px;min-width:0}
+.support-first .reality-stat{padding:15px 0;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:2px}
+.support-first .reality-stat strong{font:500 clamp(1.6rem,3vw,2.2rem)/1.1 var(--serif);letter-spacing:-.035em}
+.support-first .reality-stat span{font-size:.82rem;color:var(--muted)}
+.support-first .section-block{padding:clamp(48px,7vw,82px) 0}
+.support-first .story-intro{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:clamp(24px,6vw,78px);border-bottom:1px solid var(--line)}
+.support-first .story-intro h2,.support-first .progress-copy h2{font:500 clamp(2rem,4vw,3.35rem)/1.08 var(--serif);letter-spacing:-.045em;margin:0}
+.support-first .story-prose{font:1.03rem/1.8 var(--serif);color:#514b45}
+.support-first .story-prose p:first-child{margin-top:0}.support-first .story-prose p:last-child{margin-bottom:0}
+.support-first .needs-section{border-bottom:1px solid var(--line)}
+.support-first .section-lead{max-width:690px;color:var(--muted);font-size:.95rem;margin:15px 0 0}
+.support-first .needs-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:30px}
+.support-first .need-card{display:grid;grid-template-columns:38px minmax(0,1fr);gap:14px;padding:21px;background:var(--card);border:1px solid var(--line);min-width:0;min-height:170px}
+.support-first .need-primary{border-top:3px solid var(--terra)}.support-first .need-number{font:1rem var(--serif);color:var(--terra)}
+.support-first .need-card h3{font:500 1.45rem/1.15 var(--serif);margin:0 0 8px;letter-spacing:-.025em}
+.support-first .need-card p{font-size:.86rem;line-height:1.65;color:#625b53;margin:0}
+.support-first .need-priority{display:inline-block;margin-top:12px;font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;color:var(--terra);font-weight:800}
+.support-first .needs-footnote{font-size:.8rem;color:var(--muted);max-width:780px;margin:18px 0 0}
+.support-first .progress-section{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(245px,.85fr);gap:32px;align-items:center;border-bottom:1px solid var(--line)}
+.support-first .progress-copy>p:not(.eyebrow){max-width:680px;color:#625b53}.support-first .progress-copy .hero-actions{margin-bottom:0}
+.support-first .progress-card strong{font:500 1.5rem var(--serif)}.support-first .progress-card p{font-size:.86rem;color:#625b53}
+.support-first .journal-section .story-grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}
+.support-first .journal-section .story-card,.support-first .journal-section .story-card-featured{grid-column:auto;grid-template-columns:1fr;align-content:start}
+.support-first .journal-section .story-photo{height:auto;aspect-ratio:4/3;min-height:0;max-height:none}
+.support-first .journal-section .story-art{min-height:0;aspect-ratio:4/3}
+.support-first .empty-state{grid-column:1/-1;border:1px dashed var(--line);padding:28px;color:var(--muted);background:rgba(255,253,249,.55)}
+.support-first .contact-section{border-top:1px solid var(--line)}.support-first .contact-intro{max-width:700px}
+.support-first .site-footer{margin-top:0}.support-first .button{background:var(--terra);border-radius:2px}.support-first .button:hover{background:#71382c}
+@media(max-width:760px){.support-first{padding:0 20px}.support-first .site-nav{align-items:flex-start;flex-direction:column;justify-content:center;gap:8px;padding:14px 0}.support-first .nav-links{width:100%;display:flex;flex-wrap:wrap;gap:8px 17px;font-size:.78rem}.support-first .help-hero{grid-template-columns:1fr;gap:24px;padding:48px 0}.support-first .hero-copy h1{font-size:clamp(2.7rem,11vw,4.2rem);max-width:14ch}.support-first .reality-card{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:16px}.support-first .reality-card>.eyebrow,.support-first .reality-card>.small{grid-column:1/-1}.support-first .reality-stat{border-top:1px solid var(--line);padding:12px 4px 4px}.support-first .reality-stat strong{font-size:1.25rem}.support-first .reality-stat span{font-size:.72rem;line-height:1.35}.support-first .story-intro,.support-first .progress-section{grid-template-columns:1fr;gap:18px}.support-first .needs-grid{grid-template-columns:1fr;gap:10px}.support-first .need-card{min-height:0;padding:18px}.support-first .journal-section .story-grid{grid-template-columns:1fr}.support-first .journal-section .story-card,.support-first .journal-section .story-card-featured{grid-column:auto}.support-first .section-heading{align-items:flex-start}.support-first .site-footer{grid-template-columns:1fr}.support-first .footer-links{justify-content:flex-start;flex-wrap:wrap}.support-first .site-footer .contact-links,.support-first .site-footer>p{grid-column:auto}}
+@media(max-width:390px){.support-first{padding:0 16px}.support-first .reality-card{grid-template-columns:1fr}.support-first .reality-card>.eyebrow,.support-first .reality-card>.small{grid-column:auto}.support-first .reality-stat{display:grid;grid-template-columns:minmax(105px,.8fr) minmax(0,1.2fr);align-items:center;gap:8px}.support-first .reality-stat strong{font-size:1.2rem}.support-first .hero-actions{gap:15px}.support-first .hero-actions .button{width:100%}}
