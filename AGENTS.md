@@ -270,3 +270,12 @@ The latest live `get_connectors(include_not_yet_connected=true)` check returned:
 - Upload security: the Worker now rejects more than four photos, combined uploads above 5 MB, and JPEG/PNG/WebP files whose binary signature does not match the declared MIME type. It continues to enforce 1.8 MB per image and escaped public text rendering.
 
 - Public contact preference confirmed by owner: Telegram @Rainer90 and email brainer397@gmail.com; no WhatsApp number is to be published or requested. Production D1 and Preview D1 `site_settings` now contain `contact_telegram=https://t.me/Rainer90`, `contact_email=brainer397@gmail.com`, and an empty `contact_whatsapp`. The current deployed site's `/api/settings` endpoint reads these records dynamically, so public Telegram/email links can be live without a Worker code deployment. The private admin UI on the finish branch now exposes only Telegram and email. Forminit activity currently reports notifications sent to a masked `r***@gmail.com`; its notification recipient cannot be changed with the currently available Forminit connector actions. Do not claim that form notification delivery to brainer397@gmail.com is configured until this is changed and tested in Forminit.
+
+
+## SEO/GEO release gate — 2026-12-14
+
+- Public canonical paths are extensionless because Cloudflare redirects the .html aliases. Keep sitemap, canonical, hreflang and internal links on the final extensionless URLs.
+- The Spanish updates page is included in the finish branch at /es/novedades; Production currently returns 404 until that branch is released.
+- Google Search Console accepted the sitemap submission but reports Could not fetch and zero discovered pages. A separate external fetch retrieved the sitemap; do not claim Google indexing is complete.
+- Google URL Inspection reports the homepage indexed. Clean canonical pages tested in Search Console are live-fetchable and indexable, but not yet discovered/indexed. Manual requests were blocked by Google's daily quota.
+- The finish branch contains updated dynamic sitemap paths and lastmod, Open Graph/Twitter metadata, bilingual entity markup, refreshed llms.txt and retrieval-vs-training crawler rules. Release only after CI and the existing admin security/upload/contact release gates are satisfied.
