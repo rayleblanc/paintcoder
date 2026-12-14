@@ -39,7 +39,7 @@ async function publicSettings(env) {
   return { whatsapp: values.contact_whatsapp || '', telegram: values.contact_telegram || '', email: values.contact_email || '' };
 }
 async function postList(env, limit) {
-  var rows = await env.DB.prepare("SELECT p.id,p.slug,p.title_en,p.title_es,p.excerpt_en,p.excerpt_es,p.category,p.published_at,(SELECT i.id FROM post_images i WHERE i.post_id=p.id ORDER BY i.sort_order LIMIT 1) AS cover_image_id,(SELECT COUNT(*) FROM post_images i2 WHERE i2.post_id=p.id) AS image_count FROM posts p WHERE p.status='published' ORDER BY p.published_at DESC LIMIT ?").bind(limit || 50).all();
+  var rows = await env.DB.prepare("SELECT p.id,p.slug,p.title_en,p.title_es,p.excerpt_en,p.excerpt_es,p.category,p.published_at,(SELECT i.id FROM post_images i WHERE i.post_id=p.id ORDER BY i.sort_order LIMIT 1) AS cover_image_id,(SELECT i.alt_en FROM post_images i WHERE i.post_id=p.id ORDER BY i.sort_order LIMIT 1) AS cover_alt_en,(SELECT i.alt_es FROM post_images i WHERE i.post_id=p.id ORDER BY i.sort_order LIMIT 1) AS cover_alt_es,(SELECT COUNT(*) FROM post_images i2 WHERE i2.post_id=p.id) AS image_count FROM posts p WHERE p.status='published' ORDER BY p.published_at DESC LIMIT ?").bind(limit || 50).all();
   return rows.results || [];
 }
 async function getPost(env, slug) {
