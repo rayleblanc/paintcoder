@@ -361,3 +361,67 @@ https://www.fastamservices.com/productos/
 This section supersedes earlier passages in this research file that described diaspora as the primary audience or said no personal Facebook/YouTube accounts were connected. The owner's primary target is financially comfortable, help-oriented people in the United States and Canada (individual donors, philanthropically minded supporters, retirees, NGO staff/volunteers, technology professionals and business owners). Spain/wider Europe are secondary. Cuban supporters remain welcome and are not excluded.
 
 The live Windsor.ai connector check confirms Facebook Page **Things I Think** and YouTube **rainerblanco405@gmail.com** are connected. Do not publish to Bvelt/Bvelt Pro Google Business Profiles. See the canonical project handoff in `AGENTS.md` for the full action inventory, approval rules and ordered execution plan.
+
+
+## Zero-cost connector and promotion audit — 2026-12-14
+
+This audit reviewed the currently available ChatGPT connectors, Windsor.ai's relevant social/data sources, and the plugin directory. Windsor.ai exposes 350+ data-source connectors, but most are analytics/CRM/advertising integrations; the presence of a connector does not mean it can publish organic content or is free. Only connect tools that advance Paintcoder without recurring cost.
+
+### Confirmed organic publishing and community capabilities
+
+| Channel / connector | Live state | What it can do | Recommendation |
+|---|---|---|---|
+| Facebook Organic (Windsor) | Connected: `Things I Think` | Posts, photo/multi-photo, Reels/video, scheduled-post list, Messenger replies, edit/delete | Keep; audit page identity and existing content first. |
+| YouTube (Windsor) | Connected: `rainerblanco405@gmail.com` | Upload videos, update metadata/thumbnails, playlists, moderate and reply to comments | Keep; prioritize short authentic updates and practical explainers. |
+| Pinterest Organic (Windsor general connector) | Not connected; OAuth available | Live action discovery found `create_board` and `create_pin`; can create public boards and image Pins with alt text and destination links | **Best next new channel.** Free Pinterest Business account; useful evergreen visual search and referral traffic. |
+| Instagram (Windsor Social) | Not connected; OAuth available | Image, carousel, Reel/video, Stories, comments and messages | High priority after Pinterest if a Business/Creator account can be linked. |
+| Threads (Windsor Social) | Not connected; OAuth available | Text/image posts and replies | Optional; repurpose short updates, do not duplicate every post mechanically. |
+| TikTok Organic (Windsor Social) | Not connected; OAuth available | Video publishing and comment moderation/replies | Optional; only if owner supplies real footage and wants to appear publicly. |
+| LinkedIn Organic (Windsor Social) | Not connected; OAuth available | Text, image, multi-image, document and video posts | Secondary; use only if owner wants a personal professional profile tied to the story. |
+| Google Business Profile | Connected accounts are Bvelt/Bvelt Pro | Business posts/reviews | **Do not use** for Paintcoder; these are unrelated business profiles. |
+| Reddit via Windsor | No organic publishing action discovered; action list is Reddit Ads management | Paid-ad controls only | Do not connect for organic distribution or spend. Participate manually only where relevant and allowed. |
+| Quora / Nextdoor via Windsor | No write actions discovered | No direct organic publishing from this connector | Manual participation only if relevant and permitted. |
+
+### Other zero-cost tools worth considering
+
+- **Metricool Free** (plugin directory; previously suggested 2026-12-14, not installed in latest directory check): one brand, up to 20 planned posts/month, 30 days of analytics, one profile per supported network; LinkedIn and X are excluded. Its network documentation lists Facebook, Instagram, Threads, Pinterest, TikTok and YouTube. The Free plan is no-cost and does not expire. It could consolidate scheduling and inbox workflows, but is optional because Windsor already publishes to connected Facebook and YouTube. Do not upgrade.
+- **vidIQ Free** (suggested 2026-12-14; connection not confirmed): 150 AI credits/month. Useful for YouTube topic/keyword research, competitor/outlier discovery and title/thumbnail feedback. MCP research/AI actions consume credits; check costs before each batch and never buy credits or upgrade.
+- **Bing Webmaster Tools**: free site-owner tooling for Bing discovery, sitemap submission, URL inspection and IndexNow. Windsor exposes a `bing_webmaster` connector, but it requires a site URL and a sensitive API key entered in its secure form. First create/verify the site directly in Bing Webmaster Tools; only then connect the reporting source if useful. Prefer IndexNow integration with the existing Cloudflare/Worker site over repetitive manual URL submission.
+- **Pinterest Business**: free to create and includes Pin analytics. Use real owner-supplied photos, factual captions and links to relevant Paintcoder pages. Pinterest is a search/discovery channel, not a promise of donors or conversions.
+- **Existing free stack**: Google Search Console, Cloudflare Web Analytics, Forminit, Canva (within free account limits), Gmail one-to-one outreach, GitHub/Cloudflare hosting and Windsor.ai's already-connected social actions.
+
+### Tools not recommended under the $0 recurring-cost constraint
+
+- **OpenSEO hosted**: only $0.50 one-time trial usage on Free; ongoing hosted plan starts at $10/month. Search Console data is free inside it, but ongoing keyword/backlink/rank research is not. Do not subscribe. Its self-hosted mode still requires paid third-party data/AI sources for meaningful research.
+- **Supermetrics Marketing Agent**: broad paid marketing analytics/ad operations, not justified for an individual support page with no ad budget.
+- **Reddit Ads, Meta Ads, Google Ads, TikTok Ads, Pinterest Ads**: not part of the plan. No campaign may spend money.
+- **Mailchimp, Klaviyo, ActiveCampaign, HubSpot, ConvertKit and similar email/CRM connectors**: defer until there is a consent-based supporter list and a real need. Do not import or scrape personal contacts; existing Forminit + Gmail are enough for the first stage.
+- **Similarweb/Ahrefs and other paid SEO intelligence**: not required while Search Console, Bing Webmaster Tools, free keyword research and direct community feedback are available.
+
+### Connection order
+
+1. Pinterest Business account + Windsor `pinterest_organic` OAuth; create a small set of useful boards and publish only relevant, image-led Pins.
+2. Instagram Business/Creator + Windsor OAuth; connect the intended Paintcoder profile, not an unrelated personal or Bvelt account.
+3. Add Paintcoder to Bing Webmaster Tools, verify ownership, submit sitemap and enable IndexNow; optionally connect the Windsor `bing_webmaster` reporting source via secure API-key form.
+4. Connect Threads if an active profile exists and can be maintained.
+5. Use vidIQ Free for limited YouTube research after its plugin connection is confirmed.
+6. Consider Metricool Free only if a unified scheduler/inbox materially simplifies work; it is optional and already suggested.
+7. TikTok and LinkedIn are conditional, not prerequisites.
+
+### Publishing and cost rules
+
+- Organic distribution only; no paid boosts, promoted posts, ads, credit purchases or subscription upgrades.
+- Owner approves every public post, video, Pin, reply, and profile change before execution.
+- Never fabricate photos, personal circumstances, donations, product deliveries, testimonials, or audience engagement.
+- Never cross-post Paintcoder content to Bvelt's Google Business Profiles.
+- A connected account is not proof of successful publication. Record the returned post/video/Pin URL and verify it publicly.
+- Do not ask for passwords or API keys in chat. Use provider OAuth or secure connector forms.
+- The goal is not to be present on every platform. Start with Facebook + YouTube (already connected), add Pinterest as the next evergreen channel, then Instagram if the owner wants it. Keep the workload sustainable.
+
+### Official plan and platform references
+- Metricool Free plan and limits: https://metricool.com/pricing/ and https://help.metricool.com/main-differences-between-free-and-paid-plans-bl0v9
+- Metricool supported networks and posting formats: https://help.metricool.com/es/como-conectar-redes-sociales-y-plataformas-publicitarias-a-metricool-qrkvn and https://help.metricool.com/es/opciones-de-programacion-y-publicacion-por-red-social-cwmb3
+- vidIQ Free plan and monthly credits: https://vidiq.com/plans/ and https://support.vidiq.com/en/articles/13928456-features-credits-by-plan
+- Pinterest free Business account: https://help.pinterest.com/en/business/article/get-a-business-account
+- Bing URL submission and IndexNow: https://www.bing.com/webmasters/help/URL-Submission-62f2860b
+- OpenSEO hosted pricing: https://openseo.so/pricing
