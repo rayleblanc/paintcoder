@@ -266,9 +266,8 @@
     state.opened = true;
     state.proactiveDismissed = true;
     saveState(state);
-    var input = panel && panel.querySelector('.pc-comp-input');
-    if (input) {
-      try { input.focus({ preventScroll: true }); } catch (_) { input.focus(); }
+    if (panel) {
+      try { panel.focus({ preventScroll: true }); } catch (_) { panel.focus(); }
     }
   }
 
@@ -339,6 +338,7 @@
     panel.setAttribute('aria-hidden', 'true');
     panel.setAttribute('role', 'dialog');
     panel.setAttribute('aria-label', labels.title);
+    panel.setAttribute('tabindex', '-1');
 
     var head = el('div', 'pc-comp-head');
     head.appendChild(el('div', 'pc-comp-title', { text: labels.title }));
