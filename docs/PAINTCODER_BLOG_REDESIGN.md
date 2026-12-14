@@ -1,71 +1,42 @@
-# Paintcoder editorial redesign — 2026-12-14
+# Paintcoder redesign — support-first direction
 
-## Approved direction
-AC: combine A (editorial journal) with C (creator notebook).
+## Correct product purpose
+Paintcoder is a personal support page with a visual diary. It exists to explain Rainer's real circumstances in Nueva Gerona, Cuba; make specific practical needs visible; invite direct contact; and document genuine updates and use of support. It is not a painting or programming course, a vibecoding portfolio, or a service storefront.
 
-### Visual system
-- Paper background: #F6F3EC
-- Main ink: #252522
-- Muted text: #77766F
-- Editorial terracotta: #B76545
-- Creator accent: #315FC5
-- Headlines: Georgia / Times New Roman system serif
-- Body: system sans-serif
-- No web fonts, frameworks, autoplay media or heavy animation.
-- Mobile-first layout with large touch targets and a one-column story grid on small screens.
+## Approved visual direction
+**A + B: visual diary + documentary editorial.** The earlier A + C creator-notebook framing was a poor fit for the site's primary purpose and is superseded.
 
-### Information architecture
-- Home: editorial hero, latest stories, projects, short introduction, contact.
-- Journal archive: /wall.html.
-- Article: /posts/:slug and /es/posts/:slug, server-rendered from D1 for search crawlers.
-- Preserved support information: /support.html and /es/apoyar.html.
-- Existing transparency archive: /log.html.
-- Private publishing studio: /admin/.
+- Warm, human, documentary visual language; restrained terracotta accent and neutral paper background.
+- First screen states who is asking, where he lives, the practical constraints, and how to help.
+- Concrete needs are visible before the archive: laptop, portable power station, solar panel, internet/mobile data, electric bicycle, phone/headphones, food, clothes, shoes and flexible financial support.
+- Laptop and portable power are the main work-enabling priorities.
+- No invented goal amounts, progress bars, donor counts, testimonials or success claims.
+- Mobile uses a consistent single-column layout for need cards and photo stories; consistent photo ratios and spacing prevent a lopsided page with only one or two posts.
+- English primary, Spanish equivalent.
+
+## Personal story and accuracy
+Rainer paints houses to earn a living and self-teaches software development, currently using an Android phone. His stated current constraints are approximately three hours of electricity on a typical day and internet around 200 kb/s. These are approximate owner-stated conditions. Equipment may improve his ability to work but does not guarantee income or success. Daily needs such as food, clothes and shoes are part of the request, not decorative extras.
+
+## Photo storytelling
+Only use owner-supplied photographs. Write factual alt text and captions; narrative context must come from the owner. Do not infer date, location, task, identity or outcome from pixels alone. If context is missing, say so and ask. See `docs/EDITORIAL_MISSION.md` and `docs/PHOTO_STORY_NOTES.md`.
 
 ## Architecture
-Cloudflare Workers Static Assets serves the HTML/CSS/JS. A Worker script handles /api/*, /admin/api/*, /media/*, /posts/*, /es/posts/* and /sitemap.xml.
+Cloudflare Workers Static Assets serves HTML/CSS/JS. Worker API handles public posts, moderated comments, admin APIs, photo delivery and sitemap. D1 stores posts and compressed photos; no R2.
 
-D1 databases:
-- Production: paintcoder-content, UUID f65c5f13-5bf7-411f-9521-53489b583d71.
-- Preview: paintcoder-content-preview, UUID 7cb82445-9cb8-40e0-989a-b53ff21c08cd.
+D1:
+- Production: `paintcoder-content` (`f65c5f13-5bf7-411f-9521-53489b583d71`).
+- Preview: `paintcoder-content-preview` (`7cb82445-9cb8-40e0-989a-b53ff21c08cd`).
 
-D1 tables:
-- posts: bilingual title, excerpt, body, slug, category, draft/published status and timestamps.
-- post_images: image metadata and compressed BLOBs (max 1.8 MB per image).
-- comments: pending/approved/hidden states.
-- comment_rate_limits: HMAC-derived IP buckets; no raw IP storage.
-- site_settings: owner-approved WhatsApp, Telegram and email values.
-- admin_login_attempts: login rate limiting.
-- pc_setup: one-time setup key, salted password hash and Worker-generated HMAC keys; never expose this table through public APIs.
+The Preview database currently contains two owner-uploaded photos attached to posts `bvelt` and `work`; Production database currently has only the initial seed post and no photo records. Do not copy Preview photos/content to Production without the owner's explicit approval and release plan.
 
-No R2 is used. D1 Free currently documents 500 MB per database, 5 GB total account storage, 5 million rows read/day, 100,000 rows written/day, and 2 MB maximum BLOB/row size. Workers Free currently documents 100,000 requests/day. Re-check official Cloudflare limits before any scale-related change.
+## Contact and publishing
+- Preserve Forminit form ID `ujh1gi1e8xa`, official SDK and `js/contact.js`.
+- Owner can publish bilingual posts and up to four compressed photos from `/admin/` on Android.
+- Public comments are moderated.
+- WhatsApp, Telegram and email links appear only when configured by the owner.
 
-## Admin security
-The panel does not call GitHub or store a GitHub token in the browser.
-- A one-time setup key gates the first admin registration and is deleted after use.
-- The owner creates a password of at least 24 characters; only a salted SHA-256 hash is stored.
-- Random session-signing and rate-limit HMAC keys are generated inside the Worker and stored in the private D1 pc_setup table.
-- Raw passwords, raw IP addresses and session cookies are never stored in D1.
-- Cookie: HttpOnly, Secure, SameSite=Strict, Path=/admin, seven-day expiry.
-- Login attempts: 10 per 15 minutes per HMAC-derived IP bucket.
-- Comment submissions: 3 per 10 minutes per HMAC-derived IP bucket.
-- Admin writes require same-origin requests.
-- Public comments are always pending until manually approved.
-
-## Contact
-The existing Forminit form and JavaScript SDK remain in place:
-- Form ID: ujh1gi1e8xa.
-- The form stays private and bilingual.
-- WhatsApp, Telegram and public email links are configured from the private panel. No handles or addresses are invented.
-
-## Preserved content
-The former homepage remains available at /support.html and /es/apoyar.html. Existing ledger and legacy JSON data are retained. The new homepage does not present fundraising as its main purpose.
-
-## Verification status
-- Repository and Cloudflare Worker state inspected.
-- Forminit form is active; one prior test submission was visible in the Forminit inbox.
-- Two D1 databases created and schema/initial post seeded.
-- Implementation branch is isolated from main.
-- No production deployment or merge is authorized.
-- Preview build succeeded on commit 2c25eda64cc3fd8265f4ca74d6444603ebc7ea27. Stable Preview URL: https://feature-paintcoder-editorial-blog-paintcoder.raybg.workers.dev.
-- Browser visual QA, first-run admin setup, photo upload, comment moderation, Forminit end-to-end tests and Android QA remain release gates.
+## Verification and deployment
+- Preview uses its separate D1 database.
+- Do not merge or deploy production without explicit owner approval.
+- A successful build does not establish Android visual QA, image upload QA, comment moderation or Forminit end-to-end delivery.
+- Verify responsive layout, image descriptions, photo upload, post lifecycle, comments, contact settings and both language contact forms before release.
