@@ -4,7 +4,7 @@ var lang=document.documentElement.lang==='es'?'es':'en';
 function el(tag,cls,text){var node=document.createElement(tag);if(cls)node.className=cls;if(text)node.textContent=text;return node;}
 function storyCard(post){
  var article=el('article','story-card');
- if(post.cover_image_id){var image=document.createElement('img');image.src='/media/'+post.cover_image_id;image.alt=lang==='es'?(post.title_es||post.title_en):(post.title_en||post.title_es);image.loading='lazy';image.decoding='async';image.className='story-photo';article.appendChild(image);}
+ if(post.cover_image_id){var image=document.createElement('img');image.src='/media/'+post.cover_image_id;var title=lang==='es'?(post.title_es||post.title_en):(post.title_en||post.title_es);image.alt=lang==='es'?(post.cover_alt_es||post.cover_alt_en||title):(post.cover_alt_en||post.cover_alt_es||title);image.loading='lazy';image.decoding='async';image.className='story-photo';article.appendChild(image);}
 
  var copy=el('div','story-copy');copy.appendChild(el('p','story-meta',String(post.published_at||'').slice(0,10)+' · '+(post.category||'journal').toUpperCase()));
  var title=lang==='es'?(post.title_es||post.title_en):post.title_en;var heading=el('h3');var link=el('a','',title);link.href=(lang==='es'?'/es/posts/':'/posts/')+post.slug;heading.appendChild(link);copy.appendChild(heading);
