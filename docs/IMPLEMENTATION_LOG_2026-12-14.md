@@ -148,3 +148,14 @@ Do not merge or claim the project is complete until:
 
 - Forminit connector verification: `Paintcoder Contact` (`ujh1gi1e8xa`) is active/public and has no allowed-domain restriction. The last seven days show zero form issues; one unread “Hola” test submission came from the Preview Worker, not a supporter. Its owner email notification was logged as successful. Do not count it as a supporter lead.
 - PBKDF2 compatibility check: Cloudflare Web Crypto rejected 210,000 iterations, so the branch uses 100,000 (the supported ceiling). Same-password derivation matched and a different password was rejected.
+
+
+## Review of the additional independent opinion — 2026-12-14
+
+- Confirmed the main point: the live Production homepage still lacks documentary photos, and Production D1 has one published seed post (`the-first-note`) with no images and generic copy. The Preview DB has three post records, two of which are internal/test-like photo posts; do not treat those as approved public evidence.
+- Confirmed the empty-contact state was not merely static HTML: `js/site.js` overwrote the contact area with “Direct contact links can be added from the private panel.” Updated the branch fallback to point people to the existing Forminit form in English and Spanish. No WhatsApp/Telegram/email handle was fabricated.
+- Removed the generated beige FIELD NOTES/NOTAS REALES tile for posts without a photo. A text-first card is more honest than an illustration that could be mistaken for documentary imagery.
+- Reduced the visual size and emphasis of the $2,000 figure and relabeled it as an initial planning reference, not a verified budget. Kept the full range of needs and did not invent a replacement equipment bundle or supplier total.
+- Wrapped the country-by-country shipping provider directory in a collapsed disclosure in both languages. The primary product/delivery choices and all existing provider details remain available when expanded.
+- Cloudflare settings audit: both Production `paintcoder` and Preview `paintcoder-review` have no Worker `vars` and no secrets. This is not a missing configuration error: the code references only `env.DB` and `env.ASSETS`; all other private state is stored in D1. Production and Preview contact settings are empty. Do not create unused variables; owner contact handles are required before populating those D1 fields.
+- No changes were made to Production D1, Production Worker settings, or live content.
