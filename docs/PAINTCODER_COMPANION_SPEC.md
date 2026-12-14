@@ -146,21 +146,23 @@ If there is **no** Cloudflare connector, prepare `wrangler.jsonc` + code that re
 
 **Exit:** base site trustworthy enough to add a feature.
 
-### Phase C1 — Presence layer (no LLM) `[ ]`
+### Phase C1 — Presence layer (no LLM) `[ ]` — implementation committed; release QA pending
 
 Ship value with **zero** AI cost.
 
-- [ ] Add `js/companion.js` + minimal CSS in `style.css` (support-first classes).
-- [ ] Include script on English and Spanish main templates that matter: home, ways-to-help / como-ayudar, wall if useful. Do not break pages that must stay minimal.
-- [ ] Launcher button + panel; chips per page type.
-- [ ] Proactive rules (client-only):
+**Implementation status (2026-12-14):** C1 code is committed to `main` through `85e51495c0098f2044c7922ca917842210e189c5`; GitHub Actions run #60 passed browser/Worker syntax, Wrangler validation and a no-deploy build. Production is still on Worker version 78 and does not yet serve these changes. Keep C1 open until the live mobile/keyboard smoke test and owner-approved deployment are complete.
+
+- [x] Add `js/companion.js` + responsive support-first CSS in `style.css`.
+- [x] Include script on English and Spanish homepages and both help pages; wall remains intentionally optional.
+- [x] Launcher button + panel; page-aware chips for story, needs, shipping, crypto and contact.
+- [x] Proactive rules (client-only):
   - Delay ≥ 20s on home before soft invite.
   - Needs / help pages: invite after meaningful scroll or ~25s.
   - Exit-intent (desktop) or long idle (mobile): at most one soft line, no guilt.
   - Max **one** proactive bubble per session; respect dismiss in `sessionStorage`.
-- [ ] Deterministic answers for chips (story summary, priorities, crypto networks, “contact human”) from local knowledge object — no network call required for chips.
-- [ ] Copy-to-clipboard for BTC / USDT with network labels visible.
-- [ ] EN/ES parity.
+- [x] Deterministic answers for story, priorities, shipping, crypto networks and contact — no network call required for chips.
+- [x] Copy-to-clipboard for BTC / USDT with network labels and manual-copy fallback visible.
+- [x] EN/ES parity, including Spanish section anchors.
 
 **Exit:** visitor can be guided and copy wallets without any LLM.
 
