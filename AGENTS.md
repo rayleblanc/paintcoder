@@ -1,202 +1,230 @@
-# AGENTS.md — Paintcoder operating guide
+# AGENTS.md — Paintcoder: mission, operating rules and continuation plan
 
-## 1. Mission and product identity — non-negotiable
-Paintcoder is a **personal support page with a visual diary**, created by Rainer, who lives in Nueva Gerona, Isla de la Juventud, Cuba. Its purpose is to help people understand his real circumstances, see what practical support would change, contact him directly, and follow authentic updates and a transparent record.
+> **Read this file first whenever a new AI, developer or collaborator enters Paintcoder.** It is the canonical handoff and decision record. If another document conflicts with this one, follow this file and update the conflicting document rather than creating another parallel plan.
+>
+> Last consolidated: 2026-12-14. This document records verified connector state and the owner's decisions; re-check live service state before any release or external publication.
 
-**This is not** a painting-course website, coding/vibecoding course, developer portfolio, software agency landing page, or generic maker blog. Painting and software development are parts of Rainer's actual life and attempts to earn a living; they are not the product being sold.
+## 1. Mission — do not change the product identity
 
-Read `docs/EDITORIAL_MISSION.md` before editing copy, layout or content.
+Paintcoder is a **personal support page and visual diary** for Rainer, who lives in Nueva Gerona, Isla de la Juventud, Cuba. It explains his real circumstances, makes practical needs understandable, invites direct contact and records authentic updates and verified support.
 
-## 2. Truthful story and needs
-- Rainer paints houses to earn money and self-teaches software development, currently using an Android phone.
-- Owner-stated conditions: about three hours of electricity on a typical day and internet around 200 kb/s. Present as approximate current conditions.
-- The request is for a better chance at stable work and improved daily living. Never promise equipment guarantees employment, income or success.
-- Needs: laptop; EcoFlow-type portable power station; compatible solar panel; internet/mobile data; electric bicycle for local mobility, errands and deliveries; dependable phone and headphones; food, clothes, shoes and other essentials; flexible financial help.
-- Laptop and portable power are the primary work-enabling needs.
-- Confirm current specifications, shipping route, customs, costs and practical suitability with Rainer before anyone purchases or sends an item.
-- The current homepage carries forward the previous public page's $2,000 first-stage target. Treat it strictly as an initial goal, not a supplier quote or verified full budget; keep the explanatory qualifier visible.
-- The $2,000 first-stage target is a qualified initial goal carried forward from the previous page, not a supplier quote or complete verified budget.
-- Do not add unverified payment handles, crypto addresses, Zelle details, donor counts, progress bars or raised totals.
-- Show amounts received or percentages only when supported by the current transparency ledger.
-- No claims that Rainer is living in extreme conditions beyond what he has stated. No invented imagery, testimonials, receipts, donations, purchases or personal details.
-- Future help to others is an aspiration, not a promise or condition of support.
+It is **not** a charity, a painting-services storefront, a painting/coding course, a vibecoder portfolio, a software-agency landing page or a generic maker blog. Painting and learning software development are parts of his real life and efforts to build a more stable future; they are not services being sold through this site.
 
-## Plan and measurable objectives
+**North-star objective:** help improve Rainer's real living and working conditions through useful equipment, practical goods, reliable connectivity, appropriate financial support and a wider network of people willing to help. The aim is a bridge toward greater self-reliance, not a promise of employment, income or success.
 
-### North-star objective
-Improve Rainer's real living and working conditions in Nueva Gerona through practical in-kind support, verified financial help where a lawful and usable route exists, and wider reach. Help should be a bridge toward greater self-reliance, not a promise of income or success.
+The longer-term personal aspirations are a stable home, dependable electricity, the ability to build a small business/apps and eventually a family. Present these as goals, never as achieved facts or guaranteed outcomes.
 
-### First-stage priorities
-1. A capable laptop.
-2. A dependable portable power station.
-3. Compatible solar charging and internet/mobile data.
-4. Transport (electric bicycle), phone/headphones and everyday essentials: food, clothing and shoes.
-5. Flexible support only through a verified payment route.
+## 2. Audience and positioning decisions
 
-The public $2,000 first-stage target is carried forward from the previous site. It is an initial goal, not a supplier quote or a complete verified budget. Do not publish raised totals or percentages without ledger evidence.
+### Primary audience
+Prioritize people in the **United States and Canada** who are financially comfortable and already inclined to help individuals, support practical causes or contribute equipment. Relevant groups include:
+- Individual donors and philanthropically minded people.
+- Retirees and people with time or resources to support a concrete personal request.
+- NGO staff, volunteers and community organizers who can advise, introduce, amplify or help source goods (do not imply Paintcoder is an NGO or charity).
+- Technology professionals, independent builders and business owners who may understand the value of a laptop, reliable power and connectivity.
+- People with experience sending packages, remittances or equipment to Cuba.
 
-### Main audiences to test
-- Cuban diaspora and people with practical shipping knowledge for Cuba.
-- U.S./Canadian painters, contractors and tradespeople who understand tools and work equipment.
-- Independent software builders, AI-tool and open-source communities who may offer equipment, advice or amplification.
-- Individual supporters and retirees reached through trusted introductions.
-- Creators, journalists and community leaders as distribution partners.
+Europe (especially Spain and other countries with established Cuba shipping routes) is a secondary audience. **Cuban supporters remain welcome** and must not be excluded, but Cubans are not the primary acquisition assumption. Keep the message understandable and welcoming to diaspora, friends, family and local supporters everywhere.
 
-These are hypotheses, not demographic facts. Change the priority based on actual qualified messages, offers and fulfilled support.
+These are audience hypotheses, not a licence to profile individuals by private wealth or sensitive traits. Reach people through relevant communities, declared interests and trusted introductions—not scraped lists or unsolicited mass messaging.
 
-### Milestones
-1. Public readiness: bilingual support-first homepages and donor guides; Forminit active; no unverified payment methods; truthful needs and $2,000 qualifier.
-2. Search readiness: verify Search Console property, sitemap, canonical/hreflang and indexing; monitor real queries and impressions; no thin AI-generated pages.
-3. Operational readiness: production admin setup; verify post/photo lifecycle, comment moderation, contact links, backups and both Forminit languages.
-4. First practical support: confirm exact equipment and written delivery/customs costs to Nueva Gerona; publish only genuine arrivals and ledger entries.
-5. Self-reliance: use better tools and connectivity to improve the chance of earning from work; never promise a particular outcome.
+### Voice and story
+- English is primary; Spanish is a complete equivalent, not an afterthought.
+- Be direct, dignified, specific and human. The appeal should be compelling without pity, guilt, sensationalism or false urgency.
+- State the truth: Rainer is 36, lives in Cuba, paints houses to earn money and is teaching himself software development, currently with an Android phone. The approximate electricity/internet constraints may be mentioned when current and still accurate.
+- Do not invent extreme poverty, starvation, imminent danger, charity registration, tax deductibility, donor numbers, testimonials, receipts, purchases, outcomes or a dramatic rescue narrative.
+- Do not make age a defensive talking point. Do not center dangerous migration/boat-crossing arguments or imply that the visitor must agree with a political position.
+- Do not claim to be in Africa or any other country. The location is Nueva Gerona, Isla de la Juventud, Cuba.
+- The first screen must quickly answer: who is asking, where he lives, what he is trying to improve, what concrete help is useful and how a visitor can respond.
 
-### Free distribution and measurement
-Prioritize diaspora/logistics networks for physical goods, trade communities for tools and equipment, builder communities for technical support, and credible creators/journalists for reach. Use free Search Console, Cloudflare analytics and Forminit inbox data. Measure qualified offers, item arrivals, verified support and actual search impressions—not page views alone.
+## 3. Needs and support routes
 
-See docs/STRATEGY.md and docs/SEO_GEO_DONOR_RESEARCH.md for the full plan and evidence.
+### Priority needs
+1. A capable laptop for software development and practical work.
+2. A dependable portable power station (EcoFlow-type or equivalent).
+3. Compatible solar panel/charging solution.
+4. Internet/mobile data and connectivity.
+5. Electric bicycle for local mobility, errands and possible work/deliveries.
+6. Dependable phone/headphones and other useful equipment.
+7. Food, clothes, shoes, housing-related needs and other essentials.
+8. Flexible financial help.
 
-## 3. Editorial and visual direction
-- Direction: **A + B — visual diary + documentary editorial**. Do not use the former A + C creator-notebook framing as the primary identity.
-- Personal, humane, credible, direct and visually memorable; emotionally resonant without guilt tactics or sensationalism.
-- First screen answers: who is asking, where he is, what situation he faces, what help is needed, and how to respond.
-- Make the support purpose obvious before the visitor reaches the journal/archive.
-- Photos are evidence and storytelling, not decoration. Captions describe only what the photo actually shows.
-- Android: one-column flow, consistent card widths, even spacing, predictable image ratios and full-width touch controls. Avoid asymmetric featured layouts that look accidental with one or two posts.
-- English primary; Spanish is a complete equivalent.
-- No external fonts, heavy JS, autoplay, video backgrounds, paid services or card-required services.
+The public site's $2,000 first-stage target is carried forward from the previous page. It is only an initial goal—not a supplier quote, complete verified budget or proof that funds have been received. Do not show progress, percentages or raised totals unless the private ledger supports them.
 
-## 4. Photography and story integrity
-- Use only photos supplied by Rainer or already verified by him.
-- Each photo needs accurate alt text, a concise factual caption, and an optional narrative paragraph based on context he actually provided.
-- An image alone does not prove when/where it was taken, who is pictured, who owns an item, or what happened. Do not infer these facts.
-- If files or context cannot be located, tell Rainer and ask him to upload them again or identify them. Never fabricate a caption/story.
-- Keep originals private unless the owner chooses to publish them. Do not expose EXIF location or sensitive metadata.
-- Compress client-side for low bandwidth; keep each upload below 1.8 MB.
+### Money and payment options
+- Keep **crypto wallets** as an option (the owner specifically means cryptocurrency when saying “wallet”). USDT/USDC have been discussed; the exact asset, chain/network and wallet address must be confirmed privately before a transaction. Never invent, publish or infer an address.
+- Keep Zelle, Cash App and remittance services as possible options for private coordination. Do not remove them from the strategy simply because they are not all available in Cuba or for every donor. State honestly that availability depends on sender country, provider and recipient arrangement; confirm before anyone sends money.
+- Do not publish a third party's payment handle or imply an account belongs to Rainer unless he confirms it.
+- Do not give instructions to evade financial controls, misrepresent recipients or bypass provider rules. Keep any public explanation concise and factual; the practical route can be discussed privately.
+- Paintcoder is an individual support request, **not a registered charity**. Never imply donations are tax-deductible.
 
-## 5. Hosting and architecture
-- Repository: `rayleblanc/paintcoder`; public Worker: `https://paintcoder.raybg.workers.dev`.
-- Cloudflare Workers Static Assets + Worker API; plain HTML/CSS/vanilla JS.
-- D1 binding: `DB`; production `paintcoder-content` (`f65c5f13-5bf7-411f-9521-53489b583d71`); Preview `paintcoder-content-preview` (`7cb82445-9cb8-40e0-989a-b53ff21c08cd`).
-- D1 stores posts, status, photo metadata/BLOBs, comments, rate-limit hashes, contact settings and private `pc_setup` auth state.
-- No R2, paid services, card-required services or external image hosts.
-- Never return `pc_setup` rows from public APIs. Dynamic posts are server-rendered; `/sitemap.xml` is generated from published D1 posts.
+### Physical goods and shipping
+- Offer direct purchase/delivery as well as money. Donors may buy a specific product from a seller, send a parcel through an agency, or coordinate a private purchase.
+- Maintain a broad directory across sender countries: US, Canada, Spain and wider Europe. Do not make Cubamax or a direct Miami–Isle route the only or dominant solution.
+- Distinguish clearly between (a) confirmed direct delivery to Isla de la Juventud/Nueva Gerona, (b) delivery to Havana with a separately arranged onward transfer to the Isle, and (c) an unverified/unknown route.
+- Include air, sea and mixed air/sea options where a provider currently offers them. Do not imply a Havana-to-Isle onward leg is included unless the provider confirms it.
+- Candidate agencies and sellers already researched include Crowley Cuba Express, Cubamia Express, Cubamax, Cuballama, DimeCuba, Ogbesa, Cuban Cargo, Mercado Hogar, Citrino Courier, ExtraEquipaje, Liberty Express, Cubakilos, Directo a Cuba, Cuba Envío, LIVERE CARIBE, ITG Envíos and Fast AM Services. The directory in `docs/SEO_GEO_DONOR_RESEARCH.md` records known conflicts and source links.
+- Preserve important caveats: DimeCuba's public coverage statements conflict; Cubamia Express excludes the Isle from its Express option; Directo a Cuba says power stations above 100 Wh are sea-only; some product catalogues do not prove last-mile delivery to Nueva Gerona.
+- For every item, confirm stock, exact model, battery Wh/transport acceptance, sender origin, route, customs, insurance, delivery method, last mile, full price and estimated time with the seller/provider before presenting it as deliverable. Prices and schedules change. A directory listing is not an endorsement or guarantee.
+- Keep useful product links (e.g. Ogbesa/Cuballama/Fast AM) when current and relevant, but never imply a listing is a verified quote or that a checkout destination selector has been confirmed for the recipient.
 
-## 6. Private publishing panel
-- URL: `/admin/`; normal publishing needs no GitHub token, manual GitHub commits or code edits.
-- Same-origin `/admin/api/*` endpoints.
-- First-run setup uses one-time D1 key and owner password (minimum 24 chars). Store only salted password hash; generate session/rate-limit HMAC keys server-side.
-- Sessions: HMAC-signed, HttpOnly, Secure, SameSite=Strict, scoped to `/admin`, seven-day expiry.
-- Login rate-limited; mutations require same-origin Origin header.
-- Never commit setup keys, passwords, cookies or tokens. One-time key is deleted after setup.
-- Admin features: create/edit/draft/publish posts; upload up to four compressed photos; delete posts; moderate comments; configure WhatsApp/Telegram/email.
-- Contact links stay hidden until owner configures them.
+## 4. Editorial and visual system
 
-## 7. Comments and Forminit
-- Public comments are optional, moderated and do not require visitor email. New comments enter pending state.
-- Keep length limits, honeypot and rate limiting; render untrusted visitor input safely.
-- Preserve Forminit ID `ujh1gi1e8xa`, official browser SDK, `js/contact.js`, and fields `fi-sender-fullName`, `fi-sender-email`, `fi-select-topic`, `fi-text-message`, `_gotcha`.
-- Do not replace Forminit or claim delivery verified until English and Spanish test messages are visible in its inbox.
+- Chosen direction: **A + B — visual diary + documentary editorial**. Do not revert to A + C creator-notebook as the main identity.
+- Personal, documentary, clear and memorable; emotionally resonant without manipulation.
+- Photo captions must say only what is known. Images are evidence/storytelling, not generic decoration.
+- Mobile-first: consistent card widths, even spacing, predictable image ratios and one-column flow where appropriate. Avoid lopsided featured layouts with only one or two photos.
+- At widths below 760px, featured journal cards collapse to one column; `.story-card-featured` must reset its desktop two-column grid. Story images use consistent 4:3 crop and reality stats stack vertically.
+- Low-bandwidth first: minimal JavaScript, no external fonts, no autoplay/video backgrounds, lazy-load below-fold images, compress uploads client-side and keep each uploaded image below 1.8 MB.
+- Provide accessible contrast, alt text, keyboard support, large touch targets and reduced-motion support.
 
-## 8. Repository map
-- `index.html`, `es/index.html`: support-first bilingual homepage.
-- `ways-to-help.html`, `es/como-ayudar.html`: donor guide, shipping routes, payment caveats and FAQs.
-- `wall.html`: visual updates archive; `log.html` and `es/transparencia.html`: transparency log; `js/ledger.js` renders verified public ledger entries.
-- `support.html`, `es/apoyar.html`: legacy pages; amounts/payment wording are not canonical without owner review.
-- `src/index.js`: Worker API, D1 operations, image delivery, SSR articles and sitemap.
+## 5. Photo, privacy and truth rules
+
+- Use only photos supplied by Rainer or explicitly approved by him. Never generate/source stock imagery to depict him, his home, work, conditions, supporters, donations or deliveries.
+- Each photo needs accurate alt text, a factual caption and optional first-person context supplied by Rainer.
+- An image alone does not prove date, location, identity, ownership, purchase, delivery or what happened. Ask when context is missing.
+- Keep originals private unless the owner chooses to publish them. Strip EXIF/location metadata. Never expose exact home address, private phone, personal email, passwords, setup keys, wallet details or third-party personal data without explicit approval.
+- Two previously uploaded Preview photos need review before publication: (1) worksite photo includes another identifiable worker and a visible `@YADIEL HERNANDEZ` tag—obtain consent or blur/crop the person and remove the tag; (2) AI Studio screenshot shows a browser URL, code/editor and a Naples, Florida business dashboard—crop/redact and verify that displayed data is synthetic or safe. Do not publish these unmodified.
+
+## 6. Product architecture and repository map
+
+- Repository: `rayleblanc/paintcoder`; default branch: `main`.
+- Public site: `https://paintcoder.raybg.workers.dev`.
+- Stack: Cloudflare Workers Static Assets + Worker API, D1, plain HTML/CSS/vanilla JS. No paid services, no card-required services, no R2.
+- Worker: `paintcoder`; D1 binding: `DB`.
+- Production D1: `paintcoder-content` (`f65c5f13-5bf7-411f-9521-53489b583d71`). Preview D1: `paintcoder-content-preview` (`7cb82445-9cb8-40e0-989a-b53ff21c08cd`). Confirm current bindings before operations; never point Preview at Production.
+- `src/index.js`: Worker API, D1 operations, image delivery, server-rendered articles and sitemap.
 - `migrations/0001_paintcoder_blog.sql`: D1 schema.
-- `admin/index.html`, `js/admin.js`: mobile publishing panel.
-- `js/site.js`, `js/post.js`: public posts and comments.
-- `js/contact.js`: existing Forminit handler.
-- `style.css`: design system/responsive layout.
-- `docs/EDITORIAL_MISSION.md`: canonical mission and photo standards.
+- `admin/index.html`, `js/admin.js`: private mobile publishing panel.
+- `js/site.js`, `js/post.js`: public posts/comments.
+- `js/contact.js`: Forminit handler.
+- `style.css`: visual system and responsive layout.
+- `index.html`, `es/index.html`: bilingual support-first homepage.
+- `ways-to-help.html`, `es/como-ayudar.html`: bilingual donor guide, payment routes, product links and shipping directory.
+- `wall.html`: visual updates archive.
+- `log.html`, `es/transparencia.html`, `js/ledger.js`: transparency record and verified ledger.
+- `support.html`, `es/apoyar.html`: legacy pages; do not treat their amounts/payment wording as canonical without owner review.
+- `docs/EDITORIAL_MISSION.md`: editorial mission/photo standards.
 - `docs/STRATEGY.md`: audience, distribution, conversion and milestones.
-- `docs/SEO_GEO_DONOR_RESEARCH.md`: donor psychology, search intent, GEO, vendor research and payment constraints.
-- `docs/PHOTO_STORY_NOTES.md`: verified captions, story context and limits for the currently uploaded Preview photos.
-- `docs/PAINTCODER_BLOG_REDESIGN.md`: architecture and QA.
+- `docs/SEO_GEO_DONOR_RESEARCH.md`: donor research, search intent, provider directory, source links and connector audit.
+- `docs/PHOTO_STORY_NOTES.md`: photo caption/context/privacy notes.
+- `docs/PAINTCODER_BLOG_REDESIGN.md`: architecture and QA notes.
 - `docs/IMPLEMENTATION_LOG_2026-12-14.md`: implementation history.
+- Keep this file canonical; update README to link here and summarize the mission, setup and key links, not duplicate a competing plan.
 
-## 9. SEO, GEO and distribution
-- Keep public facts in crawlable HTML; use direct question headings, plain answers, bilingual canonical/hreflang, sitemap and internal links.
-- Use real first-person updates; no mass-produced location pages or fake testimonials.
-- Donor audiences are hypotheses: Cuban diaspora/logistics contacts; painters/contractors; independent software builders; individual supporters reached by trusted introductions; creators/journalists as distribution partners.
-- Consult docs/STRATEGY.md and docs/SEO_GEO_DONOR_RESEARCH.md before changing the audience or payment strategy.
-- Current GSC baseline is zero returned rows for the last 28 days; do not claim SEO/GEO success until actual impressions, clicks and indexing data appear.
-- Never publish an unverified payment handle, wallet, Zelle recipient, or borrowed account. Review current OFAC/provider rules before adding a payment route.
+## 7. Private publishing panel, posts and comments
 
-## 10. Privacy, accessibility and low bandwidth
-- Do not publish exact home address, private phone, personal email, surname or sensitive personal data without explicit approval.
-- Avoid publishing photo EXIF location metadata.
-- Provide useful alt text; captions do not replace alt text.
-- No carousel that downloads every photo on initial mobile load.
-- Respect reduced motion, readable contrast and large touch targets.
-- Prioritize low-data pages, responsive image dimensions, lazy loading below the fold and minimal external requests.
+- Admin URL: `/admin/`. The owner must be able to publish from Android without editing GitHub or code.
+- Normal publishing should support create/edit/draft/publish, up to four compressed photos, delete posts, moderate comments and configure WhatsApp/Telegram/email.
+- Same-origin API under `/admin/api/*`.
+- First-run setup uses a one-time D1 key and owner password (minimum 24 characters). Store only salted password hash; generate session/rate-limit HMAC keys server-side. Delete one-time key after setup.
+- Sessions: HMAC-signed, HttpOnly, Secure, SameSite=Strict, scoped to `/admin`, seven-day expiry. Login rate-limited; mutations require same-origin Origin header.
+- Never commit setup keys, passwords, cookies or tokens. Never expose private `pc_setup` rows through public APIs.
+- Public comments are optional and moderated; new comments enter pending state; no visitor email required. Keep length limits, honeypot, rate limiting and safe rendering of untrusted input.
+- Test the entire mobile lifecycle: admin login, create/edit/draft/publish, photo upload, public rendering, comment submission, moderation, deletion and backups. Do not claim the admin panel works merely because its files exist.
 
-## 11. Deployment safety — mandatory
-- The owner explicitly authorized the final production release for this support-first version on 2026-12-14. This is not blanket authorization for future unrelated releases. Merge/deploy only after the current QA gates pass and the production target is confirmed.
-- Never call Cloudflare production manual-build endpoint with a feature branch.
-- Use dedicated Worker Preview only; Preview must use `paintcoder-content-preview`, never production D1.
-- After preview, inspect Cloudflare deployment state and confirm production still points to known-good main version.
-- A successful build is not proof of browser rendering, Android layout, upload, comments, contact settings or Forminit delivery.
-- Do not claim completion until static checks, API smoke tests, Android layout/photo upload, moderation, contact links and English/Spanish Forminit tests are verified.
-## 11. Deployment safety — mandatory
-- PR #4 is merged to `main`; PR #2 is closed as superseded; PR #3 is merged into its stacked branch. There are no open Paintcoder PRs at this handoff.
-- The support-first release is active on Cloudflare Worker `paintcoder`: deployment `f997d88a-06eb-41b7-a372-10d6c38a44f0`, version `61bbeab7-b062-47c1-b76e-c0320969a1d2`, 100% traffic, created 2026-12-14 05:34 UTC.
-- Later editorial/payment/logistics corrections were committed to `main` after this deployment and are not confirmed live. Preview-build and verify before the next production deployment.
-- Production D1 `paintcoder-content`: one seed post, zero image rows. Preview D1 `paintcoder-content-preview`: three posts and two images. Never copy Preview images to Production as-is.
-- Preview photo 1 exposes an identifiable coworker and visible `@YADIEL HERNANDEZ` tag. Obtain consent or blur/crop the coworker and remove the tag before publication.
-- Preview photo 2 shows Google AI Studio browser URL, editor/code and a Naples, Florida business dashboard. Crop/redact the URL and editor; verify dashboard data is synthetic or safe before publication.
-- Use the Preview Worker and Preview D1 for all pre-release testing. Confirm actual Cloudflare bindings and deployment state after every release.
-- A successful build is not proof of browser rendering, Android layout, photo upload, comments, contact settings or Forminit delivery.
-- Do not claim completion until static checks, API smoke tests, Android visual QA, moderation, contact links and English/Spanish Forminit tests pass.
-- Do not expose production setup keys, home address, wallet address or third-party payment details in code, docs, public pages, screenshots or logs.
+## 8. Contact and Forminit
 
-## 12. Current handoff and connected services — 2026-12-14
-- Default branch is `main`; no PR is open. PR #4 merged the support-first release. PR #2 was closed as superseded; PR #3 merged into its earlier stacked branch.
-- The live Worker version is `61bbeab7-b062-47c1-b76e-c0320969a1d2` at 100% traffic. Main contains later content changes that still need Preview build and QA before deployment.
-- Forminit `ujh1gi1e8xa` is active and must remain unchanged. The current one-entry inbox contains a test-like `Hola` submission from the Preview URL, not a confirmed supporter lead. No delivery errors/warnings were returned in the 30-day check.
-- Windsor.ai social publishing actions exist for Instagram, Facebook Pages, Threads, LinkedIn, TikTok and YouTube, but no personal Paintcoder account is connected. Existing GBP accounts are Bvelt only; never post Paintcoder content to them. The owner must authorize the relevant personal account; show exact copy/media and obtain approval before posting.
-- Canva is connected and can create editable campaign assets. It does not publish directly to social accounts here. Prepare the campaign brief and assets; use Windsor.ai for publication after account authorization and approval.
-- Search Console is connected for Paintcoder but last 28-day Search Analytics and sitemap reads returned zero rows; free-tier data is cached and cannot be refreshed on demand. This does not prove non-indexing.
-- GA4 is connected for Bvelt/LocalFlowPro and another property, not Paintcoder. Resend has only `bvelt.app` verified; never use it as Paintcoder's sender domain. Gmail can send individual owner-approved replies; Forminit can read and organize inbound contact messages.
-- Keep USDT or USDC via MetaMask or SafePal; confirm the exact network privately as a private-on-request option. Keep Zelle, Cash App and remittance methods open for private coordination. No public wallet address or third-party payment handle is currently supplied. Never invent one.
-- Cubamax advertises direct air-cargo service to Isla de la Juventud. Distinguish cargo flights from Cubana passenger flights HAV–GER; passenger schedules can change and must be reconfirmed.
-- The donor guide includes direct links to Cubamax, DimeCuba, Cuballama, Fast AM, ITG and Ogbesa. Fast AM lists an Infinity EB 400 e-bike ($869.99) and 220 W panel ($234.99 before shipping), without confirming Nueva Gerona. Ogbesa lists an ORIS MAXX+ e-bike ($1,549) and River 2 + 45 W solar kit ($400 sea / $420 air), and its coverage table includes Isla de la Juventud. Cuballama also offers mobile data top-ups and food combos; confirm the exact phone/account and island delivery. Verify the exact item, battery, route, final cost and home delivery with the seller before describing it as deliverable.
-- The user is 36 and wants a home, reliable electricity, a viable small business/apps and eventually a family. Do not frame the story as extreme poverty, starvation, imminent danger or a course/painting-services offer.
-- See `docs/STRATEGY.md` and `docs/SEO_GEO_DONOR_RESEARCH.md` for current audiences, vendor links, donor questions and photo-caption/redaction guidance.
+- Preserve Forminit ID `ujh1gi1e8xa`, official browser SDK, `js/contact.js`, fields `fi-sender-fullName`, `fi-sender-email`, `fi-select-topic`, `fi-text-message`, `_gotcha`.
+- Do not replace Forminit with Web3Forms or another service unless the owner explicitly changes the decision.
+- Test English and Spanish submissions and verify they arrive in Forminit inbox before claiming delivery works. A previous check found one test-like `Hola` from Preview; do not count it as a supporter lead.
+- Keep WhatsApp, Telegram and email contact links configurable in admin and hidden until owner configures them.
+- The owner needs a simple way to read and reply to real enquiries, messages and even critical feedback from Android. Preserve moderation and spam protection without making the contact form unusable.
 
+## 9. Audience acquisition, SEO and GEO
 
+- Build crawlable bilingual pages answering actual donor/logistics questions: how to help an individual in Cuba, buy/send a laptop, send a power station/solar panel, support connectivity, ship to Nueva Gerona, and how Havana onward delivery works.
+- Use clear English/Spanish equivalents, canonical/hreflang, sitemap, internal links, visible update dates and structured data only for facts visibly present on the page.
+- Do not invent keyword volumes, SEO success, AI citations or indexing. Current documented Search Console baseline returned zero query/page rows and zero sitemap rows in the last 28 days; this does not prove non-indexing. Recheck current property, sitemap and URL inspection.
+- GA4 did not have a Paintcoder property in the last recorded audit; do not confuse Bvelt/other properties with Paintcoder. Cloudflare Web Analytics beacon was reported installed.
+- No mass-produced city pages, fake testimonials, fabricated citations, scraped donor lists or unsolicited mass DMs.
+- Primary channels to test: Facebook Page and YouTube, then relevant communities and search. Instagram/Threads/LinkedIn may be added after the correct Paintcoder accounts are connected. Use individual, relevant outreach with owner-approved recipients and copy.
+- Measure qualified enquiries, offers, direct product purchases, items actually received, verified financial support, shares/referrals, search impressions/clicks and repeat engagement—not page views alone.
+- Canva can create editable assets. It is not the publishing destination. Use the connected social connector for posting where supported.
 
-## Connected distribution tools — verified 2026-12-14
-- Windsor.ai social publishing actions are available, but only Google Business Profile accounts belonging to Bvelt are connected. No Paintcoder Facebook Page, Instagram, Threads, LinkedIn, TikTok or YouTube account is connected. Never post the personal appeal to a Bvelt business profile.
-- Facebook Page, Instagram and Threads can be connected via Windsor.ai OAuth. Facebook's consent flow must be opened in Chrome/Safari (not inside the ChatGPT Android in-app browser) and the correct Page must be selected before Finish. After connection, re-run `get_connectors` and verify account identity.
-- Publishing actions require the exact caption/media/target to be shown and the user to confirm before execution. Facebook supports scheduled posts; Instagram image publishing requires a public JPEG URL and an appropriate Business/Creator account.
-- Canva is connected and can create editable social campaign assets, but it is not a social publishing connection. Use it for design assets; Windsor.ai publishes after social accounts are linked.
-- Gmail can support individually addressed outreach after recipients and message are approved. Resend currently has only `bvelt.app` verified, not a Paintcoder sender domain; do not send Paintcoder outreach through Bvelt's domain.
-- Search Console is connected for Paintcoder but returned zero Search Analytics rows and zero sitemap rows within the available 30-day window. GA4 has no Paintcoder property connected (only Bvelt, ekorosales-gardens and localflowpro-20e3d). Cloudflare Web Analytics beacon is installed on public pages.
+## 10. Verified connector state — rechecked 2026-12-14
 
-- Ogbesa product options now include solar bundles: River 2 + 45 W panel ($400), Delta 3 Classic + 110 W panel ($899), and Delta 3 Classic + 220 W panel ($1,160). Treat these as seller listings, not guaranteed quotes; verify stock, route and total.
-- Metricool's official ChatGPT connector was suggested on 2026-12-14 but is not connected yet. Its Free plan currently allows 1 brand, 20 published posts/month, 30 days of analytics and no credit card; LinkedIn and X are excluded. Use it as the zero-cost social scheduler once the user connects it. ChatGPT setup is documented on the web; Android-specific setup is not documented, so mobile availability must be verified rather than assumed.
+### Windsor.ai Social Media
+The latest live `get_connectors(include_not_yet_connected=true)` check returned:
+- **Facebook Organic — connected:** Page `Things I Think`, account ID `847820485088678`. Available actions include text/link posts, photo posts, multi-photo posts, Reels/video, scheduled-post listing, Messenger `send_message`, update/delete and photo upload.
+- **YouTube — connected:** account `rainerblanco405@gmail.com`, account ID `198962`. Available actions include video upload, playlist management, metadata/thumbnail updates, comment moderation and public replies to comments.
+- **Google Business Profile — connected accounts are Bvelt/Bvelt Pro only.** Never use these for Paintcoder.
+- Instagram, LinkedIn Organic and Threads currently return no connected Paintcoder account in this check. TikTok Organic also returns no connected account.
+- A connector may expose write actions even when no account is connected; that does not mean publishing is ready.
+- Facebook's current action list includes Messenger replies but does not expose a general public Page-comment reply action in the checked list. Do not promise public comment replies there until the connector exposes a supported action.
+- YouTube supports public replies to top-level comments and moderation. These actions consume YouTube API quota.
+- Facebook photo upload requires the connector's file-upload action; publishing from a public image URL is another supported path. YouTube video upload requires a publicly accessible video URL (up to 100 MB); default privacy is private unless deliberately changed.
+- **Never publish automatically.** Before every post/video/comment reply, show the exact account, copy, media, link, visibility and schedule to the owner and obtain approval. Do not use Bvelt GBP accounts. Do not claim an action succeeded until the connector confirms it.
 
+### Other connected services
+- GitHub: connected for repository files, branches, commits and PR work.
+- Cloudflare: connected for Worker, builds, D1 and deployment checks.
+- Forminit: active form `ujh1gi1e8xa`; preserve.
+- Canva: connected for editable design assets.
+- Google Search Console: Paintcoder property connected; last recorded read had zero rows in the 28-day window.
+- GA4: no Paintcoder property in last recorded audit.
+- Resend: only `bvelt.app` was verified in last recorded audit. Never send Paintcoder messages through Bvelt's domain.
+- Gmail: can support individually addressed, owner-approved replies/outreach.
+- Automations: can be used for recurring checks after cadence is chosen.
+- Figma, Linear, PostHog, Datadog and Cloudflare Docs may support design, task tracking, product analytics, monitoring and technical research; use only when materially relevant.
+- Recheck connectors live before assuming an account remains connected or that a write action is still available.
 
-## Shipping directory, SEO/GEO and donor acquisition rules (2026-12-14)
-- Keep a broad international shipping directory. Do not make the direct Miami–Isle route the site's main message. Organize by sender origin and clearly distinguish direct Isle delivery from Havana plus onward delivery.
-- Current agency candidates and known caveats are recorded in README.md and docs/SEO_GEO_DONOR_RESEARCH.md. Keep links official where possible; directory pages are discovery tools only. Verify each provider's current destination, exact product restrictions, battery Wh, customs, insurance, last mile and total quote before stating an item can arrive.
-- Do not treat DimeCuba as confirmed Isle delivery: its main shipping page says the Isle is excluded, while a separate editorial article says otherwise. Cubamia Express excludes the Isle from Express service; Directo a Cuba says power stations above 100 Wh are sea-only. Preserve these distinctions.
-- SEO/GEO content must answer actual questions plainly, include country of origin and exact destination, be bilingual where practical, include visible updated dates and structured data only for visible factual content. Do not invent keyword volumes. GSC returned zero Paintcoder search rows for the last 28 days.
-- Donor psychology: trust, specific use of funds, identity, transparent status, consistent updates and shareability matter. Be candid, not manipulative. No fake crisis, false scarcity, invented receipts, false charity status, false social proof or guaranteed outcomes.
-- Primary audiences are diaspora/relatives and people who already send packages to Cuba, especially US/Florida, Canada, Spain and EU. Product Hunt is not a primary channel for a personal support request.
-- Before public social publishing, approve exact copy, image, account and destination. Use social connectors directly after OAuth; never publish to Bvelt business profiles.
+## 11. Execution plan — ordered continuation
 
+### P0 — Establish a trustworthy source of truth
+- Read this file, README, current branch state, recent commits, PRs, current Worker deployment and D1 bindings before editing.
+- Remove stale contradictory handoff statements in README/docs; link them to this file.
+- Record exact branch, commit, build/deployment IDs and QA status after each meaningful change. Do not guess current deployment state from old IDs.
 
-## Mobile layout regression rule
-- At widths below 760px, featured journal cards must collapse to one column; `.story-card-featured` must reset its desktop two-column grid. Keep story images on a consistent 4:3 crop and stack the reality stats vertically. This specifically fixes the earlier mobile asymmetry when only two photos were present.
+### P1 — Verify the site before new features
+- Inspect live English and Spanish homepages, donor guides, transparency pages, journal, contact form and admin.
+- Check first viewport clarity, language parity, payment wording, product/shipping links, mobile symmetry, accessibility and low-bandwidth performance.
+- Verify canonical/hreflang, sitemap, robots, structured data, internal links and Search Console indexing.
+- Separate verified facts, owner statements, provider claims and unverified items.
 
-## Latest verified release — 2026-12-14
-- Main branch has no open pull requests. No PR is waiting to be merged.
-- Latest verified content release: deployment `b5145dbd-46f8-4509-8257-35350a665cac`, Worker version `194a7eab-c566-41b4-a851-6e21661826bc` (version 41), 100% traffic, created 2026-12-14 05:53:17 UTC. It binds `DB` to production D1 `paintcoder-content` (`f65c5f13-5bf7-411f-9521-53489b583d71`). Later documentation-only commits may create another identical Worker version; check Cloudflare before reporting the current deployment ID.
-- The public bilingual donor guide now includes direct links for Cubamax, DimeCuba, Cuballama (equipment, data top-ups and food), Fast AM (electric bike/solar), ITG Envíos and Ogbesa (EcoFlow, solar kit and electric bike). Delivery and battery caveats are documented in `docs/SEO_GEO_DONOR_RESEARCH.md`.
-- Last successful isolated Preview build: `d338e612-62b4-42c8-8cf0-b90ac7af4cf3`, `npx wrangler preview`, stable URL `https://main-paintcoder.raybg.workers.dev`, unique URL `https://9bbc3922-paintcoder.raybg.workers.dev`. That build succeeded after the mobile CSS fix and initial vendor links, but before the final Ogbesa solar/e-bike and Cuballama data/food links. A later Preview build was queued but cancelled after remaining queued; the final content is live on Production version 41.
-- Production D1 contains 1 seeded post, 0 post images and 0 comments. Preview D1 contains 3 posts and 2 photos; those photos are not on Production.
-- Both uploaded photos have bilingual story copy and alt text in Preview. Do not promote them to Production until the worksite tag/third-party identity is removed or consent is confirmed, and the AI Studio screenshot's URL/editor/business data is cropped or redacted.
-- Static JavaScript syntax, HTML tag balance, JSON-LD parsing, key page links and the mobile CSS regression rule passed checks. Browser/Android visual review, admin setup/login, post CRUD, media upload, comments moderation and production Forminit end-to-end remain unverified. Do not claim these checks passed.
+### P2 — Make owner operations genuinely easy on Android
+- Verify private admin setup/login and session security.
+- Test photo upload and publishing end-to-end from a mobile-sized viewport; make upload simple, resumable where feasible, compressed and robust on weak connections.
+- Test comments pending/moderation and owner reply workflow.
+- Verify contact settings and Forminit delivery in both languages.
+- Ensure no private setup material, EXIF, personal data or third-party identifiers leak.
+
+### P3 — Finish donor clarity and logistics
+- Make laptop and portable power the first practical priorities, while keeping all other needs visible.
+- Preserve crypto, Zelle, Cash App and remittance as private-coordination options; publish no invented handles/addresses.
+- Expand and maintain the multi-country shipping directory. Clearly label direct Isle delivery vs Havana plus onward transfer vs unverified. Keep seller links, but require a fresh written confirmation for exact item and route.
+- Add a transparent “before you buy/send” checklist and a simple update/ledger process. Do not invent a budget or progress.
+
+### P4 — Prepare and run a measured social campaign
+- Facebook Page `Things I Think` and YouTube `rainerblanco405@gmail.com` are connected. Audit their existing content, profile identity and audience context before campaign launch; do not assume account name alone proves brand alignment.
+- Create a small batch of truthful English-first assets with Spanish variants. Use real owner-approved photos only; no generated hardship imagery.
+- Plan distinct Facebook feed posts and YouTube videos/Shorts; YouTube requires actual video media, not just a caption. Do not promise that a still image can be published as a proper video.
+- For each publication, present copy, media, account and visibility to owner for approval; then publish through Windsor.ai and verify the returned post/video ID/URL.
+- Establish a light reply routine for Facebook Messenger and YouTube comments. For public Facebook Page comments, use a supported connector action only if it becomes available; otherwise tell the owner what can/cannot be handled directly.
+- Do not use scraped contacts or mass unsolicited messages. No paid ads.
+
+### P5 — Measurement and iteration
+- Connect/create a Paintcoder GA4 property only if the owner wants event-level analytics and the setup remains free.
+- Check Search Console, Cloudflare analytics, Forminit and social metrics on a recurring basis. Do not interpret zero rows as proof of zero indexing/visitors without further verification.
+- Track qualified contact, concrete offers, product delivery, verified support and referral source.
+- Update strategy based on real evidence; keep hypotheses separate from results.
+
+### P6 — Final release and handoff
+- Run static checks, Worker build, Preview API smoke tests, mobile/browser visual QA, admin/photo/comment tests and English/Spanish Forminit tests.
+- Preview must use Preview D1 only. Verify production target and bindings before any production deployment.
+- Never deploy an untested feature branch or use production as a test environment. A successful build alone is not complete QA.
+- The owner previously authorized a specific support-first production release on 2026-12-14, not blanket future releases. For future material releases, complete QA and obtain explicit owner approval when needed.
+- Close completed work in this file with commit/build/deployment references and unresolved items. Keep no orphaned PRs and do not leave the next AI guessing.
+
+## 12. Rules for every AI/developer entering the project
+
+1. Start here. Then read `README.md`, `docs/EDITORIAL_MISSION.md`, `docs/STRATEGY.md`, `docs/SEO_GEO_DONOR_RESEARCH.md`, `docs/PHOTO_STORY_NOTES.md` and `docs/PAINTCODER_BLOG_REDESIGN.md` as relevant.
+2. Inspect the current code and live connector state. Do not assume an earlier assistant's claimed change succeeded.
+3. Prefer connected GitHub/Cloudflare/Forminit/Windsor/Canva/Gmail tools over asking the owner to do manual work, but never invent tool capabilities.
+4. The owner uses Android, has limited laptop/power windows and slow internet. Prefer low-bandwidth, mobile-friendly workflows and only request manual steps that truly require the owner.
+5. Respect the zero-budget/no-card constraint. Do not add paid subscriptions, card-required storage or paid AI dependencies without explicit approval.
+6. Do not use Paintcoder's personal appeal on Bvelt business accounts or Bvelt domain/email.
+7. Do not send messages, publish content, change public payment details or deploy material changes without the appropriate owner approval.
+8. Keep documentation current. Every significant change must record what changed, why, how it was tested, what remains unverified and where the next AI should continue.
+9. Do not say “done” when only code/build is complete. Distinguish implemented, built, previewed, deployed and independently verified.
+10. The goal is a finished, usable, credible support site and sustainable outreach—not endless audits, speculative features or more planning documents that do not move the work forward.
