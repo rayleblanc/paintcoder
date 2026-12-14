@@ -181,6 +181,8 @@ Ship value with **zero** AI cost.
 
 **Implementation status (2026-12-14):** C2 is committed and automatically deployed to production in Worker version 87 (100% traffic), via build `0eec5785-40ba-45e5-a2a1-6d8fb638451a`. GitHub Actions run #79 passed. The API is deterministic only: no AI binding, provider keys, chat-history persistence or raw-message logging. Keep C2 open until the live POST smoke tests (EN/ES, unknown intent, invalid origin, oversized body and 429) pass.
 
+**Environment safety finding (2026-12-14):** Cloudflare's generated version Preview URL is not an isolated D1 environment. The latest preview-capable Worker version metadata reports `DB` bound to production D1 (`f65c5f13-5bf7-411f-9521-53489b583d71`). `preview_database_id` in Wrangler is used by `wrangler dev`; it does not rewrite the deployed version's binding. Do not run POST smoke tests against that Preview URL. Validate the HTTP route with a local Wrangler Worker and local D1 in CI, then do a controlled live check only after the isolation and request-origin behavior are understood.
+
 ### Phase C3 — LLM router with hard limits `[ ]`
 
 - [ ] Implement provider interface: `complete({ system, messages, maxTokens })`.
