@@ -1,24 +1,31 @@
 # Paintcoder
 
-> Paintcoder is the personal fundraising and build-log site of Rainer, a 36-year-old house painter and self-taught developer from Nueva Gerona, Isla de la Juventud, Cuba. He builds software with AI tools from an Android phone, with about 3 hours of electricity a day and about 200 kb/s internet connection. He is asking for shipped items first (a laptop and a portable power station are the most wanted) and welcomes messages about practical help, questions and feedback.
+> Paintcoder is a personal bilingual journal by Rainer, a house painter and self-taught software developer from Nueva Gerona, Isla de la Juventud, Cuba. It documents painting, software projects, photography, experiments and the process of learning in public.
 
-## Key facts
-- Person: Rainer, 36, house painter and self-taught developer, Nueva Gerona, Cuba.
-- Project he is building: Bvelt (https://bvelt.app), a local-SEO tool for U.S. contractors.
-- Code: https://github.com/rayleblanc
-- Most wanted: laptop and portable power station (EcoFlow type). Also: phone, solar panel, headphones, e-bike, food, clothes, shoes. Contact Rainer for shipping instructions.
-- Payment options: cryptocurrency addresses are withheld while being verified. Ask privately about other arrangements; any Zelle details, if available, are shared through a U.S. contact.
-- Goals: $600 laptop and power; $2,000 take-off; $5,000 stable runway.
-- Every confirmed contribution, gift and expense is intended to be logged publicly.
-- Contact: message form on the home page (must be activated with a valid provider key before it can receive messages).
+## Editorial focus
+- Personal stories and field notes about work, life, learning and building software.
+- Photography and visual documentation supplied by the author.
+- English is the primary language; Spanish is also available.
+- Paintcoder is a personal publication, not a registered charity or a commercial SaaS product.
+
+## Projects
+- Bvelt: https://bvelt.app — a tool for local service businesses.
+- Source code: https://github.com/rayleblanc
 
 ## Pages
-- [Home (English)](https://paintcoder.raybg.workers.dev/): story, goals, how to help, contact, FAQ
-- [Inicio (Español)](https://paintcoder.raybg.workers.dev/es/): historia, metas, cómo ayudar, contacto, preguntas
-- [The wall](https://paintcoder.raybg.workers.dev/wall.html): photos and updates
-- [Transparency](https://paintcoder.raybg.workers.dev/log.html): donations, gifts and expenses
+- [Home, English](https://paintcoder.raybg.workers.dev/)
+- [Inicio, Español](https://paintcoder.raybg.workers.dev/es/)
+- [Journal archive](https://paintcoder.raybg.workers.dev/wall.html)
+- [About the current situation](https://paintcoder.raybg.workers.dev/support.html)
+- [Transparency archive](https://paintcoder.raybg.workers.dev/log.html)
+- [Spanish support page](https://paintcoder.raybg.workers.dev/es/apoyar.html)
 
-## Machine-readable data
-- [site.json](https://paintcoder.raybg.workers.dev/data/site.json): goal, raised, supporters
-- [wall.json](https://paintcoder.raybg.workers.dev/data/wall.json): all posts
-- [ledger.json](https://paintcoder.raybg.workers.dev/data/ledger.json): received and spent
+## Contact
+- The contact form uses Forminit and sends messages to a private inbox.
+- WhatsApp, Telegram and public email links appear only when the author configures them.
+- Public comments are moderated before publication.
+
+## Publishing and privacy
+- Posts and approved comments are served from Cloudflare D1.
+- The private publishing panel is at /admin/ and does not require GitHub credentials.
+- Never infer or invent personal details, testimonials, photographs, dates or project outcomes.
