@@ -26,7 +26,7 @@ At present all five were registered as `secret_text` bindings, including the val
 - Created a Cloudflare Web Analytics site for `paintcoder.raybg.workers.dev`, with auto-install disabled.
 - Added its first-party Cloudflare beacon to English homepage, Spanish homepage, wall and transparency pages on this branch.
 - The beacon token is public embed configuration, not a secret.
-- Windsor.ai Search Console currently has only the `sc-domain:bvelt.app` property connected; it does not have Paintcoder data.
+- Windsor.ai Search Console now lists both `https://paintcoder.raybg.workers.dev/` and `sc-domain:bvelt.app`. The Paintcoder property returned zero rows for the last 28 days, so search-performance conclusions are not yet possible.
 - Windsor.ai GA4 currently exposes properties named `localflowpro-20e3d`, `Bvelt` and `ekorosales-gardens`; none is Paintcoder. Do not query these unrelated properties as if they represented Paintcoder.
 - To analyze Paintcoder search performance, connect a Google Search Console property for `https://paintcoder.raybg.workers.dev/` through Windsor.ai. To use GA4, create a separate Paintcoder property first; Cloudflare Web Analytics is the lighter free baseline.
 
@@ -36,15 +36,15 @@ At present all five were registered as `secret_text` bindings, including the val
 3. Removed highly personal family/medical detail from the public story while preserving the actual work and project narrative.
 4. Corrected the $500 contribution claim so it no longer claims to fund the entire $600 first milestone.
 5. Removed visible placeholder crypto wallet addresses and placeholder QR references from the home pages. Crypto is described as under verification; do not publish addresses until the owner confirms them.
-6. Added message categories for questions, practical offers, feedback, critical feedback, press/creator inquiries and other messages. Added clear privacy expectations. The Web3Forms key remains a placeholder; the form is not production-ready until a real key is added and tested.
+6. Added message categories for questions, practical offers, feedback, critical feedback, press/creator inquiries and other messages. The follow-up Forminit integration now uses Form ID `ujh1gi1e8xa`, the official browser SDK and a private inbox; live delivery is still unverified.
 7. Added a static HTML fallback for the initial wall update; JS clears that fallback before rendering the JSON archive to prevent duplicate content.
 8. Added Cloudflare Web Analytics beacon to public content pages, not the admin panel.
 9. Improved the Android admin form with photo previews, remove/reorder controls, alt text, client-side JPEG resizing/re-encoding, upload retry for transient errors, Havana-local dates, and session-only GitHub token storage.
 10. Updated README/AGENTS with the actual Worker hosting and session-token behavior.
 
 ## Important QA items still open
-- The contact form still submits to Web3Forms directly and contains `YOUR_WEB3FORMS_KEY`; it must not be advertised as working until a real key is installed and an end-to-end delivery test succeeds. Cloudflare secret placeholders alone do not create an API endpoint.
-- The contact form still needs a server-side Worker endpoint and Turnstile verification if we want to keep provider credentials out of the public HTML. Current secret bindings are not consumed by code.
+- The contact form has been switched to Forminit on branch `fix/forminit-contact`. No live test message has been sent; verify one English and one Spanish submission in the Forminit inbox before claiming delivery works.
+- Forminit's browser SDK needs no Worker endpoint, API key or Turnstile integration for this static form. Do not add a proxy unless a concrete requirement appears.
 - `PUBLIC_SITE_URL`, `CONTACT_SUBJECT` and `TURNSTILE_SITE_KEY` are currently secret bindings, not plain-text bindings. Convert them when the Worker source/config is implemented.
 - The live Worker still serves its current static assets directly. These GitHub branch edits are not live until merged and deployed.
 - A reproducible assets-only Wrangler configuration and `.assetsignore` have now been added. The Cloudflare GitHub App authorization and automated preview/production build path still need verification.
@@ -71,3 +71,57 @@ Do not merge or claim the project is complete until:
 - all HTML/JS/JSON and structured data validate;
 - Worker source/config can reproduce the live asset deployment;
 - a controlled deploy and production smoke test pass.
+
+
+## Forminit contact integration follow-up
+
+- Created the public Forminit form `Paintcoder Contact` (ID `ujh1gi1e8xa`). Current settings: active, public, unrestricted Authorized domains.
+- Added the Forminit browser SDK and submission handler to the English and Spanish home pages on branch `fix/forminit-contact`.
+- Mapped name, email, topic and message to valid Forminit field names; retained the hidden honeypot as `_gotcha`; removed the old Web3Forms access-key/from-name configuration.
+- Preserved the existing visual layout, labels, topic choices, status messages and manual-reply model. Added an in-flight guard and only report success when Forminit returns a submission hash.
+- Updated README, AGENTS and contact setup documentation. Photo publishing remains in the existing Android admin workflow (up to four compressed photos per post).
+- Forminit inbox currently has zero submissions. No live test was sent. The branch must be previewed and then tested by the owner before production release.
+- Cloudflare Web Analytics site for `paintcoder.raybg.workers.dev` exists; the current deployed Worker is active and has a preview version. Cloudflare account build configuration lookup by Worker name returned no build configuration, so automated GitHub-triggered production deploy remains unverified.
+- Windsor.ai Search Console lists the Paintcoder Worker hostname but returned zero search-performance rows for the last 28 days. GA4 properties available are `Bvelt`, `localflowpro-20e3d` and `ekorosales-gardens`; none is Paintcoder. Do not mix their data.
+- Canva search found no existing Paintcoder designs. Figma account connection is active, but no Paintcoder design file was supplied or located; do not create a new design or change the site's visual system without a concrete design task.
+
+- Preview-build QA found the precise Wrangler error: `npx wrangler preview` requires a top-level `previews` object. Added an empty `previews: {}` block to `wrangler.jsonc` while preserving existing `preview_urls`, static asset directory and production deploy command. Re-run the preview build before considering the change validated.
+
+- Preview build asset-manifest QA exposed an existing static-assets hygiene issue: with `assets.directory: "."`, Wrangler detected files under `.git/` and `.wrangler/` for upload. Extended `.assetsignore` to exclude Git metadata, Wrangler cache, GitHub workflow metadata, dependencies, local environment/secret files and editor metadata. Re-run the preview build and inspect its asset manifest before release.
+
+
+## Consolidated connector and release QA
+
+- Local JavaScript syntax check passed. A lightweight behavior harness passed for Forminit success, Spanish email-validation feedback, input preservation after failure, submit-button re-enabling and sender-name normalization.
+- Cloudflare preview deployment for branch `fix/forminit-contact` completed successfully. Preview host: `https://fix-forminit-contact-paintcoder.raybg.workers.dev`; unique deployment URL for the latest verified preview at the time of this log: `https://e0df8b49-paintcoder.raybg.workers.dev`. Production `main` was not modified or deployed.
+- The preview build that includes the expanded `.assetsignore` completed successfully. Its asset-upload log contained no `.git/` or `.wrangler/` files. An earlier preview build did upload repository metadata; the newer preview manifest excludes those paths.
+- Forminit health check: 1 form checked, 0 issues. The Paintcoder Contact inbox still has 0 submissions; no live test was sent. A Gmail search found no Forminit notification email. The form connector can list/read submissions when visitors start using it.
+- Gmail confirmed Google's Search Console welcome email for `https://paintcoder.raybg.workers.dev/`, indicating the property was verified. `robots.txt` allows crawling and points to the existing `sitemap.xml`; the sitemap lists the English home, Spanish home, wall and transparency pages. Windsor Search Console returned 0 search-performance rows and 0 sitemap rows for the available last 30 days. Sitemap submission/processing remains unconfirmed; the Windsor Search Console connector exposes reporting reads, not sitemap submission.
+- Windsor GA4 currently has properties named `Bvelt`, `localflowpro-20e3d` and `ekorosales-gardens`; none is Paintcoder. Do not use their data as Paintcoder analytics. A separate free GA4 property must be created/authorized for Paintcoder before GA4 reporting can be used.
+- Cloudflare Web Analytics has a site entry for Paintcoder, but the recent RUM query returned no events. Worker observability did not return Paintcoder rows in the last-seven-day query. Treat analytics as not yet collecting usable traffic history.
+- Resend: `bvelt.app` is verified for sending and receiving, but no Resend inbox exists. Do not publish a Bvelt-branded address as Paintcoder's contact address without deciding that identity first.
+- Canva search returned no existing Paintcoder designs. Figma connection is active, but no Paintcoder design file was available in the current project context; the website's existing design was left unchanged.
+- The Android admin publisher supports up to four photos, previews/reordering/removal, JPEG resizing and re-encoding (stripping original EXIF/GPS metadata). Current upload path creates one GitHub commit per photo plus another for `data/wall.json`, which can trigger several Cloudflare builds for one post. Record atomic multi-file publishing as a separate performance improvement; do not change the existing upload flow in this contact-form PR.
+- CodeRabbit manual review was triggered on PR #2 with `/review`; automated review response was still pending at the time of this log.
+
+
+## Production rollback note
+
+- During preview QA, a manual Cloudflare build was mistakenly started through the production Worker Build trigger with branch `fix/forminit-contact`. The configured production command was `npx wrangler deploy`; Cloudflare created production version `5e0cdf95-8618-48ac-b857-330be4ead394` and routed 100% traffic to it at 03:50:12 UTC.
+- This was detected from the live deployment list and build logs. At 03:54:11 UTC, production was rolled back to the previous main deployment version `bcd3c789-a001-445a-8f5c-462bc70f541d`, using a new 100% deployment. Cloudflare's deployment list confirmed the rollback as the latest active deployment.
+- The temporary production version included the feature-branch Forminit changes and repository metadata before the expanded `.assetsignore` was present. The rollback restored the prior main version; the current preview build uses the hardened asset ignore rules.
+- The incident was not a merge: GitHub `main` remains at `abe3bf36455ad131657f04a82c57c61b81d4dd05`. PR #2 remains open. Never use the production build trigger for a feature branch again.
+
+## Editorial blog redesign — 2026-12-14
+
+- Approved visual direction: AC (editorial journal + creator notebook).
+- Created isolated branch feature/paintcoder-editorial-blog from fix/forminit-contact; no changes to main.
+- Created free D1 databases: production paintcoder-content and preview paintcoder-content-preview. Both have the blog schema and a bilingual initial journal note.
+- Worker API stores posts, compressed photos, comments and approved contact links in D1. New posts are server-rendered at /posts/:slug and /es/posts/:slug; sitemap is generated from published content.
+- Admin panel replaces browser-held GitHub token with a one-time setup key and password-based signed session. The owner chooses a 24+ character password; only a salted hash and Worker-generated HMAC keys are stored in the private D1 pc_setup table. No credentials are committed.
+- Public comments are pending by default; the owner must approve them.
+- Forminit form ID ujh1gi1e8xa and the existing SDK handler are retained.
+- Old support/campaign content is preserved at /support.html and /es/apoyar.html; homepage becomes the personal blog.
+- No production deploy, merge or production Worker setting change performed.
+- Cloudflare Preview build succeeded with npx wrangler preview on commit 2c25eda64cc3fd8265f4ca74d6444603ebc7ea27. Stable Preview: https://feature-paintcoder-editorial-blog-paintcoder.raybg.workers.dev.
+- Remaining verification: visual browser QA, D1 binding behavior during runtime, first-run admin setup, admin CRUD, photo upload, comment moderation, bilingual Forminit delivery tests, responsive Android QA, security headers and production rollback-state check.

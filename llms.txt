@@ -1,24 +1,48 @@
 # Paintcoder
 
-> Paintcoder is the personal fundraising and build-log site of Rainer, a 36-year-old house painter and self-taught developer from Nueva Gerona, Isla de la Juventud, Cuba. He builds software with AI tools from an Android phone, with about 3 hours of electricity a day and about 200 kb/s internet connection. He is asking for shipped items first (a laptop and a portable power station are the most wanted) and welcomes messages about practical help, questions and feedback.
+> Paintcoder is a personal support page and visual diary by Rainer, who lives in Nueva Gerona, Isla de la Juventud, Cuba. He paints houses to earn a living and self-teaches software development using an Android phone. The site explains practical needs, invites direct contact and documents real updates and use of support.
 
-## Key facts
-- Person: Rainer, 36, house painter and self-taught developer, Nueva Gerona, Cuba.
-- Project he is building: Bvelt (https://bvelt.app), a local-SEO tool for U.S. contractors.
-- Code: https://github.com/rayleblanc
-- Most wanted: laptop and portable power station (EcoFlow type). Also: phone, solar panel, headphones, e-bike, food, clothes, shoes. Contact Rainer for shipping instructions.
-- Payment options: cryptocurrency addresses are withheld while being verified. Ask privately about other arrangements; any Zelle details, if available, are shared through a U.S. contact.
-- Goals: $600 laptop and power; $2,000 take-off; $5,000 stable runway.
-- Every confirmed contribution, gift and expense is intended to be logged publicly.
-- Contact: message form on the home page (must be activated with a valid provider key before it can receive messages).
+## Purpose
+- This is a personal request for practical support, not a painting course, programming course, vibecoding portfolio or commercial service.
+- Needs include a laptop, EcoFlow-type portable power station, compatible solar panel, internet/mobile data, electric bicycle, dependable phone and headphones, food, clothing, shoes and flexible financial help.
+- Laptop and portable power are the main work-enabling priorities.
+- The owner has described around three hours of electricity on a typical day and internet around 200 kb/s. These are approximate, owner-stated conditions.
+- The public first-stage target is $2,000, carried forward from the previous site as an initial goal, not a supplier quote or a verified complete budget.
+- No equipment guarantees income or success. Do not invent fundraising totals, prices, donations, receipts, testimonials or outcomes.
+- Paintcoder is not a registered charity; contributions are personal support, not tax-deductible charitable donations.
+
+## Practical ways to help
+- [How to help, English](https://paintcoder.raybg.workers.dev/ways-to-help.html): item purchases, shipping routes, payment limitations and donor FAQs.
+- [Cómo ayudar, Español](https://paintcoder.raybg.workers.dev/es/como-ayudar.html): equivalent Spanish guide.
+- The owner asks people to contact him before buying or shipping. No home address is published.
+- ITG Envíos currently lists a special Isla de la Juventud destination rate for its Cuba Express service; confirm item acceptance, customs and final delivery cost directly.
+- Ogbesa's published coverage table includes home delivery to Isla de la Juventud. Its current EcoFlow listings include River 2 ($280 sea / $300 air) and Delta 3 Classic ($640 sea / $700 air); reconfirm prices and stock before purchase.
+- Fast AM Services lists solar and electric mobility products; availability and delivery must be confirmed directly.
+- Zelle requires both sender and recipient to have U.S. bank accounts and is not a direct route to a recipient with only a Cuban bank account.
+- OFAC authorizes certain donative remittances to Cuban nationals subject to conditions; not every payment provider or wallet is suitable.
+- No unverified wallet or payment handle is published.
+
+## Editorial approach
+- A + B: visual diary and documentary editorial.
+- Real photographs and first-person stories supplied or verified by the owner.
+- English primary; Spanish equivalent.
+- Painting and software development appear as parts of the owner's life, not lessons being sold.
 
 ## Pages
-- [Home (English)](https://paintcoder.raybg.workers.dev/): story, goals, how to help, contact, FAQ
-- [Inicio (Español)](https://paintcoder.raybg.workers.dev/es/): historia, metas, cómo ayudar, contacto, preguntas
-- [The wall](https://paintcoder.raybg.workers.dev/wall.html): photos and updates
-- [Transparency](https://paintcoder.raybg.workers.dev/log.html): donations, gifts and expenses
+- [Home, English](https://paintcoder.raybg.workers.dev/)
+- [Inicio, Español](https://paintcoder.raybg.workers.dev/es/)
+- [Photo updates archive](https://paintcoder.raybg.workers.dev/wall.html)
+- [Transparency log, English](https://paintcoder.raybg.workers.dev/log.html)
+- [Registro de transparencia, Español](https://paintcoder.raybg.workers.dev/es/transparencia.html)
+- [Private publishing panel](https://paintcoder.raybg.workers.dev/admin/)
 
-## Machine-readable data
-- [site.json](https://paintcoder.raybg.workers.dev/data/site.json): goal, raised, supporters
-- [wall.json](https://paintcoder.raybg.workers.dev/data/wall.json): all posts
-- [ledger.json](https://paintcoder.raybg.workers.dev/data/ledger.json): received and spent
+## Contact and privacy
+- The contact form uses Forminit and sends messages to a private inbox.
+- WhatsApp, Telegram and public email links appear only when the owner configures them.
+- Public comments are moderated before publication.
+- Do not publish private details or donor identity without consent.
+
+## Technical context
+- Cloudflare Workers Static Assets, Worker API and D1.
+- No R2, paid services or card-required services.
+- See README.md and AGENTS.md for architecture, publishing and deployment constraints.

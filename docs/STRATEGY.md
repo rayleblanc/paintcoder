@@ -1,74 +1,108 @@
-# Strategy
+# Paintcoder — operating and distribution strategy
 
-## Verdict
-Go, with realistic expectations. The page is one part of the system. Results depend on qualified reach, verifiable proof, a specific ask and a reliable way to respond. Appeals that work have **proof, a specific ask, regular updates and someone with reach sharing them**.
+## North-star objective
+Help Rainer improve his real living and working conditions in Nueva Gerona, Isla de la Juventud, Cuba, through practical in-kind support, verified financial help when a workable route exists, and wider reach. Support should be a bridge toward greater self-reliance, not a promise that a gift guarantees income or success.
 
-## Audience (decision by Rainer, with a caveat)
-- **Primary test audiences: U.S. painting/contractor communities and independent software-builder communities.** This is a hypothesis to test with real referral and response data, not an assumption that all U.S. residents are likely donors.
-- **Long shot, taken seriously: a retiree or a wealthy person.** Reach them through credible amplifiers: creators, journalists and community leaders who can verify the story and choose whether to share it.
-- **Secondary: Cuban diaspora.** Keep the diaspora as an important logistics and distribution audience; do not assume how likely any individual is to contribute.
-- Caveat: nationality is not the driver, reach is. Re-check this assumption with real results.
+## Current public ask
+- First-stage target: $2,000, carried forward from the previous public page as an initial goal, not a supplier quote or complete verified budget.
+- First priorities: a capable laptop and portable power station.
+- Additional needs: compatible solar panel, internet/mobile data, electric bicycle, dependable phone/headphones, food, clothing, shoes and other essentials.
+- Item-first is a preference, not a requirement. Practical advice, introductions and sharing are also useful.
+- No raised amount, progress percentage, donor count, testimonial or receipt is displayed unless supported by a real record.
 
-## What to ask for
-1. **Items first**: laptop, portable power station. A concrete object is easier to say yes to than an open amount, and the donor can picture it.
-2. Other help only through methods currently verified and clearly explained on the site. Crypto remains hidden until addresses are verified; Zelle details, if available, are shared privately.
-3. A share. Free, and the most common real help.
+## Positioning
+Paintcoder is a personal support request with a visual diary and transparency record. It is not a registered charity, painting-services business, painting school, programming course, coaching funnel or vibecoding portfolio. Painting and software are real parts of Rainer's current work and effort to build a better future.
 
-## Psychology applied on the page
-- Identifiable person (name, place, face, age) beats abstract numbers.
-- Agency: you are working and building, not only asking.
-- Specific ask with a ladder ($600, $2,000, $5,000) and tangible tiers; the progress bar uses the goal-gradient effect.
-- One primary action: help with the laptop and reliable power. A secondary action lets visitors ask questions or offer practical help.
-- Proof and transparency: public ledger, photos of work and of every purchase.
-- Reciprocity and closure: thank publicly, show what the gift became, then name the next goal.
-- Colors: calm teal for trust, orange for the one action.
+## Audience priorities (hypotheses to test)
+1. Cuban diaspora and people with logistics knowledge for Cuba — best practical fit for parcels, essentials and local delivery.
+2. U.S./Canadian painters, contractors and tradespeople — understand the value of tools, laptops, power and transport; may offer hardware or introductions.
+3. Independent builders, AI-tool and open-source communities — may offer equipment, technical help, visibility or useful contacts.
+4. Individual supporters, retirees and people with capacity for a larger gift — potential high impact but need trusted introductions, proof and transparent follow-up.
+5. Creators, journalists, community leaders and diaspora pages — distribution partners who can investigate and decide whether to share.
 
-## Channels, in order
-1. **Your own trade**: Facebook groups and forums of painting contractors and home-improvement pros (U.S.). Angle: "a painter like you, in Cuba, building a tool for contractors".
-2. **Builder communities**: r/vibecoding, r/SideProject, r/ChatGPTCoding, Indie Hackers, X (#buildinpublic), Dev.to, Hacker News (as a build story, not a plea).
-3. **Short video**: 30–60 s clips painting and coding on the phone, with the power-on hours visible. TikTok, Reels, YouTube Shorts.
-4. **Creators and journalists**: short, personal, verifiable emails (see template). Many ignore; a few reply. This is a high-variance channel; prioritize relevant creators and journalists who can independently assess the story.
-5. **Diaspora** and your own network.
+Nationality alone does not determine conversion. These are hypotheses; update them using actual Search Console queries, Forminit messages, referrals and fulfilled offers.
 
-## Posting cadence
-Publish when there is a real update: a photo of work, a software milestone, an item received, a purchase or a clear status change. Do not invent a cadence or manufacture activity. Post on the wall first, then share the link.
+## Conversion path
+1. Visitor understands who is asking, where he lives, what constraints he faces and why help matters.
+2. Visitor sees exact practical priorities and the qualified first-stage target.
+3. Visitor chooses a low-friction action: buy an item directly, ask about a shipment, offer a useful contact, ask a question or share the page.
+4. Rainer confirms model, route, customs, final cost and recipient details privately before purchase or shipment.
+5. Rainer acknowledges arrival and records support/use in the transparency log without exposing donor data.
 
-## Draft posts (edit with your real details)
+## Donor trust principles
+- Be identifiable and consistent; do not overstate hardship.
+- Make the ask concrete and explain the effect without guaranteeing outcomes.
+- State clearly that this is personal support, not a registered charity or tax-deductible contribution.
+- Show genuine photographs, dated updates and verified ledger entries.
+- Invite questions, criticism and independent checks.
+- Never fabricate social proof, urgency, donations, purchases, costs or success.
+- Keep donor identity and recipient home address private.
 
-### Reddit / Indie Hackers (EN)
-**Title:** I'm a house painter in Cuba building software from my phone on 3 hours of power a day
+## Physical goods and logistics
+- Contact before purchase/shipping. Never publish the home address.
+- ITG Envíos currently lists a special Isla de la Juventud rate on its Cuba Express page; ask about exact items, lithium batteries, customs, insurance and final home delivery cost.
+- Ogbesa's published coverage table includes home delivery to Isla de la Juventud. Its current listings include EcoFlow River 2 ($280 sea / $300 air) and Delta 3 Classic ($640 sea / $700 air); prices and stock must be reconfirmed before purchase.
+- Fast AM Services lists solar and electric mobility equipment; its team must confirm availability and delivery to the Isle of Youth.
+- Treat all vendor pages as independent options, not endorsements or guaranteed routes.
+- Reconfirm price, stock, warranty, delivery, customs and battery restrictions at purchase time.
 
-I'm Rainer, 36, from Nueva Gerona, Isla de la Juventud. I paint houses and teach myself to code with AI tools, all from an Android phone. I get about 3 hours of electricity a day and about 200 kb/s internet connection. I'm building Bvelt, a local-SEO tool for U.S. contractors. What would change everything is a laptop and a portable power station. I made a small page with my story, a public ledger and ways to help (shipping items to Cuba and verified help options). Feedback on the product is as welcome as support. https://paintcoder.raybg.workers.dev
+## Money and payment methods
+- Do not display Zelle as a direct option: it requires U.S. bank accounts for both sender and recipient.
+- Do not display an unverified crypto address or a wallet that Rainer cannot control and access.
+- OFAC authorizes certain donative remittances to Cuban nationals under conditions; provider and transaction must also be permitted. Since September 30, 2026, direct and indirect financial transactions involving entities on the Cuba Restricted List are prohibited under the updated rules; donors and providers must check the full payment chain.
+- GoFundMe cannot pay out to Cuba. Any supported-country organizer must personally qualify and disclose a transfer plan; never use borrowed identity or account details.
+- Western Union's U.S. Cuba page describes only non-commercial family remittances; do not recommend it as a generic donor route.
+- GoFundMe cannot pay out directly to Cuba. Do not create a fundraiser with borrowed identity, address, tax ID or bank account. A supported-country organizer must qualify personally and explain the transfer arrangement; donor processing from Cuba may also be blocked.
+- Add a payment method only after ownership, provider terms, recipient access, fees, donor eligibility and compliance are verified.
 
-### Painting / contractor groups (EN)
-I'm a house painter in Cuba (Nueva Gerona). I paint during the day and build a local-SEO tool for contractors at night, from my phone. I need a laptop and a power station to do this properly. Here's my story, photos of my work and a public log of everything I receive: https://paintcoder.raybg.workers.dev
+## SEO / GEO strategy
+- Homepage targets the person's real story and practical ask.
+- /ways-to-help.html and /es/como-ayudar.html answer how to help, buy an item, ship to Isla de la Juventud, and understand payment constraints.
+- Genuine updates answer specific questions with first-hand context and dated evidence.
+- Use plain HTML, question-based headings, concise direct answers, bilingual hreflang, internal links, canonical URLs, sitemap and accurate structured data.
+- Keep llms.txt as a concise site map for AI crawlers, not a substitute for public content or indexing.
+- No mass-produced location pages or generic AI content. Follow people-first search guidance.
+- Current GSC baseline: connected Paintcoder property returned zero rows for query/page analytics and sitemap data in the last 28 days. Verify property/sitemap/indexing before assuming SEO is working.
 
-### X opener
-I paint houses in Cuba. At night, when the power comes on, I build software on my phone. 3 hours of electricity a day. ~200 kb/s internet connection. I'm trying to get a laptop so I can do this for a living. Thread on what I've built and how you can help https://paintcoder.raybg.workers.dev
+## Free distribution plan
+1. Publish genuine updates when something real changes; do not invent a posting cadence.
+2. Share the personal story with relevant diaspora and Cuba logistics communities, following each community's rules.
+3. Approach painters/contractors with a tangible equipment ask and explain the current work.
+4. Share genuine software progress with builder communities, but do not turn the support site into a product pitch.
+5. Send a concise, factual pitch to relevant creators/journalists and invite independent questions.
+6. Use social channels only when the owner can access them reliably; no paid ads, paid PR or daily posting burden.
 
-### Email to a creator or journalist (EN)
-Subject: A house painter in Cuba building software from his phone
+## Measurement
+- Search Console: impressions, clicks, actual query language, indexed URLs, sitemap status.
+- Forminit: number and quality of questions/offers, referral source and country where available.
+- Transparency ledger: verified items/money received and documented expenses.
+- Outcomes: fulfilled item offers, successful delivery, reliable introductions, repeat supporters.
+- Do not optimize for page views alone.
 
-Hi [name], I'm Rainer, 36, a house painter in Nueva Gerona, Cuba. I'm teaching myself to code with AI from an Android phone, with about 3 hours of electricity a day, and building a local-SEO tool for U.S. contractors. I'm trying to get a laptop and a power station. I thought the story might interest you. Everything is verifiable on my site (photos, code on GitHub, a public ledger): https://paintcoder.raybg.workers.dev. Happy to answer anything or send video.
+## Next milestones
+### M1 — Public readiness
+- Support-first homepage and bilingual donor guide published.
+- Forminit remains active in English and Spanish.
+- Shipping and payment wording is accurate and reviewed.
+- README.md and AGENTS.md are the source of truth for the next AI/developer.
 
-### Facebook/WhatsApp (ES)
-Soy Rainer, de Nueva Gerona, Isla de la Juventud. Pinto casas y aprendo a programar desde mi móvil, con 3 horas de corriente al día. Necesito una laptop y una estación de energía para poder vivir de esto. Si puedes mandar algo a Cuba, aportar lo que puedas o compartir esto, me ayudas más de lo que crees. Todo se registra públicamente: https://paintcoder.raybg.workers.dev/es/
+### M2 — Search readiness
+- Confirm Search Console ownership/property and sitemap submission.
+- Check canonical, hreflang, robots, page status and indexing after production release.
+- Recheck query/page data after Google has had time to crawl.
+- Improve titles and answers from actual search queries, not guesses.
 
-## Metrics and when to change something
-Track visits (Cloudflare Web Analytics is free and cookieless), messages, gifts and money in the ledger.
-- Posted in 5+ different communities with zero response: the problem is the hook or the proof, not the site. Change the photo/video and the first sentence first.
-- Visits but no messages: shorten the ask, check the contact section on a real phone.
-- Replies from one community: go deeper there before opening new ones.
+### M3 — Operational readiness
+- Complete first-run production admin setup privately.
+- Verify photo upload, post lifecycle, comments moderation and contact links.
+- Run English and Spanish Forminit delivery tests and confirm inbox receipt.
+- Verify D1 backup/export strategy and document restore process.
 
-## Risks
-- **Scams**: never send money first in exchange groups; use a wallet you control; never share a seed phrase.
-- **Zelle**: third-party accounts can be flagged or frozen; use a trusted contact, keep records, be transparent with donors.
-- **Privacy**: no street address, phone number or surname on the public site.
-- **Customs**: check current Cuban rules per item.
-- **Honesty**: never fake progress or testimonials. One exposed fake ends everything.
+### M4 — First practical support
+- Confirm a seller or shipper can deliver the exact laptop/power option to Nueva Gerona.
+- Get written final costs and restrictions before displaying an item price.
+- Publish only real arrivals and ledger entries.
+- Review which audience generated qualified help and concentrate effort there.
 
-## After the first goals
-1. Publish the receipt and a photo of the setup, then ship something real with the laptop (Bvelt feature, landing page, small client work).
-2. Turn the build log into content: "How I code from Cuba with poor connectivity" has its own audience.
-3. Sell what you build so gifts become a bridge, not the plan.
-4. When stable, help another person in your situation and say so publicly.
+## Sources and evidence
+See docs/SEO_GEO_DONOR_RESEARCH.md for research, audience hypotheses, donor questions, vendor caveats, payment rules and source links.
