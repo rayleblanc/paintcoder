@@ -4,7 +4,7 @@
 >
 > Last consolidated: 2026-12-14. This document records verified connector state and the owner's decisions; re-check live service state before any release or external publication.
 >
-> **Paintcoder Companion:** full phased plan lives only in [`docs/PAINTCODER_COMPANION_SPEC.md`](docs/PAINTCODER_COMPANION_SPEC.md). Presence-first host (not a generic chatbot). Mark phases `[DONE]` there and append the Completed log — do not invent parallel companion plans.
+> **Paintcoder Companion:** full phased plan lives only in [`docs/PAINTCODER_COMPANION_SPEC.md`](docs/PAINTCODER_COMPANION_SPEC.md); current AI provider limits and cascade policy live in [`docs/COMPANION_AI_PROVIDER_MATRIX_2026-12-14.md`](docs/COMPANION_AI_PROVIDER_MATRIX_2026-12-14.md). Presence-first host (not a generic chatbot). Mark phases `[DONE]` there and append the Completed log — do not invent parallel companion plans.
 >
 > **Note (2026-12-14):** A failed large push briefly corrupted this file on `main`. This version restores mission, plan and Companion wiring. Detailed SEO release evidence remains in `docs/SEO_GEO_INDEXING_STATUS_2026-12-14.md` and related docs.
 
@@ -114,3 +114,8 @@ QA, Preview vs Production D1, explicit approval for material production releases
 Detailed SEO/GEO indexing verification, IndexNow, and production deploy IDs for 2026-12-14 are in `docs/SEO_GEO_INDEXING_STATUS_2026-12-14.md` and the implementation log. Re-check live state before claiming what is deployed.
 
 Admin first-run setup may still be required on Production (`setup_required`). Never read or share the one-time setup key in chat.
+
+
+## Companion C3 implementation note — 2026-12-14
+
+A feature branch adds the bounded multi-provider AI cascade in `src/companion-ai.mjs`. It uses Groq → Cloudflare Workers AI → Gemini → OpenRouter, with D1 daily provider counters, cooldowns, at most two provider attempts per visitor turn, and static FAQ-first behavior. Cloudflare GLM-4.7-Flash is the no-key fallback. `COMPANION_ENABLED` is enabled in the branch config; provider credentials remain Cloudflare secrets and are not committed. Read `docs/COMPANION_AI_PROVIDER_MATRIX_2026-12-14.md` for current limits, model choices, data-use caveats and official docs. Changes are not production until the PR is reviewed and merged.
