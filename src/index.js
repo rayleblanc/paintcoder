@@ -230,8 +230,8 @@ async function renderSitemap(env) {
     '<url><loc>' + base + '/</loc><xhtml:link rel="alternate" hreflang="en" href="' + base + '/"/><xhtml:link rel="alternate" hreflang="es" href="' + base + '/es/"/></url>',
     '<url><loc>' + base + '/es/</loc><xhtml:link rel="alternate" hreflang="en" href="' + base + '/"/><xhtml:link rel="alternate" hreflang="es" href="' + base + '/es/"/></url>',
     '<url><loc>' + base + '/wall.html</loc></url>',
-    '<url><loc>' + base + '/support.html</loc></url>',
-    '<url><loc>' + base + '/es/apoyar.html</loc></url>',
+    '<url><loc>' + base + '/ways-to-help.html</loc><xhtml:link rel="alternate" hreflang="en" href="' + base + '/ways-to-help.html"/><xhtml:link rel="alternate" hreflang="es" href="' + base + '/es/como-ayudar.html"/></url>',
+    '<url><loc>' + base + '/es/como-ayudar.html</loc><xhtml:link rel="alternate" hreflang="en" href="' + base + '/ways-to-help.html"/><xhtml:link rel="alternate" hreflang="es" href="' + base + '/es/como-ayudar.html"/></url>',
     '<url><loc>' + base + '/log.html</loc></url>'
   ];
   posts.forEach(function (post) {
