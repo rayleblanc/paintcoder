@@ -61,3 +61,14 @@
 .ways-page .shipping-directory p{max-width:820px;line-height:1.7}
 .ways-page .shipping-directory .small{font-size:.83rem;color:var(--muted);margin-top:20px}
 @media(max-width:760px){.ways-page .shipping-directory ul{grid-template-columns:1fr;gap:0}.ways-page .shipping-directory li{padding:10px 0}}
+
+/* Mobile symmetry: featured story cards must collapse to the same single-column rhythm as every other card. */
+@media(max-width:760px){
+  .support-first .journal-section .story-card,
+  .support-first .journal-section .story-card-featured{grid-column:auto;grid-template-columns:1fr}
+  .support-first .journal-section .story-photo{width:100%;height:auto;min-height:0;max-height:none;aspect-ratio:4/3;object-fit:cover}
+  .support-first .reality-card{grid-template-columns:1fr;gap:0}
+  .support-first .reality-card>.eyebrow,
+  .support-first .reality-card>.small{grid-column:auto}
+  .support-first .reality-stat{display:grid;grid-template-columns:minmax(105px,.8fr) minmax(0,1.2fr);align-items:center;gap:8px}
+}
