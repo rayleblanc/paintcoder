@@ -128,3 +128,19 @@
   .support-first .life-grid .life-card:last-child{grid-column:auto;justify-self:stretch;width:100%}
   .support-first .life-card figure>img{aspect-ratio:4/3;object-fit:contain}
 }
+
+/* Public crypto receiving addresses */
+.wallet-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:24px 0 14px}
+.wallet-card{min-width:0;padding:20px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+.wallet-heading{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+.wallet-heading h3{margin:0;font-size:1.12rem}
+.wallet-heading p{margin:3px 0 0;color:var(--muted);font-size:.8rem}
+.wallet-symbol{width:42px;height:42px;display:grid;place-items:center;border-radius:50%;font-size:1.5rem;font-weight:700}
+.bitcoin-symbol{background:#fff0df;color:#b96a19}.usdt-symbol{background:#e4f5ed;color:#16865d}
+.wallet-address{display:block;overflow-wrap:anywhere;word-break:break-all;padding:12px;background:var(--bg);border:1px solid var(--line);border-radius:8px;font-size:.78rem;line-height:1.55}
+.wallet-copy{margin-top:12px;width:100%;padding:11px 14px;border:1px solid var(--line);border-radius:8px;background:transparent;color:var(--ink);font:inherit;font-size:.88rem;font-weight:600;cursor:pointer}
+.wallet-copy:hover{background:var(--bg)}
+.wallet-copy:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.wallet-warning{padding:14px 16px;border-left:3px solid var(--terra);background:var(--card);color:var(--muted);font-size:.88rem;line-height:1.6}
+.wallet-warning strong{color:var(--ink)}
+@media(max-width:650px){.wallet-grid{grid-template-columns:1fr}.wallet-card{padding:16px}}
