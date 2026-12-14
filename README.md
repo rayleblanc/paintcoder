@@ -90,22 +90,30 @@ Open `/admin/`: enter the private one-time setup key on first use and create a p
 
 ## Development and release safety
 Read `AGENTS.md`, `docs/EDITORIAL_MISSION.md`, `docs/PHOTO_STORY_NOTES.md`, `docs/STRATEGY.md`, `docs/SEO_GEO_DONOR_RESEARCH.md`, and `docs/PAINTCODER_BLOG_REDESIGN.md` before changes. Never deploy a feature branch to production. Use the dedicated Cloudflare Preview environment and its separate D1 database. Verify Android layout, photo upload, comments, contact settings and Forminit delivery before release. The owner explicitly authorized the final production release for this support-first version on 2026-12-14. This is not blanket authorization for future unrelated releases. Merge/deploy only after the current QA gates pass and the production target is confirmed.
-## Current handoff status — 2026-12-14
-- Active correction branch: `fix/paintcoder-support-first`.
-- Draft PR #4: https://github.com/rayleblanc/paintcoder/pull/4 (targets `fix/forminit-contact`).
-- PR #2 (`fix/forminit-contact` into `main`) is still open and remains a prerequisite. PR #3 was merged into `fix/forminit-contact`, not into `main`.
-- Stable Preview URL: https://fix-paintcoder-support-first-paintcoder.raybg.workers.dev (uses the separate Preview D1 database).
-- Latest application-code commit `8d5f3c4e3fcce62e1853dd8955ee1cfeaaa552ef` completed a successful `npx wrangler preview` build. The later commit `3dcda23cde05ad46dbc9bf4d7a1fd3ea767148ee` only updated photo privacy documentation; no app code changed after the successful build.
-- Preview D1 contains three published stories and two uploaded photos with bilingual alt text/captions and story copy. Production D1 currently contains only the initial seed story and no photo records. Do not copy Preview content/photos to Production without explicit approval.
-- Production remains on known-good Worker version `bcd3c789-a001-445a-8f5c-462bc70f541d` at 100% traffic. No production deployment or merge was performed for this correction.
-- Human Android visual QA, first-run admin/API smoke tests, comment moderation, contact-link tests and Forminit EN/ES delivery tests remain pending.
+## Current handoff status — 2026-12-14 (supersedes earlier handoff notes)
+- Default branch: `main`. Pull request #4 (support-first release) is merged. PR #2 was closed as superseded; PR #3 is merged into its earlier stacked branch. No Paintcoder pull request is currently open.
+- The merged support-first release is deployed to Cloudflare Worker `paintcoder`: deployment `f997d88a-06eb-41b7-a372-10d6c38a44f0`, version `61bbeab7-b062-47c1-b76e-c0320969a1d2`, 100% traffic, created 2026-12-14 05:34 UTC.
+- Subsequent copy/research corrections are committed to `main` after that deployment. They are **not confirmed live yet**. Run the Preview build and QA before any next production deployment.
+- Production D1 `paintcoder-content` currently has one seed post and zero photo rows. Preview D1 `paintcoder-content-preview` has three posts and two user-uploaded photos. Do not copy Preview photos to Production as-is.
+- Preview photo 1 is a worksite selfie with another identifiable worker and visible `@YADIEL HERNANDEZ` tag. Get consent or blur/crop the worker and remove the tag first.
+- Preview photo 2 is a Google AI Studio / LocalFlow AI screenshot showing browser URL, code/editor content and a Naples, Florida dashboard. Crop/redact URL and editor; verify visible business data is safe before publication.
+- The captions already stored in Preview D1 describe both as authentic work-in-progress glimpses, not proof of income or a finished product. Detailed redaction guidance is in `docs/SEO_GEO_DONOR_RESEARCH.md`.
+- Forminit form `ujh1gi1e8xa` remains active and unchanged. Current inbox has one test-like Preview submission (`Hola`, tagged from ChatGPT); do not treat it as a genuine supporter lead. The 30-day check showed no delivery errors/warnings.
+- Windsor.ai has no connected personal Paintcoder social accounts. It exposes publishing actions for Instagram, Facebook Pages, Threads, LinkedIn, TikTok and YouTube, but accounts must be authorized first. Existing Google Business Profile accounts belong to Bvelt; never publish Paintcoder content there.
+- Search Console property `https://paintcoder.raybg.workers.dev/` is connected but returned zero query/page rows and zero sitemap rows for the checked 28-day window. The free plan serves cached data and does not allow on-demand refresh. Zero returned rows do not prove the site is not indexed.
+- GA4 connections are for Bvelt/LocalFlowPro and another property; no Paintcoder GA4 property is connected.
+- Resend has only `bvelt.app` verified. Do not send Paintcoder mail using a Bvelt sender identity. Gmail and Forminit can be used to handle individual messages after the person contacts Rainer.
+- The site now keeps USDT TRC20 (Trust Wallet) as a private-on-request option, alongside Zelle, Cash App and remittance methods to discuss individually. No wallet address, Zelle handle, Cash App tag or third-party account has been supplied for public display. Never invent one.
+- The bilingual donor guide now links Cubamax, DimeCuba, Cuballama, ITG and Ogbesa. Cubamax advertises direct air-cargo flights to Isla de la Juventud. This is cargo, not a passenger flight. Published flight aggregators also show Cubana de Aviación HAV–GER passenger service, but schedules and operations are unstable; reconfirm before planning around it.
+- Current first-stage target remains $2,000, not a complete cost estimate. Broader personal goals include better housing, reliable electricity, tools for a small business/apps and the possibility of a family. Do not claim extreme poverty, starvation or imminent danger.
+- The public site is a personal support request, not a registered charity. Do not promise income, repayment or guaranteed outcomes.
 
+## Current release gates
+1. Preview-build the current `main` copy corrections and run syntax/HTML/JSON-LD/link checks.
+2. Test public pages and dynamic article pages in an actual browser at Android widths.
+3. Test admin setup/login, photo upload, post lifecycle, comments moderation and contact-link settings against Preview D1.
+4. Run English and Spanish Forminit end-to-end tests and confirm inbox delivery.
+5. Redact/consent-check both Preview photos before moving either to Production.
+6. Check production D1 backups and current sitemap/indexing before the next release.
+7. Deploy only after the above gates pass; confirm the new Worker version and D1 binding after deployment.
 
-## Current support/payment and logistics update (2026-12-14)
-- Keep cryptocurrency as a first-class support option. Wallet address and exact network are shared privately after the donor says which asset/network they intend to use; never invent or hardcode a wallet address.
-- Keep Zelle, Cash App, other payment apps and remittance agencies open for private discussion. Do not claim every service can send directly to Cuba; confirm the current receiving route before asking anyone to send.
-- The donor guide now covers the direct Miami–Isla de la Juventud air-cargo route advertised by Cubamax. Reports describe a weekly corridor launched 2026-07-08 involving IBC Airways, Aerovaradero, Cubamax and ServiEntrega. The next schedule, item acceptance, battery restrictions, customs, insurance, rates and home-delivery details must be reconfirmed with Cubamax.
-- Current vendor research: Ogbesa listings include EcoFlow River 2 and Delta 3 Classic with home delivery listed for Isla de la Juventud; Cuballama lists EcoFlow/panel products but requires destination selection/confirmation; Cubamax advertises a December 2026 Isle offer; ITG and Fast AM require item-specific checks. HolaCuba's listed EcoFlow Delta 2 excludes Isla de la Juventud.
-- The personal story now states the user's age (36), aspirations for a home, reliable electricity, a small business/apps and a family, and explicitly avoids claims of extreme poverty or starvation. Keep this candid tone; no tragedy framing, courses, painting services or vibecoder branding.
-- Two user photos exist only in Preview D1, not Production. Photo 1 is a worksite selfie with an identifiable third-party worker and visible @YADIEL HERNANDEZ tag: do not publish until that person consents or is blurred and the tag removed. Photo 2 is a Google AI Studio / LocalFlow AI screenshot with browser URL, code/editor content and a Naples, Florida business dashboard: crop/redact the browser URL and editor; confirm any dashboard data is synthetic or safe before publishing. Draft story captions are in docs/SEO_GEO_DONOR_RESEARCH.md.
-- Google Search Console Paintcoder property returned zero Search Analytics rows for last 28 days. This is not proof of no indexing; continue checking sitemap submission and URL indexing. Social publishing accounts are not connected through Windsor.ai except Bvelt Google Business Profiles; do not publish Paintcoder content to Bvelt profiles.
