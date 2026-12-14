@@ -18,7 +18,7 @@ Get him out of survival mode through shipped items first, money second.
 3. **In-kind first.** He believes laptop/EcoFlow gifts will work better than money. Money is still welcome.
 4. **Payment status**: crypto addresses are not displayed while being verified. Any Zelle details, if available, are shared privately through a U.S. contact; never imply a method is available until confirmed.
 5. **Shipping logistics**: Rainer explains them personally to each sender. The site does not publish a delivery address.
-6. **Contact**: message form (Web3Forms; must be activated and tested before launch). No LLM chatbot (needs a paid backend and adds a point of failure).
+6. **Contact**: bilingual Web3Forms form. It sends directly from the browser; its Access Key is public and belongs in both HTML forms. Free-plan submissions must not be proxied through a Worker. See docs/CONTACT_SETUP.md. No LLM chatbot.
 7. **Wall**: photos and posts published from `/admin/` on his phone, shown on `/wall.html` and as "Latest" on the home pages.
 
 ## Hard constraints (do not break)
@@ -32,6 +32,7 @@ Get him out of survival mode through shipped items first, money second.
 8. **Commitments the page makes** (keep them true): he answers every message himself; every donation, gift and expense is logged; he posts photos of work and purchases.
 
 ## Files
+- docs/CONTACT_SETUP.md — exact free Web3Forms setup, Access Key placement and test steps.
 - `index.html`, `es/index.html` — main pages (hero, live progress, most wanted, story, goals, how to help, contact, latest wall posts, proof, FAQ, JSON-LD).
 - `wall.html` — all posts (bilingual). `log.html` — ledger (received/spent).
 - `data/site.json`, `data/wall.json`, `data/ledger.json` — live content (also machine-readable for AI crawlers).
