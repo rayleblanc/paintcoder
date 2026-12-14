@@ -49,12 +49,14 @@
       chips: {
         story: 'The short story',
         needs: 'What helps most',
+        shipping: 'Shipping to the island',
         crypto: 'Crypto (BTC / USDT)',
         contact: 'Contact Rainer'
       },
       answers: {
         story: 'I\'m Rainer, 36, in Nueva Gerona, Isla de la Juventud, Cuba. I paint houses to support myself and teach myself software — often from an Android phone — with limited electricity and a slow connection. This site is a personal request for practical help (equipment, power, connectivity, everyday essentials). It is not a charity campaign.',
         needs: 'Highest-impact items right now: a capable laptop and a reliable portable power station. After that: solar charging, better internet/data, local transport, a dependable phone, and everyday essentials. Exact models and shipping routes should be confirmed before anyone buys.',
+        shipping: 'Before buying or sending anything to Nueva Gerona, please contact me so we can confirm the exact item, carrier, battery rules, customs, total cost and final delivery to the Isle of Youth. I will share recipient details privately; I do not publish my home address.',
         crypto: 'Bitcoin on the native Bitcoin network only, and USDT on BNB Smart Chain (BEP-20 only). Always double-check the asset and network before sending — most transfers cannot be reversed. A small test transfer is a good idea.',
         contact: 'A short private message is the best next step: a question, an offer of a specific item, or simply what you can do. There is a contact form on the homepage.'
       },
@@ -91,12 +93,14 @@
       chips: {
         story: 'La historia breve',
         needs: 'Qué ayuda más',
+        shipping: 'Envíos a la Isla',
         crypto: 'Crypto (BTC / USDT)',
         contact: 'Contactar a Rainer'
       },
       answers: {
         story: 'Soy Rainer, 36 años, en Nueva Gerona, Isla de la Juventud, Cuba. Pinto casas para mantenerme y aprendo desarrollo de software — a menudo desde un teléfono Android — con pocas horas de electricidad y una conexión lenta. Este sitio es una solicitud personal de ayuda práctica (equipo, energía, conectividad, lo esencial del día a día). No es una campaña de caridad.',
         needs: 'Lo de mayor impacto ahora: una laptop capaz y una estación de energía portátil fiable. Después: carga solar, mejor internet/datos, transporte local, un teléfono fiable y lo esencial del día a día. Hay que confirmar modelo y envío antes de comprar.',
+        shipping: 'Antes de comprar o enviar algo a Nueva Gerona, escríbeme para confirmar el artículo exacto, la agencia, las reglas para baterías, aduana, coste total y entrega final en la Isla de la Juventud. Los datos del destinatario se coordinan en privado; no publico mi dirección particular.',
         crypto: 'Bitcoin solo en la red Bitcoin nativa, y USDT en BNB Smart Chain (solo BEP-20). Verifica siempre el activo y la red antes de enviar: casi ninguna transferencia se puede revertir. Una prueba pequeña tiene sentido.',
         contact: 'Un mensaje privado breve es el mejor siguiente paso: una pregunta, una oferta concreta o simplemente lo que puedas hacer. En la portada hay un formulario de contacto.'
       },
@@ -169,11 +173,14 @@
       row.appendChild(b);
     }
     if (kind === 'story') {
-      linkBtn(isEs() ? '/es/#story' : '/#story', labels.actions.story);
-      linkBtn(isEs() ? '/es/#needs' : '/#needs', labels.actions.needs);
+      linkBtn(isEs() ? '/es/#historia' : '/#story', labels.actions.story);
+      linkBtn(isEs() ? '/es/#necesidades' : '/#needs', labels.actions.needs);
     } else if (kind === 'needs') {
-      linkBtn(isEs() ? '/es/#needs' : '/#needs', labels.actions.needs);
+      linkBtn(isEs() ? '/es/#necesidades' : '/#needs', labels.actions.needs);
       linkBtn(isEs() ? '/es/como-ayudar' : '/ways-to-help', labels.actions.help);
+    } else if (kind === 'shipping') {
+      linkBtn(isEs() ? '/es/como-ayudar' : '/ways-to-help', labels.actions.help);
+      linkBtn(isEs() ? '/es/#contacto' : '/#contact', labels.actions.contact);
     } else if (kind === 'crypto') {
       copyBtn(labels.actions.copyBtc, BTC);
       copyBtn(labels.actions.copyUsdt, USDT);
@@ -182,7 +189,7 @@
       row.appendChild(note);
       linkBtn(isEs() ? '/es/como-ayudar' : '/ways-to-help', labels.actions.help);
     } else if (kind === 'contact') {
-      linkBtn(isEs() ? '/es/#contact' : '/#contact', labels.actions.contact);
+      linkBtn(isEs() ? '/es/#contacto' : '/#contact', labels.actions.contact);
     }
     return row;
   }
@@ -270,6 +277,7 @@
   function routeFreeText(raw) {
     var q = String(raw || '').toLowerCase().trim();
     if (!q) return null;
+    if (/\b(ship|shipping|delivery|deliver|customs|battery|batteries|envío|enviar|envios|aduana|aduanas|batería|baterías|entrega)\b/.test(q)) return 'shipping';
     if (/\b(btc|bitcoin|usdt|crypto|wallet|address|dirección|billetera|red|network|bep.?20)\b/.test(q)) return 'crypto';
     if (/\b(need|needs|laptop|power|solar|internet|phone|help most|prioridad|necesidad|necesito|ayuda más|estación|carga)\b/.test(q)) return 'needs';
     if (/\b(story|who|where|cuba|isla|quién|quiénes|historia|quién eres|dónde|viv[eo]|pintor|painter)\b/.test(q)) return 'story';
@@ -311,7 +319,10 @@
     body.appendChild(el('p', 'pc-comp-intro', { text: labels.intro }));
 
     var chips = el('div', 'pc-comp-chips');
-    ['story', 'needs', 'crypto', 'contact'].forEach(function (key) {
+    var chipKeys = kind === 'help' ? ['needs', 'shipping', 'crypto', 'contact'] :
+      kind === 'home' ? ['story', 'needs', 'shipping', 'contact'] :
+      ['story', 'needs', 'shipping', 'crypto', 'contact'];
+    chipKeys.forEach(function (key) {
       var chip = el('button', 'pc-comp-chip', {
         type: 'button',
         text: labels.chips[key],
@@ -373,38 +384,32 @@
       }
     });
 
-    if (!state.opened && !state.proactiveDismissed) {
+    if (kind === 'home' || kind === 'help') {
+      var proactiveReady = false;
+      var delay = kind === 'home' ? 20000 : 25000;
       window.setTimeout(function () {
-        if (!state.opened && !state.proactiveDismissed) {
-          launcher.classList.add('pc-comp-attention');
-        }
-      }, 2200);
-    }
-
-    var delay = kind === 'help' ? 4500 : 7000;
-    window.setTimeout(function () {
-      if (state.proactiveDismissed || state.opened) return;
-      if (kind === 'home') showProactive(root, labels.proactive.home, labels, state);
-      else if (kind === 'help') showProactive(root, labels.proactive.help, labels, state);
-    }, delay);
-
-    var scrolledDeep = false;
-    window.addEventListener('scroll', function () {
-      if (scrolledDeep || state.proactiveDismissed || state.opened) return;
-      var doc = document.documentElement;
-      var depth = (window.scrollY + window.innerHeight) / Math.max(doc.scrollHeight, 1);
-      if (depth > 0.55 && (kind === 'home' || kind === 'help')) {
-        scrolledDeep = true;
+        proactiveReady = true;
+        if (state.proactiveDismissed || state.opened) return;
         showProactive(root, kind === 'help' ? labels.proactive.help : labels.proactive.home, labels, state);
-      }
-    }, { passive: true });
+      }, delay);
 
-    document.addEventListener('mouseout', function (e) {
-      if (state.proactiveDismissed || state.opened) return;
-      if (e.clientY > 12) return;
-      if (e.relatedTarget || e.toElement) return;
-      showProactive(root, labels.proactive.exit, labels, state);
-    });
+      var scrolledDeep = false;
+      window.addEventListener('scroll', function () {
+        if (!proactiveReady || scrolledDeep || state.proactiveDismissed || state.opened) return;
+        var doc = document.documentElement;
+        var depth = (window.scrollY + window.innerHeight) / Math.max(doc.scrollHeight, 1);
+        if (depth > 0.55) {
+          scrolledDeep = true;
+          showProactive(root, kind === 'help' ? labels.proactive.help : labels.proactive.home, labels, state);
+        }
+      }, { passive: true });
+
+      document.addEventListener('mouseout', function (e) {
+        if (!proactiveReady || state.proactiveDismissed || state.opened) return;
+        if (e.clientY > 12 || e.relatedTarget || e.toElement) return;
+        showProactive(root, labels.proactive.exit, labels, state);
+      });
+    }
   }
 
   if (document.readyState === 'loading') {
