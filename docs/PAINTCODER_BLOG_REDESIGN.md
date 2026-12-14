@@ -67,4 +67,5 @@ The former homepage remains available at /support.html and /es/apoyar.html. Exis
 - Two D1 databases created and schema/initial post seeded.
 - Implementation branch is isolated from main.
 - No production deployment or merge is authorized.
-- Latest Preview build, browser QA, first-run admin setup, photo upload, comment moderation and mobile QA remain release gates.
+- Preview build succeeded on commit 2c25eda64cc3fd8265f4ca74d6444603ebc7ea27. Stable Preview URL: https://feature-paintcoder-editorial-blog-paintcoder.raybg.workers.dev.
+- Browser visual QA, first-run admin setup, photo upload, comment moderation, Forminit end-to-end tests and Android QA remain release gates.
