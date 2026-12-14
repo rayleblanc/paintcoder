@@ -135,3 +135,12 @@ See docs/SEO_GEO_DONOR_RESEARCH.md for research, audience hypotheses, donor ques
 - Facebook Page, Instagram and Threads can be connected via OAuth. After connection, ChatGPT can publish posts directly after the user approves the exact draft, image and destination. Facebook can schedule; Instagram image posts are published now.
 - Gmail: possible for personal, individually addressed outreach once recipient and copy are approved. Resend: verified sender domain is only `bvelt.app`, so do not use for Paintcoder broadcasts.
 - Search Console has zero query/page and sitemap rows in the current 30-day data window; GA4 does not have a Paintcoder property connected. Cloudflare Web Analytics is installed.
+
+
+## 2026-12-14 — broaden logistics and acquisition
+- The logistics directory is organized by country of sender: United States, Canada, Spain and wider Europe. It intentionally includes both direct Isle delivery and Havana/onward delivery. The direct Miami–Isle cargo route is one option, not the central proposition.
+- Current agency candidates: Crowley Cuba Express, Cubamia Express, Cubamax, Cuballama, DimeCuba, Ogbesa, Cuban Cargo, CargoFlows, Mercado Hogar, CubaAtlas, Cubakilos, Directo a Cuba, Cuba Envío, LIVERE CARIBE and Paketea. Details/caveats and URLs live in README.md and docs/SEO_GEO_DONOR_RESEARCH.md.
+- Specific caveats: DimeCuba's current main shipping page excludes the Isle but another article says it serves the Isle; do not claim coverage until written confirmation. Cubamia Express excludes its express mode for the Isle. Directo a Cuba says power stations above 100 Wh are sea-only. Always confirm the last mile from Havana if relevant.
+- Target segments: diaspora/relatives who already send to Cuba; US/Florida, Canada, Spain/EU; people who can buy equipment directly; tech/creator communities that appreciate an honest personal story. Do not pitch Paintcoder as a startup launch, product, painting service or course.
+- Query strategy: donor intent + logistics intent + equipment intent, in English and Spanish. Keyword list and exact questions are in docs/SEO_GEO_DONOR_RESEARCH.md. These are qualitative hypotheses until GSC/keyword data verifies them.
+- Build confidence with verifiable personal facts, itemized priorities, transparent use-of-funds updates, real media with consent, and clear payment/contact options. Do not manufacture an emergency or social proof.
