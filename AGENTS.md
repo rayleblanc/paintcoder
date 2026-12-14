@@ -59,6 +59,13 @@ Summary:
   - `COMPANION_ENABLED`
 - When a phase finishes: mark `[DONE]` and append the Completed log in the Companion spec. Do not re-implement finished phases. Do not create parallel companion plan files.
 
+**Verified continuation state — 2026-12-14**
+- C1 presence-layer implementation is committed to `main` through `85e51495c0098f2044c7922ca917842210e189c5`; GitHub Actions run #60 passed syntax checks, Wrangler validation and a no-deploy build.
+- C1 now has responsive styling, bilingual launchers on both homepages and both help pages, page-aware chips (including shipping), correct Spanish anchors, visible wallet-address fallback, and a single proactive invitation after 20s (home) / 25s (help).
+- This is **not live yet**. Cloudflare production remains Worker version 78 / deployment `99147988-62f8-4f80-a31e-294db8254d1c` at 100% traffic. Its bindings do not include Workers AI. Do not claim the new Companion UI is visible in production.
+- Cloudflare's last-24h telemetry: 140 production Worker invocations ended `ok`; 32 `exceededCpu` and 2 `canceled` outcomes belong to isolated preview deployments, not production. No active detected issues. `/api/posts` returned 200 in 73 logged calls; `/api/settings` returned 200 in 71; admin status returned 200 in 14. Static assets are served directly, so these Worker logs are not a visitor/page-view count.
+- Remaining C1 gate: production HTML/mobile/keyboard smoke test and owner-approved production deployment. C2 (static API + rate limiting) has not started.
+
 ## 6. Execution plan (ordered)
 
 ### P0 — Source of truth
