@@ -32,7 +32,8 @@
 - [Home, English](https://paintcoder.raybg.workers.dev/)
 - [Inicio, Español](https://paintcoder.raybg.workers.dev/es/)
 - [Photo updates archive](https://paintcoder.raybg.workers.dev/wall.html)
-- [Transparency log](https://paintcoder.raybg.workers.dev/log.html)
+- [Transparency log, English](https://paintcoder.raybg.workers.dev/log.html)
+- [Registro de transparencia, Español](https://paintcoder.raybg.workers.dev/es/transparencia.html)
 - [Private publishing panel](https://paintcoder.raybg.workers.dev/admin/)
 
 ## Contact and privacy
