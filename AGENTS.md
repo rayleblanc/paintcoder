@@ -72,6 +72,7 @@ Read `docs/EDITORIAL_MISSION.md` before editing copy, layout or content.
 - `js/contact.js`: existing Forminit handler.
 - `style.css`: design system/responsive layout.
 - `docs/EDITORIAL_MISSION.md`: canonical mission and photo standards.
+- `docs/PHOTO_STORY_NOTES.md`: verified captions, story context and limits for the currently uploaded Preview photos.
 - `docs/PAINTCODER_BLOG_REDESIGN.md`: architecture and QA.
 - `docs/IMPLEMENTATION_LOG_2026-12-14.md`: implementation history.
 
