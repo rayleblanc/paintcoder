@@ -7,6 +7,7 @@
 - Needs include a laptop, EcoFlow-type portable power station, compatible solar panel, internet/mobile data, electric bicycle, dependable phone and headphones, food, clothing, shoes and flexible financial help.
 - Laptop and portable power are the main work-enabling priorities.
 - The owner has described around three hours of electricity on a typical day and internet around 200 kb/s. These are approximate, owner-stated conditions.
+- At 36, he wants a more stable life, eventually a home of his own, reliable electricity, tools to build a small business/apps and the possibility of a family. He does not claim extreme poverty or starvation.
 - The public first-stage target is $2,000, carried forward from the previous site as an initial goal, not a supplier quote or a verified complete budget.
 - No equipment guarantees income or success. Do not invent fundraising totals, prices, donations, receipts, testimonials or outcomes.
 - Paintcoder is not a registered charity; contributions are personal support, not tax-deductible charitable donations.
@@ -18,9 +19,13 @@
 - ITG Envíos currently lists a special Isla de la Juventud destination rate for its Cuba Express service; confirm item acceptance, customs and final delivery cost directly.
 - Ogbesa's published coverage table includes home delivery to Isla de la Juventud. Its current EcoFlow listings include River 2 ($280 sea / $300 air) and Delta 3 Classic ($640 sea / $700 air); reconfirm prices and stock before purchase.
 - Fast AM Services lists solar and electric mobility products; availability and delivery must be confirmed directly.
-- Zelle requires both sender and recipient to have U.S. bank accounts and is not a direct route to a recipient with only a Cuban bank account.
-- OFAC authorizes certain donative remittances to Cuban nationals subject to conditions; not every payment provider or wallet is suitable.
-- No unverified wallet or payment handle is published.
+- The owner uses Trust Wallet and can receive USDT on TRON (TRC20); the current wallet address is shared privately after the donor confirms the exact asset/network.
+- Zelle, Cash App and remittance services remain open for private discussion; do not assume a universal direct-to-Cuba route or publish third-party account details.
+- Cubamax advertises direct air-cargo flights to Isla de la Juventud. This is separate from passenger flights between Havana and Nueva Gerona.
+- DimeCuba lists EcoFlow equipment and a laptop-shipping service (shipping only, not a laptop); its pages conflict about delivery to the Isle, so confirm the exact item/destination in writing.
+- Cuballama lists EcoFlow Delta 3 stations and 600–620 W solar panels; select Isla de la Juventud and confirm the specific route.
+- ITG Envíos lists Cuba Express to Isla de la Juventud at $8.99/lb, 10 lb minimum, two weekly air departures; customs and home delivery depend on item/location.
+- No public wallet address, Zelle handle, Cash App tag, home address or third-party payment details are published.
 
 ## Editorial approach
 - A + B: visual diary and documentary editorial.
