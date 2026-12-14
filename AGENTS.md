@@ -242,3 +242,15 @@ The latest live `get_connectors(include_not_yet_connected=true)` check returned:
 8. Keep documentation current. Every significant change must record what changed, why, how it was tested, what remains unverified and where the next AI should continue.
 9. Do not say “done” when only code/build is complete. Distinguish implemented, built, previewed, deployed and independently verified.
 10. The goal is a finished, usable, credible support site and sustainable outreach—not endless audits, speculative features or more planning documents that do not move the work forward.
+
+
+## 13. Current QA and release state — 2026-12-14
+
+- Current isolated work is in draft PR [#5](https://github.com/rayleblanc/paintcoder/pull/5). Do not merge or deploy to Production without the owner's explicit release approval.
+- Preview Worker `paintcoder-review` uses only the Preview D1 database and a noindex static-asset proxy pinned to an immutable Git commit. It is for review only; never treat its URL as the public canonical site.
+- Preview checks passed for the bilingual homepages, Spanish admin panel, 301 redirects from both legacy support URLs, 14-URL dynamic sitemap and public owner-reply rendering/moderation. Temporary QA comment/reply rows were removed.
+- Password storage in the branch uses PBKDF2-HMAC-SHA-256 with 100,000 iterations and a per-password random salt. Cloudflare Web Crypto rejects iteration counts above 100,000 in this runtime. Existing salted SHA-256 hashes are accepted only for migration and are upgraded on successful login.
+- Production admin setup is still pending: `/admin/api/status` returns `setup_required: true`; Production D1 currently contains the one-time setup key but no password/session secrets. Never read, print, or disclose the setup key. Complete setup only after an approved Production release and through the private admin flow.
+- Forminit `Paintcoder Contact` (`ujh1gi1e8xa`) is active/public. Latest seven-day health check had no issues. One unread “Hola” submission is a Preview test, not a supporter lead; its email notification was successful.
+- Do not publish the two existing Preview photos until the identifiable worker/tag is consented to or removed and the unrelated business-dashboard screenshot is cropped/redacted and verified safe. The owner still needs to provide authentic, approved photos and any direct-contact handles.
+- No Production D1 writes, merge, Production deployment or public content publication were performed in this continuation.
