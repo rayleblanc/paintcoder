@@ -72,3 +72,8 @@
   .support-first .reality-card>.small{grid-column:auto}
   .support-first .reality-stat{display:grid;grid-template-columns:minmax(105px,.8fr) minmax(0,1.2fr);align-items:center;gap:8px}
 }
+
+/* Owner replies and mobile comment moderation */
+.comment-reply{margin:14px 0 0 16px;padding:12px 15px;border-left:3px solid var(--terra);background:var(--card)}
+.comment-reply b{font-size:.82rem}.comment-reply time{font-size:.68rem;color:var(--muted);margin-left:8px}.comment-reply p{margin:6px 0 0}
+.comment-admin-item{display:block}.comment-admin-info{margin-bottom:12px}.comment-admin-info p{margin:8px 0}.comment-admin-item>label{display:block;font-size:.78rem;font-weight:700}.comment-reply-input{display:block;width:100%;margin-top:6px;padding:11px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:3px;min-height:82px;resize:vertical}.comment-admin-item>.muted{display:block;margin:6px 0 10px}
