@@ -184,7 +184,7 @@ Do not copy either image from Preview D1 into Production until privacy checks ar
 
 
 ## Publishing, inbox and measurement — connector audit 2026-12-14
-- Windsor.ai has write actions for Instagram, Facebook Pages, Threads, LinkedIn, TikTok and YouTube, but no personal Paintcoder social accounts are connected. Existing connected Google Business Profiles belong to Bvelt; do not cross-post this personal appeal there.
+- Earlier connector inventory was superseded by the live check documented in the connector matrix below: Facebook Page `Things I Think` and YouTube `rainerblanco405@gmail.com` are connected. Bvelt Google Business Profiles remain off-limits for Paintcoder.
 - To publish directly from ChatGPT after authorization: connect the personal Facebook Page and/or Instagram account through Windsor.ai. Exact copy/media must be reviewed and approved before each publication. Canva is connected for editable creative assets; it is not itself a social publisher.
 - Forminit form `ujh1gi1e8xa` is active. One test-like Preview submission ("Hola", from the ChatGPT/Preview test) is in the inbox; it is not a real supporter lead. The 30-day form check returned no errors/warnings.
 - Gmail is connected and can be used for individual, owner-approved replies when a real sender email is provided. Resend currently has only `bvelt.app` verified; do not send Paintcoder campaigns from that domain.
@@ -321,7 +321,7 @@ This is a discovery shortlist, not a guarantee or endorsement. Verify the exact 
 - Search Console property https://paintcoder.raybg.workers.dev/ is connected and active, but Windsor returns zero Search Analytics rows in the last 28 days. GA4 does not have a Paintcoder property connected; current GA4 accounts are Bvelt, ekorosales-gardens and localflowpro-20e3d. Cloudflare Web Analytics beacon is installed.
 - No reliable keyword-volume or conversion baseline exists. Verify Google indexing and sitemap status directly in Search Console; then add a dedicated Paintcoder GA4 property if the owner wants event-level measurement.
 - GEO: write answer-first FAQs with exact named destination (Nueva Gerona, Isla de la Juventud, Cuba), country-of-origin variants, clear author identity, update dates, official source links, visible citations and schema only for visible FAQ facts. Keep EN/ES language routes connected by hreflang/canonical; avoid thin pages generated only by swapping country names.
-- Potential high-intent audiences: Cuban diaspora and relatives in US/Florida, Canada, Spain and EU; people already sending packages or remittances; people who can purchase and ship equipment; personal networks and creator/tech communities. Product Hunt is a poor primary channel because it is designed for product launches, not individual support.
+- Potential high-intent audiences: financially comfortable, help-oriented people in the US and Canada (individual donors, retirees, philanthropically minded supporters, NGO staff/volunteers, technology professionals and business owners); secondarily Spain/wider Europe. Cuban supporters, diaspora and relatives remain welcome. Also reach people with practical equipment/shipping knowledge through relevant communities. Product Hunt is a poor primary channel because it is designed for product launches, not individual support.
 
 ### Connector distribution matrix — live state rechecked 2026-12-14
 - Cloudflare + GitHub: repository, docs, Worker builds, Preview, D1 and deployment operations. Confirm current production version/bindings before any release.
