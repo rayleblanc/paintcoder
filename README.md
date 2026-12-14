@@ -1,5 +1,7 @@
 # Paintcoder
 
+> **Start here:** read [`AGENTS.md`](AGENTS.md) before any work. It is the canonical mission, decision log, connector status and ordered continuation plan for any AI/developer taking over. This README is only the project overview; do not treat older handoff notes below as more authoritative than the current AGENTS.md.
+
 Paintcoder is a **personal support page and visual diary**, not a course business, painting-services storefront, or vibecoding portfolio. Its purpose is to explain Rainer's real situation in Nueva Gerona, Isla de la Juventud, Cuba; make practical needs visible; invite direct conversation; and document genuine progress and the use of support.
 
 The editorial approach is **A + B: visual diary + documentary editorial**. Photographs and first-person stories should make the person and circumstances understandable. The site must be emotionally clear without inventing hardship, overstating outcomes, or using manipulative claims.
@@ -29,11 +31,11 @@ Improve Rainer's real living and working conditions in Nueva Gerona through prac
 The public $2,000 first-stage target is carried forward from the previous site. It is an initial goal, not a supplier quote or a complete verified budget. Do not publish raised totals or percentages without ledger evidence.
 
 ### Main audiences to test
-- Cuban diaspora and people with practical shipping knowledge for Cuba.
-- U.S./Canadian painters, contractors and tradespeople who understand tools and work equipment.
-- Independent software builders, AI-tool and open-source communities who may offer equipment, advice or amplification.
-- Individual supporters and retirees reached through trusted introductions.
-- Creators, journalists and community leaders as distribution partners.
+- Primary: financially comfortable, help-oriented people in the United States and Canada, including individual donors, philanthropically minded supporters, retirees, NGO staff/volunteers, technology professionals and business owners.
+- Secondary: people in Spain and wider Europe with practical Cuba-shipping knowledge, equipment access or interest in helping.
+- Cuban supporters, diaspora, relatives and friends remain welcome; do not exclude them, but do not assume they are the primary acquisition audience.
+- Tradespeople, software builders, creators and community leaders are useful interest-based communities and distribution partners.
+- These are hypotheses to validate through qualified conversations and actual support, not demographic facts or permission to profile private wealth.
 
 These are hypotheses, not demographic facts. Change the priority based on actual qualified messages, offers and fulfilled support.
 
@@ -99,7 +101,7 @@ Read `AGENTS.md`, `docs/EDITORIAL_MISSION.md`, `docs/PHOTO_STORY_NOTES.md`, `doc
 - Preview photo 2 is a Google AI Studio / LocalFlow AI screenshot showing browser URL, code/editor content and a Naples, Florida dashboard. Crop/redact URL and editor; verify visible business data is safe before publication.
 - The captions already stored in Preview D1 describe both as authentic work-in-progress glimpses, not proof of income or a finished product. Detailed redaction guidance is in `docs/SEO_GEO_DONOR_RESEARCH.md`.
 - Forminit form `ujh1gi1e8xa` remains active and unchanged. Current inbox has one test-like Preview submission (`Hola`, tagged from ChatGPT); do not treat it as a genuine supporter lead. The 30-day check showed no delivery errors/warnings.
-- Windsor.ai has no connected personal Paintcoder social accounts. It exposes publishing actions for Instagram, Facebook Pages, Threads, LinkedIn, TikTok and YouTube, but accounts must be authorized first. Existing Google Business Profile accounts belong to Bvelt; never publish Paintcoder content there.
+- Windsor.ai social connection state was rechecked 2026-12-14: Facebook Page `Things I Think` and YouTube account `rainerblanco405@gmail.com` are connected. Google Business Profile accounts belong to Bvelt; never publish Paintcoder content there. Instagram, LinkedIn Organic, Threads and TikTok had no connected Paintcoder accounts in that check. See `AGENTS.md` for exact available actions and approval rules.
 - Search Console property `https://paintcoder.raybg.workers.dev/` is connected but returned zero query/page rows and zero sitemap rows for the checked 28-day window. The free plan serves cached data and does not allow on-demand refresh. Zero returned rows do not prove the site is not indexed.
 - GA4 connections are for Bvelt/LocalFlowPro and another property; no Paintcoder GA4 property is connected.
 - Resend has only `bvelt.app` verified. Do not send Paintcoder mail using a Bvelt sender identity. Gmail and Forminit can be used to handle individual messages after the person contacts Rainer.
@@ -121,7 +123,7 @@ Read `AGENTS.md`, `docs/EDITORIAL_MISSION.md`, `docs/PHOTO_STORY_NOTES.md`, `doc
 
 ## Distribution connectors and live release state
 - PR #4 is merged into `main`; PR #2 is closed; no open PRs were found. Latest successful production Workers Build is commit `2f24515f77bfca7344c885864ada9d8648c3204c`; Production Worker version `12613d72-a7b0-4a5f-b937-bab907616fac` receives 100% traffic.
-- Windsor.ai social actions are available but no Paintcoder social account is connected. The only connected social accounts are Bvelt Google Business Profiles; never publish Paintcoder's personal appeal there. Facebook Page, Instagram and Threads OAuth links are available through the connector. Facebook OAuth should be completed in Chrome/Safari, not the ChatGPT Android in-app browser.
+- **Superseded by the live connector check on 2026-12-14:** Facebook Page `Things I Think` and YouTube account `rainerblanco405@gmail.com` are connected. Do not repeat the earlier claim that no personal social accounts are connected. The Bvelt Google Business Profiles remain off-limits for Paintcoder. See `AGENTS.md` for the current connector state.
 - Once an appropriate account is connected, ChatGPT can publish directly through Windsor.ai after the owner approves the exact caption/media/target. Canva can create editable campaign assets; it does not publish to social accounts itself.
 - Gmail can be used for approved one-to-one outreach. Resend's only verified domain is `bvelt.app`; do not use it as Paintcoder sender identity. No Paintcoder GA4 property is connected. Search Console currently returns zero query/page and sitemap rows in its 30-day available history.
 
@@ -148,3 +150,7 @@ Read `AGENTS.md`, `docs/EDITORIAL_MISSION.md`, `docs/PHOTO_STORY_NOTES.md`, `doc
 - Production D1 contains 1 seeded post, 0 post images and 0 comments. Preview D1 contains 3 posts and 2 photos; those photos are not on Production.
 - Both uploaded photos have bilingual story copy and alt text in Preview. Do not promote them to Production until the worksite tag/third-party identity is removed or consent is confirmed, and the AI Studio screenshot's URL/editor/business data is cropped or redacted.
 - Static JavaScript syntax, HTML tag balance, JSON-LD parsing, key page links and the mobile CSS regression rule passed checks. Browser/Android visual review, admin setup/login, post CRUD, media upload, comments moderation and production Forminit end-to-end remain unverified. Do not claim these checks passed.
+
+
+## Current source of truth
+The ordered project plan, audience priority, truthful-story rules, donor/shipping requirements, verified Facebook and YouTube connections, supported publishing/reply actions, QA gates and next steps are maintained in [`AGENTS.md`](AGENTS.md). Always re-check live connectors and Cloudflare deployment state before publishing or releasing. The owner must approve exact social content and material production changes.
