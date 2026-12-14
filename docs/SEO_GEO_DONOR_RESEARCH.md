@@ -341,3 +341,10 @@ This is a discovery shortlist, not a guarantee or endorsement. Verify the exact 
 ### Spanish caption drafts (pending privacy approval)
 1. **Una jornada en una obra.** Texto: "Esta es una imagen de una jornada de trabajo. La pintura y los trabajos manuales relacionados son mi forma de ganarme la vida hoy. Quiero mostrar el trabajo que hay detrás de mi situación actual, sin fingir que ya tengo otra fuente de ingresos ni una historia de éxito terminada. Construir un futuro más estable empieza por el trabajo que puedo hacer ahora." Texto alternativo: "Rainer se toma una foto en una obra mientras otra persona trabaja junto a una pared."
 2. **Construir software desde un teléfono Android.** Texto: "Esta captura muestra parte de mi proceso de aprendizaje y desarrollo: usar Google AI Studio en un teléfono para trabajar en una aplicación de gestión de negocios. Es un trabajo en progreso, no un producto terminado ni una prueba de ingresos. La comparto para mostrar el tipo de trabajo que intento hacer posible con mejores equipos y electricidad más estable." Texto alternativo: "Vista previa de una aplicación de gestión de negocios que se desarrolla en Google AI Studio desde un teléfono Android."
+
+
+### Fast AM Services — current mobility and solar listings
+https://www.fastamservices.com/productos/
+- Current catalogue lists an Infinity EB 400 electric bicycle at $869.99 (400 W motor, estimated 50–60 km range) and a portable 220 W solar panel at $234.99 before shipping. It also lists EcoFlow DELTA 3 and other power products.
+- The seller says products are for delivery in Cuba, but the public catalogue does not confirm delivery to Nueva Gerona / Isla de la Juventud specifically. Confirm the exact municipality, final delivery, stock, battery acceptance and full cost before directing a donor to checkout.
+- Filtered mobility catalogue: https://www.fastamservices.com/productos/?category=vehicle
