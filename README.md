@@ -12,7 +12,42 @@ Public site: https://paintcoder.raybg.workers.dev
 - Support is intended to improve the chance of stable work and everyday life, not to sell lessons or promise investment returns.
 - Needs: laptop; EcoFlow-type portable power station; compatible solar panel; internet/mobile data; electric bicycle for local errands/deliveries/work; dependable phone and headphones; food, clothing, shoes and other essentials; flexible financial help.
 - Laptop and portable power are the primary work-enabling needs. Confirm specifications, shipping feasibility and costs directly before anyone buys or ships equipment.
-- Publish real updates and maintain a transparency record. Never invent donations, expenses, totals, receipts, photos or outcomes. Do not display a fundraising total unless supported by a current record.
+- The $2,000 first-stage target is carried forward from the previous page as an initial goal, not a supplier quote or complete verified budget. Never invent raised totals, percentages, donations, expenses, receipts, photos or outcomes.
+
+## Plan and measurable objectives
+
+### North-star objective
+Improve Rainer's real living and working conditions in Nueva Gerona through practical in-kind support, verified financial help where a lawful and usable route exists, and wider reach. Help should be a bridge toward greater self-reliance, not a promise of income or success.
+
+### First-stage priorities
+1. A capable laptop.
+2. A dependable portable power station.
+3. Compatible solar charging and internet/mobile data.
+4. Transport (electric bicycle), phone/headphones and everyday essentials: food, clothing and shoes.
+5. Flexible support only through a verified payment route.
+
+The public $2,000 first-stage target is carried forward from the previous site. It is an initial goal, not a supplier quote or a complete verified budget. Do not publish raised totals or percentages without ledger evidence.
+
+### Main audiences to test
+- Cuban diaspora and people with practical shipping knowledge for Cuba.
+- U.S./Canadian painters, contractors and tradespeople who understand tools and work equipment.
+- Independent software builders, AI-tool and open-source communities who may offer equipment, advice or amplification.
+- Individual supporters and retirees reached through trusted introductions.
+- Creators, journalists and community leaders as distribution partners.
+
+These are hypotheses, not demographic facts. Change the priority based on actual qualified messages, offers and fulfilled support.
+
+### Milestones
+1. Public readiness: bilingual support-first homepages and donor guides; Forminit active; no unverified payment methods; truthful needs and $2,000 qualifier.
+2. Search readiness: verify Search Console property, sitemap, canonical/hreflang and indexing; monitor real queries and impressions; no thin AI-generated pages.
+3. Operational readiness: production admin setup; verify post/photo lifecycle, comment moderation, contact links, backups and both Forminit languages.
+4. First practical support: confirm exact equipment and written delivery/customs costs to Nueva Gerona; publish only genuine arrivals and ledger entries.
+5. Self-reliance: use better tools and connectivity to improve the chance of earning from work; never promise a particular outcome.
+
+### Free distribution and measurement
+Prioritize diaspora/logistics networks for physical goods, trade communities for tools and equipment, builder communities for technical support, and credible creators/journalists for reach. Use free Search Console, Cloudflare analytics and Forminit inbox data. Measure qualified offers, item arrivals, verified support and actual search impressions—not page views alone.
+
+See docs/STRATEGY.md and docs/SEO_GEO_DONOR_RESEARCH.md for the full plan and evidence.
 
 ## Stack
 - Cloudflare Workers Static Assets and a small Worker API.
@@ -40,13 +75,14 @@ Open `/admin/`: enter the private one-time setup key on first use and create a p
 
 ## Pages
 - `/` and `/es/`: support-first bilingual homepage and personal story.
+- `/ways-to-help.html` and `/es/como-ayudar.html`: bilingual donor guide covering direct purchases, shipping to the Isle of Youth, payment limitations and donor FAQs.
 - `/wall.html`: visual updates archive.
 - `/log.html`: transparency record.
 - `/admin/`: private publishing and moderation.
 - `/support.html` and `/es/apoyar.html`: retained legacy pages; their amounts/payment wording are not canonical without owner review.
 
 ## Development and release safety
-Read `AGENTS.md`, `docs/EDITORIAL_MISSION.md`, `docs/PHOTO_STORY_NOTES.md`, and `docs/PAINTCODER_BLOG_REDESIGN.md` before changes. Never deploy a feature branch to production. Use the dedicated Cloudflare Preview environment and its separate D1 database. Verify Android layout, photo upload, comments, contact settings and Forminit delivery before release. No merge or production deployment without the owner's explicit approval.
+Read `AGENTS.md`, `docs/EDITORIAL_MISSION.md`, `docs/PHOTO_STORY_NOTES.md`, `docs/STRATEGY.md`, `docs/SEO_GEO_DONOR_RESEARCH.md`, and `docs/PAINTCODER_BLOG_REDESIGN.md` before changes. Never deploy a feature branch to production. Use the dedicated Cloudflare Preview environment and its separate D1 database. Verify Android layout, photo upload, comments, contact settings and Forminit delivery before release. The owner explicitly authorized the final production release for this support-first version on 2026-12-14. This is not blanket authorization for future unrelated releases. Merge/deploy only after the current QA gates pass and the production target is confirmed.
 ## Current handoff status — 2026-12-14
 - Active correction branch: `fix/paintcoder-support-first`.
 - Draft PR #4: https://github.com/rayleblanc/paintcoder/pull/4 (targets `fix/forminit-contact`).
