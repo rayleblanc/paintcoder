@@ -101,7 +101,7 @@ See docs/STRATEGY.md and docs/SEO_GEO_DONOR_RESEARCH.md for the full plan and ev
 ## 8. Repository map
 - `index.html`, `es/index.html`: support-first bilingual homepage.
 - `ways-to-help.html`, `es/como-ayudar.html`: donor guide, shipping routes, payment caveats and FAQs.
-- `wall.html`: visual updates archive; `log.html`: transparency.
+- `wall.html`: visual updates archive; `log.html` and `es/transparencia.html`: transparency log; `js/ledger.js` renders verified public ledger entries.
 - `support.html`, `es/apoyar.html`: legacy pages; amounts/payment wording are not canonical without owner review.
 - `src/index.js`: Worker API, D1 operations, image delivery, SSR articles and sitemap.
 - `migrations/0001_paintcoder_blog.sql`: D1 schema.
@@ -116,7 +116,15 @@ See docs/STRATEGY.md and docs/SEO_GEO_DONOR_RESEARCH.md for the full plan and ev
 - `docs/PAINTCODER_BLOG_REDESIGN.md`: architecture and QA.
 - `docs/IMPLEMENTATION_LOG_2026-12-14.md`: implementation history.
 
-## 9. Privacy, accessibility and low bandwidth
+## 9. SEO, GEO and distribution
+- Keep public facts in crawlable HTML; use direct question headings, plain answers, bilingual canonical/hreflang, sitemap and internal links.
+- Use real first-person updates; no mass-produced location pages or fake testimonials.
+- Donor audiences are hypotheses: Cuban diaspora/logistics contacts; painters/contractors; independent software builders; individual supporters reached by trusted introductions; creators/journalists as distribution partners.
+- Consult docs/STRATEGY.md and docs/SEO_GEO_DONOR_RESEARCH.md before changing the audience or payment strategy.
+- Current GSC baseline is zero returned rows for the last 28 days; do not claim SEO/GEO success until actual impressions, clicks and indexing data appear.
+- Never publish an unverified payment handle, wallet, Zelle recipient, or borrowed account. Review current OFAC/provider rules before adding a payment route.
+
+## 10. Privacy, accessibility and low bandwidth
 - Do not publish exact home address, private phone, personal email, surname or sensitive personal data without explicit approval.
 - Avoid publishing photo EXIF location metadata.
 - Provide useful alt text; captions do not replace alt text.
@@ -124,7 +132,7 @@ See docs/STRATEGY.md and docs/SEO_GEO_DONOR_RESEARCH.md for the full plan and ev
 - Respect reduced motion, readable contrast and large touch targets.
 - Prioritize low-data pages, responsive image dimensions, lazy loading below the fold and minimal external requests.
 
-## 10. Deployment safety — mandatory
+## 11. Deployment safety — mandatory
 - The owner explicitly authorized the final production release for this support-first version on 2026-12-14. This is not blanket authorization for future unrelated releases. Merge/deploy only after the current QA gates pass and the production target is confirmed.
 - Never call Cloudflare production manual-build endpoint with a feature branch.
 - Use dedicated Worker Preview only; Preview must use `paintcoder-content-preview`, never production D1.
