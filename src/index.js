@@ -279,14 +279,34 @@ async function adminApi(request, env, url) {
   }
   return json({ error: 'Not found' }, 404);
 }
+async function readLimitedText(request, maxBytes) {
+  if (!request.body) return '';
+  var declared = Number(request.headers.get('Content-Length') || 0);
+  if (declared > maxBytes) return null;
+  var reader = request.body.getReader(), chunks = [], total = 0;
+  while (true) {
+    var part = await reader.read();
+    if (part.done) break;
+    total += part.value.byteLength;
+    if (total > maxBytes) {
+      try { await reader.cancel(); } catch (_) {}
+      return null;
+    }
+    chunks.push(part.value);
+  }
+  var bytes = new Uint8Array(total), offset = 0;
+  chunks.forEach(function (chunk) { bytes.set(chunk, offset); offset += chunk.byteLength; });
+  return new TextDecoder().decode(bytes);
+}
+
 async function companionApi(request, env) {
   if (request.method !== 'POST') return json({ error: 'Method not allowed' }, 405, { Allow: 'POST' });
   if (!sameOrigin(request)) return json({ error: 'Origin rejected' }, 403);
   if (!(request.headers.get('Content-Type') || '').toLowerCase().includes('application/json')) return json({ error: 'JSON required' }, 415);
 
   var raw;
-  try { raw = await request.text(); } catch (_) { return json({ error: 'Invalid request' }, 400); }
-  if (new TextEncoder().encode(raw).byteLength > 4096) return json({ error: 'Request is too large' }, 413);
+  try { raw = await readLimitedText(request, 4096); } catch (_) { return json({ error: 'Invalid request' }, 400); }
+  if (raw === null) return json({ error: 'Request is too large' }, 413);
 
   var body;
   try { body = JSON.parse(raw); } catch (_) { return json({ error: 'Invalid JSON' }, 400); }
