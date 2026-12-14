@@ -308,12 +308,12 @@ async function renderSitemap(env) {
   var urls = [
     '<url><loc>' + base + '/</loc><xhtml:link rel="alternate" hreflang="en" href="' + base + '/"/><xhtml:link rel="alternate" hreflang="es" href="' + base + '/es/"/></url>',
     '<url><loc>' + base + '/es/</loc><xhtml:link rel="alternate" hreflang="en" href="' + base + '/"/><xhtml:link rel="alternate" hreflang="es" href="' + base + '/es/"/></url>',
-    '<url><loc>' + base + '/wall.html</loc><xhtml:link rel="alternate" hreflang="en" href="' + base + '/wall.html"/><xhtml:link rel="alternate" hreflang="es" href="' + base + '/es/novedades.html"/></url>',
-    '<url><loc>' + base + '/es/novedades.html</loc><xhtml:link rel="alternate" hreflang="en" href="' + base + '/wall.html"/><xhtml:link rel="alternate" hreflang="es" href="' + base + '/es/novedades.html"/></url>',
-    '<url><loc>' + base + '/ways-to-help.html</loc><xhtml:link rel="alternate" hreflang="en" href="' + base + '/ways-to-help.html"/><xhtml:link rel="alternate" hreflang="es" href="' + base + '/es/como-ayudar.html"/></url>',
-    '<url><loc>' + base + '/es/como-ayudar.html</loc><xhtml:link rel="alternate" hreflang="en" href="' + base + '/ways-to-help.html"/><xhtml:link rel="alternate" hreflang="es" href="' + base + '/es/como-ayudar.html"/></url>',
-    '<url><loc>' + base + '/log.html</loc><xhtml:link rel="alternate" hreflang="en" href="' + base + '/log.html"/><xhtml:link rel="alternate" hreflang="es" href="' + base + '/es/transparencia.html"/></url>',
-    '<url><loc>' + base + '/es/transparencia.html</loc><xhtml:link rel="alternate" hreflang="en" href="' + base + '/log.html"/><xhtml:link rel="alternate" hreflang="es" href="' + base + '/es/transparencia.html"/></url>'
+    '<url><loc>' + base + '/wall</loc><xhtml:link rel="alternate" hreflang="en" href="' + base + '/wall"/><xhtml:link rel="alternate" hreflang="es" href="' + base + '/es/novedades"/></url>',
+    '<url><loc>' + base + '/es/novedades</loc><xhtml:link rel="alternate" hreflang="en" href="' + base + '/wall"/><xhtml:link rel="alternate" hreflang="es" href="' + base + '/es/novedades"/></url>',
+    '<url><loc>' + base + '/ways-to-help</loc><xhtml:link rel="alternate" hreflang="en" href="' + base + '/ways-to-help"/><xhtml:link rel="alternate" hreflang="es" href="' + base + '/es/como-ayudar"/></url>',
+    '<url><loc>' + base + '/es/como-ayudar</loc><xhtml:link rel="alternate" hreflang="en" href="' + base + '/ways-to-help"/><xhtml:link rel="alternate" hreflang="es" href="' + base + '/es/como-ayudar"/></url>',
+    '<url><loc>' + base + '/log</loc><xhtml:link rel="alternate" hreflang="en" href="' + base + '/log"/><xhtml:link rel="alternate" hreflang="es" href="' + base + '/es/transparencia"/></url>',
+    '<url><loc>' + base + '/es/transparencia</loc><xhtml:link rel="alternate" hreflang="en" href="' + base + '/log"/><xhtml:link rel="alternate" hreflang="es" href="' + base + '/es/transparencia"/></url>'
   ];
   posts.forEach(function (post) {
     var lastmod = post.updated_at || post.published_at, lastmodTag = lastmod ? '<lastmod>' + html(String(lastmod).slice(0, 10)) + '</lastmod>' : '';
