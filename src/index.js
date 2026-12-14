@@ -16,9 +16,9 @@ function cookie(request, name) { var raw = request.headers.get('Cookie') || ''; 
 function sameOrigin(request) { var origin = request.headers.get('Origin'); return !!origin && origin === new URL(request.url).origin; }
 async function verifyAdmin(request, env) { var sessionSecret = await secretValue(env, 'sess_key'); if (!sessionSecret) return false; var token = cookie(request, 'pc_admin'); var split = token.split('.'); if (split.length !== 2) return false; try { var payload = new TextDecoder().decode(fromBase64url(split[0])); var data = JSON.parse(payload); if (!data.exp || data.exp < Math.floor(Date.now() / 1000)) return false; var expected = base64url(await hmac(sessionSecret, split[0])); return constantTimeEqual(expected, split[1]); } catch (_) { return false; } }
 function sessionCookie(token) { return 'pc_admin=' + token + '; Path=/admin; HttpOnly; Secure; SameSite=Strict; Max-Age=' + SESSION_SECONDS; }
-async function issueSession(env) { var sessionSecret = await secretValue(env, 'session_secret'); if (!sessionSecret) throw new Error('Admin session secret is not configured'); var payload = base64url(new TextEncoder().encode(JSON.stringify({ exp: Math.floor(Date.now() / 1000) + SESSION_SECONDS }))); return payload + '.' + base64url(await hmac(sessionSecret, payload)); }
+async function issueSession(env) { var sessionSecret = await secretValue(env, 'sess_key'); if (!sessionSecret) throw new Error('Admin session secret is not configured'); var payload = base64url(new TextEncoder().encode(JSON.stringify({ exp: Math.floor(Date.now() / 1000) + SESSION_SECONDS }))); return payload + '.' + base64url(await hmac(sessionSecret, payload)); }
 function ipAddress(request) { return request.headers.get('CF-Connecting-IP') || 'unknown'; }
-async function ipKey(env, request, prefix) { var secret = await secretValue(env, 'rate_key') || await secretValue(env, 'session_secret') || 'paintcoder-rate-limit-v1'; return base64url(await hmac(secret, prefix + ':' + ipAddress(request))); }
+async function ipKey(env, request, prefix) { var secret = await secretValue(env, 'rate_key') || await secretValue(env, 'sess_key') || 'paintcoder-rate-limit-v1'; return base64url(await hmac(secret, prefix + ':' + ipAddress(request))); }
 async function rateLimit(env, request, table, maxHits, windowSeconds) {
   var key = await ipKey(env, request, table), now = Math.floor(Date.now() / 1000);
   var row = await env.DB.prepare('SELECT hits, window_started_at FROM ' + table + ' WHERE ip_hash = ?').bind(key).first();
@@ -76,18 +76,18 @@ async function setupAdmin(request, env) {
   var saltBytes = crypto.getRandomValues(new Uint8Array(16)), sessionBytes = crypto.getRandomValues(new Uint8Array(32)), rateBytes = crypto.getRandomValues(new Uint8Array(32));
   var salt = base64url(saltBytes), session = base64url(sessionBytes), rate = base64url(rateBytes), hash = await sha256hex(salt + ':' + password);
   await env.DB.batch([
-    env.DB.prepare('INSERT OR REPLACE INTO pc_setup(key,value) VALUES (?,?)').bind('admin_password_hash',hash),
-    env.DB.prepare('INSERT OR REPLACE INTO admin_secrets(key,value) VALUES (?,?)').bind('pw_salt',salt),
-    env.DB.prepare('INSERT OR REPLACE INTO admin_secrets(key,value) VALUES (?,?)').bind('session_secret',session),
-    env.DB.prepare('INSERT OR REPLACE INTO admin_secrets(key,value) VALUES (?,?)').bind('rate_limit_secret',rate),
+    env.DB.prepare('INSERT OR REPLACE INTO pc_setup(key,value) VALUES (?,?)').bind('pw_hash',hash),
+    env.DB.prepare('INSERT OR REPLACE INTO pc_setup(key,value) VALUES (?,?)').bind('pw_salt',salt),
+    env.DB.prepare('INSERT OR REPLACE INTO pc_setup(key,value) VALUES (?,?)').bind('sess_key',session),
+    env.DB.prepare('INSERT OR REPLACE INTO pc_setup(key,value) VALUES (?,?)').bind('rate_key',rate),
     env.DB.prepare("DELETE FROM pc_setup WHERE key = 'setup_key'")
   ]);
   return json({ ok: true }, 200, { 'Set-Cookie': sessionCookie(await issueSession(env)) });
 }
 async function login(request, env) {
   if (!sameOrigin(request)) return json({ error: 'Origin rejected' }, 403);
-  var storedHash = await secretValue(env, 'admin_password_hash'), salt = await secretValue(env, 'admin_password_salt');
-  if (!storedHash || !salt || !await secretValue(env, 'session_secret')) return json({ error: 'Admin access is not configured yet' }, 503);
+  var storedHash = await secretValue(env, 'pw_hash'), salt = await secretValue(env, 'pw_salt');
+  if (!storedHash || !salt || !await secretValue(env, 'sess_key')) return json({ error: 'Admin access is not configured yet' }, 503);
   if (!await rateLimit(env, request, 'admin_login_attempts', 10, 900)) return json({ error: 'Too many attempts. Try again later.' }, 429);
   var body; try { body = await request.json(); } catch (_) { return json({ error: 'Invalid request' }, 400); }
   var candidate = await sha256hex(salt + ':' + String(body.password || ''));
@@ -98,7 +98,7 @@ async function login(request, env) {
 }
 async function adminApi(request, env, url) {
   var path = url.pathname;
-  if (path === '/admin/api/status' && request.method === 'GET') return json({ setup_required: !(await secretValue(env, 'admin_password_hash')) });
+  if (path === '/admin/api/status' && request.method === 'GET') return json({ setup_required: !(await secretValue(env, 'pw_hash')) });
   if (path === '/admin/api/setup' && request.method === 'POST') return setupAdmin(request, env);
   if (path === '/admin/api/login' && request.method === 'POST') return login(request, env);
   if (path === '/admin/api/logout' && request.method === 'POST') {
