@@ -19,6 +19,7 @@ These notes describe the two photos currently attached to posts in the **Preview
 - Spanish alt/caption: “Selfi durante una jornada de trabajo; otro trabajador aparece agachado junto a una pared, concentrado en una tarea.”
 - Story angle: house painting is the hands-on work Rainer currently relies on to earn money. The photo is a glimpse of a real workday; software development is a parallel effort to build another possible source of income over time.
 - Accuracy limits: the exact task, date, location and identity/relationship of the other worker are not established by the image. Do not identify that person or claim the visible task is definitely painting if Rainer has not confirmed it.
+- Privacy check before Production: the photo visibly contains an overlaid handle/name reading “@ YADIEL HERNANDEZ”. Do not repeat it in copy. Ask Rainer whether he has permission to show that tag or whether the image should be cropped/obscured before public release.
 
 ## Publishing guidance
 - These captions are used as both alt text and visible figure captions in the current article renderer. Keep them concise and factual.
