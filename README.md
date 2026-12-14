@@ -120,9 +120,10 @@ Read `AGENTS.md`, `docs/EDITORIAL_MISSION.md`, `docs/PHOTO_STORY_NOTES.md`, `doc
 
 
 ## Distribution connectors and live release state
-- PR #4 is merged into `main`; PR #2 is closed; no open PRs were found. Latest successful Workers Build is commit `4d8295ad1d80e12aed111efe56dfa3c367f5fc01`; Production Worker version `8770c573-32a8-4404-9aca-754e24c3d78a` receives 100% traffic.
+- PR #4 is merged into `main`; PR #2 is closed; no open PRs were found. Latest successful Workers Build is commit `9c43544ba442ed7f96dbb26d6369948ec5160296`; Production Worker version `19548cde-4644-4a90-a6cd-81623c27aa86` receives 100% traffic.
 - Windsor.ai social actions are available but no Paintcoder social account is connected. The only connected social accounts are Bvelt Google Business Profiles; never publish Paintcoder's personal appeal there. Facebook Page, Instagram and Threads OAuth links are available through the connector. Facebook OAuth should be completed in Chrome/Safari, not the ChatGPT Android in-app browser.
 - Once an appropriate account is connected, ChatGPT can publish directly through Windsor.ai after the owner approves the exact caption/media/target. Canva can create editable campaign assets; it does not publish to social accounts itself.
 - Gmail can be used for approved one-to-one outreach. Resend's only verified domain is `bvelt.app`; do not use it as Paintcoder sender identity. No Paintcoder GA4 property is connected. Search Console currently returns zero query/page and sitemap rows in its 30-day available history.
 
 - Ogbesa also lists complete solar bundles delivered to the Isle: River 2 + 45 W panel ($400), Delta 3 Classic + 110 W panel ($899), and Delta 3 Classic + 220 W panel ($1,160). These are seller-listed prices; reconfirm before purchase.
+- Metricool's official ChatGPT connector was suggested on 2026-12-14 but is not connected yet. Its Free plan currently allows 1 brand, 20 published posts/month, 30 days of analytics and no credit card; LinkedIn and X are excluded. Use it as the zero-cost social scheduler once the user connects it. ChatGPT setup is documented on the web; Android-specific setup is not documented, so mobile availability must be verified rather than assumed.
