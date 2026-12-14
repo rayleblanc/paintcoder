@@ -246,6 +246,8 @@ export default {
   async fetch(request, env) {
     var url = new URL(request.url);
     try {
+      if (request.method === 'GET' && url.pathname === '/support.html') return Response.redirect(new URL('/ways-to-help.html', url), 301);
+      if (request.method === 'GET' && url.pathname === '/es/apoyar.html') return Response.redirect(new URL('/es/como-ayudar.html', url), 301);
       if (url.pathname === '/sitemap.xml' && request.method === 'GET') return await renderSitemap(env);
       if (url.pathname.startsWith('/admin/api/')) return await adminApi(request, env, url);
       if (url.pathname.startsWith('/api/')) return await publicApi(request, env, url);
