@@ -3,12 +3,12 @@
 Context for any AI agent (Claude, Gemini/AI Studio, ChatGPT, Codex, etc.) that continues this project. Update this file whenever a decision changes.
 
 ## What this is
-Paintcoder is a static, ultra-light fundraising + build-log site for **Rainer** (36, house painter and self-taught "vibecoder", Nueva Gerona, Isla de la Juventud, Cuba). He lives with his mother, has about two teeth left, works only from an Android phone, has ~3 hours of electricity a day and ~200 KB of usable, expensive internet.
+Paintcoder is a static, ultra-light fundraising + build-log site for **Rainer** (36, house painter and self-taught "vibecoder", Nueva Gerona, Isla de la Juventud, Cuba). He works primarily from an Android phone, has ~3 hours of electricity a day and about 200 kb/s usable internet connection.
 
 ## Objective
 Get him out of survival mode through shipped items first, money second.
 - **Most wanted (in-kind): a laptop and a portable power station (EcoFlow type).** Also: phone, solar panel, headphones, e-bike (delivery jobs), food, clothes, shoes.
-- Money stages: $600 (laptop + power), $2,000 (take-off: internet, dental work, starter stock for a small buy-and-sell business in Havana), $5,000 (runway to build and sell software full time, possibly leave Cuba). Once stable he wants to help someone in his situation.
+- Money stages: $600 (laptop + power), $2,000 (take-off: internet and essential starter resources), $5,000 (runway to build and sell software full time, possibly leave Cuba). Once stable he wants to help someone in his situation.
 - Starlink is deliberately NOT on the public page: it is not authorized in Cuba and listing it publicly could put him at risk. Handle privately if ever.
 
 ## Decisions by Rainer (2026-12-13) — keep these
@@ -16,18 +16,18 @@ Get him out of survival mode through shipped items first, money second.
 2. **Primary audience: ordinary U.S. citizens**, plus a long shot at a retiree, a wealthy person or a creator who amplifies the story (the page has a "fund a whole stage" card for that). His reasoning: Americans have more disposable income and fewer relatives to support; Cubans abroad mostly give to their own families, via sad videos, or by following an influencer. The Cuban diaspora stays as a secondary audience (it is still the best at shipping items to Cuba).
    - Honest caveat for agents: nationality is not what moves donations, reach is. Every successful appeal here depends on a story reaching people (video, a creator, a journalist). Treat "Americans first" as an assumption to test, and revisit it with real data from the ledger and messages.
 3. **In-kind first.** He believes laptop/EcoFlow gifts will work better than money. Money is still welcome.
-4. **Ways to pay**: USDT (BEP20, TRC20), Bitcoin, any other coin on request, and **Zelle through a third-party U.S. contact**. Zelle details change, so they are never published: the donor writes first and Rainer sends current details privately, confirms receipt and logs it.
+4. **Payment status**: crypto addresses are not displayed while being verified. Any Zelle details, if available, are shared privately through a U.S. contact; never imply a method is available until confirmed.
 5. **Shipping logistics**: Rainer explains them personally to each sender. The site does not publish a delivery address.
-6. **Contact**: form (Web3Forms), email, Telegram. No LLM chatbot (needs a paid backend and adds a point of failure).
+6. **Contact**: message form (Web3Forms; must be activated and tested before launch). No LLM chatbot (needs a paid backend and adds a point of failure).
 7. **Wall**: photos and posts published from `/admin/` on his phone, shown on `/wall.html` and as "Latest" on the home pages.
 
 ## Hard constraints (do not break)
-1. **Weight**: public pages under ~40 KB, no frameworks, no web fonts, no trackers, no third-party scripts (the only external call is the contact form POST). Cloudflare Pages static hosting, no build step.
+1. **Weight**: public pages under ~40 KB, no frameworks, no web fonts, no advertising trackers or marketing pixels. Cloudflare Web Analytics is the only optional first-party measurement beacon; no external chat widgets. Cloudflare Worker static assets at https://paintcoder.raybg.workers.dev. `wrangler.jsonc` defines the assets-only deployment and `.assetsignore` excludes internal docs.
 2. **Static + JSON**: content that changes lives in `data/*.json` (`site.json`, `wall.json`, `ledger.json`) and is rendered by `js/site.js`. No backend.
 3. **Editable from an Android phone** (the `/admin/` panel or GitHub web editor/app).
 4. **Bilingual**: English primary (`/`), Spanish `/es/`. Keep them in sync. `wall.html`, `log.html` are bilingual.
 5. **Honesty rule**: never invent facts, numbers, testimonials, supporters, progress, deadlines or urgency. Everything on the page must be true. Only edit amounts, supporters and logs from real data.
-6. **Privacy**: never publish his street address, phone number or surname. Contact is by form, email or Telegram handle. Photos are re-encoded in the browser (EXIF/GPS removed).
+6. **Privacy**: never publish his street address, phone number or surname. Do not publish a contact address or handle unless the owner explicitly supplies and approves it. Photos are re-encoded in the browser (EXIF/GPS removed).
 7. When asked to change code, return the full modified files, not prompts for another AI.
 8. **Commitments the page makes** (keep them true): he answers every message himself; every donation, gift and expense is logged; he posts photos of work and purchases.
 
@@ -41,10 +41,10 @@ Get him out of survival mode through shipped items first, money second.
 - `docs/STRATEGY.md` — distribution plan, psychology, post drafts, metrics.
 
 ## Placeholders to replace before launch
-`YOUR_USDT_BEP20_ADDRESS`, `YOUR_USDT_TRC20_ADDRESS`, `YOUR_BTC_ADDRESS`, `YOUR_EMAIL`, `YOUR_TELEGRAM`, `YOUR_WEB3FORMS_KEY` in both index files. If the final domain is not `https://paintcoder.pages.dev`, find/replace that string everywhere. `REPO` in `js/admin.js` must match the GitHub repo.
+`YOUR_WEB3FORMS_KEY` remains in both index files until the real form key is configured. Cryptocurrency addresses are intentionally not displayed while they are unverified. If the final domain is not `https://paintcoder.raybg.workers.dev`, find/replace that string everywhere. `REPO` in `js/admin.js` must match the GitHub repo.
 
 ## Day-to-day updates
-Use `/admin/` on the phone: new post (text EN/ES + up to 4 photos, auto-shrunk to about 100–200 KB each), progress (raised, goal, supporters), ledger entries. Each save is a commit and Cloudflare redeploys in about a minute.
+Use `/admin/` on the phone: new post (text EN/ES + up to 4 photos, resized and re-encoded on the phone), progress (raised, goal, supporters), ledger entries. Each save is a commit to the configured branch. Do not claim it is live until the GitHub-to-Cloudflare deployment path has been verified.
 
 ## Risks to keep in mind
 - Zelle: accounts that receive many third-party payments can get flagged or frozen. Use a trusted contact, keep records, and tell donors it goes through a contact.

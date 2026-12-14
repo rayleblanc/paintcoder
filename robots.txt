@@ -35,4 +35,4 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
-Sitemap: https://paintcoder.pages.dev/sitemap.xml
+Sitemap: https://paintcoder.raybg.workers.dev/sitemap.xml

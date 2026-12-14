@@ -1,0 +1,6 @@
+# Keep project documentation and build configuration out of the public asset manifest.
+*.md
+/docs/
+/wrangler.jsonc
+/.assetsignore
+/.gitignore

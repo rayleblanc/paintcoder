@@ -2,38 +2,36 @@
 
 A house painter in Cuba teaching himself to code with AI, from a phone, on 3 hours of power a day. Static site: no build, no backend, tiny pages. English first, Spanish second.
 
-Live (once deployed): https://paintcoder.pages.dev
+Current public URL: https://paintcoder.raybg.workers.dev
 
 ## Strategy in one minute
 - **Most wanted: a laptop and a portable power station (EcoFlow type).** Shipped items first, money second.
 - **Primary audience: ordinary U.S. citizens**, with a long shot at a retiree, a wealthy person or a creator who amplifies the story. The Cuban diaspora is secondary (best at logistics). This is an assumption to test: what really moves donations is reach, not nationality.
-- **Ways to pay:** USDT (BEP20, TRC20), Bitcoin, other coins on request, Zelle through a third-party U.S. contact (details shared privately because the account changes).
+- **Payment status:** crypto addresses are withheld while being verified. Ask privately about other arrangements; Zelle details, if available, are shared through a U.S. contact.
 - **Shipping:** Rainer explains it personally to each sender; no address is published.
-- **Contact:** form, email, Telegram. **Proof:** the wall (photos) and the public ledger.
+- **Contact:** message form (not live until a real Web3Forms key is installed and tested). **Proof:** the wall (photos) and the public ledger.
 - Details and ready-to-post drafts: [`docs/STRATEGY.md`](docs/STRATEGY.md). Rules for AI agents: [`AGENTS.md`](AGENTS.md).
 
-## Deploy on Cloudflare Pages (free)
-1. Cloudflare dashboard, Workers & Pages, Create, Pages, Connect to Git, pick this repo.
-2. Framework preset: None. Build command: empty. Output directory: `/`.
-3. Project name `paintcoder` gives `paintcoder.pages.dev`. If taken, pick another and find/replace `https://paintcoder.pages.dev` in all files.
+## Deploy on the existing Cloudflare Worker (free)
+The live public URL is `https://paintcoder.raybg.workers.dev`. The existing Worker serves static assets. The repository now includes `wrangler.jsonc` and `.assetsignore`. Cloudflare Workers Builds has a GitHub configuration for this repo and `main`; confirm the Cloudflare GitHub App authorization and a successful push-triggered build before relying on automatic publishing.
 
 ## Before launch
-- [ ] Replace `YOUR_USDT_BEP20_ADDRESS`, `YOUR_USDT_TRC20_ADDRESS`, `YOUR_BTC_ADDRESS`, `YOUR_EMAIL`, `YOUR_TELEGRAM` in `index.html` and `es/index.html`.
-- [ ] Contact form: create a free key at web3forms.com using your email and replace `YOUR_WEB3FORMS_KEY` in both index files.
+- [ ] Only add cryptocurrency addresses after verifying the wallet and exact network. Do not show placeholders as payment options.
+- [ ] Contact form: create a Web3Forms key and replace `YOUR_WEB3FORMS_KEY` in both home pages, then test delivery to the intended inbox.
 - [ ] Send a tiny test transaction to each address and confirm it arrives.
 - [ ] Upload `assets/me.jpg` (real photo painting a house), `assets/og.png` (1200x630) and the QR images (`qr-bep20.png`, `qr-trc20.png`, `qr-btc.png`, exported from your wallet app).
 - [ ] Open the site on your phone with your real connection and check it loads fast.
 
 ## Post photos and updates from your phone (the wall)
 1. GitHub, Settings, Developer settings, Personal access tokens, Fine-grained tokens, Generate new token. Repository access: only `paintcoder`. Permissions, Repository: **Contents: Read and write**. Choose the longest expiry.
-2. Open `https://paintcoder.pages.dev/admin/`, paste the token once (it stays in that phone's browser).
-3. Write a post (English, and Spanish if you want), pick up to 4 photos, tap Post. Photos are shrunk on the phone before upload, so they cost little data.
-4. The same page updates the progress bar and the ledger. Changes are live in about a minute.
+2. Open `https://paintcoder.raybg.workers.dev/admin/`, paste the token for this browser session only.
+3. Write a post (English, and Spanish if you want), pick up to 4 photos, preview/remove/reorder them, add descriptive alt text, and tap Publish. Photos are resized and re-encoded on the phone before upload.
+4. The same page updates the progress bar and ledger on the configured Git branch. A change is public only after the Cloudflare build finishes successfully.
 
 Fallback: edit `data/wall.json` and upload images to `assets/wall/` with the GitHub app or website.
 
 ## Optional: live chat
-A real-time chat widget (for example Tawk.to, free) can be added later, loaded only when a visitor taps "Chat", so the page stays light. The default is the form + email + Telegram, which work without extra accounts.
+A real-time chat widget (for example Tawk.to, free) can be added later, loaded only when a visitor taps "Chat", so the page stays light. The current default is the message form; it is not live until a valid provider key is configured and tested.
 
 ## Docs
 - [`AGENTS.md`](AGENTS.md): context, decisions and rules for any AI continuing this project.
