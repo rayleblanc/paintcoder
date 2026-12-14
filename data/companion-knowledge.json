@@ -1,14 +1,24 @@
 {
-  "version": 2,
+  "version": 3,
   "updated": "2026-12-14",
   "profile": {
     "name": "Rainer",
     "age": 36,
     "location": "Nueva Gerona, Isla de la Juventud, Cuba",
-    "work": ["House painting", "Self-taught software development"],
-    "devices": ["Android phone"],
+    "work": [
+      "House painting",
+      "Self-taught software development"
+    ],
+    "devices": [
+      "Android phone"
+    ],
     "conditions_note": "Approximately three hours of electricity on a typical day and about 200 kb/s internet; estimates, not guarantees.",
-    "not_claiming": ["Extreme poverty", "Starvation", "Registered charity status", "Tax-deductible donations"]
+    "not_claiming": [
+      "Extreme poverty",
+      "Starvation",
+      "Registered charity status",
+      "Tax-deductible donations"
+    ]
   },
   "priorities": [
     "Capable laptop for software and practical work",
@@ -31,10 +41,58 @@
     }
   },
   "faq_intents": {
-    "story": ["who", "story", "cuba", "isla", "painter", "historia", "quién", "dónde"],
-    "needs": ["need", "laptop", "power", "solar", "internet", "prioridad", "necesidad", "ayuda más"],
-    "crypto": ["btc", "bitcoin", "usdt", "crypto", "wallet", "address", "bep-20", "red"],
-    "contact": ["contact", "email", "telegram", "message", "contacto", "mensaje", "formulario"]
+    "story": [
+      "who",
+      "story",
+      "cuba",
+      "isla",
+      "painter",
+      "historia",
+      "quién",
+      "dónde"
+    ],
+    "needs": [
+      "need",
+      "laptop",
+      "power",
+      "solar",
+      "internet",
+      "prioridad",
+      "necesidad",
+      "ayuda más"
+    ],
+    "crypto": [
+      "btc",
+      "bitcoin",
+      "usdt",
+      "crypto",
+      "wallet",
+      "address",
+      "bep-20",
+      "red"
+    ],
+    "contact": [
+      "contact",
+      "email",
+      "telegram",
+      "message",
+      "contacto",
+      "mensaje",
+      "formulario"
+    ],
+    "shipping": [
+      "shipping",
+      "ship",
+      "delivery",
+      "customs",
+      "battery",
+      "batteries",
+      "envio",
+      "enviar",
+      "aduana",
+      "aduanas",
+      "entrega"
+    ]
   },
   "rules": [
     "Never invent facts, hardship, or received amounts",
@@ -42,5 +100,35 @@
     "Personal support request, not a charity",
     "No LLM call on page load",
     "One proactive invitation per session maximum"
-  ]
+  ],
+  "answers": {
+    "en": {
+      "story": "Rainer is 36 and lives in Nueva Gerona, Isla de la Juventud, Cuba. He paints houses to support himself and teaches himself software development, often from an Android phone. Paintcoder is his personal support page and visual diary, not a registered charity.",
+      "needs": "The two highest-impact priorities are a capable laptop and a reliable portable power station. Other needs include compatible solar charging, connectivity, local transport, a dependable phone and everyday essentials. No specific model or total budget is confirmed here.",
+      "shipping": "Please contact Rainer before buying or sending anything. Confirm the exact item, carrier, battery rules, customs, total cost and final delivery to the Isle of Youth. Recipient details are shared privately; no home address is published.",
+      "crypto": "Bitcoin is accepted on the native Bitcoin network only. USDT is accepted on BNB Smart Chain (BEP-20) only. BTC address: bc1q39rtf7w2jm5c2ttag28rykxvgt6p6l4q86etqj. USDT address: 0x533Fb6fb014421852184DB97e6b6E5Ae2f08D207. Verify the asset, network and full address before sending; transfers are generally irreversible.",
+      "contact": "A short private message is the best next step for questions, a specific offer or shipping coordination. Use the contact form on the homepage."
+    },
+    "es": {
+      "story": "Rainer tiene 36 años y vive en Nueva Gerona, Isla de la Juventud, Cuba. Pinta casas para mantenerse y aprende desarrollo de software por su cuenta, a menudo desde un teléfono Android. Paintcoder es su página personal de apoyo y diario visual; no es una organización benéfica registrada.",
+      "needs": "Las dos prioridades de mayor impacto son una laptop capaz y una estación de energía portátil fiable. También hacen falta carga solar compatible, conectividad, transporte local, un teléfono fiable y artículos esenciales. Aquí no hay un modelo ni un presupuesto total confirmado.",
+      "shipping": "Contacta con Rainer antes de comprar o enviar algo. Hay que confirmar el artículo exacto, la agencia, las reglas para baterías, aduana, coste total y entrega final en la Isla de la Juventud. Los datos del destinatario se comparten en privado; no se publica una dirección particular.",
+      "crypto": "Bitcoin se acepta únicamente en la red Bitcoin nativa. USDT se acepta únicamente en BNB Smart Chain (BEP-20). Dirección BTC: bc1q39rtf7w2jm5c2ttag28rykxvgt6p6l4q86etqj. Dirección USDT: 0x533Fb6fb014421852184DB97e6b6E5Ae2f08D207. Verifica el activo, la red y la dirección completa antes de enviar; las transferencias suelen ser irreversibles.",
+      "contact": "Un mensaje privado breve es el mejor siguiente paso para preguntas, ofertas concretas o coordinar un envío. Usa el formulario de contacto de la portada."
+    }
+  },
+  "action_labels": {
+    "en": {
+      "story": "Read the story",
+      "needs": "See the needs",
+      "help": "Ways to help",
+      "contact": "Contact Rainer"
+    },
+    "es": {
+      "story": "Leer la historia",
+      "needs": "Ver necesidades",
+      "help": "Cómo ayudar",
+      "contact": "Contactar a Rainer"
+    }
+  }
 }
