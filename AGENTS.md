@@ -177,3 +177,13 @@ See docs/STRATEGY.md and docs/SEO_GEO_DONOR_RESEARCH.md for the full plan and ev
 
 - Ogbesa product options now include solar bundles: River 2 + 45 W panel ($400), Delta 3 Classic + 110 W panel ($899), and Delta 3 Classic + 220 W panel ($1,160). Treat these as seller listings, not guaranteed quotes; verify stock, route and total.
 - Metricool's official ChatGPT connector was suggested on 2026-12-14 but is not connected yet. Its Free plan currently allows 1 brand, 20 published posts/month, 30 days of analytics and no credit card; LinkedIn and X are excluded. Use it as the zero-cost social scheduler once the user connects it. ChatGPT setup is documented on the web; Android-specific setup is not documented, so mobile availability must be verified rather than assumed.
+
+
+## Shipping directory, SEO/GEO and donor acquisition rules (2026-12-14)
+- Keep a broad international shipping directory. Do not make the direct Miami–Isle route the site's main message. Organize by sender origin and clearly distinguish direct Isle delivery from Havana plus onward delivery.
+- Current agency candidates and known caveats are recorded in README.md and docs/SEO_GEO_DONOR_RESEARCH.md. Keep links official where possible; directory pages are discovery tools only. Verify each provider's current destination, exact product restrictions, battery Wh, customs, insurance, last mile and total quote before stating an item can arrive.
+- Do not treat DimeCuba as confirmed Isle delivery: its main shipping page says the Isle is excluded, while a separate editorial article says otherwise. Cubamia Express excludes the Isle from Express service; Directo a Cuba says power stations above 100 Wh are sea-only. Preserve these distinctions.
+- SEO/GEO content must answer actual questions plainly, include country of origin and exact destination, be bilingual where practical, include visible updated dates and structured data only for visible factual content. Do not invent keyword volumes. GSC returned zero Paintcoder search rows for the last 28 days.
+- Donor psychology: trust, specific use of funds, identity, transparent status, consistent updates and shareability matter. Be candid, not manipulative. No fake crisis, false scarcity, invented receipts, false charity status, false social proof or guaranteed outcomes.
+- Primary audiences are diaspora/relatives and people who already send packages to Cuba, especially US/Florida, Canada, Spain and EU. Product Hunt is not a primary channel for a personal support request.
+- Before public social publishing, approve exact copy, image, account and destination. Use social connectors directly after OAuth; never publish to Bvelt business profiles.
