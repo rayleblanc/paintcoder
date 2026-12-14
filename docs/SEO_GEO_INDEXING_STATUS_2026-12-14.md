@@ -83,3 +83,15 @@ A fresh public fetch of the isolated PR preview confirmed:
 - The dynamic post renderer emits `BlogPosting` JSON-LD and per-language canonical metadata.
 
 This verifies the branch/preview implementation, not the deployed production site. The production canonical mismatch remains until an approved release.
+
+
+## Final release and search submission — 2026-12-14
+
+- PR #5 was marked ready, passed GitHub Actions QA run #17, and was squash-merged into `main` as commit `f2205d83d7d4feb15b121b369d220e4e637d6303`. The post-merge GitHub QA run #18 also completed successfully.
+- Cloudflare Workers Build `00b06edd-bb53-4b3a-9890-53d83c2a5c30` completed successfully. Production deployment `a1373f62-3839-4dc0-8773-a5786c474863`, Worker version `186bdd05-87d5-4361-91b1-badd2ac7bed7`, now receives 100% traffic. Version metadata independently confirms the production D1 binding is `paintcoder-content` (`f65c5f13-5bf7-411f-9521-53489b583d71`), not Preview D1.
+- Live Production now serves a 10-URL extensionless canonical sitemap, including `/es/novedades`; the old redirected `.html` aliases are no longer listed. The Spanish updates page returns successfully.
+- The IndexNow verification key file is publicly readable at the root. GitHub Actions workflow run #1 (`Paintcoder IndexNow`) completed successfully: it verified the deployed key and submitted the 10 canonical URLs to IndexNow. This is a discovery notification, not proof of indexing.
+- Google Search Console UI: sitemap resubmission for `/sitemap.xml` was accepted; status is “Correcto”. The current UI still reports 9 discovered pages and 0 videos while Google processes the new 10-URL sitemap.
+- URL Inspection of the English homepage confirms it is already indexed; the live test passed and Google reports the URL is available and indexable. The manual “Request indexing” click was blocked by the daily quota (“Cuota superada”), so no new manual request was submitted. Retry after quota reset if useful.
+- Production `/admin/api/status` still returns `setup_required: true`. The owner must complete the private first-run setup directly in `/admin/` with the one-time setup key, a password of at least 24 characters and an authenticator. Never retrieve or expose the key in chat or repository files.
+- No photos or new personal stories were published. Preview photos remain excluded until third-party consent/redaction and owner approval.
