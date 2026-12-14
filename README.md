@@ -9,17 +9,17 @@ Live (once deployed): https://paintcoder.raybg.workers.dev
 - **Primary audience: ordinary U.S. citizens**, with a long shot at a retiree, a wealthy person or a creator who amplifies the story. The Cuban diaspora is secondary (best at logistics). This is an assumption to test: what really moves donations is reach, not nationality.
 - **Ways to pay:** USDT (BEP20, TRC20), Bitcoin, other coins on request, Zelle through a third-party U.S. contact (details shared privately because the account changes).
 - **Shipping:** Rainer explains it personally to each sender; no address is published.
-- **Contact:** form, email, Telegram. **Proof:** the wall (photos) and the public ledger.
+- **Contact:** message form (not live until a real Web3Forms key is installed and tested). **Proof:** the wall (photos) and the public ledger.
 - Details and ready-to-post drafts: [`docs/STRATEGY.md`](docs/STRATEGY.md). Rules for AI agents: [`AGENTS.md`](AGENTS.md).
 
 ## Deploy on the existing Cloudflare Worker (free)
 1. Cloudflare dashboard, Workers & Pages, Create, Pages, Connect to Git, pick this repo.
 2. Framework preset: None. Build command: empty. Output directory: `/`.
-3. Project name `paintcoder` gives `paintcoder.pages.dev`. If taken, pick another and find/replace `https://paintcoder.raybg.workers.dev` in all files.
+The live public URL is `https://paintcoder.raybg.workers.dev`. The existing Worker serves static assets. The repository still needs a reproducible Worker source/config and deployment workflow.
 
 ## Before launch
-- [ ] Replace `YOUR_USDT_BEP20_ADDRESS`, `YOUR_USDT_TRC20_ADDRESS`, `YOUR_BTC_ADDRESS`, `YOUR_EMAIL`, `YOUR_TELEGRAM` in `index.html` and `es/index.html`.
-- [ ] Contact form: create a free key at web3forms.com using your email and replace `YOUR_WEB3FORMS_KEY` in both index files.
+- [ ] Only add cryptocurrency addresses after verifying the wallet and exact network. Do not show placeholders as payment options.
+- [ ] Contact form: create a Web3Forms key and replace `YOUR_WEB3FORMS_KEY` in both home pages, then test delivery to the intended inbox.
 - [ ] Send a tiny test transaction to each address and confirm it arrives.
 - [ ] Upload `assets/me.jpg` (real photo painting a house), `assets/og.png` (1200x630) and the QR images (`qr-bep20.png`, `qr-trc20.png`, `qr-btc.png`, exported from your wallet app).
 - [ ] Open the site on your phone with your real connection and check it loads fast.
