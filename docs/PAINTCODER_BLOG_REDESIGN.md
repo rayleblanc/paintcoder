@@ -36,6 +36,7 @@ D1 tables:
 - comment_rate_limits: HMAC-derived IP buckets; no raw IP storage.
 - site_settings: owner-approved WhatsApp, Telegram and email values.
 - admin_login_attempts: login rate limiting.
+- pc_setup: one-time setup key, salted password hash and Worker-generated HMAC keys; never expose this table through public APIs.
 
 No R2 is used. D1 Free currently documents 500 MB per database, 5 GB total account storage, 5 million rows read/day, 100,000 rows written/day, and 2 MB maximum BLOB/row size. Workers Free currently documents 100,000 requests/day. Re-check official Cloudflare limits before any scale-related change.
 
@@ -66,4 +67,4 @@ The former homepage remains available at /support.html and /es/apoyar.html. Exis
 - Two D1 databases created and schema/initial post seeded.
 - Implementation branch is isolated from main.
 - No production deployment or merge is authorized.
-- Preview build, browser QA, admin secret setup, photo upload, comment moderation and mobile QA remain release gates.
+- Latest Preview build, browser QA, first-run admin setup, photo upload, comment moderation and mobile QA remain release gates.
