@@ -72,6 +72,7 @@ test("all four public entry points load the Companion stylesheet and script", ()
 
 test("Companion restores keyboard focus when opened and closed", () => {
   const source = readFileSync(new URL("../js/companion.js", import.meta.url), "utf8");
-  assert.match(source, /querySelector\('\.pc-comp-input'\)[\s\S]{0,180}input\.focus/);
+  assert.match(source, /panel\.setAttribute\('tabindex', '-1'\)/);
+  assert.match(source, /panel\.focus\(/);
   assert.match(source, /launcher\.focus\(\)/);
 });
