@@ -86,3 +86,5 @@ Do not merge or claim the project is complete until:
 - Canva search found no existing Paintcoder designs. Figma account connection is active, but no Paintcoder design file was supplied or located; do not create a new design or change the site's visual system without a concrete design task.
 
 - Preview-build QA found the precise Wrangler error: `npx wrangler preview` requires a top-level `previews` object. Added an empty `previews: {}` block to `wrangler.jsonc` while preserving existing `preview_urls`, static asset directory and production deploy command. Re-run the preview build before considering the change validated.
+
+- Preview build asset-manifest QA exposed an existing static-assets hygiene issue: with `assets.directory: "."`, Wrangler detected files under `.git/` and `.wrangler/` for upload. Extended `.assetsignore` to exclude Git metadata, Wrangler cache, GitHub workflow metadata, dependencies, local environment/secret files and editor metadata. Re-run the preview build and inspect its asset manifest before release.
