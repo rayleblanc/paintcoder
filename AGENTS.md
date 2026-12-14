@@ -174,3 +174,5 @@ See docs/STRATEGY.md and docs/SEO_GEO_DONOR_RESEARCH.md for the full plan and ev
 - Canva is connected and can create editable social campaign assets, but it is not a social publishing connection. Use it for design assets; Windsor.ai publishes after social accounts are linked.
 - Gmail can support individually addressed outreach after recipients and message are approved. Resend currently has only `bvelt.app` verified, not a Paintcoder sender domain; do not send Paintcoder outreach through Bvelt's domain.
 - Search Console is connected for Paintcoder but returned zero Search Analytics rows and zero sitemap rows within the available 30-day window. GA4 has no Paintcoder property connected (only Bvelt, ekorosales-gardens and localflowpro-20e3d). Cloudflare Web Analytics beacon is installed on public pages.
+
+- Ogbesa product options now include solar bundles: River 2 + 45 W panel ($400), Delta 3 Classic + 110 W panel ($899), and Delta 3 Classic + 220 W panel ($1,160). Treat these as seller listings, not guaranteed quotes; verify stock, route and total.
