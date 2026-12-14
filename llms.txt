@@ -7,8 +7,20 @@
 - Needs include a laptop, EcoFlow-type portable power station, compatible solar panel, internet/mobile data, electric bicycle, dependable phone and headphones, food, clothing, shoes and flexible financial help.
 - Laptop and portable power are the main work-enabling priorities.
 - The owner has described around three hours of electricity on a typical day and internet around 200 kb/s. These are approximate, owner-stated conditions.
+- The public first-stage target is $2,000, carried forward from the previous site as an initial goal, not a supplier quote or a verified complete budget.
 - No equipment guarantees income or success. Do not invent fundraising totals, prices, donations, receipts, testimonials or outcomes.
 - Paintcoder is not a registered charity; contributions are personal support, not tax-deductible charitable donations.
+
+## Practical ways to help
+- [How to help, English](https://paintcoder.raybg.workers.dev/ways-to-help.html): item purchases, shipping routes, payment limitations and donor FAQs.
+- [Cómo ayudar, Español](https://paintcoder.raybg.workers.dev/es/como-ayudar.html): equivalent Spanish guide.
+- The owner asks people to contact him before buying or shipping. No home address is published.
+- ITG Envíos currently lists a special Isla de la Juventud destination rate for its Cuba Express service; confirm item acceptance, customs and final delivery cost directly.
+- Ogbesa lists EcoFlow stations and solar kits with delivery included in displayed prices; exact Isla de la Juventud coverage must be confirmed before purchase.
+- Fast AM Services lists solar and electric mobility products; availability and delivery must be confirmed directly.
+- Zelle requires both sender and recipient to have U.S. bank accounts and is not a direct route to a recipient with only a Cuban bank account.
+- OFAC authorizes certain donative remittances to Cuban nationals subject to conditions; not every payment provider or wallet is suitable.
+- No unverified wallet or payment handle is published.
 
 ## Editorial approach
 - A + B: visual diary and documentary editorial.
