@@ -279,3 +279,8 @@ The latest live `get_connectors(include_not_yet_connected=true)` check returned:
 - Google Search Console accepted the sitemap submission but reports Could not fetch and zero discovered pages. A separate external fetch retrieved the sitemap; do not claim Google indexing is complete.
 - Google URL Inspection reports the homepage indexed. Clean canonical pages tested in Search Console are live-fetchable and indexable, but not yet discovered/indexed. Manual requests were blocked by Google's daily quota.
 - The finish branch contains updated dynamic sitemap paths and lastmod, Open Graph/Twitter metadata, bilingual entity markup, refreshed llms.txt and retrieval-vs-training crawler rules. Release only after CI and the existing admin security/upload/contact release gates are satisfied.
+
+
+## Latest SEO/GEO indexing verification — 2026-12-14
+
+See [`docs/SEO_GEO_INDEXING_STATUS_2026-12-14.md`](docs/SEO_GEO_INDEXING_STATUS_2026-12-14.md) for the live Search Console result: Google fetched the sitemap (9 submitted URLs, 0 errors, 0 warnings; last download 09:38 UTC), while the last-28-day Search Analytics read returned no rows. This is not proof that no URLs are indexed. The Search Console connector is read-only for URL inspection; no new manual request-indexing action was submitted, and the previously exhausted daily quota must be rechecked after reset. Bing Webmaster Tools/IndexNow are not yet configured. PR #5 contains the clean extensionless dynamic sitemap, Spanish updates path and post `lastmod` values; do not treat CI success as production deployment or bypass the remaining release gates.
