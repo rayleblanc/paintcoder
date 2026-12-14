@@ -301,3 +301,14 @@ Mirror of public policy — keep in sync with AGENTS.md and live pages:
 - [x] Add regression tests for all four page asset references and focus behavior.
 - [x] GitHub Actions run #89 passed the final branch head, including deterministic tests, local D1 HTTP smoke tests and Wrangler dry-run.
 - [ ] Physical-device mobile/keyboard check and one controlled production-origin request remain before closing C1/C2.
+
+
+### C3 provider cascade implementation — 2026-12-14
+
+- [x] Researched current official Groq, Gemini Developer API, OpenRouter and Cloudflare Workers AI limits/model docs; matrix and routing policy: `docs/COMPANION_AI_PROVIDER_MATRIX_2026-12-14.md`.
+- [x] Added `src/companion-ai.mjs` with deterministic FAQ-first routing, provider-specific adapters, per-provider D1 daily counters, cooldown/circuit behavior, short deadlines, output bounds, email/phone redaction, and at most two provider attempts per visitor turn.
+- [x] Added provider order Groq → Cloudflare Workers AI → Gemini → OpenRouter; order and model IDs can be overridden with Worker vars. Cloudflare GLM-4.7-Flash is the no-key fallback.
+- [x] Added Workers AI binding and enabled the feature flag. Static FAQ chips remain deterministic and do not call a model. Unknown free-text questions alone enter the cascade.
+- [x] Added a visitor-facing notice that questions may be processed by external AI providers and warns against sending credentials, wallet recovery phrases, payment details or sensitive personal information.
+- [x] Added tests for provider order, PII redaction, response extraction, Cloudflare fallback, feature flag, provider failure fallback and exhausted daily budget.
+- [ ] Run CI and review the PR. Confirm the first live inference and provider usage counters after deployment; never test against the preview URL while it is bound to production D1.
