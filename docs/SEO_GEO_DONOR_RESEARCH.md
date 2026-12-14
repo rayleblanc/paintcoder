@@ -105,6 +105,8 @@ No home address is published. The donor must contact Rainer before purchase or s
 - Zelle's official FAQ says both sender and recipient need U.S. bank accounts. It is not a direct payment route for a recipient who only has a Cuban bank account.
 - OFAC FAQ 732 describes categories of remittances authorized to Cuba, including donative remittances to Cuban nationals, subject to exclusions and conditions. The payment provider must also be able to process the underlying transaction lawfully.
 - OFAC FAQ 1090 says digital remittances can be used only where the underlying remittance is authorized and the digital payment provider qualifies under the regulations.
+- Effective September 30, 2026, OFAC also prohibits direct or indirect financial transactions involving entities on the Cuba Restricted List. Donors and providers must check whether an intermediary or recipient entity is restricted; a transfer being technically possible does not establish that it is authorized. See FAQs 734, 735, 756 and 1271.
+- GoFundMe does not pay out to Cuba. An organizer in a supported country must meet that country's identity, residence and bank requirements and explain the transfer plan; GoFundMe says some donations originating from Cuba may not process. Never use borrowed identity or account details.
 - Western Union's current U.S. Cuba service page says only non-commercial family remittances are allowed; do not assume it is suitable for this personal appeal.
 - GoFundMe does not pay out to Cuba. A supported-country organizer must meet that country's identity, residency and bank requirements and transparently explain the transfer plan; GoFundMe also warns some donations originating from Cuba may not process.
 - Do not publish third-party payment accounts, borrowed identities, unverified crypto addresses or methods whose terms do not allow the transaction.
@@ -130,6 +132,9 @@ Track: Search Console impressions/clicks/queries/indexing; qualified messages an
 - Michigan consumer protection — crowdfunding due diligence: https://www.michigan.gov/consumerprotection/protect-yourself/consumer-alerts/charities/crowdfunding
 - OFAC FAQ 732: https://ofac.treasury.gov/faqs/732
 - OFAC FAQ 1090: https://ofac.treasury.gov/faqs/all-faqs
+- OFAC FAQs 734, 735 and 756 (Cuba Restricted List and digital payment platform rules): https://ofac.treasury.gov/faqs/734 · https://ofac.treasury.gov/faqs/735 · https://ofac.treasury.gov/faqs/756
+- OFAC FAQ 1271 (September 2026 amendments): https://ofac.treasury.gov/faqs/1271
+- OFAC FAQ 1253 (General License 1): https://ofac.treasury.gov/faqs/1253
 - Zelle international use: https://www.zelle.com/faq/can-i-use-zelle-internationally
 - GoFundMe supported countries: https://support.gofundme.com/hc/en-us/articles/360001972748-Countries-supported-on-GoFundMe
 - GoFundMe fundraising for unsupported countries: https://support.gofundme.com/hc/en-us/articles/115010242608-Raising-funds-for-someone-in-an-unsupported-country
