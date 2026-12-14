@@ -1,40 +1,49 @@
 # Paintcoder
 
-A personal, bilingual journal about painting, technology, projects, photography and learning in public. The visual direction is an editorial journal blended with a creator's notebook.
+Paintcoder is a **personal support page and visual diary**, not a course business, painting-services storefront, or vibecoding portfolio. Its purpose is to explain Rainer's real situation in Nueva Gerona, Isla de la Juventud, Cuba; make practical needs visible; invite direct conversation; and document genuine progress and the use of support.
+
+The editorial approach is **A + B: visual diary + documentary editorial**. Photographs and first-person stories should make the person and circumstances understandable. The site must be emotionally clear without inventing hardship, overstating outcomes, or using manipulative claims.
 
 Public site: https://paintcoder.raybg.workers.dev
 
+## What the site must communicate
+- Rainer paints houses to earn a living and is self-teaching software development using an Android phone.
+- Current owner-stated constraints: around three hours of electricity on a typical day and internet around 200 kb/s. Treat these as approximate, changeable conditions.
+- Support is intended to improve the chance of stable work and everyday life, not to sell lessons or promise investment returns.
+- Needs: laptop; EcoFlow-type portable power station; compatible solar panel; internet/mobile data; electric bicycle for local errands/deliveries/work; dependable phone and headphones; food, clothing, shoes and other essentials; flexible financial help.
+- Laptop and portable power are the primary work-enabling needs. Confirm specifications, shipping feasibility and costs directly before anyone buys or ships equipment.
+- Publish real updates and maintain a transparency record. Never invent donations, expenses, totals, receipts, photos or outcomes. Do not display a fundraising total unless supported by a current record.
+
 ## Stack
-- Cloudflare Workers Static Assets for the lightweight public website.
-- Cloudflare Worker API for posts, comments, image delivery and admin actions.
-- Cloudflare D1 (free tier) for content, compressed photo BLOBs, comments and public contact settings.
-- Plain HTML, CSS and vanilla JavaScript. No framework or external web fonts.
-- Forminit for the existing private contact form (ID: ujh1gi1e8xa).
+- Cloudflare Workers Static Assets and a small Worker API.
+- Cloudflare D1 for posts, compressed photos, comments and contact settings.
+- Plain HTML, CSS and vanilla JavaScript; no framework, external web fonts, paid services or card-required services.
+- Preserve existing Forminit contact form ID `ujh1gi1e8xa`, SDK, handler and field names.
 
 ## Publish from Android
-Open https://paintcoder.raybg.workers.dev/admin/:
-1. On first use, enter the one-time setup key supplied privately and create a password of at least 24 characters. Save it in a password manager. Later visits use that password to sign in.
-2. Write the English and Spanish versions of a story.
-3. Select up to four photos. The browser resizes and re-encodes them before upload.
-4. Choose Publish now or Save as draft.
-5. Review comments and approve only the ones you want public.
-6. Add WhatsApp, Telegram and email links in Contact links. Empty links stay hidden.
+Open `/admin/`: enter the private one-time setup key on first use and create a password of at least 24 characters; write English and Spanish stories; select up to four real photos; publish or save draft; moderate comments; configure WhatsApp, Telegram and email. Normal publishing needs no GitHub token or manual repository edit.
 
-No GitHub token or manual repository edit is required for normal publishing.
+## Content and photo rules
+- Use owner-supplied authentic photographs only. Never generate or source stock imagery to depict Rainer, his home, work, living conditions, gifts or supporters.
+- Every photo needs accurate alt text, a short caption describing what is visibly shown, and a first-person story only when the owner supplied enough context.
+- Never infer date, location, identity, hardship, purchase, recipient or event from an image alone. Ask for missing context.
+- Avoid making painting or software instruction the product. Those activities are parts of real life and evidence of effort, not courses being sold.
+- Mobile layout: one column for need cards and story cards; consistent image ratios; even spacing; no oversized featured card that looks lopsided with one or two posts.
+- English primary; Spanish must contain equivalent information and calls to action.
 
 ## Data and privacy
-- Production D1: paintcoder-content.
-- Preview D1: paintcoder-content-preview.
-- Photos are stored in D1, not R2. Each compressed image must remain below 1.8 MB.
-- Public comments are moderated. Visitor emails are not collected in the comment form.
-- Admin sessions use signed HttpOnly cookies. The one-time setup key is deleted after setup; only a salted password hash and server-side HMAC keys remain in the private D1 pc_setup table. No credentials are committed to GitHub.
+- Production D1: `paintcoder-content`; Preview D1: `paintcoder-content-preview`.
+- Photos are stored in D1, not R2. Each compressed image must stay below 1.8 MB.
+- Public comments are moderated; visitor emails are not collected in comments.
+- Admin sessions use signed HttpOnly cookies. Setup key is deleted after setup; only salted password hash and server-side HMAC keys remain in private D1.
 - Forminit messages remain private and are not copied into public posts.
 
-## Preserved pages
-- /support.html and /es/apoyar.html retain the previous support/campaign information.
-- /log.html retains the transparency ledger.
-- /wall.html is now the journal archive.
+## Pages
+- `/` and `/es/`: support-first bilingual homepage and personal story.
+- `/wall.html`: visual updates archive.
+- `/log.html`: transparency record.
+- `/admin/`: private publishing and moderation.
+- `/support.html` and `/es/apoyar.html`: retained legacy pages; their amounts/payment wording are not canonical without owner review.
 
-## Development and deployment
-See AGENTS.md and docs/PAINTCODER_BLOG_REDESIGN.md.
-Do not deploy a feature branch to production. Use the dedicated Cloudflare preview workflow and verify the preview before any merge or production release.
+## Development and release safety
+Read `AGENTS.md`, `docs/EDITORIAL_MISSION.md`, and `docs/PAINTCODER_BLOG_REDESIGN.md` before changes. Never deploy a feature branch to production. Use the dedicated Cloudflare Preview environment and its separate D1 database. Verify Android layout, photo upload, comments, contact settings and Forminit delivery before release. No merge or production deployment without the owner's explicit approval.
