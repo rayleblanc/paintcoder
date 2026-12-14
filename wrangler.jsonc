@@ -26,6 +26,8 @@
       "/media/*",
       "/posts/*",
       "/es/posts/*",
+      "/support.html",
+      "/es/apoyar.html",
       "/sitemap.xml"
     ]
   },
