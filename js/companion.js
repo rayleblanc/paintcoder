@@ -306,16 +306,6 @@
     });
   }
 
-  function routeFreeText(raw) {
-    var q = String(raw || '').toLowerCase().trim();
-    if (!q) return null;
-    if (/\b(ship|shipping|delivery|deliver|customs|battery|batteries|envío|enviar|envios|aduana|aduanas|batería|baterías|entrega)\b/.test(q)) return 'shipping';
-    if (/\b(btc|bitcoin|usdt|crypto|wallet|address|dirección|billetera|red|network|bep.?20)\b/.test(q)) return 'crypto';
-    if (/\b(need|needs|laptop|power|solar|internet|phone|help most|prioridad|necesidad|necesito|ayuda más|estación|carga)\b/.test(q)) return 'needs';
-    if (/\b(story|who|where|cuba|isla|quién|quiénes|historia|quién eres|dónde|viv[eo]|pintor|painter)\b/.test(q)) return 'story';
-    if (/\b(contact|email|telegram|message|escribir|contacto|mensaje|hablar|formulario)\b/.test(q)) return 'contact';
-    return null;
-  }
 
   function mount() {
     if (document.getElementById('pc-companion-root')) return;
