@@ -27,7 +27,7 @@ Live (once deployed): https://paintcoder.raybg.workers.dev
 ## Post photos and updates from your phone (the wall)
 1. GitHub, Settings, Developer settings, Personal access tokens, Fine-grained tokens, Generate new token. Repository access: only `paintcoder`. Permissions, Repository: **Contents: Read and write**. Choose the longest expiry.
 2. Open `https://paintcoder.raybg.workers.dev/admin/`, paste the token once (it stays in that phone's browser).
-3. Write a post (English, and Spanish if you want), pick up to 4 photos, tap Post. Photos are shrunk on the phone before upload, so they cost little data.
+3. Write a post (English, and Spanish if you want), pick up to 4 photos, preview/remove/reorder them, add descriptive alt text, and tap Publish. Photos are resized and re-encoded on the phone before upload.
 4. The same page updates the progress bar and the ledger. Changes are live in about a minute.
 
 Fallback: edit `data/wall.json` and upload images to `assets/wall/` with the GitHub app or website.
