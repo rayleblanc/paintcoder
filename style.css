@@ -178,3 +178,5 @@
 .pc-companion button:focus-visible,.pc-companion a:focus-visible,.pc-companion input:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
 @media(max-width:520px){.pc-companion{right:max(12px,env(safe-area-inset-right));bottom:max(12px,env(safe-area-inset-bottom))}.pc-comp-panel{width:calc(100vw - 24px);max-height:72dvh}.pc-comp-proactive{width:calc(100vw - 24px)}.pc-comp-body{padding:14px}.pc-comp-head{padding:13px 14px}}
 @media(prefers-reduced-motion:reduce){.pc-companion *{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+
+.pc-comp-wallet-address{flex-basis:100%;margin:0;color:var(--ink);font: .72rem/1.45 ui-monospace,SFMono-Regular,Consolas,monospace;overflow-wrap:anywhere;user-select:all}
