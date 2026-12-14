@@ -16,13 +16,13 @@ Get him out of survival mode through shipped items first, money second.
 2. **Primary audience: ordinary U.S. citizens**, plus a long shot at a retiree, a wealthy person or a creator who amplifies the story (the page has a "fund a whole stage" card for that). His reasoning: Americans have more disposable income and fewer relatives to support; Cubans abroad mostly give to their own families, via sad videos, or by following an influencer. The Cuban diaspora stays as a secondary audience (it is still the best at shipping items to Cuba).
    - Honest caveat for agents: nationality is not what moves donations, reach is. Every successful appeal here depends on a story reaching people (video, a creator, a journalist). Treat "Americans first" as an assumption to test, and revisit it with real data from the ledger and messages.
 3. **In-kind first.** He believes laptop/EcoFlow gifts will work better than money. Money is still welcome.
-4. **Ways to pay**: USDT (BEP20, TRC20), Bitcoin, any other coin on request, and **Zelle through a third-party U.S. contact**. Zelle details change, so they are never published: the donor writes first and Rainer sends current details privately, confirms receipt and logs it.
+4. **Payment status**: crypto addresses are not displayed while being verified. Any Zelle details, if available, are shared privately through a U.S. contact; never imply a method is available until confirmed.
 5. **Shipping logistics**: Rainer explains them personally to each sender. The site does not publish a delivery address.
 6. **Contact**: message form (Web3Forms; must be activated and tested before launch). No LLM chatbot (needs a paid backend and adds a point of failure).
 7. **Wall**: photos and posts published from `/admin/` on his phone, shown on `/wall.html` and as "Latest" on the home pages.
 
 ## Hard constraints (do not break)
-1. **Weight**: public pages under ~40 KB, no frameworks, no web fonts, no trackers, no third-party scripts (the only external call is the contact form POST). Cloudflare Worker static assets at https://paintcoder.raybg.workers.dev; no build step currently.
+1. **Weight**: public pages under ~40 KB, no frameworks, no web fonts, no advertising trackers or marketing pixels. Cloudflare Web Analytics is the only optional first-party measurement beacon; no external chat widgets. Cloudflare Worker static assets at https://paintcoder.raybg.workers.dev; no build step currently.
 2. **Static + JSON**: content that changes lives in `data/*.json` (`site.json`, `wall.json`, `ledger.json`) and is rendered by `js/site.js`. No backend.
 3. **Editable from an Android phone** (the `/admin/` panel or GitHub web editor/app).
 4. **Bilingual**: English primary (`/`), Spanish `/es/`. Keep them in sync. `wall.html`, `log.html` are bilingual.
