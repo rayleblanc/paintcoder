@@ -10,7 +10,7 @@ Paintcoder is a personal support page with a visual diary. It exists to explain 
 - First screen states who is asking, where he lives, the practical constraints, and how to help.
 - Concrete needs are visible before the archive: laptop, portable power station, solar panel, internet/mobile data, electric bicycle, phone/headphones, food, clothes, shoes and flexible financial support.
 - Laptop and portable power are the main work-enabling priorities.
-- No invented goal amounts, progress bars, donor counts, testimonials or success claims.
+- Carry forward the previous public page's $2,000 first-stage target as a qualified initial goal, not a supplier quote or verified full budget. No fabricated raised amount, progress bar, donor count, testimonial or success claim.
 - Mobile uses a consistent single-column layout for need cards and photo stories; consistent photo ratios and spacing prevent a lopsided page with only one or two posts.
 - English primary, Spanish equivalent.
 
