@@ -118,7 +118,7 @@ Do not merge or claim the project is complete until:
 - Created isolated branch feature/paintcoder-editorial-blog from fix/forminit-contact; no changes to main.
 - Created free D1 databases: production paintcoder-content and preview paintcoder-content-preview. Both have the blog schema and a bilingual initial journal note.
 - Worker API stores posts, compressed photos, comments and approved contact links in D1. New posts are server-rendered at /posts/:slug and /es/posts/:slug; sitemap is generated from published content.
-- Admin panel replaces browser-held GitHub token with a password-based signed session. Required Cloudflare secrets: ADMIN_PASSWORD, SESSION_SECRET and RATE_LIMIT_SECRET. Secrets are not committed.
+- Admin panel replaces browser-held GitHub token with a one-time setup key and password-based signed session. The owner chooses a 24+ character password; only a salted hash and Worker-generated HMAC keys are stored in the private D1 pc_setup table. No credentials are committed.
 - Public comments are pending by default; the owner must approve them.
 - Forminit form ID ujh1gi1e8xa and the existing SDK handler are retained.
 - Old support/campaign content is preserved at /support.html and /es/apoyar.html; homepage becomes the personal blog.
