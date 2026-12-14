@@ -61,3 +61,11 @@ A live fetch of the deployed site confirmed:
 - Production `robots.txt` allows general crawlers and the major AI search/answer crawlers; private admin routes are disallowed. The PR branch keeps search/answer crawlers allowed while blocking selected model-training crawlers.
 
 The live crawl was performed against the public production hostname; it is not a Search Console live URL test and does not establish Google's indexed state.
+
+## IndexNow implementation prepared
+
+A public 128-bit hexadecimal IndexNow key has been generated and committed as the root-level verification file `/2697781011f5d3094e4efc860f688afc.txt`. The key is intentionally public; IndexNow requires the site to host it so search engines can verify ownership.
+
+A GitHub Actions workflow, `.github/workflows/indexnow.yml`, has been added on the PR branch. After the PR is merged and Cloudflare has deployed the key file, the workflow waits for that file to become publicly readable and POSTs the 10 canonical production URLs from the bilingual sitemap to `https://api.indexnow.org/indexnow`. It also supports manual `workflow_dispatch`.
+
+Status: **prepared, not submitted**. The workflow has not run against Production because PR #5 is still a draft and Production has not been updated. The workflow currently submits the canonical core page set; future posts published directly through the D1-backed mobile admin do not trigger this GitHub workflow automatically. A future Worker-side notification can extend that path after the release is stable.
