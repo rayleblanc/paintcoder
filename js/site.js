@@ -4,8 +4,8 @@ var lang=document.documentElement.lang==='es'?'es':'en';
 function el(tag,cls,text){var node=document.createElement(tag);if(cls)node.className=cls;if(text)node.textContent=text;return node;}
 function storyCard(post){
  var article=el('article','story-card');
- if(post.cover_image_id){var image=document.createElement('img');image.src='/media/'+post.cover_image_id;image.alt=lang==='es'?(post.title_es||post.title_en):(post.title_en||post.title_es);image.loading='lazy';image.decoding='async';image.className='story-photo';article.appendChild(image);}
- else{var art=el('div','story-art story-art-paper');art.appendChild(el('span','art-label',(post.category||'journal').toUpperCase()));art.appendChild(el('span','art-word',lang==='es'?'NOTAS\nREALES':'FIELD\nNOTES'));art.appendChild(el('span','art-caption','PAINTCODER / '+String(post.published_at||'').slice(0,10)));article.appendChild(art);}
+ if(post.cover_image_id){var image=document.createElement('img');image.src='/media/'+post.cover_image_id;var title=lang==='es'?(post.title_es||post.title_en):(post.title_en||post.title_es);image.alt=lang==='es'?(post.cover_alt_es||post.cover_alt_en||title):(post.cover_alt_en||post.cover_alt_es||title);image.loading='lazy';image.decoding='async';image.className='story-photo';article.appendChild(image);}
+
  var copy=el('div','story-copy');copy.appendChild(el('p','story-meta',String(post.published_at||'').slice(0,10)+' · '+(post.category||'journal').toUpperCase()));
  var title=lang==='es'?(post.title_es||post.title_en):post.title_en;var heading=el('h3');var link=el('a','',title);link.href=(lang==='es'?'/es/posts/':'/posts/')+post.slug;heading.appendChild(link);copy.appendChild(heading);
  var excerpt=lang==='es'?(post.excerpt_es||post.excerpt_en):(post.excerpt_en||post.excerpt_es);copy.appendChild(el('p','',excerpt||''));
@@ -16,7 +16,7 @@ function contactLinks(settings){
  if(settings.whatsapp){var a=el('a','contact-link','WhatsApp');a.href='https://wa.me/'+settings.whatsapp.replace(/\D/g,'');a.target='_blank';a.rel='noopener';items.push(a);}
  if(settings.telegram){var b=el('a','contact-link','Telegram');b.href=settings.telegram;b.target='_blank';b.rel='noopener';items.push(b);}
  if(settings.email){var c=el('a','contact-link','Email');c.href='mailto:'+settings.email;items.push(c);}
- if(!items.length){box.appendChild(el('span','muted',lang==='es'?'Los enlaces directos se añadirán desde el panel privado.':'Direct contact links can be added from the private panel.'));return;}
+ if(!items.length){box.appendChild(el('span','muted',lang==='es'?'El formulario de esta página es la forma más sencilla de escribirme.':'The message form on this page is the easiest way to reach me.'));return;}
  items.forEach(function(item){box.appendChild(item);});
  });
 }

@@ -1,0 +1,76 @@
+name: Paintcoder IndexNow
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "index.html"
+      - "es/index.html"
+      - "ways-to-help.html"
+      - "es/como-ayudar.html"
+      - "wall.html"
+      - "log.html"
+      - "es/transparencia.html"
+      - "src/index.js"
+      - "data/ledger.json"
+      - "llms.txt"
+      - "robots.txt"
+      - "sitemap.xml"
+      - "assets/photos/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Wait until the production key file is deployed
+        env:
+          KEY: "2697781011f5d3094e4efc860f688afc"
+          KEY_URL: "https://paintcoder.raybg.workers.dev/2697781011f5d3094e4efc860f688afc.txt"
+        run: |
+          for attempt in $(seq 1 20); do
+            actual="$(curl --fail --silent --show-error "$KEY_URL" 2>/dev/null || true)"
+            if [ "$actual" = "$KEY" ]; then
+              echo "IndexNow key file is publicly available."
+              exit 0
+            fi
+            echo "Waiting for Cloudflare deployment ($attempt/20)..."
+            sleep 10
+          done
+          echo "IndexNow key file was not available after 200 seconds." >&2
+          exit 1
+
+      - name: Submit canonical Paintcoder URLs to IndexNow
+        env:
+          KEY: "2697781011f5d3094e4efc860f688afc"
+          KEY_URL: "https://paintcoder.raybg.workers.dev/2697781011f5d3094e4efc860f688afc.txt"
+        run: |
+          cat > payload.json <<EOF
+          {
+            "host": "paintcoder.raybg.workers.dev",
+            "key": "$KEY",
+            "keyLocation": "$KEY_URL",
+            "urlList": [
+              "https://paintcoder.raybg.workers.dev/",
+              "https://paintcoder.raybg.workers.dev/es/",
+              "https://paintcoder.raybg.workers.dev/ways-to-help",
+              "https://paintcoder.raybg.workers.dev/es/como-ayudar",
+              "https://paintcoder.raybg.workers.dev/wall",
+              "https://paintcoder.raybg.workers.dev/es/novedades",
+              "https://paintcoder.raybg.workers.dev/log",
+              "https://paintcoder.raybg.workers.dev/es/transparencia",
+              "https://paintcoder.raybg.workers.dev/posts/the-first-note",
+              "https://paintcoder.raybg.workers.dev/es/posts/the-first-note"
+            ]
+          }
+          EOF
+          curl --fail-with-body --silent --show-error \
+            --request POST "https://api.indexnow.org/indexnow" \
+            --header "Content-Type: application/json; charset=utf-8" \
+            --data-binary @payload.json

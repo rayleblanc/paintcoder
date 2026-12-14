@@ -154,3 +154,7 @@ Read `AGENTS.md`, `docs/EDITORIAL_MISSION.md`, `docs/PHOTO_STORY_NOTES.md`, `doc
 
 ## Current source of truth
 The ordered project plan, audience priority, truthful-story rules, donor/shipping requirements, verified Facebook and YouTube connections, supported publishing/reply actions, QA gates and next steps are maintained in [`AGENTS.md`](AGENTS.md). Always re-check live connectors and Cloudflare deployment state before publishing or releasing. The owner must approve exact social content and material production changes.
+
+## Current release state
+
+The latest admin hardening, owner-reply workflow, bilingual copy/navigation, simplified help guide, contact fallback, visual hierarchy and sitemap corrections are being reviewed in [draft PR #5](https://github.com/rayleblanc/paintcoder/pull/5). Those changes are **not merged or deployed to Production**. The isolated Preview Worker is noindex and uses Preview D1 only. Production admin setup, authentic owner-approved photos, direct-contact details and final mobile upload testing remain pending. Read `AGENTS.md` for the verified QA record and release constraints.

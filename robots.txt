@@ -5,7 +5,7 @@ Disallow: /admin/api/
 
 # AI search and answer crawlers are explicitly welcome
 User-agent: GPTBot
-Allow: /
+Disallow: /
 
 User-agent: OAI-SearchBot
 Allow: /
@@ -14,7 +14,7 @@ User-agent: ChatGPT-User
 Allow: /
 
 User-agent: ClaudeBot
-Allow: /
+Disallow: /
 
 User-agent: Claude-SearchBot
 Allow: /
@@ -29,12 +29,12 @@ User-agent: Perplexity-User
 Allow: /
 
 User-agent: Google-Extended
-Allow: /
+Disallow: /
 
 User-agent: Applebot-Extended
-Allow: /
+Disallow: /
 
 User-agent: CCBot
-Allow: /
+Disallow: /
 
 Sitemap: https://paintcoder.raybg.workers.dev/sitemap.xml

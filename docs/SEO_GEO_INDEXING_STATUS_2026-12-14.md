@@ -1,0 +1,85 @@
+# Paintcoder — SEO/GEO indexing check
+
+## Verified Search Console state
+
+Checked 2026-12-14 through the connected Google Search Console reporting connector for the exact property `https://paintcoder.raybg.workers.dev/`.
+
+- Sitemap: `https://paintcoder.raybg.workers.dev/sitemap.xml`
+- Submitted URLs reported by Search Console: **9**
+- Sitemap errors: **0**
+- Sitemap warnings: **0**
+- Last submitted: **2026-12-14 08:36:48 UTC**
+- Last downloaded by Google: **2026-12-14 09:38:20 UTC**
+- Search Analytics, last 28 days: no query or page rows returned.
+
+Interpretation:
+- Google successfully fetched the sitemap. The earlier “Could not fetch” condition is no longer the current Search Console state.
+- A successful sitemap fetch is not proof that its URLs have been indexed.
+- The connector's `indexed` sitemap field is explicitly deprecated. Do not interpret its returned value as a current indexed-URL count.
+- Empty Search Analytics rows mean no reportable rows were returned for this period; they do not prove that no URL is indexed or that no visitor exists.
+- A prior URL Inspection check recorded the homepage as indexed and the manual request-indexing quota as exhausted. That prior result should be rechecked in Search Console after the next quota reset.
+
+## Request-indexing status
+
+No new Google URL Inspection request was submitted in this check. The connected Windsor.ai Search Console connector exposes read/report operations, not the URL Inspection “Request indexing” action. The manual request quota was previously exhausted. Do not claim that any URL was newly submitted for indexing unless the Search Console UI confirms it.
+
+Google's supported workflow is to inspect the exact canonical URL, run the live test, then choose **Request indexing** if the URL is eligible. For multiple pages, submit a sitemap with accurate `lastmod` values. Requests are not guarantees of indexing.
+
+## Repository and release findings
+
+- Production Worker is still running the pre-PR #5 release.
+- PR #5 CI run 12 completed successfully.
+- The PR branch's dynamic sitemap uses extensionless canonical URLs, includes the Spanish updates archive, includes bilingual alternates, and adds `lastmod` to published post URLs using their actual update/publication timestamps.
+- The currently deployed/main sitemap artifact still contains legacy `.html` paths in several entries. The PR branch corrects these to the extensionless routes.
+- The PR branch's `robots.txt` disallows private admin routes and permits dedicated answer/search crawlers (OAI-SearchBot, Claude-SearchBot, PerplexityBot). It blocks some model-training crawlers; that distinction is intentional and should not be confused with blocking search discovery.
+- Do not merge or deploy PR #5 solely because its CI passed. Its owner-dependent Production admin setup, secrets activation, and final Android/mobile checks remain release gates. The owner must authorize the material production release.
+
+## Bing / IndexNow
+
+- Bing Webmaster Tools is not yet connected/verified for this property.
+- IndexNow is a free discovery protocol supported by Bing and participating engines. It requires generating a key, hosting the exact UTF-8 key file at the site's root, and POSTing only URLs that are newly published, changed, or deleted.
+- No IndexNow key has been generated or submitted. Do not claim Bing or IndexNow submission.
+- Once Bing ownership is verified and the key is installed, submit the canonical URL set and wire future publish/update/delete events to IndexNow. Keep the implementation on the existing Worker/Cloudflare stack and avoid paid services.
+
+## Next SEO/GEO actions
+
+1. Complete the approved PR #5 release gates and deploy the clean canonical URL/sitemap changes.
+2. Re-submit `/sitemap.xml` in Search Console after deployment; verify its fetched timestamp and errors.
+3. After quota reset, use URL Inspection on the English and Spanish homepages and the primary help pages. Run live tests before requesting indexing; prioritize the homepage and the two language variants of the practical help guide.
+4. Add and verify the site in free Bing Webmaster Tools; submit the sitemap and configure IndexNow.
+5. Keep public page copy first-person, factual, specific, and consistent across HTML, JSON-LD, sitemap, and `llms.txt`. Keep personal-support identity distinct from a charity or commercial service. Never invent donation totals, proof, outcomes, urgency, or credentials.
+6. Monitor Search Console page/query rows, Bing crawl/index reports, Cloudflare Web Analytics and qualified Forminit enquiries. Report actual results, not estimated ranking or AI citation claims.
+
+## Live production crawl audit
+
+A live fetch of the deployed site confirmed:
+
+- English and Spanish homepages return directly and expose matching self-canonical URLs.
+- The two bilingual post routes return directly and expose clean extensionless canonicals.
+- The public help, updates and transparency pages resolve from their legacy `.html` URLs to extensionless routes, but the deployed HTML metadata still reports the old `.html` canonical. This creates a redirect/canonical mismatch that should be corrected by the PR #5 release.
+- The currently served production sitemap contains 9 URLs, including 5 legacy `.html` page URLs that redirect. The PR branch's dynamic sitemap switches those to the final extensionless URLs and adds the Spanish updates route.
+- Production `robots.txt` allows general crawlers and the major AI search/answer crawlers; private admin routes are disallowed. The PR branch keeps search/answer crawlers allowed while blocking selected model-training crawlers.
+
+The live crawl was performed against the public production hostname; it is not a Search Console live URL test and does not establish Google's indexed state.
+
+## IndexNow implementation prepared
+
+A public 128-bit hexadecimal IndexNow key has been generated and committed as the root-level verification file `/2697781011f5d3094e4efc860f688afc.txt`. The key is intentionally public; IndexNow requires the site to host it so search engines can verify ownership.
+
+A GitHub Actions workflow, `.github/workflows/indexnow.yml`, has been added on the PR branch. After the PR is merged and Cloudflare has deployed the key file, the workflow waits for that file to become publicly readable and POSTs the 10 canonical production URLs from the bilingual sitemap to `https://api.indexnow.org/indexnow`. It also supports manual `workflow_dispatch`.
+
+Status: **prepared, not submitted**. The workflow has not run against Production because PR #5 is still a draft and Production has not been updated. The workflow currently submits the canonical core page set; future posts published directly through the D1-backed mobile admin do not trigger this GitHub workflow automatically. A future Worker-side notification can extend that path after the release is stable.
+
+## PR Preview and structured-data QA
+
+A fresh public fetch of the isolated PR preview confirmed:
+
+- The dynamic sitemap contains **10 canonical production URLs**: English/Spanish homepages, help guides, updates archives, transparency pages, and the English/Spanish published-post routes.
+- No legacy `.html` URLs appear in the PR sitemap.
+- The preview's help guide has the correct extensionless production canonical and Open Graph URL.
+- The preview sitemap advertises the production hostname, not the preview hostname.
+- Preview `robots.txt` disallows private admin routes and selected training crawlers while allowing dedicated search/answer crawlers such as OAI-SearchBot, Claude-SearchBot and PerplexityBot. The preview remains noindex by its separate preview response policy; never submit the preview host.
+- Static source validation parsed the homepage's `WebSite` and `Person` JSON-LD, and the bilingual help pages' `FAQPage` JSON-LD successfully. Their canonical and hreflang URLs point to the matching production routes.
+- The dynamic post renderer emits `BlogPosting` JSON-LD and per-language canonical metadata.
+
+This verifies the branch/preview implementation, not the deployed production site. The production canonical mismatch remains until an approved release.

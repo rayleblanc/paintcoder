@@ -125,3 +125,69 @@ Do not merge or claim the project is complete until:
 - No production deploy, merge or production Worker setting change performed.
 - Cloudflare Preview build succeeded with npx wrangler preview on commit 2c25eda64cc3fd8265f4ca74d6444603ebc7ea27. Stable Preview: https://feature-paintcoder-editorial-blog-paintcoder.raybg.workers.dev.
 - Remaining verification: visual browser QA, D1 binding behavior during runtime, first-run admin setup, admin CRUD, photo upload, comment moderation, bilingual Forminit delivery tests, responsive Android QA, security headers and production rollback-state check.
+
+
+## Continuation QA — 2026-12-14
+
+- Reviewed the merged support-first release on `main` and the isolated `finish/paintcoder-ready-20261214` branch. No production deployment or public content publication was performed in this continuation.
+- Added a backward-compatible admin password migration: new setup uses PBKDF2-HMAC-SHA-256 (100,000 iterations, per-password random salt); a valid legacy salted SHA-256 login upgrades the stored hash and salt without changing the owner's password.
+- Restored the branch Worker from the current `main` Worker before applying the reply and password changes. The final branch Worker is approximately 32.7 KB, with one `setupAdmin` handler; the accidental intermediate oversized commit was corrected on the same isolated branch and is not deployed.
+- Added separate owner replies through `comment_replies`; the Preview D1 schema already contains this table. Read-only Preview counts showed no comments or replies to clean up. Preview D1 contains three posts and two stored photos; those photos remain private pending consent/redaction review.
+- Found that the Worker contains 301 redirects for `/support.html` and `/es/apoyar.html`, but Wrangler Static Assets did not route those paths through the Worker. Added both paths to `assets.run_worker_first` so the redirects can execute on the next Preview build.
+- Live production fetch still returned the legacy support-page content and old TRON-only crypto wording, while GitHub `main` contains newer copy. Treat this as a deployment/static-asset mismatch to verify in Preview before any future release.
+- The review Worker was rebuilt from the current branch source. Cloudflare accepted the Worker bundle, validating its syntax; PBKDF2, public comment rendering, moderation visibility, bilingual routes, sitemap and legacy redirects were tested in Preview. Owner login and mobile photo upload still need a real device/session test.
+- Remaining owner-dependent items: provide 3–4 authentic photos; approve/redact the two existing Preview photos; configure any public direct-contact handles; complete the Production admin setup after release approval. Forminit delivery was checked separately; no wallet address or payment recipient details were published.
+
+- Additional live-state check: the Production D1 `pc_setup` table contains only the one-time `setup_key`; `/admin/api/status` reports `setup_required: true`. The Preview D1 has password/session/rate keys and reports setup complete. Do not expose or copy the Production setup key into chat; production admin setup remains an owner-only step after a separately approved release.
+- Confirmed why legacy redirects were not taking effect: Worker redirect handlers existed, but the two legacy HTML paths were absent from Wrangler `assets.run_worker_first`. The branch config now routes both legacy paths through the Worker before Static Assets.
+
+- Preview was rebuilt directly from the current branch Worker source with an isolated Preview D1 binding and raw-GitHub static asset fallback. The preview serves a robots-disallowed `robots.txt` and `X-Robots-Tag: noindex, nofollow`; this is a review-only Worker, not Production.
+- Browser smoke checks on the rebuilt Preview confirmed the English and Spanish homepages, Spanish admin panel, `/admin/api/status`, and both legacy 301 redirects. A temporary approved comment and owner reply rendered together; hiding the comment removed both; cleanup then deleted the temporary rows and a read-only check found none remaining.
+- The first Preview smoke test exposed a sitemap omission: the dynamic Worker sitemap did not include `/es/novedades.html`. The branch Worker now emits matching English/Spanish alternate links for both update archives. Preview now fetches static assets from an immutable commit URL, avoiding the stale raw-GitHub branch cache observed during the first smoke test.
+- Editorial copy on both homepages now leads with a direct, location-specific statement, removes defensive wording about not being in extreme poverty from the first-screen story, and places the no-invented-progress commitment in the accountability section.
+
+- Forminit connector verification: `Paintcoder Contact` (`ujh1gi1e8xa`) is active/public and has no allowed-domain restriction. The last seven days show zero form issues; one unread “Hola” test submission came from the Preview Worker, not a supporter. Its owner email notification was logged as successful. Do not count it as a supporter lead.
+- PBKDF2 compatibility check: Cloudflare Web Crypto rejected 210,000 iterations, so the branch uses 100,000 (the supported ceiling). Same-password derivation matched and a different password was rejected.
+
+
+## Review of the additional independent opinion — 2026-12-14
+
+- Confirmed the main point: the live Production homepage still lacks documentary photos, and Production D1 has one published seed post (`the-first-note`) with no images and generic copy. The Preview DB has three post records, two of which are internal/test-like photo posts; do not treat those as approved public evidence.
+- Confirmed the empty-contact state was not merely static HTML: `js/site.js` overwrote the contact area with “Direct contact links can be added from the private panel.” Updated the branch fallback to point people to the existing Forminit form in English and Spanish. No WhatsApp/Telegram/email handle was fabricated.
+- Removed the generated beige FIELD NOTES/NOTAS REALES tile for posts without a photo. A text-first card is more honest than an illustration that could be mistaken for documentary imagery.
+- Reduced the visual size and emphasis of the $2,000 figure and relabeled it as an initial planning reference, not a verified budget. Kept the full range of needs and did not invent a replacement equipment bundle or supplier total.
+- Wrapped the country-by-country shipping provider directory in a collapsed disclosure in both languages. The primary product/delivery choices and all existing provider details remain available when expanded.
+- Cloudflare settings audit: both Production `paintcoder` and Preview `paintcoder-review` have no Worker `vars` and no secrets. This is not a missing configuration error: the code references only `env.DB` and `env.ASSETS`; all other private state is stored in D1. Production and Preview contact settings are empty. Do not create unused variables; owner contact handles are required before populating those D1 fields.
+- No changes were made to Production D1, Production Worker settings, or live content.
+
+
+## Phase 1 — photographs and mobile presentation (2026-12-14)
+
+- Rechecked Production and Preview D1 separately. Production has one published seed post and zero photo records. Preview has two uploaded JPEGs attached to draft posts only; they are not public. An earlier text extraction of the public updates page returned stale photo descriptions, but the live /api/posts response and Production D1 are authoritative: no photo is currently published.
+- Verified original image dimensions from JPEG headers and stored byte counts: work-site portrait 900×1600 / 197,352 bytes; phone screenshot 720×1600 / 142,695 bytes. These are already appropriately sized and compressed for mobile; no lossy re-encoding of the originals was necessary.
+- Updated each Preview photo's English and Spanish descriptions individually. The work-site description explicitly avoids identifying the coworker. The phone screenshot description says it is a Google AI Studio preview of a dark business-management app and that private project details are obscured.
+- Changed the admin upload form so every selected image has its own EN/ES description instead of applying one shared alt text to all images. The Worker stores alt_en_N/alt_es_N per image, with the old shared field retained only as a backwards-compatible fallback.
+- Story cards now use the cover image's individual alt text. Article photos preserve portrait proportions and are constrained to the mobile viewport; admin photo previews adapt to a single-column phone layout.
+- Removed a duplicate closing form tag from the initial setup markup.
+- Redeployed only the isolated paintcoder-review Worker against Preview D1 and an immutable Git commit for static assets. Smoke checks: /es/novedades.html returns the Spanish updates page; /admin/ is noindex,nofollow; /admin/api/status responds; /api/posts exposes only the published seed post, not the two draft photo posts. The image endpoint returns binary media and is not readable by the text-only fetch checker.
+- Safety/editorial hold: keep both photo posts in draft. The first includes a coworker; obtain consent or crop them out before publication. The second shows a private client/business-project screen; remove all project/client-identifying details and obtain owner approval before publication.
+- Workers AI: Cloudflare documents 10,000 Neurons/day on the Free plan. The model catalog includes @cf/meta/llama-3.2-11b-vision-instruct with vision capability and no paid-plan requirement flag. Potential use is restricted to private admin suggestions (alt text, translation, comment triage, draft replies); never public visitor access or automatic publication/replies. No AI binding or endpoint was added.
+- No Production D1 writes, Production Worker deployment, PR merge, or public post publication occurred.
+
+
+## Phase 2 — private admin security baseline (2026-12-14)
+
+- Provisioned three Cloudflare Worker Secrets on both `paintcoder` (Production) and `paintcoder-review` (Preview): `SESSION_SIGNING_KEY`, `RATE_LIMIT_HMAC_KEY`, and `APP_ENCRYPTION_KEY`. Secret values were generated with cryptographic randomness and were not printed or committed. No plain-text Worker vars were needed.
+- Updated the finish branch so session HMAC and IP rate-limit HMAC use Worker Secrets; TOTP enrollment seeds are AES-GCM encrypted before storage in D1. Password hashes, salt, recovery-code hashes and session version remain in D1. The setup flow now requires all three Worker Secrets and removes D1 session/rate keys when a new enrollment completes.
+- Fixed an important setup-state bug: the previous setup confirmation inserted D1 session/rate keys and then deleted them in the same batch, while login still required those keys. The revised flow uses Worker Secrets consistently and reports setup_required when any required credential or secret is missing.
+- Confirmed preview is fail-closed: `/admin/api/posts` and `/admin/api/comments` return HTTP 401 without a session. `/admin/api/status` now returns `setup_required:true` because the Preview D1 contains a legacy password hash/salt but no TOTP enrollment; no owner login was attempted and no credentials were guessed.
+- Added server-side file signature checks for JPEG/PNG/WebP, maximum four photos, 1.8 MB per photo and 5 MB combined. This is in addition to same-origin checks and authenticated admin APIs.
+- The Production Worker has not been redeployed; its three secrets are provisioned but inactive until the finish-branch Worker code is released. Production D1 and public content were not changed. Do not call this a completed penetration test: a successful owner login/enrollment, recovery-code exercise and full browser-based upload test remain release-gate checks.
+
+
+## Contact configuration — owner-approved
+
+- Set the public Telegram contact to https://t.me/Rainer90 and public email to brainer397@gmail.com in both Production and Preview D1 `site_settings`. Explicitly blanked WhatsApp.
+- The deployed Worker reads `/api/settings` dynamically from D1; no Worker code deployment is required for public contact links. Verify live API and public page before closing.
+- Removed WhatsApp from the private admin contact form on the finish branch; it now saves/loads only Telegram and email.
+- Forminit activity for the existing form reports a successful notification to masked recipient `r***@gmail.com`. The available Forminit connector exposes form metadata and inbox/activity, but no notification-recipient edit action. The new public mailto address is set; Forminit notification routing remains unverified and must not be represented as configured for brainer397@gmail.com until updated in Forminit and tested.

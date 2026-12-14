@@ -1,6 +1,6 @@
 const JSON_HEADERS = { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' };
 const MAX_IMAGE_BYTES = 1800000;
-const SESSION_SECONDS = 7 * 24 * 60 * 60;
+const SESSION_SECONDS = 12 * 60 * 60;
 function json(data, status, extra) { return new Response(JSON.stringify(data), { status: status || 200, headers: Object.assign({}, JSON_HEADERS, extra || {}) }); }
 function html(value) { return String(value == null ? '' : value).replace(/[&<>"']/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]; }); }
 function paragraphs(value) { return String(value || '').split(/\n{2,}/).map(function (p) { return '<p>' + html(p).replace(/\n/g, '<br>') + '</p>'; }).join(''); }
@@ -11,14 +11,23 @@ function fromBase64url(value) { var s = value.replace(/-/g, '+').replace(/_/g, '
 async function hmac(secret, value) { var key = await crypto.subtle.importKey('raw', new TextEncoder().encode(secret), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']); return new Uint8Array(await crypto.subtle.sign('HMAC', key, new TextEncoder().encode(value))); }
 async function secretValue(env, key) { var row = await env.DB.prepare('SELECT value FROM pc_setup WHERE key = ?').bind(key).first(); return row && row.value ? row.value : ''; }
 async function sha256hex(value) { var bytes = new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(value))); var out = ''; for (var i = 0; i < bytes.length; i++) out += bytes[i].toString(16).padStart(2, '0'); return out; }
+async function passwordHash(password, saltText) { var salt = fromBase64url(saltText); var key = await crypto.subtle.importKey('raw', new TextEncoder().encode(password), 'PBKDF2', false, ['deriveBits']); var bits = new Uint8Array(await crypto.subtle.deriveBits({ name: 'PBKDF2', salt: salt, iterations: 100000, hash: 'SHA-256' }, key, 256)); return 'pbkdf2-sha256$100000$' + saltText + '$' + base64url(bits); }
+async function verifyPassword(password, storedHash, legacySalt) { if (storedHash.indexOf('pbkdf2-sha256$') === 0) { var parts = storedHash.split('$'); if (parts.length !== 4 || parts[1] !== '100000') return false; try { return constantTimeEqual(await passwordHash(password, parts[2]), storedHash); } catch (_) { return false; } } return constantTimeEqual(await sha256hex(legacySalt + ':' + password), storedHash); }
 function constantTimeEqual(a, b) { if (typeof a !== 'string' || typeof b !== 'string' || a.length !== b.length) return false; var diff = 0; for (var i = 0; i < a.length; i++) diff |= a.charCodeAt(i) ^ b.charCodeAt(i); return diff === 0; }
+function validImageSignature(type,bytes) { if(type==='image/jpeg')return bytes.length>=3&&bytes[0]===255&&bytes[1]===216&&bytes[2]===255; if(type==='image/png')return bytes.length>=8&&bytes[0]===137&&bytes[1]===80&&bytes[2]===78&&bytes[3]===71&&bytes[4]===13&&bytes[5]===10&&bytes[6]===26&&bytes[7]===10; if(type==='image/webp')return bytes.length>=12&&bytes[0]===82&&bytes[1]===73&&bytes[2]===70&&bytes[3]===70&&bytes[8]===87&&bytes[9]===69&&bytes[10]===66&&bytes[11]===80; return false; }
+function base32Encode(bytes) { var alphabet='ABCDEFGHIJKLMNOPQRSTUVWXYZ234567', out='', buffer=0, bits=0; for(var i=0;i<bytes.length;i++){buffer=(buffer<<8)|bytes[i];bits+=8;while(bits>=5){out+=alphabet[(buffer>>(bits-5))&31];bits-=5;}} if(bits)out+=alphabet[(buffer<<(5-bits))&31]; return out; }
+function base32Decode(value) { var alphabet='ABCDEFGHIJKLMNOPQRSTUVWXYZ234567', out=[], buffer=0, bits=0, text=String(value||'').replace(/=+$/,'').toUpperCase(); for(var i=0;i<text.length;i++){var n=alphabet.indexOf(text[i]);if(n<0)throw new Error('Invalid authenticator secret');buffer=(buffer<<5)|n;bits+=5;if(bits>=8){out.push((buffer>>(bits-8))&255);bits-=8;}} return new Uint8Array(out); }
+async function encryptSecret(env,value) { if(!env.APP_ENCRYPTION_KEY)throw new Error('Application encryption secret is not configured'); var key=await crypto.subtle.importKey('raw',fromBase64url(env.APP_ENCRYPTION_KEY),'AES-GCM',false,['encrypt']),iv=crypto.getRandomValues(new Uint8Array(12)),cipher=new Uint8Array(await crypto.subtle.encrypt({name:'AES-GCM',iv:iv},key,new TextEncoder().encode(value))); return 'enc1$'+base64url(iv)+'$'+base64url(cipher); }
+async function decryptSecret(env,value) { if(!value||value.indexOf('enc1$')!==0)return value||''; if(!env.APP_ENCRYPTION_KEY)throw new Error('Application encryption secret is not configured'); var parts=value.split('$'); if(parts.length!==3)throw new Error('Encrypted secret format is invalid'); var key=await crypto.subtle.importKey('raw',fromBase64url(env.APP_ENCRYPTION_KEY),'AES-GCM',false,['decrypt']),plain=await crypto.subtle.decrypt({name:'AES-GCM',iv:fromBase64url(parts[1])},key,fromBase64url(parts[2])); return new TextDecoder().decode(plain); }
+async function totpCounter(secret, code, now) { if(!/^\d{6}$/.test(String(code||'')))return null; var key=await crypto.subtle.importKey('raw',base32Decode(secret),{name:'HMAC',hash:'SHA-1'},false,['sign']); var center=Math.floor((now||Date.now())/30000); for(var delta=-1;delta<=1;delta++){var counter=center+delta;if(counter<0)continue;var msg=new Uint8Array(8),high=Math.floor(counter/4294967296),low=counter>>>0;msg[0]=(high>>>24)&255;msg[1]=(high>>>16)&255;msg[2]=(high>>>8)&255;msg[3]=high&255;msg[4]=(low>>>24)&255;msg[5]=(low>>>16)&255;msg[6]=(low>>>8)&255;msg[7]=low&255;var mac=new Uint8Array(await crypto.subtle.sign('HMAC',key,msg)),offset=mac[mac.length-1]&15;var binary=((mac[offset]&127)<<24)|(mac[offset+1]<<16)|(mac[offset+2]<<8)|mac[offset+3];var expected=String(binary%1000000).padStart(6,'0');if(constantTimeEqual(expected,String(code)))return counter;}return null; }
+async function revokeSessions(env) { await env.DB.prepare("INSERT INTO pc_setup(key,value) VALUES ('session_version','1') ON CONFLICT(key) DO UPDATE SET value=CAST(value AS INTEGER)+1").run(); }
 function cookie(request, name) { var raw = request.headers.get('Cookie') || ''; var parts = raw.split(';'); for (var i = 0; i < parts.length; i++) { var p = parts[i].trim(); if (p.indexOf(name + '=') === 0) return p.slice(name.length + 1); } return ''; }
 function sameOrigin(request) { var origin = request.headers.get('Origin'); return !!origin && origin === new URL(request.url).origin; }
-async function verifyAdmin(request, env) { var sessionSecret = await secretValue(env, 'sess_key'); if (!sessionSecret) return false; var token = cookie(request, 'pc_admin'); var split = token.split('.'); if (split.length !== 2) return false; try { var payload = new TextDecoder().decode(fromBase64url(split[0])); var data = JSON.parse(payload); if (!data.exp || data.exp < Math.floor(Date.now() / 1000)) return false; var expected = base64url(await hmac(sessionSecret, split[0])); return constantTimeEqual(expected, split[1]); } catch (_) { return false; } }
+async function verifyAdmin(request, env) { var sessionSecret=env.SESSION_SIGNING_KEY||await secretValue(env,'sess_key'); if(!sessionSecret)return false; var token=cookie(request,'pc_admin'),split=token.split('.'); if(split.length!==2)return false; try { var payload=new TextDecoder().decode(fromBase64url(split[0])),data=JSON.parse(payload),version=Number(await secretValue(env,'session_version')||0); if(!data.exp||data.exp<Math.floor(Date.now()/1000)||data.v!==version)return false; var expected=base64url(await hmac(sessionSecret,split[0])); return constantTimeEqual(expected,split[1]); } catch(_){return false;} }
 function sessionCookie(token) { return 'pc_admin=' + token + '; Path=/admin; HttpOnly; Secure; SameSite=Strict; Max-Age=' + SESSION_SECONDS; }
-async function issueSession(env) { var sessionSecret = await secretValue(env, 'sess_key'); if (!sessionSecret) throw new Error('Admin session secret is not configured'); var payload = base64url(new TextEncoder().encode(JSON.stringify({ exp: Math.floor(Date.now() / 1000) + SESSION_SECONDS }))); return payload + '.' + base64url(await hmac(sessionSecret, payload)); }
+async function issueSession(env) { var sessionSecret=env.SESSION_SIGNING_KEY||await secretValue(env,'sess_key'); if(!sessionSecret)throw new Error('Admin session secret is not configured'); var version=Number(await secretValue(env,'session_version')||0),payload=base64url(new TextEncoder().encode(JSON.stringify({exp:Math.floor(Date.now()/1000)+SESSION_SECONDS,v:version}))); return payload+'.'+base64url(await hmac(sessionSecret,payload)); }
 function ipAddress(request) { return request.headers.get('CF-Connecting-IP') || 'unknown'; }
-async function ipKey(env, request, prefix) { var secret = await secretValue(env, 'rate_key') || await secretValue(env, 'sess_key') || 'paintcoder-rate-limit-v1'; return base64url(await hmac(secret, prefix + ':' + ipAddress(request))); }
+async function ipKey(env, request, prefix) { var secret=env.RATE_LIMIT_HMAC_KEY||await secretValue(env,'rate_key'); if(!secret)throw new Error('Rate-limit secret is not configured'); return base64url(await hmac(secret,prefix+':'+ipAddress(request))); }
 async function rateLimit(env, request, table, maxHits, windowSeconds) {
   var key = await ipKey(env, request, table), now = Math.floor(Date.now() / 1000);
   var row = await env.DB.prepare('SELECT hits, window_started_at FROM ' + table + ' WHERE ip_hash = ?').bind(key).first();
@@ -33,14 +42,14 @@ async function publicSettings(env) {
   return { whatsapp: values.contact_whatsapp || '', telegram: values.contact_telegram || '', email: values.contact_email || '' };
 }
 async function postList(env, limit) {
-  var rows = await env.DB.prepare("SELECT p.id,p.slug,p.title_en,p.title_es,p.excerpt_en,p.excerpt_es,p.category,p.published_at,(SELECT i.id FROM post_images i WHERE i.post_id=p.id ORDER BY i.sort_order LIMIT 1) AS cover_image_id,(SELECT COUNT(*) FROM post_images i2 WHERE i2.post_id=p.id) AS image_count FROM posts p WHERE p.status='published' ORDER BY p.published_at DESC LIMIT ?").bind(limit || 50).all();
+  var rows = await env.DB.prepare("SELECT p.id,p.slug,p.title_en,p.title_es,p.excerpt_en,p.excerpt_es,p.category,p.published_at,p.updated_at,(SELECT i.id FROM post_images i WHERE i.post_id=p.id ORDER BY i.sort_order LIMIT 1) AS cover_image_id,(SELECT i.alt_en FROM post_images i WHERE i.post_id=p.id ORDER BY i.sort_order LIMIT 1) AS cover_alt_en,(SELECT i.alt_es FROM post_images i WHERE i.post_id=p.id ORDER BY i.sort_order LIMIT 1) AS cover_alt_es,(SELECT COUNT(*) FROM post_images i2 WHERE i2.post_id=p.id) AS image_count FROM posts p WHERE p.status='published' ORDER BY p.published_at DESC LIMIT ?").bind(limit || 50).all();
   return rows.results || [];
 }
 async function getPost(env, slug) {
   var post = await env.DB.prepare("SELECT * FROM posts WHERE slug = ? AND status = 'published'").bind(slug).first();
   if (!post) return null;
   var images = await env.DB.prepare('SELECT id,mime_type,alt_en,alt_es,sort_order,size_bytes FROM post_images WHERE post_id = ? ORDER BY sort_order').bind(post.id).all();
-  var comments = await env.DB.prepare("SELECT id,display_name,message,created_at FROM comments WHERE post_id = ? AND status = 'approved' ORDER BY created_at ASC LIMIT 100").bind(post.id).all();
+  var comments = await env.DB.prepare("SELECT c.id,c.display_name,c.message,c.created_at,r.message AS reply_text,r.created_at AS replied_at FROM comments c LEFT JOIN comment_replies r ON r.comment_id=c.id WHERE c.post_id = ? AND c.status = 'approved' ORDER BY c.created_at ASC LIMIT 100").bind(post.id).all();
   post.images = images.results || []; post.comments = comments.results || [];
   return post;
 }
@@ -57,53 +66,108 @@ async function renderPost(env, slug, lang) {
   var isEs = lang === 'es', title = isEs ? (post.title_es || post.title_en) : post.title_en;
   var excerpt = isEs ? (post.excerpt_es || post.excerpt_en) : post.excerpt_en, body = isEs ? (post.body_es || post.body_en) : post.body_en;
   var images = post.images.map(function (img) { var alt = isEs ? (img.alt_es || img.alt_en) : (img.alt_en || img.alt_es); return '<figure><img src="/media/' + html(img.id) + '" alt="' + html(alt || title) + '" loading="lazy" decoding="async"><figcaption>' + html(alt) + '</figcaption></figure>'; }).join('');
-  var comments = post.comments.map(function (c) { return '<article class="comment"><b>' + html(c.display_name) + '</b><time datetime="' + html(c.created_at) + '">' + html(c.created_at.slice(0, 10)) + '</time><p>' + html(c.message).replace(/\n/g, '<br>') + '</p></article>'; }).join('');
+  var comments = post.comments.map(function (c) { var reply = c.reply_text ? '<div class="comment-reply"><b>' + (isEs ? 'Respuesta de Rainer' : 'Reply from Rainer') + '</b>' + (c.replied_at ? '<time datetime="' + html(c.replied_at) + '">' + html(c.replied_at.slice(0, 10)) + '</time>' : '') + '<p>' + html(c.reply_text).replace(/\n/g, '<br>') + '</p></div>' : ''; return '<article class="comment"><b>' + html(c.display_name) + '</b><time datetime="' + html(c.created_at) + '">' + html(c.created_at.slice(0, 10)) + '</time><p>' + html(c.message).replace(/\n/g, '<br>') + '</p>' + reply + '</article>'; }).join('');
   var path = (isEs ? '/es/posts/' : '/posts/') + post.slug, description = excerpt || title, pageTitle = title + ' — Paintcoder', alternatePath = (isEs ? '/posts/' : '/es/posts/') + post.slug;
+  var canonicalUrl = 'https://paintcoder.raybg.workers.dev' + path, alternateUrl = 'https://paintcoder.raybg.workers.dev' + alternatePath;
+  var socialImage = post.images.length ? 'https://paintcoder.raybg.workers.dev/media/' + post.images[0].id : 'https://paintcoder.raybg.workers.dev/assets/photos/og.jpg';
+  var socialImageAlt = post.images.length ? (isEs ? (post.images[0].alt_es || post.images[0].alt_en || title) : (post.images[0].alt_en || post.images[0].alt_es || title)) : title;
   var copy = isEs ? { back: 'Volver a las novedades', conversation: 'Conversación', form: 'Deja un comentario', name: 'Tu nombre', message: 'Comentario', submit: 'Enviar para revisión', note: 'Los comentarios se revisan antes de aparecer públicamente.', empty: 'Todavía no hay comentarios publicados.', home: 'Inicio', journal: 'Novedades' } : { back: 'Back to updates', conversation: 'Conversation', form: 'Leave a comment', name: 'Your name', message: 'Comment', submit: 'Send for review', note: 'Comments are reviewed before they appear publicly.', empty: 'No comments have been published yet.', home: 'Home', journal: 'Updates' };
-  var structured = JSON.stringify({ '@context': 'https://schema.org', '@type': 'BlogPosting', headline: title, description: description, datePublished: post.published_at, dateModified: post.updated_at, mainEntityOfPage: 'https://paintcoder.raybg.workers.dev' + path, author: { '@type': 'Person', name: 'Rainer' }, image: post.images.map(function (i) { return 'https://paintcoder.raybg.workers.dev/media/' + i.id; }) }).replace(/</g, '\\u003c');
+  var structured = JSON.stringify({ '@context': 'https://schema.org', '@type': 'BlogPosting', headline: title, description: description, datePublished: post.published_at, dateModified: post.updated_at, inLanguage: isEs ? 'es' : 'en', mainEntityOfPage: { '@type': 'WebPage', '@id': canonicalUrl }, url: canonicalUrl, author: { '@type': 'Person', name: 'Rainer', url: 'https://paintcoder.raybg.workers.dev/' }, image: post.images.map(function (i) { return 'https://paintcoder.raybg.workers.dev/media/' + i.id; }) }).replace(/</g, '\\u003c');
   var settings = await publicSettings(env);
-  var page = '<!doctype html><html lang="' + (isEs ? 'es' : 'en') + '"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>' + html(pageTitle) + '</title><meta name="description" content="' + html(description) + '"><link rel="canonical" href="https://paintcoder.raybg.workers.dev' + path + '"><link rel="alternate" hreflang="' + (isEs ? 'en' : 'es') + '" href="https://paintcoder.raybg.workers.dev' + alternatePath + '"><meta property="og:type" content="article"><meta property="og:site_name" content="Paintcoder"><meta property="og:title" content="' + html(pageTitle) + '"><meta property="og:description" content="' + html(description) + '"><meta name="theme-color" content="#F6F3EC"><link rel="stylesheet" href="/style.css"><script type="application/ld+json">' + structured + '</script></head><body><div class="site-shell support-first"><nav class="site-nav"><a class="wordmark" href="' + (isEs ? '/es/' : '/') + '">paintcoder<span>.</span></a><div class="nav-links"><a href="' + (isEs ? '/es/' : '/') + '">' + copy.home + '</a><a href="' + (isEs ? '/es/como-ayudar.html' : '/ways-to-help.html') + '">' + (isEs ? 'Cómo ayudar' : 'Ways to help') + '</a><a href="/wall.html">' + copy.journal + '</a><a href="' + (isEs ? '/posts/' + post.slug : '/es/posts/' + post.slug) + '" hreflang="' + (isEs ? 'en' : 'es') + '">' + (isEs ? 'English' : 'Español') + '</a></div></nav><main class="article-main"><a class="back-link" href="/wall.html">← ' + copy.back + '</a><p class="eyebrow">' + html(post.category) + ' · ' + html((post.published_at || '').slice(0, 10)) + '</p><h1 class="article-title">' + html(title) + '</h1><p class="article-deck">' + html(description) + '</p><div class="article-body">' + images + paragraphs(body) + '</div><section class="comments-section"><h2>' + copy.conversation + '</h2><div id="comments-list">' + (comments || '<p class="muted">' + copy.empty + '</p>') + '</div><form id="comment-form" class="comment-form" data-slug="' + html(post.slug) + '"><h3>' + copy.form + '</h3><label>' + copy.name + '<input name="name" maxlength="60" required></label><label>' + copy.message + '<textarea name="message" maxlength="1200" required></textarea></label><label class="trap" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label><button class="button" type="submit">' + copy.submit + '</button><p id="comment-status" class="muted" role="status">' + copy.note + '</p></form></section></main><footer class="site-footer"><a class="wordmark" href="' + (isEs ? '/es/' : '/') + '">paintcoder<span>.</span></a><div class="contact-links">' + contactLinks(settings, lang) + '</div><p>© Paintcoder · ' + (isEs ? 'Petición personal de apoyo y registro transparente.' : 'A personal support request and transparency record.') + '</p></footer></div><script src="/js/post.js" defer></script><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon=\'{"token":"e5ce9297b1714a8cab73292cdc87c9bb"}\'></script></body></html>';
+  var page = '<!doctype html><html lang="' + (isEs ? 'es' : 'en') + '"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>' + html(pageTitle) + '</title><meta name="description" content="' + html(description) + '"><link rel="canonical" href="' + canonicalUrl + '"><link rel="alternate" hreflang="' + (isEs ? 'en' : 'es') + '" href="' + alternateUrl + '"><link rel="alternate" hreflang="x-default" href="https://paintcoder.raybg.workers.dev/posts/' + post.slug + '"><meta property="og:type" content="article"><meta property="og:site_name" content="Paintcoder"><meta property="og:url" content="' + canonicalUrl + '"><meta property="og:title" content="' + html(pageTitle) + '"><meta property="og:description" content="' + html(description) + '"><meta property="og:image" content="' + socialImage + '"><meta property="og:image:alt" content="' + html(socialImageAlt) + '"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="' + html(pageTitle) + '"><meta name="twitter:description" content="' + html(description) + '"><meta name="twitter:image" content="' + socialImage + '"><meta name="theme-color" content="#F6F3EC"><link rel="stylesheet" href="/style.css"><script type="application/ld+json">' + structured + '</script></head><body><div class="site-shell support-first"><nav class="site-nav"><a class="wordmark" href="' + (isEs ? '/es/' : '/') + '">paintcoder<span>.</span></a><div class="nav-links"><a href="' + (isEs ? '/es/' : '/') + '">' + copy.home + '</a><a href="' + (isEs ? '/es/como-ayudar.html' : '/ways-to-help.html') + '">' + (isEs ? 'Cómo ayudar' : 'Ways to help') + '</a><a href="/wall.html">' + copy.journal + '</a><a href="' + (isEs ? '/posts/' + post.slug : '/es/posts/' + post.slug) + '" hreflang="' + (isEs ? 'en' : 'es') + '">' + (isEs ? 'English' : 'Español') + '</a></div></nav><main class="article-main"><a class="back-link" href="/wall.html">← ' + copy.back + '</a><p class="eyebrow">' + html(post.category) + ' · ' + html((post.published_at || '').slice(0, 10)) + '</p><h1 class="article-title">' + html(title) + '</h1><p class="article-deck">' + html(description) + '</p><div class="article-body">' + images + paragraphs(body) + '</div><section class="comments-section"><h2>' + copy.conversation + '</h2><div id="comments-list">' + (comments || '<p class="muted">' + copy.empty + '</p>') + '</div><form id="comment-form" class="comment-form" data-slug="' + html(post.slug) + '"><h3>' + copy.form + '</h3><label>' + copy.name + '<input name="name" maxlength="60" required></label><label>' + copy.message + '<textarea name="message" maxlength="1200" required></textarea></label><label class="trap" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label><button class="button" type="submit">' + copy.submit + '</button><p id="comment-status" class="muted" role="status">' + copy.note + '</p></form></section></main><footer class="site-footer"><a class="wordmark" href="' + (isEs ? '/es/' : '/') + '">paintcoder<span>.</span></a><div class="contact-links">' + contactLinks(settings, lang) + '</div><p>© Paintcoder · ' + (isEs ? 'Petición personal de apoyo y registro transparente.' : 'A personal support request and transparency record.') + '</p></footer></div><script src="/js/post.js" defer></script><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon=\'{"token":"e5ce9297b1714a8cab73292cdc87c9bb"}\'></script></body></html>';
   return new Response(page, { headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'public, max-age=60' } });
 }
 async function setupAdmin(request, env) {
   if (!sameOrigin(request)) return json({ error: 'Origin rejected' }, 403);
-  if (await secretValue(env, 'pw_hash')) return json({ error: 'Admin setup has already been completed' }, 409);
+  if (await secretValue(env,'pw_hash') && await secretValue(env,'totp_secret')) return json({error:'Admin setup has already been completed'},409);
+  if(!env.SESSION_SIGNING_KEY||!env.RATE_LIMIT_HMAC_KEY||!env.APP_ENCRYPTION_KEY)return json({error:'Admin security secrets are not configured.'},503);
+  if (!await rateLimit(env, request, 'admin_login_attempts', 5, 900)) return json({ error: 'Too many setup attempts. Try again in 15 minutes.' }, 429);
   var body; try { body = await request.json(); } catch (_) { return json({ error: 'Invalid request' }, 400); }
   var supplied = String(body.setup_token || ''), expected = await secretValue(env, 'setup_key');
   if (!expected || !constantTimeEqual(supplied, expected)) return json({ error: 'Invalid one-time setup key' }, 403);
   var password = String(body.password || '');
   if (password.length < 24 || password.length > 160) return json({ error: 'Use a password with at least 24 characters.' }, 400);
-  var saltBytes = crypto.getRandomValues(new Uint8Array(16)), sessionBytes = crypto.getRandomValues(new Uint8Array(32)), rateBytes = crypto.getRandomValues(new Uint8Array(32));
-  var salt = base64url(saltBytes), session = base64url(sessionBytes), rate = base64url(rateBytes), hash = await sha256hex(salt + ':' + password);
+  var pendingHash = await secretValue(env,'pending_pw_hash'), pendingSalt = await secretValue(env,'pending_pw_salt'), pendingSecret = await secretValue(env,'pending_totp_secret'), expires = Number(await secretValue(env,'pending_totp_expires')||0);
+  if (pendingSecret && expires > Date.now() && pendingHash && pendingSalt) {
+    if (!await verifyPassword(password,pendingHash,pendingSalt)) return json({error:'A different password is already pending. Wait for setup to expire or contact the site owner.'},409);
+    var pendingPlain=await decryptSecret(env,pendingSecret); return json({totp_secret:pendingPlain,issuer:'Paintcoder',account:'owner',otpauth_uri:'otpauth://totp/Paintcoder:owner?secret='+pendingPlain+'&issuer=Paintcoder&algorithm=SHA1&digits=6&period=30'});
+  }
+  var salt = base64url(crypto.getRandomValues(new Uint8Array(16))), secret = base32Encode(crypto.getRandomValues(new Uint8Array(20))), hash = await passwordHash(password,salt);
+  await env.DB.batch([
+    env.DB.prepare('INSERT OR REPLACE INTO pc_setup(key,value) VALUES (?,?)').bind('pending_pw_hash',hash),
+    env.DB.prepare('INSERT OR REPLACE INTO pc_setup(key,value) VALUES (?,?)').bind('pending_pw_salt',salt),
+    env.DB.prepare('INSERT OR REPLACE INTO pc_setup(key,value) VALUES (?,?)').bind('pending_totp_secret',await encryptSecret(env,secret)),
+    env.DB.prepare('INSERT OR REPLACE INTO pc_setup(key,value) VALUES (?,?)').bind('pending_totp_expires',String(Date.now()+15*60*1000))
+  ]);
+  return json({totp_secret:secret,issuer:'Paintcoder',account:'owner',otpauth_uri:'otpauth://totp/Paintcoder:owner?secret='+secret+'&issuer=Paintcoder&algorithm=SHA1&digits=6&period=30'});
+}
+async function confirmAdminSetup(request,env) {
+  if (!sameOrigin(request)) return json({error:'Origin rejected'},403);
+  if (await secretValue(env,'pw_hash') && await secretValue(env,'totp_secret')) return json({error:'Admin setup has already been completed'},409);
+  if(!env.SESSION_SIGNING_KEY||!env.RATE_LIMIT_HMAC_KEY||!env.APP_ENCRYPTION_KEY)return json({error:'Admin security secrets are not configured.'},503);
+  if (!await rateLimit(env,request,'admin_login_attempts',5,900)) return json({error:'Too many setup attempts. Try again in 15 minutes.'},429);
+  var body;try{body=await request.json();}catch(_){return json({error:'Invalid request'},400);}
+  var expected=await secretValue(env,'setup_key'),supplied=String(body.setup_token||''),secretStored=await secretValue(env,'pending_totp_secret'),hash=await secretValue(env,'pending_pw_hash'),salt=await secretValue(env,'pending_pw_salt'),expires=Number(await secretValue(env,'pending_totp_expires')||0);
+  if(!expected||!constantTimeEqual(supplied,expected)||!secretStored||!hash||!salt||expires<Date.now())return json({error:'Setup expired. Start again with your one-time setup key.'},403);
+  var secret=await decryptSecret(env,secretStored),counter=await totpCounter(secret,String(body.code||''));if(counter===null)return json({error:'Authenticator code not accepted. Check your phone clock and try again.'},401);
+  var session=base64url(crypto.getRandomValues(new Uint8Array(32))),rate=base64url(crypto.getRandomValues(new Uint8Array(32))),codes=[];
+  for(var i=0;i<10;i++)codes.push(base64url(crypto.getRandomValues(new Uint8Array(10))).replace(/[-_]/g,'').slice(0,12).toUpperCase());
+  var recoveryHashes=await Promise.all(codes.map(code=>sha256hex(code)));
   await env.DB.batch([
     env.DB.prepare('INSERT OR REPLACE INTO pc_setup(key,value) VALUES (?,?)').bind('pw_hash',hash),
     env.DB.prepare('INSERT OR REPLACE INTO pc_setup(key,value) VALUES (?,?)').bind('pw_salt',salt),
-    env.DB.prepare('INSERT OR REPLACE INTO pc_setup(key,value) VALUES (?,?)').bind('sess_key',session),
-    env.DB.prepare('INSERT OR REPLACE INTO pc_setup(key,value) VALUES (?,?)').bind('rate_key',rate),
-    env.DB.prepare("DELETE FROM pc_setup WHERE key = 'setup_key'")
+    env.DB.prepare('INSERT OR REPLACE INTO pc_setup(key,value) VALUES (?,?)').bind('session_version','1'),
+    env.DB.prepare('INSERT OR REPLACE INTO pc_setup(key,value) VALUES (?,?)').bind('totp_secret',await encryptSecret(env,secret)),
+    env.DB.prepare('INSERT OR REPLACE INTO pc_setup(key,value) VALUES (?,?)').bind('totp_last_counter',String(counter)),
+    env.DB.prepare('INSERT OR REPLACE INTO pc_setup(key,value) VALUES (?,?)').bind('totp_recovery_hashes',JSON.stringify(recoveryHashes)),
+    env.DB.prepare("DELETE FROM pc_setup WHERE key IN ('setup_key','pending_pw_hash','pending_pw_salt','pending_totp_secret','pending_totp_expires','sess_key','rate_key')")
   ]);
-  return json({ ok: true }, 200, { 'Set-Cookie': sessionCookie(await issueSession(env)) });
+  return json({ok:true,recovery_codes:codes},200,{'Set-Cookie':sessionCookie(await issueSession(env))});
 }
 async function login(request, env) {
   if (!sameOrigin(request)) return json({ error: 'Origin rejected' }, 403);
-  var storedHash = await secretValue(env, 'pw_hash'), salt = await secretValue(env, 'pw_salt');
-  if (!storedHash || !salt || !await secretValue(env, 'sess_key')) return json({ error: 'Admin access is not configured yet' }, 503);
-  if (!await rateLimit(env, request, 'admin_login_attempts', 10, 900)) return json({ error: 'Too many attempts. Try again later.' }, 429);
+  var storedHash=await secretValue(env,'pw_hash'),salt=await secretValue(env,'pw_salt'),totpStored=await secretValue(env,'totp_secret');
+  if(!env.SESSION_SIGNING_KEY||!env.RATE_LIMIT_HMAC_KEY||!env.APP_ENCRYPTION_KEY||!storedHash||!salt||!totpStored)return json({error:'Admin access is not fully configured yet'},503);
+  var totpSecret=await decryptSecret(env,totpStored);
+  if (!await rateLimit(env, request, 'admin_login_attempts', 5, 900)) return json({ error: 'Too many attempts. Try again later.' }, 429);
   var body; try { body = await request.json(); } catch (_) { return json({ error: 'Invalid request' }, 400); }
-  var candidate = await sha256hex(salt + ':' + String(body.password || ''));
-  if (!constantTimeEqual(candidate, storedHash)) return json({ error: 'Incorrect password' }, 401);
+  var password = String(body.password || ''), validPassword = await verifyPassword(password, storedHash, salt);
+  if (!validPassword) return json({ error: 'Incorrect password' }, 401);
+  var code=String(body.code||'').trim().toUpperCase(),counter=null;
+  if (/^\d{6}$/.test(code)) {
+    counter=await totpCounter(totpSecret,code);
+    if(counter===null||counter<=Number(await secretValue(env,'totp_last_counter')||0))return json({error:'Authenticator code is invalid or has already been used.'},401);
+    await env.DB.prepare('INSERT OR REPLACE INTO pc_setup(key,value) VALUES (?,?)').bind('totp_last_counter',String(counter)).run();
+  } else {
+    var hashes=JSON.parse(await secretValue(env,'totp_recovery_hashes')||'[]'),candidate=await sha256hex(code),index=hashes.findIndex(hash=>constantTimeEqual(hash,candidate));
+    if(index<0)return json({error:'Enter a current 6-digit authenticator code or an unused recovery code.'},401);
+    hashes.splice(index,1);
+    await env.DB.prepare('INSERT OR REPLACE INTO pc_setup(key,value) VALUES (?,?)').bind('totp_recovery_hashes',JSON.stringify(hashes)).run();
+  }
+  if (storedHash.indexOf('pbkdf2-sha256$') !== 0) {
+    var upgradedSalt = base64url(crypto.getRandomValues(new Uint8Array(16)));
+    var upgradedHash = await passwordHash(password, upgradedSalt);
+    await env.DB.batch([
+      env.DB.prepare('INSERT OR REPLACE INTO pc_setup(key,value) VALUES (?,?)').bind('pw_hash', upgradedHash),
+      env.DB.prepare('INSERT OR REPLACE INTO pc_setup(key,value) VALUES (?,?)').bind('pw_salt', upgradedSalt)
+    ]);
+  }
+  if(totpStored.indexOf('enc1$')!==0){await env.DB.prepare('INSERT OR REPLACE INTO pc_setup(key,value) VALUES (?,?)').bind('totp_secret',await encryptSecret(env,totpSecret)).run();}
   var key = await ipKey(env, request, 'admin_login_attempts');
   await env.DB.prepare('DELETE FROM admin_login_attempts WHERE ip_hash = ?').bind(key).run();
+  await revokeSessions(env);
   return json({ ok: true }, 200, { 'Set-Cookie': sessionCookie(await issueSession(env)) });
 }
 async function adminApi(request, env, url) {
   var path = url.pathname;
-  if (path === '/admin/api/status' && request.method === 'GET') return json({ setup_required: !(await secretValue(env, 'pw_hash')) });
+  if (path === '/admin/api/status' && request.method === 'GET') { var configured=await Promise.all(['pw_hash','pw_salt','totp_secret'].map(function(key){return secretValue(env,key);})); return json({setup_required:configured.some(function(value){return !value;})||!env.SESSION_SIGNING_KEY||!env.RATE_LIMIT_HMAC_KEY||!env.APP_ENCRYPTION_KEY}); }
   if (path === '/admin/api/setup' && request.method === 'POST') return setupAdmin(request, env);
+  if (path === '/admin/api/setup/confirm' && request.method === 'POST') return confirmAdminSetup(request, env);
   if (path === '/admin/api/login' && request.method === 'POST') return login(request, env);
   if (path === '/admin/api/logout' && request.method === 'POST') {
     if (!sameOrigin(request)) return json({ error: 'Origin rejected' }, 403);
     if (!await verifyAdmin(request, env)) return json({ error: 'Unauthorized' }, 401);
+    await revokeSessions(env);
     return json({ ok: true }, 200, { 'Set-Cookie': 'pc_admin=; Path=/admin; HttpOnly; Secure; SameSite=Strict; Max-Age=0' });
   }
   if (!await verifyAdmin(request, env)) return json({ error: 'Unauthorized' }, 401);
@@ -129,13 +193,17 @@ async function adminApi(request, env, url) {
     var statements = [];
     if (existing) statements.push(env.DB.prepare('UPDATE posts SET slug=?,title_en=?,title_es=?,excerpt_en=?,excerpt_es=?,body_en=?,body_es=?,category=?,status=?,published_at=?,updated_at=? WHERE id=?').bind(slug,titleEn,titleEs,excerptEn,excerptEs,bodyEn,bodyEs,category,status,publishedAt,now,id));
     else statements.push(env.DB.prepare('INSERT INTO posts (id,slug,title_en,title_es,excerpt_en,excerpt_es,body_en,body_es,category,status,published_at,created_at,updated_at) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)').bind(id,slug,titleEn,titleEs,excerptEn,excerptEs,bodyEn,bodyEs,category,status,publishedAt,now,now));
-    var files = form.getAll('photos').filter(function (f) { return f && typeof f.arrayBuffer === 'function' && f.size > 0; }).slice(0, 4);
+    var files = form.getAll('photos').filter(function (f) { return f && typeof f.arrayBuffer === 'function' && f.size > 0; });
+    if (files.length > 4) return json({error:'A story can contain at most four photos.'},413);
+    var totalPhotoBytes=files.reduce(function(total,file){return total+file.size;},0);
+    if(totalPhotoBytes>5*1024*1024)return json({error:'The combined photo upload must stay under 5 MB.'},413);
     if (files.length) {
       for (var i = 0; i < files.length; i++) if (!/^image\/(jpeg|webp|png)$/.test(files[i].type) || files[i].size > MAX_IMAGE_BYTES) return json({ error: 'Each photo must be JPEG, WebP or PNG under 1.8 MB after compression' }, 413);
       statements.push(env.DB.prepare('DELETE FROM post_images WHERE post_id = ?').bind(id));
       for (var j = 0; j < files.length; j++) {
         var file = files[j], bytes = new Uint8Array(await file.arrayBuffer());
-        statements.push(env.DB.prepare('INSERT INTO post_images (id,post_id,mime_type,alt_en,alt_es,data,size_bytes,sort_order,created_at) VALUES (?,?,?,?,?,?,?,?,?)').bind(randomId(),id,file.type,String(form.get('alt_en') || '').slice(0,180),String(form.get('alt_es') || '').slice(0,180),bytes,bytes.byteLength,j,now));
+        if(!validImageSignature(file.type,bytes))return json({error:'The uploaded file content does not match its image type.'},415);
+        statements.push(env.DB.prepare('INSERT INTO post_images (id,post_id,mime_type,alt_en,alt_es,data,size_bytes,sort_order,created_at) VALUES (?,?,?,?,?,?,?,?,?)').bind(randomId(),id,file.type,String(form.get('alt_en_' + j) || form.get('alt_en') || '').slice(0,180),String(form.get('alt_es_' + j) || form.get('alt_es') || '').slice(0,180),bytes,bytes.byteLength,j,now));
       }
     }
     await env.DB.batch(statements);
@@ -157,7 +225,7 @@ async function adminApi(request, env, url) {
   if (path === '/admin/api/comments' && request.method === 'GET') {
     var statusFilter = url.searchParams.get('status') || 'pending';
     if (!['pending','approved','hidden','all'].includes(statusFilter)) statusFilter = 'pending';
-    var sql = 'SELECT c.id,c.display_name,c.message,c.status,c.created_at,p.title_en,p.slug FROM comments c JOIN posts p ON p.id=c.post_id';
+    var sql = 'SELECT c.id,c.display_name,c.message,c.status,c.created_at,r.message AS reply_text,r.created_at AS replied_at,p.title_en,p.slug FROM comments c JOIN posts p ON p.id=c.post_id LEFT JOIN comment_replies r ON r.comment_id=c.id';
     if (statusFilter !== 'all') sql += ' WHERE c.status = ?';
     sql += ' ORDER BY c.created_at DESC LIMIT 100';
     var comments = statusFilter === 'all' ? await env.DB.prepare(sql).all() : await env.DB.prepare(sql).bind(statusFilter).all();
@@ -167,6 +235,17 @@ async function adminApi(request, env, url) {
   if (commentMatch && request.method === 'PATCH') {
     if (!sameOrigin(request)) return json({ error: 'Origin rejected' }, 403);
     var change; try { change = await request.json(); } catch (_) { return json({ error: 'Invalid request' }, 400); }
+    if (typeof change.reply_text === 'string') {
+      var replyText = change.reply_text.trim();
+      if (replyText.length > 1500) return json({ error: 'Reply is too long (maximum 1,500 characters).' }, 400);
+      if (replyText) {
+        var replyNow = new Date().toISOString();
+        await env.DB.prepare('INSERT INTO comment_replies (id,comment_id,message,created_at) VALUES (?,?,?,?) ON CONFLICT(comment_id) DO UPDATE SET message=excluded.message,created_at=excluded.created_at').bind(randomId(),commentMatch[1],replyText,replyNow).run();
+      } else {
+        await env.DB.prepare('DELETE FROM comment_replies WHERE comment_id=?').bind(commentMatch[1]).run();
+      }
+      return json({ ok: true });
+    }
     if (!['pending','approved','hidden'].includes(change.status)) return json({ error: 'Invalid status' }, 400);
     await env.DB.prepare('UPDATE comments SET status=?,moderated_at=? WHERE id=?').bind(change.status,new Date().toISOString(),commentMatch[1]).run();
     return json({ ok: true });
@@ -229,15 +308,17 @@ async function renderSitemap(env) {
   var urls = [
     '<url><loc>' + base + '/</loc><xhtml:link rel="alternate" hreflang="en" href="' + base + '/"/><xhtml:link rel="alternate" hreflang="es" href="' + base + '/es/"/></url>',
     '<url><loc>' + base + '/es/</loc><xhtml:link rel="alternate" hreflang="en" href="' + base + '/"/><xhtml:link rel="alternate" hreflang="es" href="' + base + '/es/"/></url>',
-    '<url><loc>' + base + '/wall.html</loc></url>',
-    '<url><loc>' + base + '/ways-to-help.html</loc><xhtml:link rel="alternate" hreflang="en" href="' + base + '/ways-to-help.html"/><xhtml:link rel="alternate" hreflang="es" href="' + base + '/es/como-ayudar.html"/></url>',
-    '<url><loc>' + base + '/es/como-ayudar.html</loc><xhtml:link rel="alternate" hreflang="en" href="' + base + '/ways-to-help.html"/><xhtml:link rel="alternate" hreflang="es" href="' + base + '/es/como-ayudar.html"/></url>',
-    '<url><loc>' + base + '/log.html</loc><xhtml:link rel="alternate" hreflang="en" href="' + base + '/log.html"/><xhtml:link rel="alternate" hreflang="es" href="' + base + '/es/transparencia.html"/></url>',
-    '<url><loc>' + base + '/es/transparencia.html</loc><xhtml:link rel="alternate" hreflang="en" href="' + base + '/log.html"/><xhtml:link rel="alternate" hreflang="es" href="' + base + '/es/transparencia.html"/></url>'
+    '<url><loc>' + base + '/wall</loc><xhtml:link rel="alternate" hreflang="en" href="' + base + '/wall"/><xhtml:link rel="alternate" hreflang="es" href="' + base + '/es/novedades"/></url>',
+    '<url><loc>' + base + '/es/novedades</loc><xhtml:link rel="alternate" hreflang="en" href="' + base + '/wall"/><xhtml:link rel="alternate" hreflang="es" href="' + base + '/es/novedades"/></url>',
+    '<url><loc>' + base + '/ways-to-help</loc><xhtml:link rel="alternate" hreflang="en" href="' + base + '/ways-to-help"/><xhtml:link rel="alternate" hreflang="es" href="' + base + '/es/como-ayudar"/></url>',
+    '<url><loc>' + base + '/es/como-ayudar</loc><xhtml:link rel="alternate" hreflang="en" href="' + base + '/ways-to-help"/><xhtml:link rel="alternate" hreflang="es" href="' + base + '/es/como-ayudar"/></url>',
+    '<url><loc>' + base + '/log</loc><xhtml:link rel="alternate" hreflang="en" href="' + base + '/log"/><xhtml:link rel="alternate" hreflang="es" href="' + base + '/es/transparencia"/></url>',
+    '<url><loc>' + base + '/es/transparencia</loc><xhtml:link rel="alternate" hreflang="en" href="' + base + '/log"/><xhtml:link rel="alternate" hreflang="es" href="' + base + '/es/transparencia"/></url>'
   ];
   posts.forEach(function (post) {
-    urls.push('<url><loc>' + base + '/posts/' + html(post.slug) + '</loc><xhtml:link rel="alternate" hreflang="en" href="' + base + '/posts/' + html(post.slug) + '"/><xhtml:link rel="alternate" hreflang="es" href="' + base + '/es/posts/' + html(post.slug) + '"/></url>');
-    urls.push('<url><loc>' + base + '/es/posts/' + html(post.slug) + '</loc><xhtml:link rel="alternate" hreflang="en" href="' + base + '/posts/' + html(post.slug) + '"/><xhtml:link rel="alternate" hreflang="es" href="' + base + '/es/posts/' + html(post.slug) + '"/></url>');
+    var lastmod = post.updated_at || post.published_at, lastmodTag = lastmod ? '<lastmod>' + html(String(lastmod).slice(0, 10)) + '</lastmod>' : '';
+    urls.push('<url><loc>' + base + '/posts/' + html(post.slug) + '</loc>' + lastmodTag + '<xhtml:link rel="alternate" hreflang="en" href="' + base + '/posts/' + html(post.slug) + '"/><xhtml:link rel="alternate" hreflang="es" href="' + base + '/es/posts/' + html(post.slug) + '"/></url>');
+    urls.push('<url><loc>' + base + '/es/posts/' + html(post.slug) + '</loc>' + lastmodTag + '<xhtml:link rel="alternate" hreflang="en" href="' + base + '/posts/' + html(post.slug) + '"/><xhtml:link rel="alternate" hreflang="es" href="' + base + '/es/posts/' + html(post.slug) + '"/></url>');
   });
   return new Response('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">' + urls.join('') + '</urlset>', { headers: { 'Content-Type': 'application/xml; charset=utf-8', 'Cache-Control': 'public, max-age=300' } });
 }
