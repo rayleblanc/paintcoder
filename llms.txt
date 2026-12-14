@@ -1,16 +1,16 @@
 # Paintcoder
 
-> Paintcoder is the personal fundraising and build-log site of Rainer, a 36-year-old house painter and self-taught developer from Nueva Gerona, Isla de la Juventud, Cuba. He builds software with AI tools from an Android phone, with about 3 hours of electricity a day and about 200 kb/s internet connection. He is asking for shipped items first (a laptop and a portable power station are the most wanted) and also accepts crypto and Zelle.
+> Paintcoder is the personal fundraising and build-log site of Rainer, a 36-year-old house painter and self-taught developer from Nueva Gerona, Isla de la Juventud, Cuba. He builds software with AI tools from an Android phone, with about 3 hours of electricity a day and about 200 kb/s internet connection. He is asking for shipped items first (a laptop and a portable power station are the most wanted) and welcomes messages about practical help, questions and feedback.
 
 ## Key facts
 - Person: Rainer, 36, house painter and self-taught developer, Nueva Gerona, Cuba.
 - Project he is building: Bvelt (https://bvelt.app), a local-SEO tool for U.S. contractors.
 - Code: https://github.com/rayleblanc
 - Most wanted: laptop and portable power station (EcoFlow type). Also: phone, solar panel, headphones, e-bike, food, clothes, shoes. Contact Rainer for shipping instructions.
-- Money: USDT (BEP20 and TRC20) and Bitcoin to the addresses on the home page; other coins on request; Zelle through a U.S. contact (details shared privately because the account can change). PayPal, Stripe, GoFundMe and GitHub Sponsors generally do not work for people in Cuba.
+- Payment options: cryptocurrency addresses are withheld while being verified. Ask privately about other arrangements; any Zelle details, if available, are shared through a U.S. contact.
 - Goals: $600 laptop and power; $2,000 take-off; $5,000 stable runway.
 - Every confirmed contribution, gift and expense is intended to be logged publicly.
-- Contact: form on the home page, email, Telegram.
+- Contact: message form on the home page (must be activated with a valid provider key before it can receive messages).
 
 ## Pages
 - [Home (English)](https://paintcoder.raybg.workers.dev/): story, goals, how to help, contact, FAQ
