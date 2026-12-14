@@ -13,12 +13,12 @@
 - Contact: form on the home page, email, Telegram.
 
 ## Pages
-- [Home (English)](https://paintcoder.pages.dev/): story, goals, how to help, contact, FAQ
-- [Inicio (Español)](https://paintcoder.pages.dev/es/): historia, metas, cómo ayudar, contacto, preguntas
-- [The wall](https://paintcoder.pages.dev/wall.html): photos and updates
-- [Transparency](https://paintcoder.pages.dev/log.html): donations, gifts and expenses
+- [Home (English)](https://paintcoder.raybg.workers.dev/): story, goals, how to help, contact, FAQ
+- [Inicio (Español)](https://paintcoder.raybg.workers.dev/es/): historia, metas, cómo ayudar, contacto, preguntas
+- [The wall](https://paintcoder.raybg.workers.dev/wall.html): photos and updates
+- [Transparency](https://paintcoder.raybg.workers.dev/log.html): donations, gifts and expenses
 
 ## Machine-readable data
-- [site.json](https://paintcoder.pages.dev/data/site.json): goal, raised, supporters
-- [wall.json](https://paintcoder.pages.dev/data/wall.json): all posts
-- [ledger.json](https://paintcoder.pages.dev/data/ledger.json): received and spent
+- [site.json](https://paintcoder.raybg.workers.dev/data/site.json): goal, raised, supporters
+- [wall.json](https://paintcoder.raybg.workers.dev/data/wall.json): all posts
+- [ledger.json](https://paintcoder.raybg.workers.dev/data/ledger.json): received and spent
