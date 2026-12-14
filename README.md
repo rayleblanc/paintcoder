@@ -2,19 +2,17 @@
 
 A house painter in Cuba teaching himself to code with AI, from a phone, on 3 hours of power a day. Static site: no build, no backend, tiny pages. English first, Spanish second.
 
-Live (once deployed): https://paintcoder.raybg.workers.dev
+Current public URL: https://paintcoder.raybg.workers.dev
 
 ## Strategy in one minute
 - **Most wanted: a laptop and a portable power station (EcoFlow type).** Shipped items first, money second.
 - **Primary audience: ordinary U.S. citizens**, with a long shot at a retiree, a wealthy person or a creator who amplifies the story. The Cuban diaspora is secondary (best at logistics). This is an assumption to test: what really moves donations is reach, not nationality.
-- **Ways to pay:** USDT (BEP20, TRC20), Bitcoin, other coins on request, Zelle through a third-party U.S. contact (details shared privately because the account changes).
+- **Payment status:** crypto addresses are withheld while being verified. Ask privately about other arrangements; Zelle details, if available, are shared through a U.S. contact.
 - **Shipping:** Rainer explains it personally to each sender; no address is published.
 - **Contact:** message form (not live until a real Web3Forms key is installed and tested). **Proof:** the wall (photos) and the public ledger.
 - Details and ready-to-post drafts: [`docs/STRATEGY.md`](docs/STRATEGY.md). Rules for AI agents: [`AGENTS.md`](AGENTS.md).
 
 ## Deploy on the existing Cloudflare Worker (free)
-1. Cloudflare dashboard, Workers & Pages, Create, Pages, Connect to Git, pick this repo.
-2. Framework preset: None. Build command: empty. Output directory: `/`.
 The live public URL is `https://paintcoder.raybg.workers.dev`. The existing Worker serves static assets. The repository still needs a reproducible Worker source/config and deployment workflow.
 
 ## Before launch
@@ -26,14 +24,14 @@ The live public URL is `https://paintcoder.raybg.workers.dev`. The existing Work
 
 ## Post photos and updates from your phone (the wall)
 1. GitHub, Settings, Developer settings, Personal access tokens, Fine-grained tokens, Generate new token. Repository access: only `paintcoder`. Permissions, Repository: **Contents: Read and write**. Choose the longest expiry.
-2. Open `https://paintcoder.raybg.workers.dev/admin/`, paste the token once (it stays in that phone's browser).
+2. Open `https://paintcoder.raybg.workers.dev/admin/`, paste the token for this browser session only.
 3. Write a post (English, and Spanish if you want), pick up to 4 photos, preview/remove/reorder them, add descriptive alt text, and tap Publish. Photos are resized and re-encoded on the phone before upload.
-4. The same page updates the progress bar and the ledger. Changes are live in about a minute.
+4. The same page updates the progress bar and ledger on the configured Git branch. A change is public only after the deployment path runs successfully.
 
 Fallback: edit `data/wall.json` and upload images to `assets/wall/` with the GitHub app or website.
 
 ## Optional: live chat
-A real-time chat widget (for example Tawk.to, free) can be added later, loaded only when a visitor taps "Chat", so the page stays light. The default is the form + email + Telegram, which work without extra accounts.
+A real-time chat widget (for example Tawk.to, free) can be added later, loaded only when a visitor taps "Chat", so the page stays light. The current default is the message form; it is not live until a valid provider key is configured and tested.
 
 ## Docs
 - [`AGENTS.md`](AGENTS.md): context, decisions and rules for any AI continuing this project.
