@@ -21,8 +21,11 @@ function contactLinks(settings){
  });
 }
 fetch('/api/posts').then(function(r){if(!r.ok)throw new Error('posts');return r.json();}).then(function(data){
- var posts=data.posts||[];var targets=[document.getElementById('latest-list'),document.getElementById('journal-grid')];
- targets.forEach(function(box){if(!box||!posts.length)return;box.textContent='';posts.forEach(function(post){box.appendChild(storyCard(post));});});
+ var posts=(data.posts||[]).filter(function(post){return post.slug!=='the-first-note';});
+ if(!posts.length)return;
+ [document.getElementById('latest-list'),document.getElementById('journal-grid')].forEach(function(box){
+  if(!box)return;box.hidden=false;box.textContent='';posts.forEach(function(post){box.appendChild(storyCard(post));});
+ });
 }).catch(function(){});
 fetch('/api/settings').then(function(r){if(!r.ok)throw new Error('settings');return r.json();}).then(contactLinks).catch(function(){});
 })();

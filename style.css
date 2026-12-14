@@ -112,3 +112,14 @@
 .support-first .hero-visual .reality-card{padding:17px 19px}
 @media(max-width:760px){.support-first .help-hero{grid-template-columns:1fr;gap:20px}.support-first .hero-visual{order:-1}.support-first .hero-photo img{aspect-ratio:16/10;max-height:280px}.support-first .hero-visual .reality-card{grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}.support-first .hero-visual .reality-card>.eyebrow,.support-first .hero-visual .reality-card>.small{grid-column:1/-1}}
 @media(max-width:390px){.support-first .hero-visual .reality-card{grid-template-columns:1fr}.support-first .hero-visual .reality-card>.eyebrow,.support-first .hero-visual .reality-card>.small{grid-column:auto}}
+
+
+/* Real photographs: full frame, no crop, captions under each picture. */
+.support-first .life-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.support-first .life-card{background:var(--card);border:1px solid var(--line);min-width:0}
+.support-first .life-card figure{margin:0}
+.support-first .life-card img{display:block;width:100%;height:auto}
+.support-first .life-card figcaption{margin:0;padding:14px 16px 18px;font-size:.92rem;line-height:1.6;color:#514b45}
+.support-first .life-card figcaption strong{display:block;font:500 1.2rem/1.3 var(--serif);color:var(--ink);letter-spacing:-.02em;margin-bottom:6px}
+.support-first .life-grid .life-card:last-child{grid-column:1/-1;max-width:560px}
+@media(max-width:760px){.support-first .life-grid{grid-template-columns:1fr}.support-first .life-grid .life-card:last-child{max-width:none}}
