@@ -293,3 +293,15 @@ IndexNow: PR branch adds the public root key file `2697781011f5d3094e4efc860f688
 
 
 PR Preview SEO QA: the preview sitemap has 10 canonical production URLs (no `.html` aliases); the preview help guide uses the extensionless canonical and production Open Graph URL. Homepage `WebSite`/`Person` and bilingual help-page `FAQPage` JSON-LD parsed successfully; dynamic post rendering emits `BlogPosting` JSON-LD. The preview is not production and must never be submitted to search engines.
+
+
+## Final release status — 2026-12-14 (supersedes earlier draft/preview notes)
+
+- PR #5 was merged to `main` as `f2205d83d7d4feb15b121b369d220e4e637d6303`. GitHub Actions QA run #17 (PR head) and run #18 (post-merge main) passed.
+- Cloudflare production deployment: `a1373f62-3839-4dc0-8773-a5786c474863`; Worker version `186bdd05-87d5-4361-91b1-badd2ac7bed7`, 100% traffic. Version metadata confirms `DB` binds to Production D1 `paintcoder-content` (`f65c5f13-5bf7-411f-9521-53489b583d71`).
+- Production sitemap now returns 10 canonical extensionless URLs, including the Spanish updates page. Production live fetch confirms `/es/novedades` is available.
+- IndexNow key is live; GitHub Actions workflow run #1 succeeded and POSTed the 10 canonical URLs to IndexNow. Do not claim this guarantees indexing.
+- Google Search Console sitemap was resubmitted successfully and shows “Correcto”; UI currently reports 9 discovered pages while processing the updated 10-URL sitemap. English homepage URL Inspection says indexed; live test passed. Manual Request indexing was blocked by daily quota, so no new manual request was submitted.
+- Production admin enrollment remains incomplete: `/admin/api/status` returns `setup_required: true`. Owner must complete the first-run setup directly at `/admin/` using the private one-time setup key, a 24+ character password and an authenticator. Never read, print, or share the key.
+- No new stories or photos were published. Preview photos remain excluded pending consent/redaction and owner approval.
+- Detailed evidence: `docs/SEO_GEO_INDEXING_STATUS_2026-12-14.md`.
