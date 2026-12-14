@@ -2,6 +2,7 @@
 /*.md
 /docs/
 /src/
+/tests/
 /migrations/
 /wrangler.jsonc
 /.assetsignore
