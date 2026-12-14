@@ -83,7 +83,8 @@
       freeTextHint: 'For anything complex, the contact form reaches me directly.',
       networkBtc: 'Bitcoin network only',
       networkUsdt: 'BEP-20 · BNB Smart Chain only',
-      noMatch: 'I can answer the common questions with the chips above. For anything more specific, the contact form is the reliable path.'
+      noMatch: 'I can answer the common questions with the chips above. For anything more specific, the contact form is the reliable path.',
+      apiUnavailable: 'The question service is temporarily unavailable. The guide buttons still work, or you can contact Rainer directly.'
     },
     es: {
       launcher: 'Guía',
@@ -128,7 +129,8 @@
       freeTextHint: 'Para dudas complejas, el formulario de contacto me llega directamente.',
       networkBtc: 'Solo red Bitcoin',
       networkUsdt: 'Solo BEP-20 · BNB Smart Chain',
-      noMatch: 'Puedo responder las preguntas habituales con los botones de arriba. Para algo más específico, el formulario de contacto es el camino seguro.'
+      noMatch: 'Puedo responder las preguntas habituales con los botones de arriba. Para algo más específico, el formulario de contacto es el camino seguro.',
+      apiUnavailable: 'El servicio de preguntas no está disponible temporalmente. Los botones de la guía siguen funcionando y también puedes contactar directamente a Rainer.'
     }
   };
 
@@ -394,7 +396,14 @@
         showApiAnswer(body, payload, labels);
       } catch (_) {
         setActiveChip(body, '');
-        showAnswer(body, 'nomatch', labels);
+        showApiAnswer(body, {
+          reply: labels.apiUnavailable,
+          actions: [{
+            type: 'navigate',
+            label: labels.actions.contact,
+            href: isEs() ? '/es/#contacto' : '/#contact'
+          }]
+        }, labels);
       } finally {
         send.disabled = false;
         send.textContent = labels.send;
