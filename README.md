@@ -1,1 +1,73 @@
-PLACEHOLDER
+# Paintcoder
+
+> **Start here:** read [`AGENTS.md`](AGENTS.md) before any work. It is the canonical mission, decision log, connector status and ordered continuation plan for any AI/developer taking over. This README is only the project overview; do not treat older handoff notes below as more authoritative than the current AGENTS.md.
+
+Paintcoder is a **personal support page and visual diary**, not a course business, painting-services storefront, or vibecoding portfolio. Its purpose is to explain Rainer's real situation in Nueva Gerona, Isla de la Juventud, Cuba; make practical needs visible; invite direct conversation; and document genuine progress and the use of support.
+
+The editorial approach is **A + B: visual diary + documentary editorial**. Photographs and first-person stories should make the person and circumstances understandable. The site must be emotionally clear without inventing hardship, overstating outcomes, or using manipulative claims.
+
+Public site: https://paintcoder.raybg.workers.dev
+
+## What the site must communicate
+- Rainer paints houses to earn a living and is self-teaching software development using an Android phone.
+- Current owner-stated constraints: around three hours of electricity on a typical day and internet around 200 kb/s. Treat these as approximate, changeable conditions.
+- Support is intended to improve the chance of stable work and everyday life, not to sell lessons or promise investment returns.
+- Needs: laptop; EcoFlow-type portable power station; compatible solar panel; internet/mobile data; electric bicycle for local errands/deliveries/work; dependable phone and headphones; food, clothing, shoes and other essentials; flexible financial help.
+- Laptop and portable power are the primary work-enabling needs. Confirm specifications, shipping feasibility and costs directly before anyone buys or ships equipment.
+- The $2,000 first-stage target is carried forward from the previous page as an initial goal, not a supplier quote or complete verified budget. Never invent raised totals, percentages, donations, expenses, receipts, photos or outcomes.
+
+## Plan and measurable objectives
+
+### North-star objective
+Improve Rainer's real living and working conditions in Nueva Gerona through practical in-kind support, verified financial help where a lawful and usable route exists, and wider reach. Help should be a bridge toward greater self-reliance, not a promise of income or success.
+
+### First-stage priorities
+1. A capable laptop.
+2. A dependable portable power station.
+3. Compatible solar charging and internet/mobile data.
+4. Transport (electric bicycle), phone/headphones and everyday essentials: food, clothing and shoes.
+5. Flexible support only through a verified payment route.
+
+See `AGENTS.md` and `docs/STRATEGY.md` for full plan and evidence.
+
+## Paintcoder Companion
+
+Phased implementation plan, API budget rules and secret names: [`docs/PAINTCODER_COMPANION_SPEC.md`](docs/PAINTCODER_COMPANION_SPEC.md). Presence and static answers ship before any LLM. Do not treat it as a generic chatbot.
+
+## Stack
+- Cloudflare Workers Static Assets and a small Worker API.
+- Cloudflare D1 for posts, compressed photos, comments and contact settings.
+- Plain HTML, CSS and vanilla JavaScript; no framework, external web fonts, paid services or card-required services.
+- Preserve existing Forminit contact form ID `ujh1gi1e8xa`, SDK, handler and field names.
+
+## Publish from Android
+Open `/admin/`: enter the private one-time setup key on first use and create a password of at least 24 characters; write English and Spanish stories; select up to four real photos; publish or save draft; moderate comments; configure WhatsApp, Telegram and email. Normal publishing needs no GitHub token or manual repository edit.
+
+## Content and photo rules
+- Use owner-supplied authentic photographs only. Never generate or source stock imagery to depict Rainer, his home, work, living conditions, gifts or supporters.
+- Every photo needs accurate alt text, a short caption describing what is visibly shown, and a first-person story only when the owner supplied enough context.
+- Never infer date, location, identity, hardship, purchase, recipient or event from an image alone. Ask for missing context.
+- Mobile layout: one column for need cards and story cards; consistent image ratios; even spacing.
+- English primary; Spanish must contain equivalent information and calls to action.
+
+## Data and privacy
+- Production D1: `paintcoder-content`; Preview D1: `paintcoder-content-preview`.
+- Photos are stored in D1, not R2. Each compressed image must stay below 1.8 MB.
+- Public comments are moderated; visitor emails are not collected in comments.
+- Admin sessions use signed HttpOnly cookies. Setup key is deleted after setup.
+- Forminit messages remain private and are not copied into public posts.
+
+## Pages
+- `/` and `/es/`: support-first bilingual homepage and personal story.
+- `/ways-to-help.html` and `/es/como-ayudar.html`: bilingual donor guide.
+- `/log.html` and `/es/transparencia.html`: transparency ledger.
+- `/wall.html`: visual updates archive.
+- `/admin/`: private publishing and moderation.
+
+## Development and release safety
+Read `AGENTS.md` and relevant `docs/*` before changes. Never deploy a feature branch to production. Use Preview D1 for previews. Owner approval for material production releases. Companion work follows `docs/PAINTCODER_COMPANION_SPEC.md`.
+
+## Current source of truth
+The ordered project plan, audience priority, truthful-story rules, donor/shipping requirements, verified connectors, QA gates and next steps are maintained in [`AGENTS.md`](AGENTS.md). Always re-check live connectors and Cloudflare deployment state before publishing or releasing.
+
+**Paintcoder Companion** (visitor host / advocate while offline): phased implementation plan, API budget rules and secret names are in [`docs/PAINTCODER_COMPANION_SPEC.md`](docs/PAINTCODER_COMPANION_SPEC.md). Presence and static answers ship before any LLM. Do not treat it as a generic chatbot.
