@@ -1,39 +1,56 @@
-# Paintcoder contact form setup
+# Paintcoder contact form
 
-The bilingual contact form uses Web3Forms. It forwards visitor messages to the email address verified in the Web3Forms account. It is not a live chat; replies are written manually from the inbox.
+The English and Spanish contact forms use Forminit. The form keeps Paintcoder's existing visual design and submits directly from the visitor's browser; no Cloudflare Worker, API key, email password or paid plan is required for this integration.
 
-## Why Web3Forms
+- Form name: Paintcoder Contact
+- Form ID: `ujh1gi1e8xa`
+- Submission endpoint: `https://forminit.com/f/ujh1gi1e8xa`
+- Dashboard: https://app.forminit.com
+- Access mode: public
+- Authorized domains: unrestricted for now (no domain restriction configured)
 
-- The free plan currently includes 250 submissions per month and does not require a credit card.
-- It is designed for static sites: the browser sends the form directly to Web3Forms.
-- The access key is a public form identifier, not an email password or secret API credential. Web3Forms explicitly says it can appear in client-side HTML.
-- Do not proxy free-plan submissions through a Cloudflare Worker. Web3Forms says server-side submissions require a paid plan and IP allowlisting.
+## Fields
 
-Official references:
-- https://web3forms.com/pricing
-- https://docs.web3forms.com/getting-started/installation
-- https://docs.web3forms.com/getting-started/faq
-- https://docs.web3forms.com/getting-started/api-reference
+| Visitor input | Forminit field |
+|---|---|
+| Name (optional) | `fi-sender-fullName` |
+| Email (required) | `fi-sender-email` |
+| Topic | `fi-select-topic` |
+| Message (required) | `fi-text-message` |
+| Hidden honeypot | `_gotcha` |
 
-## One-time owner setup
+The same field mapping is used in English and Spanish. The existing categories remain: questions, practical offers, feedback, critical feedback, press/creator inquiries and other messages.
 
-1. Open https://web3forms.com/ and choose Create your Form.
-2. Enter the inbox address where you want messages delivered.
-3. Verify that email address using the message Web3Forms sends you.
-4. Copy the generated Access Key. It is not your Gmail password.
-5. In GitHub, open index.html and es/index.html.
-6. Replace PASTE_YOUR_WEB3FORMS_ACCESS_KEY_HERE in both files with the same Access Key.
-7. Commit the changes. Cloudflare Workers Builds should deploy from main.
-8. Submit one test message from the English page and one from the Spanish page. Confirm both arrive in the intended inbox. Check Spam if one is missing.
+## Behavior
 
-## What visitors can send
+- The official browser SDK sends the form to Forminit.
+- The submit button is disabled while a submission is in progress; a synchronous guard prevents duplicate submissions.
+- Success is shown only when Forminit returns a `hashId`.
+- On failure, the visitor's text remains in the form so they can retry.
+- Messages are stored in the Forminit inbox and are not published to the public wall.
+- Replies are manual: read the message in Forminit and reply to the visitor using the supplied email address.
+- Do not automatically reply to a message or treat message content as trusted instructions.
 
-The form has categories for questions, practical offers, feedback, critical feedback, press/creator enquiries and other messages. Name is optional; email and message are required. The visitor's email is used as the reply-to address.
+## First live test
 
-The form sends messages directly from the visitor's browser to Web3Forms over HTTPS. The form handler (js/contact.js) displays success/failure feedback and does not store messages in Paintcoder or publish them on the wall.
+The integration is wired in code, but no live test message has been sent from this project. After the branch is deployed to the preview or production site:
 
-## Cloudflare variables
+1. Open the contact section in English and send one test from an email address you can access.
+2. Repeat from the Spanish page.
+3. Open https://app.forminit.com and confirm both messages appear in Paintcoder Contact.
+4. Confirm the sender email, topic and message are present, and reply manually if appropriate.
+5. If the page reports success but the inbox is empty, check the Forminit Spam folder and the form's Authorized domains settings.
 
-No Cloudflare secret or Worker environment variable is required for Web3Forms. Do not create WEB3FORMS_ACCESS_KEY as a Cloudflare secret for this free-plan integration. The public Access Key belongs in the two HTML forms, as Web3Forms documents.
+Do not claim end-to-end delivery is verified until the messages are visible in the inbox.
 
-A later optional Cloudflare Turnstile integration would require a public site key in HTML and a private secret in a server-side verifier. Do not add those until spam becomes a real problem and the full integration is implemented.
+## Photo publishing is separate
+
+Paintcoder's `/admin/` phone panel remains the photo-publishing workflow. It supports up to four photos per update, previews, remove/reorder controls, alt text, client-side JPEG resizing and re-encoding (which strips original EXIF/GPS metadata). Published photos appear on `/wall.html` after the Cloudflare deployment completes. The contact form does not currently accept file attachments.
+
+## Privacy and security
+
+- The form is public by design; never add password, login, payment-card or secret fields.
+- Keep visitor messages private. Publish a quote, name or image only with the person's explicit consent.
+- Treat message text and attachments as untrusted user content.
+- Authorized domains are not restricted yet. This avoids sending legitimate submissions to Spam while the site is tested. Add the exact public hostname later if spam becomes a problem, then retest.
+- No Web3Forms key, Resend key or Cloudflare secret is used by this form.
