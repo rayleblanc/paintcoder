@@ -99,9 +99,8 @@
 <section id="contact">
 <h2>Write to me</h2>
 <p>I read messages personally. Questions, offers, suggestions, feedback and criticism are welcome. Messages stay private unless you explicitly agree to share them.</p>
-<form action="https://api.web3forms.com/submit" method="POST">
-<input type="hidden" name="access_key" value="YOUR_WEB3FORMS_KEY">
-<input type="hidden" name="from_name" value="Paintcoder website">
+<p id="contact-status" class="card" role="status" aria-live="polite" hidden></p>
+<form id="contact-form" action="/api/contact" method="POST">
 <label for="c-topic">What is your message about?</label>
 <select id="c-topic" name="subject" required><option value="Question">A question</option><option value="Offer">Offering an item or practical help</option><option value="Feedback">Feedback or suggestion</option><option value="Critical feedback">Critical feedback</option><option value="Press">Press or creator inquiry</option><option value="Other">Something else</option></select>
 <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
