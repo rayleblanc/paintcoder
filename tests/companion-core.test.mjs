@@ -61,3 +61,17 @@ test("public knowledge has bilingual answers and exact wallet networks", () => {
   assert.equal(knowledge.wallets.usdt.network, "BNB Smart Chain BEP-20 only");
   assert.ok(knowledge.faq_intents.shipping.includes("aduana"));
 });
+
+test("all four public entry points load the Companion stylesheet and script", () => {
+  for (const path of ["../index.html", "../es/index.html", "../ways-to-help.html", "../es/como-ayudar.html"]) {
+    const html = readFileSync(new URL(path, import.meta.url), "utf8");
+    assert.match(html, /href="\/assets\/companion\.css"/, path + " must load Companion CSS");
+    assert.match(html, /src="\/js\/companion\.js"/, path + " must load Companion JS");
+  }
+});
+
+test("Companion restores keyboard focus when opened and closed", () => {
+  const source = readFileSync(new URL("../js/companion.js", import.meta.url), "utf8");
+  assert.match(source, /querySelector\('\.pc-comp-input'\)[\s\S]{0,180}input\.focus/);
+  assert.match(source, /launcher\.focus\(\)/);
+});
