@@ -24,6 +24,7 @@
 - Cubamax advertises direct air-cargo flights to Isla de la Juventud. This is separate from passenger flights between Havana and Nueva Gerona.
 - DimeCuba lists EcoFlow equipment and a laptop-shipping service (shipping only, not a laptop); its pages conflict about delivery to the Isle, so confirm the exact item/destination in writing.
 - Cuballama lists EcoFlow Delta 3 stations and 600–620 W solar panels; select Isla de la Juventud and confirm the specific route.
+- Fast AM lists an Infinity EB 400 electric bike ($869.99, 400 W, estimated 50–60 km range) and a portable 220 W solar panel ($234.99 before shipping). Its public catalogue says delivery in Cuba but does not confirm Nueva Gerona specifically; confirm destination and battery acceptance. Catalogue: https://www.fastamservices.com/productos/ ; mobility: https://www.fastamservices.com/productos/?category=vehicle
 - ITG Envíos lists Cuba Express to Isla de la Juventud at $8.99/lb, 10 lb minimum, two weekly air departures; customs and home delivery depend on item/location.
 - No public wallet address, Zelle handle, Cash App tag, home address or third-party payment details are published.
 
