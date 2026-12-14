@@ -99,9 +99,8 @@
 <section id="contacto">
 <h2>Escríbeme</h2>
 <p>Leo personalmente los mensajes. Son bienvenidas las preguntas, ofertas, sugerencias, opiniones y críticas. Los mensajes son privados salvo que autorices expresamente compartirlos.</p>
-<form action="https://api.web3forms.com/submit" method="POST">
-<input type="hidden" name="access_key" value="YOUR_WEB3FORMS_KEY">
-<input type="hidden" name="from_name" value="Sitio web Paintcoder">
+<p id="contact-status" class="card" role="status" aria-live="polite" hidden></p>
+<form id="contact-form" action="/api/contact" method="POST">
 <label for="c-topic">¿Sobre qué trata tu mensaje?</label>
 <select id="c-topic" name="subject" required><option value="Pregunta">Una pregunta</option><option value="Oferta">Ofrecer un artículo o ayuda práctica</option><option value="Opinión">Opinión o sugerencia</option><option value="Crítica">Crítica</option><option value="Prensa">Prensa o creadores</option><option value="Otro">Otro tema</option></select>
 <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
