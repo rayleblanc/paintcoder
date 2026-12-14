@@ -156,10 +156,10 @@ Ship value with **zero** AI cost.
 - [x] Include script on English and Spanish homepages and both help pages; wall remains intentionally optional.
 - [x] Launcher button + panel; page-aware chips for story, needs, shipping, crypto and contact.
 - [x] Proactive rules (client-only):
-  - Delay ≥ 20s on home before soft invite.
-  - Needs / help pages: invite after meaningful scroll or ~25s.
-  - Exit-intent (desktop) or long idle (mobile): at most one soft line, no guilt.
-  - Max **one** proactive bubble per session; respect dismiss in `sessionStorage`.
+  - [x] Delay ≥ 20s on home before soft invite.
+  - [x] Needs / help pages: invite after meaningful scroll or ~25s.
+  - [x] Desktop exit-intent is enabled only after the initial delay; mobile receives the restrained 25s invitation.
+  - [x] Max **one** proactive bubble per session; showing, opening or dismissing it consumes the session invitation in `sessionStorage`.
 - [x] Deterministic answers for story, priorities, shipping, crypto networks and contact — no network call required for chips.
 - [x] Copy-to-clipboard for BTC / USDT with network labels and manual-copy fallback visible.
 - [x] EN/ES parity, including Spanish section anchors.
