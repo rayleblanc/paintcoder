@@ -103,3 +103,11 @@ Do not merge or claim the project is complete until:
 - Canva search returned no existing Paintcoder designs. Figma connection is active, but no Paintcoder design file was available in the current project context; the website's existing design was left unchanged.
 - The Android admin publisher supports up to four photos, previews/reordering/removal, JPEG resizing and re-encoding (stripping original EXIF/GPS metadata). Current upload path creates one GitHub commit per photo plus another for `data/wall.json`, which can trigger several Cloudflare builds for one post. Record atomic multi-file publishing as a separate performance improvement; do not change the existing upload flow in this contact-form PR.
 - CodeRabbit manual review was triggered on PR #2 with `/review`; automated review response was still pending at the time of this log.
+
+
+## Production rollback note
+
+- During preview QA, a manual Cloudflare build was mistakenly started through the production Worker Build trigger with branch `fix/forminit-contact`. The configured production command was `npx wrangler deploy`; Cloudflare created production version `5e0cdf95-8618-48ac-b857-330be4ead394` and routed 100% traffic to it at 03:50:12 UTC.
+- This was detected from the live deployment list and build logs. At 03:54:11 UTC, production was rolled back to the previous main deployment version `bcd3c789-a001-445a-8f5c-462bc70f541d`, using a new 100% deployment. Cloudflare's deployment list confirmed the rollback as the latest active deployment.
+- The temporary production version included the feature-branch Forminit changes and repository metadata before the expanded `.assetsignore` was present. The rollback restored the prior main version; the current preview build uses the hardened asset ignore rules.
+- The incident was not a merge: GitHub `main` remains at `abe3bf36455ad131657f04a82c57c61b81d4dd05`. PR #2 remains open. Never use the production build trigger for a feature branch again.
