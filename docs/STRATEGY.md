@@ -127,3 +127,11 @@ See docs/SEO_GEO_DONOR_RESEARCH.md for research, audience hypotheses, donor ques
 - Canva can prepare editable campaign creatives; it does not publish them to social accounts by itself. Gmail can send individual approved replies. Forminit is the inbound contact inbox. Resend has only bvelt.app verified and must not be used as Paintcoder's sender domain.
 - Paintcoder Search Console is connected but the last 28-day query/page and sitemap reads returned no rows; the free plan uses cached data and does not allow on-demand refresh. No Paintcoder GA4 property is connected.
 - Current Preview photos remain private until the worker-tag consent/redaction and AI Studio/dashboard privacy checks are resolved.
+
+
+## Connector-based distribution — current state
+- Canva: available for editable branded/social campaign assets. No direct social account publishing through Canva.
+- Windsor.ai: social publishing actions are available, but no Paintcoder social profiles are connected. Only Bvelt Google Business Profile locations are connected; do not use them for the personal Paintcoder appeal.
+- Facebook Page, Instagram and Threads can be connected via OAuth. After connection, ChatGPT can publish posts directly after the user approves the exact draft, image and destination. Facebook can schedule; Instagram image posts are published now.
+- Gmail: possible for personal, individually addressed outreach once recipient and copy are approved. Resend: verified sender domain is only `bvelt.app`, so do not use for Paintcoder broadcasts.
+- Search Console has zero query/page and sitemap rows in the current 30-day data window; GA4 does not have a Paintcoder property connected. Cloudflare Web Analytics is installed.
