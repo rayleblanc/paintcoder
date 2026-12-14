@@ -6,12 +6,6 @@
   "workers_dev": true,
   "preview_urls": true,
   "previews": {
-    "ai": {
-      "binding": "AI"
-    },
-    "vars": {
-      "COMPANION_ENABLED": "true"
-    },
     "d1_databases": [
       {
         "binding": "DB",
