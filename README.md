@@ -47,3 +47,11 @@ Open `/admin/`: enter the private one-time setup key on first use and create a p
 
 ## Development and release safety
 Read `AGENTS.md`, `docs/EDITORIAL_MISSION.md`, `docs/PHOTO_STORY_NOTES.md`, and `docs/PAINTCODER_BLOG_REDESIGN.md` before changes. Never deploy a feature branch to production. Use the dedicated Cloudflare Preview environment and its separate D1 database. Verify Android layout, photo upload, comments, contact settings and Forminit delivery before release. No merge or production deployment without the owner's explicit approval.
+## Current handoff status — 2026-12-14
+- Active correction branch: `fix/paintcoder-support-first`.
+- Draft PR #4: https://github.com/rayleblanc/paintcoder/pull/4 (targets `fix/forminit-contact`).
+- PR #2 (`fix/forminit-contact` into `main`) is still open and remains a prerequisite. PR #3 was merged into `fix/forminit-contact`, not into `main`.
+- Preview D1 currently contains three published stories and two uploaded photos with bilingual alt text/captions and story copy. Production D1 currently contains only the initial seed story and no photo records. Do not copy Preview content/photos to Production without explicit approval.
+- Latest correction code is on the active branch. Cloudflare Preview auto-build is queued/initializing; the latest branch head has not yet completed a verified Preview build.
+- Production remains on the previously confirmed known-good Worker version `bcd3c789-a001-445a-8f5c-462bc70f541d` at 100% traffic. No production deployment or merge was performed for this correction.
+- Human Android visual QA and end-to-end Forminit EN/ES delivery tests remain pending.
