@@ -37,8 +37,5 @@
       "preview_database_id": "7cb82445-9cb8-40e0-989a-b53ff21c08cd",
       "migrations_dir": "migrations"
     }
-  ],
-  "vars": {
-    "SITE_URL": "https://paintcoder.raybg.workers.dev"
-  }
+  ]
 }
