@@ -216,14 +216,14 @@ This is an individual support appeal, not a registered charity. The following U.
 6. Show real photos and honest progress, then log only received items/money and verifiable expenses. A failure or delay can be an update too.
 7. Ask once, give space, and never repeatedly pressure someone who declines.
 
-### Primary audience hypotheses to test
-- **Cuban diaspora and people with family/community ties to Cuba** (especially Florida, Spain and Canada): strongest practical fit for direct shipping, equipment purchases and introductions to trusted logistics providers.
-- **People familiar with power resilience and off-grid equipment**: can identify a right-sized power station/solar panel or donate used equipment.
-- **Tradespeople, painters, contractors and small business owners**: understand the value of reliable tools, transport and physical work; may offer a used laptop, tools or referrals.
-- **Independent software builders and tech communities**: may relate to learning and building with limited tools; the ask should remain personal support, not a software-product pitch.
-- **People who know Cuba shipping and import logistics**: a verified route, quote or direct seller contact can be more valuable than a small cash contribution.
+### Primary audience hypotheses to test — owner decision, 2026-12-14
+- **Primary geography: United States and Canada.** Prioritize financially comfortable people who are already inclined to help individuals or contribute practical goods: individual donors, philanthropically minded supporters, retirees, NGO staff/volunteers, technology professionals and business owners.
+- **Secondary geography: Spain and wider Europe**, especially people with practical Cuba-shipping knowledge, access to useful equipment or an interest in helping.
+- **Cuban supporters, diaspora, relatives and friends remain welcome.** Do not exclude them, but do not assume Cuban residents are the main acquisition audience.
+- Interest-based communities include people experienced with Cuba logistics/remittances, off-grid power and solar equipment, tradespeople/painters/contractors, independent software builders and community/creator networks.
+- This is an audience hypothesis, not a demographic fact or permission to profile people by private wealth or sensitive traits. Reach people through relevant communities, declared interests and trusted introductions, not scraped lists or unsolicited mass messages.
 
-Test these segments with real conversations and referral-source tracking. Do not create mass-generated location pages or scrape/DM lists. Prioritize communities where the personal story and direct item ask are relevant and posting is permitted.
+Test these segments with qualified conversations and referral-source tracking. Prioritize communities where the personal story and direct item ask are relevant and posting is permitted.
 
 
 Additional Ogbesa solar bundle listings checked 2026-12-14:
@@ -323,20 +323,22 @@ This is a discovery shortlist, not a guarantee or endorsement. Verify the exact 
 - GEO: write answer-first FAQs with exact named destination (Nueva Gerona, Isla de la Juventud, Cuba), country-of-origin variants, clear author identity, update dates, official source links, visible citations and schema only for visible FAQ facts. Keep EN/ES language routes connected by hreflang/canonical; avoid thin pages generated only by swapping country names.
 - Potential high-intent audiences: Cuban diaspora and relatives in US/Florida, Canada, Spain and EU; people already sending packages or remittances; people who can purchase and ship equipment; personal networks and creator/tech communities. Product Hunt is a poor primary channel because it is designed for product launches, not individual support.
 
-### Connector distribution matrix (checked 2026-12-14)
-- Cloudflare + GitHub: code, docs and static-site publication; current deployment can be managed directly from ChatGPT through connectors.
-- Windsor.ai Social: direct publishing actions exist for Facebook Pages, Instagram, Threads, LinkedIn company pages, TikTok video, YouTube and Pinterest. Current connected social account list contains only Bvelt Google Business Profile locations; no Paintcoder personal social profile is connected. Never use Bvelt business profiles for this personal support appeal.
-- Canva: connected; can create editable visual assets, social posts and campaigns, but is not the publishing account. Windsor.ai is the publishing layer.
-- Gmail: direct one-to-one outreach and replies after recipient/copy approval. Gmail account profile returned no usable identity details in this check.
-- Resend: only bvelt.app domain is verified; do not send Paintcoder mail from that domain. A Paintcoder sender domain would require a domain and DNS verification. Use Forminit for existing contact form.
-- Forminit: Paintcoder Contact (ujh1gi1e8xa) is active. Preserve exact form ID and handler.
-- Google Search Console: Paintcoder URL property connected; zero data in last 28 days.
-- GA4: no Paintcoder property connected; do not confuse Bvelt or other project properties with Paintcoder.
-- Product Hunt: no native connector action found. It is not a good channel fit for an individual support request. TinyFish may help operate browser-based submissions if installed/connected, but cannot guarantee account acceptance and every submission must be reviewed.
-- Similarweb: optional research integration for competitor/search audience intelligence; no Paintcoder account connected yet and free access/limits must be checked before relying on it.
-- Automations: can schedule recurring checks/briefings after the owner chooses cadence; not a social distribution channel.
-- Figma/Linear/PostHog/Datadog/Cloudflare Docs: useful for design/product/code/analytics operations, not direct donor acquisition or organic social distribution.
-
+### Connector distribution matrix — live state rechecked 2026-12-14
+- Cloudflare + GitHub: repository, docs, Worker builds, Preview, D1 and deployment operations. Confirm current production version/bindings before any release.
+- **Windsor.ai Social — Facebook Organic connected:** Page `Things I Think`, account ID `847820485088678`. Supported actions include text/link posts, photo/multi-photo posts, Reels/video, scheduled-post listing, Messenger replies, post updates/deletion and photo upload. Its current action list does not expose a general public Page-comment reply action.
+- **Windsor.ai Social — YouTube connected:** account `rainerblanco405@gmail.com`, account ID `198962`. Supported actions include video upload, playlist management, metadata/thumbnail updates, comment moderation and public replies to top-level comments. YouTube write actions consume API quota.
+- Instagram, LinkedIn Organic, Threads and TikTok Organic currently have no connected Paintcoder account in the live connector check.
+- Google Business Profile accounts connected to Windsor belong to Bvelt/Bvelt Pro only. Never use them for Paintcoder.
+- Publishing must be owner-approved: show exact account, copy, media, URL, visibility and schedule before each external action. Do not claim success until the connector returns a successful result.
+- Facebook image upload uses its file-upload action or a publicly accessible image URL. YouTube upload requires a publicly accessible video URL (up to 100 MB); upload defaults to private unless visibility is explicitly selected.
+- Canva: connected; creates editable campaign assets, but is not the social publishing destination. Use Windsor.ai to publish after approval.
+- Gmail: use for individually addressed, owner-approved outreach and replies. Do not mass-message scraped contacts.
+- Resend: only `bvelt.app` was verified in the last recorded audit; never use it as Paintcoder sender identity. Preserve Forminit for the public contact form.
+- Forminit: Paintcoder Contact (`ujh1gi1e8xa`) is active; preserve the ID and handler.
+- Google Search Console: Paintcoder URL property connected; last recorded 28-day read returned zero query/page rows and zero sitemap rows. This does not prove non-indexing.
+- GA4: no Paintcoder property in the last recorded audit. Do not confuse Bvelt or other properties with Paintcoder.
+- Automations: can schedule recurring checks/briefings after cadence is chosen. Figma/Linear/PostHog/Datadog/Cloudflare Docs support design, task tracking, analytics, monitoring and technical research, not direct donor acquisition.
+- Re-check connected accounts and action schemas before relying on them; connector state can change.
 
 ### Spanish caption drafts (pending privacy approval)
 1. **Una jornada en una obra.** Texto: "Esta es una imagen de una jornada de trabajo. La pintura y los trabajos manuales relacionados son mi forma de ganarme la vida hoy. Quiero mostrar el trabajo que hay detrás de mi situación actual, sin fingir que ya tengo otra fuente de ingresos ni una historia de éxito terminada. Construir un futuro más estable empieza por el trabajo que puedo hacer ahora." Texto alternativo: "Rainer se toma una foto en una obra mientras otra persona trabaja junto a una pared."
@@ -353,3 +355,9 @@ https://www.fastamservices.com/productos/
 ### Cuballama connectivity and food support
 - Mobile data top-ups: https://www.cuballama.com/recargas-a-cuba — the current page lists Cubacel promotions with data bonuses; the active offers change. This is a mobile recharge/data plan, not fixed broadband. The recipient phone number and exact offer should be confirmed privately.
 - Food combos / market: https://www.cuballama.com/ — the homepage lists meal combos and home delivery, but the exact destination coverage for Isla de la Juventud should be confirmed before purchase.
+
+
+## Audience and social-state correction — 2026-12-14
+This section supersedes earlier passages in this research file that described diaspora as the primary audience or said no personal Facebook/YouTube accounts were connected. The owner's primary target is financially comfortable, help-oriented people in the United States and Canada (individual donors, philanthropically minded supporters, retirees, NGO staff/volunteers, technology professionals and business owners). Spain/wider Europe are secondary. Cuban supporters remain welcome and are not excluded.
+
+The live Windsor.ai connector check confirms Facebook Page **Things I Think** and YouTube **rainerblanco405@gmail.com** are connected. Do not publish to Bvelt/Bvelt Pro Google Business Profiles. See the canonical project handoff in `AGENTS.md` for the full action inventory, approval rules and ordered execution plan.
