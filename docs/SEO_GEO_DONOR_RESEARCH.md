@@ -224,3 +224,10 @@ This is an individual support appeal, not a registered charity. The following U.
 - **People who know Cuba shipping and import logistics**: a verified route, quote or direct seller contact can be more valuable than a small cash contribution.
 
 Test these segments with real conversations and referral-source tracking. Do not create mass-generated location pages or scrape/DM lists. Prioritize communities where the personal story and direct item ask are relevant and posting is permitted.
+
+
+Additional Ogbesa solar bundle listings checked 2026-12-14:
+- River 2 + 45 W solar panel: $400 — https://ogbesamultiservices.com/en/tienda/p/6f455125-49d0-4a18-94d0-b8e1de3ec268/
+- Delta 3 Classic + 110 W solar panel: $899 — https://ogbesamultiservices.com/en/tienda/p/ced390e6-1292-4968-bb71-691c31fc63ff/
+- Delta 3 Classic + 220 W solar panel: $1,160 — https://ogbesamultiservices.com/en/tienda/p/7dae6bd0-589d-406d-b7df-f5074ef0b0ab/
+Ogbesa's general coverage page includes Isla de la Juventud home delivery. These prices are seller listings, not quotes; reconfirm availability, exact delivery, final price, customs and terms.
