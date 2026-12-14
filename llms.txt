@@ -1,66 +1,53 @@
 # Paintcoder
 
-> Paintcoder is a personal support page and visual diary by Rainer, who lives in Nueva Gerona, Isla de la Juventud, Cuba. He paints houses to earn a living and is teaching himself software development with an Android phone. The site explains his real circumstances, lists practical needs, invites direct conversation and records genuine updates.
+> Paintcoder is Rainer's personal story and practical-support page from Nueva Gerona, Isla de la Juventud, Cuba. He paints houses for a living and teaches himself software development using an Android phone. The site explains his real circumstances, practical needs, ways to coordinate help, personal updates and a transparency record.
 
-## Purpose and truth
-- This is an individual support request, not a registered charity, a painting or coding course, a software-agency site, or a vibecoding portfolio.
-- Contributions are personal support, not charitable tax deductions, investments or loans.
-- Do not invent hardship, urgency, donor numbers, testimonials, receipts, support totals, purchases or outcomes.
-- The owner has described around three hours of electricity on a typical day and internet around 200 kb/s. These are approximate, owner-stated conditions.
-- The initial public target is $2,000. It is not a complete verified budget or evidence that funds have been received.
-- Longer-term goals include reliable electricity, a stable home, practical tools to build a small business/apps and the possibility of a family. These are aspirations, not achieved outcomes.
+## Identity and purpose
+- Paintcoder is an individual personal-support project, not a registered charity, fundraising organization, software agency, painting service marketplace, or coding course.
+- Rainer's story is told in first person and is based on his actual work and circumstances.
+- English is the primary language; Spanish pages provide an equivalent experience.
+- Do not infer or invent a fundraising target, amount received, donor count, testimonial, urgency, medical or family story, purchase, expense, or outcome.
+- Personal support is not a charitable tax deduction, investment, or loan.
 
 ## Practical needs
-- Main work-enabling priorities: a capable laptop, portable power station (EcoFlow-type or equivalent), compatible solar charging and dependable internet/mobile data.
-- Other useful support: electric bicycle, reliable phone and headphones, food, clothing, shoes and other everyday essentials.
-- People can also help by buying an item directly, arranging shipping, sharing the page or making a financial contribution through a privately confirmed method.
-- Contact the owner before purchasing or shipping. Do not publish or infer his home address.
+- Reliable laptop and tools for software development.
+- Portable power station and compatible solar charging.
+- More dependable internet and mobile data.
+- Transportation, including an electric bicycle.
+- Reliable phone, headphones, work tools, food, clothing, shoes and other everyday essentials.
+- Direct purchase or shipping can be coordinated after confirming the exact item, carrier, restrictions and delivery to Nueva Gerona.
+- The owner has described electricity and internet limitations; any numerical estimates are approximate and may change.
 
-## Payment options
-- Cryptocurrency is an option. USDT or USDC have been discussed; confirm the exact asset, current wallet address and blockchain/network privately before sending.
-- Zelle, Cash App and remittance services remain open for private coordination. Availability depends on the people and providers involved; confirm details directly.
-- No public wallet address, chain/network, Zelle handle, Cash App tag, home address or third-party account details are published.
+## Ways to help
+- Ask Rainer privately before purchasing or shipping an item.
+- Financial support options can be coordinated privately. Cryptocurrency (USDT or USDC), Zelle, Cash App and remittance services have been discussed; confirm the current receiving method, recipient details and network directly before sending.
+- No wallet address, blockchain network, Zelle handle, Cash App tag, home address or third-party payment details should be inferred or invented.
+- Sharing the page, offering practical advice or asking a question are also useful forms of support.
 
-## Shipping routes to Isla de la Juventud
-These are independent providers, not sponsors or endorsements. Availability, battery acceptance, customs, prices and last-mile delivery must be confirmed for the exact item and Nueva Gerona address before payment.
+## Trust and transparency
+- Support is recorded only after receipt is verified.
+- Expenses are recorded when they can be documented.
+- No donor's private information is published without permission.
+- Paintcoder does not promise financial returns, employment, or guaranteed outcomes.
 
-- **Cubamax:** currently advertises direct air-cargo shipments to Isla de la Juventud. Its December 2026 offer starts at $3.99/lb for shipments up to 44 lb; confirm promotion terms, next departure and battery acceptance. https://cubamax.com/es
-- **Ogbesa:** its public coverage table lists home delivery to the Isle. Its catalogue currently displays EcoFlow River 2 at $280, Delta 3 Classic at $640 and River 2 + 45 W solar kit at $400, with shipping included in those listings. Published estimates for the Isle are 15–20 days by air and 30–45 days by sea; fuel and logistics can change timing. https://ogbesamultiservices.com/cobertura/
-- **ITG Envíos:** lists Cuba Express to the Isle at $8.99/lb, 10 lb minimum and two weekly air departures. Customs and home delivery depend on the item and destination. https://itgenvios.com/paqueteria/cuba
-- **Crowley Cuba Express:** says eligible 10–100 lb shipments can reach every Cuban province, including the Isle. It describes four sailings per month to Mariel, Havana pickup through Cubapack and optional home delivery for an extra province-based fee; estimated home delivery is 3–6 weeks after arrival in Mariel. https://www.crowley.com/logistics/specialized/cuba-express/home/
-- **Cuballama:** advertises home delivery in all provinces, subject to restrictions, and lists EcoFlow Delta 3 stations and 600–620 W solar panels. Confirm destination and product-specific coverage. https://www.cuballama.com/envios/
-- **DimeCuba:** its current main parcel page explicitly excludes Isla de la Juventud. A separate laptop-shipping product is listed from $80 (shipping only, not the computer), but other DimeCuba pages contain different destination signals. Treat Isle delivery as unavailable unless confirmed in writing. https://www.dimecuba.com/envio-paquetes-cuba
-- **Fast AM Services:** its Cuba catalogue lists power stations, solar panels, electric bikes and household equipment, but does not confirm delivery to Nueva Gerona. Request a written quote for the exact item and destination. https://www.fastamservices.com/productos/
-- **Cuba Envío:** its Spain/Portugal page lists delivery to Isla de la Juventud and other provinces. Confirm pickup and equipment conditions. https://cubaenvio.es/
-- **Directo a Cuba:** offers air and sea from Spain and other European countries. Its current rules say power stations and batteries over 100 Wh are not accepted by air and must go by sea; confirm destination coverage. https://directoacuba.es/
-- **Cubakilos:** currently lists Isla de la Juventud as not served; do not use it for this destination unless its coverage changes. https://cubakilos.com/
-- **Mercado Hogar:** offers shipping from Canada to Cuba, but its general cargo service does not clearly confirm the Isle and its “Puro Amor Cuba” program excludes it. Ask about the exact service. https://mercadohogar.ca/
-- **CubaAtlas** is a directory of Canadian providers, not a carrier guarantee. Contact each provider to confirm current operations and Isle coverage. https://cubaatlas.com/it/shipping-to-cuba
-- A site named Cubamia Express currently identifies itself as a demonstration site; it is not listed as a verified provider.
+## Public pages
+- [Home — English](https://paintcoder.raybg.workers.dev/)
+- [Inicio — Español](https://paintcoder.raybg.workers.dev/es/)
+- [Ways to help — English](https://paintcoder.raybg.workers.dev/ways-to-help.html)
+- [Cómo ayudar — Español](https://paintcoder.raybg.workers.dev/es/como-ayudar.html)
+- [Updates — English](https://paintcoder.raybg.workers.dev/wall.html)
+- [Novedades — Español](https://paintcoder.raybg.workers.dev/es/novedades.html)
+- [Transparency log — English](https://paintcoder.raybg.workers.dev/log.html)
+- [Registro de transparencia — Español](https://paintcoder.raybg.workers.dev/es/transparencia.html)
 
-## Editorial approach
-- Visual diary + documentary editorial: real photographs and first-person stories supplied or verified by the owner.
-- English is primary; Spanish is a complete equivalent.
-- Painting and software development are parts of the owner's life, not lessons being sold.
+## Contact
+- Telegram: https://t.me/Rainer90
+- Email: mailto:brainer397@gmail.com
+- The contact form is available on the home page.
+- Do not publish private contact or payment details beyond these public channels.
 
-## Pages
-- [Home, English](https://paintcoder.raybg.workers.dev/)
-- [Inicio, Español](https://paintcoder.raybg.workers.dev/es/)
-- [How to help, English](https://paintcoder.raybg.workers.dev/ways-to-help.html)
-- [Cómo ayudar, Español](https://paintcoder.raybg.workers.dev/es/como-ayudar.html)
-- [Updates archive, English](https://paintcoder.raybg.workers.dev/wall.html)
-- [Novedades, Español](https://paintcoder.raybg.workers.dev/es/novedades.html)
-- [Transparency log, English](https://paintcoder.raybg.workers.dev/log.html)
-- [Registro de transparencia, Español](https://paintcoder.raybg.workers.dev/es/transparencia.html)
-- [Private publishing panel](https://paintcoder.raybg.workers.dev/admin/)
-
-## Contact and privacy
-- The contact form uses Forminit and sends private messages to its inbox with the sender's email.
-- WhatsApp, Telegram and public email links appear only when the owner configures them in the private panel.
-- Public comments are moderated. The owner can publish a public reply to an approved comment.
-- Do not publish private details or donor identity without consent.
-
-## Technical context
-- Cloudflare Workers Static Assets, Worker API and D1.
-- No R2, paid services or card-required services.
-- See README.md and AGENTS.md for technical handoff, deployment and release checks.
+## Technical and crawl guidance
+- The sitemap is served dynamically by the site Worker and includes published update pages.
+- The site provides English/Spanish alternate URLs and canonical links.
+- Public content is intended to be discoverable by search engines and answer engines. Private administration routes are excluded.
+- See [README.md](https://github.com/rayleblanc/paintcoder/blob/main/README.md) and [AGENTS.md](https://github.com/rayleblanc/paintcoder/blob/main/AGENTS.md) for technical context.
