@@ -5,3 +5,13 @@
 /wrangler.jsonc
 /.assetsignore
 /.gitignore
+/.git/
+/.wrangler/
+/.github/
+/node_modules/
+/.env*
+/.dev.vars*
+/.npmrc
+/.vscode/
+/.idea/
+/.DS_Store
