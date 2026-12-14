@@ -85,6 +85,8 @@
   color: var(--ink);
 }
 .pc-comp-close {
+  min-width: 44px;
+  min-height: 44px;
   border: 0;
   background: transparent;
   color: var(--muted);
@@ -111,6 +113,7 @@
   margin-bottom: 14px;
 }
 .pc-comp-chip {
+  min-height: 44px;
   border: 1px solid var(--line);
   background: var(--paper);
   border-radius: 999px;
@@ -152,6 +155,7 @@
   align-items: center;
 }
 .pc-comp-action {
+  min-height: 44px;
   display: inline-flex;
   align-items: center;
   border: 1px solid var(--line);
@@ -197,6 +201,7 @@ button.pc-comp-action:hover {
   gap: 8px;
 }
 .pc-comp-input {
+  min-height: 44px;
   flex: 1;
   min-width: 0;
   border: 1px solid var(--line);
@@ -211,6 +216,7 @@ button.pc-comp-action:hover {
   border-color: var(--terra);
 }
 .pc-comp-send {
+  min-height: 44px;
   border: 0;
   border-radius: 8px;
   background: var(--ink);
@@ -251,6 +257,7 @@ button.pc-comp-action:hover {
   align-items: center;
 }
 .pc-comp-proactive-open {
+  min-height: 44px;
   border: 0;
   background: var(--terra);
   color: #fff;
@@ -262,6 +269,7 @@ button.pc-comp-action:hover {
 }
 .pc-comp-proactive-open:hover { background: #7a3d2f; }
 .pc-comp-proactive-dismiss {
+  min-height: 44px;
   border: 0;
   background: transparent;
   color: var(--muted);
@@ -294,10 +302,13 @@ button.pc-comp-action:hover {
 .support-first .help-hero .hero-actions { gap: 14px; }
 
 @media (max-width: 640px) {
-  .pc-companion { right: 12px; bottom: 12px; }
+  .pc-companion {
+    right: max(12px, env(safe-area-inset-right));
+    bottom: max(12px, env(safe-area-inset-bottom));
+  }
   .pc-comp-panel {
-    width: calc(100vw - 24px);
-    max-height: 78vh;
+    width: min(372px, calc(100vw - 24px));
+    max-height: min(78dvh, calc(100dvh - 96px), 580px);
     border-radius: 14px;
   }
   .pc-comp-launcher {
@@ -315,4 +326,14 @@ button.pc-comp-action:hover {
     animation: none !important;
     transition: none !important;
   }
+}
+
+.pc-comp-close:focus-visible,
+.pc-comp-chip:focus-visible,
+.pc-comp-action:focus-visible,
+.pc-comp-send:focus-visible,
+.pc-comp-proactive-open:focus-visible,
+.pc-comp-proactive-dismiss:focus-visible {
+  outline: 3px solid #c48b72;
+  outline-offset: 2px;
 }
