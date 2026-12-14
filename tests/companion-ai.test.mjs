@@ -17,6 +17,7 @@ function fakeDb(options = {}) {
 
 test('provider order can be configured without changing the public API', () => {
   assert.deepEqual(companionAiInternals.providerOrder({}), ['groq', 'cloudflare', 'gemini', 'openrouter']);
+  assert.deepEqual(companionAiInternals.providerOrder({}, 'Please explain the international shipping and customs options in detail.'), ['gemini', 'groq', 'cloudflare', 'openrouter']);
   assert.deepEqual(companionAiInternals.providerOrder({ COMPANION_PROVIDER_ORDER: 'gemini,groq,invalid' }), ['gemini', 'groq']);
 });
 
