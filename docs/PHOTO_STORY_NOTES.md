@@ -10,6 +10,7 @@ These notes describe the two photos currently attached to posts in the **Preview
 - Spanish alt/caption: “Captura de Google AI Studio abierto en un teléfono, con la vista previa de una aplicación de gestión para negocios.”
 - Story angle: Rainer uses his phone and AI-assisted tools to work on software projects when electricity and connectivity allow. A laptop and reliable power would make longer development sessions, debugging and project management more practical.
 - Accuracy limits: do not call the app finished, claim it earns money, or assert a particular deployment/customer outcome from this screenshot. It is a work-in-progress snapshot.
+- Privacy check before Production: the preview pane visibly contains a business category/location and dashboard details. Confirm these are dummy/test details or redact them if they refer to a real business/client.
 
 ## 2. A day of hands-on work
 - Post slug: `work`
