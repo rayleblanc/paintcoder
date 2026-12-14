@@ -40,7 +40,7 @@ async function getPost(env, slug) {
   var post = await env.DB.prepare("SELECT * FROM posts WHERE slug = ? AND status = 'published'").bind(slug).first();
   if (!post) return null;
   var images = await env.DB.prepare('SELECT id,mime_type,alt_en,alt_es,sort_order,size_bytes FROM post_images WHERE post_id = ? ORDER BY sort_order').bind(post.id).all();
-  var comments = await env.DB.prepare("SELECT id,display_name,message,created_at,reply_text,replied_at FROM comments WHERE post_id = ? AND status = 'approved' ORDER BY created_at ASC LIMIT 100").bind(post.id).all();
+  var comments = await env.DB.prepare("SELECT c.id,c.display_name,c.message,c.created_at,r.message AS reply_text,r.created_at AS replied_at FROM comments c LEFT JOIN comment_replies r ON r.comment_id=c.id WHERE c.post_id = ? AND c.status = 'approved' ORDER BY c.created_at ASC LIMIT 100").bind(post.id).all();
   post.images = images.results || []; post.comments = comments.results || [];
   return post;
 }
@@ -157,7 +157,7 @@ async function adminApi(request, env, url) {
   if (path === '/admin/api/comments' && request.method === 'GET') {
     var statusFilter = url.searchParams.get('status') || 'pending';
     if (!['pending','approved','hidden','all'].includes(statusFilter)) statusFilter = 'pending';
-    var sql = 'SELECT c.id,c.display_name,c.message,c.status,c.created_at,c.reply_text,c.replied_at,p.title_en,p.slug FROM comments c JOIN posts p ON p.id=c.post_id';
+    var sql = 'SELECT c.id,c.display_name,c.message,c.status,c.created_at,r.message AS reply_text,r.created_at AS replied_at,p.title_en,p.slug FROM comments c JOIN posts p ON p.id=c.post_id LEFT JOIN comment_replies r ON r.comment_id=c.id';
     if (statusFilter !== 'all') sql += ' WHERE c.status = ?';
     sql += ' ORDER BY c.created_at DESC LIMIT 100';
     var comments = statusFilter === 'all' ? await env.DB.prepare(sql).all() : await env.DB.prepare(sql).bind(statusFilter).all();
@@ -170,7 +170,12 @@ async function adminApi(request, env, url) {
     if (typeof change.reply_text === 'string') {
       var replyText = change.reply_text.trim();
       if (replyText.length > 1500) return json({ error: 'Reply is too long (maximum 1,500 characters).' }, 400);
-      await env.DB.prepare('UPDATE comments SET reply_text=?,replied_at=? WHERE id=?').bind(replyText || null, replyText ? new Date().toISOString() : null, commentMatch[1]).run();
+      if (replyText) {
+        var replyNow = new Date().toISOString();
+        await env.DB.prepare('INSERT INTO comment_replies (id,comment_id,message,created_at) VALUES (?,?,?,?) ON CONFLICT(comment_id) DO UPDATE SET message=excluded.message,created_at=excluded.created_at').bind(randomId(),commentMatch[1],replyText,replyNow).run();
+      } else {
+        await env.DB.prepare('DELETE FROM comment_replies WHERE comment_id=?').bind(commentMatch[1]).run();
+      }
       return json({ ok: true });
     }
     if (!['pending','approved','hidden'].includes(change.status)) return json({ error: 'Invalid status' }, 400);
