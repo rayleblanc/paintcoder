@@ -6,9 +6,13 @@
   "workers_dev": true,
   "preview_urls": true,
   "previews": {
-    "ai": { "binding": "AI" },
-  "vars": { "COMPANION_ENABLED": "true" },
-  "d1_databases": [
+    "ai": {
+      "binding": "AI"
+    },
+    "vars": {
+      "COMPANION_ENABLED": "true"
+    },
+    "d1_databases": [
       {
         "binding": "DB",
         "database_name": "paintcoder-content-preview",
@@ -41,5 +45,11 @@
       "preview_database_id": "7cb82445-9cb8-40e0-989a-b53ff21c08cd",
       "migrations_dir": "migrations"
     }
-  ]
+  ],
+  "ai": {
+    "binding": "AI"
+  },
+  "vars": {
+    "COMPANION_ENABLED": "true"
+  }
 }
