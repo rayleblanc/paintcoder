@@ -1,6 +1,6 @@
 const JSON_HEADERS = { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' };
 const MAX_IMAGE_BYTES = 1800000;
-const SESSION_SECONDS = 7 * 24 * 60 * 60;
+const SESSION_SECONDS = 12 * 60 * 60;
 function json(data, status, extra) { return new Response(JSON.stringify(data), { status: status || 200, headers: Object.assign({}, JSON_HEADERS, extra || {}) }); }
 function html(value) { return String(value == null ? '' : value).replace(/[&<>"']/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]; }); }
 function paragraphs(value) { return String(value || '').split(/\n{2,}/).map(function (p) { return '<p>' + html(p).replace(/\n/g, '<br>') + '</p>'; }).join(''); }
@@ -14,13 +14,17 @@ async function sha256hex(value) { var bytes = new Uint8Array(await crypto.subtle
 async function passwordHash(password, saltText) { var salt = fromBase64url(saltText); var key = await crypto.subtle.importKey('raw', new TextEncoder().encode(password), 'PBKDF2', false, ['deriveBits']); var bits = new Uint8Array(await crypto.subtle.deriveBits({ name: 'PBKDF2', salt: salt, iterations: 100000, hash: 'SHA-256' }, key, 256)); return 'pbkdf2-sha256$100000$' + saltText + '$' + base64url(bits); }
 async function verifyPassword(password, storedHash, legacySalt) { if (storedHash.indexOf('pbkdf2-sha256$') === 0) { var parts = storedHash.split('$'); if (parts.length !== 4 || parts[1] !== '100000') return false; try { return constantTimeEqual(await passwordHash(password, parts[2]), storedHash); } catch (_) { return false; } } return constantTimeEqual(await sha256hex(legacySalt + ':' + password), storedHash); }
 function constantTimeEqual(a, b) { if (typeof a !== 'string' || typeof b !== 'string' || a.length !== b.length) return false; var diff = 0; for (var i = 0; i < a.length; i++) diff |= a.charCodeAt(i) ^ b.charCodeAt(i); return diff === 0; }
+function base32Encode(bytes) { var alphabet='ABCDEFGHIJKLMNOPQRSTUVWXYZ234567', out='', buffer=0, bits=0; for(var i=0;i<bytes.length;i++){buffer=(buffer<<8)|bytes[i];bits+=8;while(bits>=5){out+=alphabet[(buffer>>(bits-5))&31];bits-=5;}} if(bits)out+=alphabet[(buffer<<(5-bits))&31]; return out; }
+function base32Decode(value) { var alphabet='ABCDEFGHIJKLMNOPQRSTUVWXYZ234567', out=[], buffer=0, bits=0, text=String(value||'').replace(/=+$/,'').toUpperCase(); for(var i=0;i<text.length;i++){var n=alphabet.indexOf(text[i]);if(n<0)throw new Error('Invalid authenticator secret');buffer=(buffer<<5)|n;bits+=5;if(bits>=8){out.push((buffer>>(bits-8))&255);bits-=8;}} return new Uint8Array(out); }
+async function totpCounter(secret, code, now) { if(!/^\\d{6}$/.test(String(code||'')))return null; var key=await crypto.subtle.importKey('raw',base32Decode(secret),{name:'HMAC',hash:'SHA-1'},false,['sign']); var center=Math.floor((now||Date.now())/30000); for(var delta=-1;delta<=1;delta++){var counter=center+delta;if(counter<0)continue;var msg=new Uint8Array(8),high=Math.floor(counter/4294967296),low=counter>>>0;msg[0]=(high>>>24)&255;msg[1]=(high>>>16)&255;msg[2]=(high>>>8)&255;msg[3]=high&255;msg[4]=(low>>>24)&255;msg[5]=(low>>>16)&255;msg[6]=(low>>>8)&255;msg[7]=low&255;var mac=new Uint8Array(await crypto.subtle.sign('HMAC',key,msg)),offset=mac[mac.length-1]&15;var binary=((mac[offset]&127)<<24)|(mac[offset+1]<<16)|(mac[offset+2]<<8)|mac[offset+3];var expected=String(binary%1000000).padStart(6,'0');if(constantTimeEqual(expected,String(code)))return counter;}return null; }
+async function rotateSessionSecret(env) { var next=base64url(crypto.getRandomValues(new Uint8Array(32))); await env.DB.prepare('INSERT OR REPLACE INTO pc_setup(key,value) VALUES (?,?)').bind('sess_key',next).run(); }
 function cookie(request, name) { var raw = request.headers.get('Cookie') || ''; var parts = raw.split(';'); for (var i = 0; i < parts.length; i++) { var p = parts[i].trim(); if (p.indexOf(name + '=') === 0) return p.slice(name.length + 1); } return ''; }
 function sameOrigin(request) { var origin = request.headers.get('Origin'); return !!origin && origin === new URL(request.url).origin; }
 async function verifyAdmin(request, env) { var sessionSecret = await secretValue(env, 'sess_key'); if (!sessionSecret) return false; var token = cookie(request, 'pc_admin'); var split = token.split('.'); if (split.length !== 2) return false; try { var payload = new TextDecoder().decode(fromBase64url(split[0])); var data = JSON.parse(payload); if (!data.exp || data.exp < Math.floor(Date.now() / 1000)) return false; var expected = base64url(await hmac(sessionSecret, split[0])); return constantTimeEqual(expected, split[1]); } catch (_) { return false; } }
 function sessionCookie(token) { return 'pc_admin=' + token + '; Path=/admin; HttpOnly; Secure; SameSite=Strict; Max-Age=' + SESSION_SECONDS; }
 async function issueSession(env) { var sessionSecret = await secretValue(env, 'sess_key'); if (!sessionSecret) throw new Error('Admin session secret is not configured'); var payload = base64url(new TextEncoder().encode(JSON.stringify({ exp: Math.floor(Date.now() / 1000) + SESSION_SECONDS }))); return payload + '.' + base64url(await hmac(sessionSecret, payload)); }
 function ipAddress(request) { return request.headers.get('CF-Connecting-IP') || 'unknown'; }
-async function ipKey(env, request, prefix) { var secret = await secretValue(env, 'rate_key') || await secretValue(env, 'sess_key') || 'paintcoder-rate-limit-v1'; return base64url(await hmac(secret, prefix + ':' + ipAddress(request))); }
+async function ipKey(env, request, prefix) { var secret = await secretValue(env, 'rate_key') || await secretValue(env, 'sess_key') || await secretValue(env, 'setup_key'); if (!secret) throw new Error('Rate-limit key is not configured'); return base64url(await hmac(secret, prefix + ':' + ipAddress(request))); }
 async function rateLimit(env, request, table, maxHits, windowSeconds) {
   var key = await ipKey(env, request, table), now = Math.floor(Date.now() / 1000);
   var row = await env.DB.prepare('SELECT hits, window_started_at FROM ' + table + ' WHERE ip_hash = ?').bind(key).first();
@@ -70,30 +74,68 @@ async function renderPost(env, slug, lang) {
 async function setupAdmin(request, env) {
   if (!sameOrigin(request)) return json({ error: 'Origin rejected' }, 403);
   if (await secretValue(env, 'pw_hash')) return json({ error: 'Admin setup has already been completed' }, 409);
+  if (!await rateLimit(env, request, 'admin_login_attempts', 5, 900)) return json({ error: 'Too many setup attempts. Try again in 15 minutes.' }, 429);
   var body; try { body = await request.json(); } catch (_) { return json({ error: 'Invalid request' }, 400); }
   var supplied = String(body.setup_token || ''), expected = await secretValue(env, 'setup_key');
   if (!expected || !constantTimeEqual(supplied, expected)) return json({ error: 'Invalid one-time setup key' }, 403);
   var password = String(body.password || '');
   if (password.length < 24 || password.length > 160) return json({ error: 'Use a password with at least 24 characters.' }, 400);
-  var saltBytes = crypto.getRandomValues(new Uint8Array(16)), sessionBytes = crypto.getRandomValues(new Uint8Array(32)), rateBytes = crypto.getRandomValues(new Uint8Array(32));
-  var salt = base64url(saltBytes), session = base64url(sessionBytes), rate = base64url(rateBytes), hash = await passwordHash(password, salt);
+  var pendingHash = await secretValue(env,'pending_pw_hash'), pendingSalt = await secretValue(env,'pending_pw_salt'), pendingSecret = await secretValue(env,'pending_totp_secret'), expires = Number(await secretValue(env,'pending_totp_expires')||0);
+  if (pendingSecret && expires > Date.now() && pendingHash && pendingSalt) {
+    if (!await verifyPassword(password,pendingHash,pendingSalt)) return json({error:'A different password is already pending. Wait for setup to expire or contact the site owner.'},409);
+    return json({totp_secret:pendingSecret,issuer:'Paintcoder',account:'owner',otpauth_uri:'otpauth://totp/Paintcoder:owner?secret='+pendingSecret+'&issuer=Paintcoder&algorithm=SHA1&digits=6&period=30'});
+  }
+  var salt = base64url(crypto.getRandomValues(new Uint8Array(16))), secret = base32Encode(crypto.getRandomValues(new Uint8Array(20))), hash = await passwordHash(password,salt);
+  await env.DB.batch([
+    env.DB.prepare('INSERT OR REPLACE INTO pc_setup(key,value) VALUES (?,?)').bind('pending_pw_hash',hash),
+    env.DB.prepare('INSERT OR REPLACE INTO pc_setup(key,value) VALUES (?,?)').bind('pending_pw_salt',salt),
+    env.DB.prepare('INSERT OR REPLACE INTO pc_setup(key,value) VALUES (?,?)').bind('pending_totp_secret',secret),
+    env.DB.prepare('INSERT OR REPLACE INTO pc_setup(key,value) VALUES (?,?)').bind('pending_totp_expires',String(Date.now()+15*60*1000))
+  ]);
+  return json({totp_secret:secret,issuer:'Paintcoder',account:'owner',otpauth_uri:'otpauth://totp/Paintcoder:owner?secret='+secret+'&issuer=Paintcoder&algorithm=SHA1&digits=6&period=30'});
+}
+async function confirmAdminSetup(request,env) {
+  if (!sameOrigin(request)) return json({error:'Origin rejected'},403);
+  if (await secretValue(env,'pw_hash')) return json({error:'Admin setup has already been completed'},409);
+  if (!await rateLimit(env,request,'admin_login_attempts',5,900)) return json({error:'Too many setup attempts. Try again in 15 minutes.'},429);
+  var body;try{body=await request.json();}catch(_){return json({error:'Invalid request'},400);}
+  var expected=await secretValue(env,'setup_key'),supplied=String(body.setup_token||''),secret=await secretValue(env,'pending_totp_secret'),hash=await secretValue(env,'pending_pw_hash'),salt=await secretValue(env,'pending_pw_salt'),expires=Number(await secretValue(env,'pending_totp_expires')||0);
+  if(!expected||!constantTimeEqual(supplied,expected)||!secret||!hash||!salt||expires<Date.now())return json({error:'Setup expired. Start again with your one-time setup key.'},403);
+  var counter=await totpCounter(secret,String(body.code||''));if(counter===null)return json({error:'Authenticator code not accepted. Check your phone clock and try again.'},401);
+  var session=base64url(crypto.getRandomValues(new Uint8Array(32))),rate=base64url(crypto.getRandomValues(new Uint8Array(32))),codes=[];
+  for(var i=0;i<10;i++)codes.push(base64url(crypto.getRandomValues(new Uint8Array(10))).replace(/[-_]/g,'').slice(0,12).toUpperCase());
+  var recoveryHashes=await Promise.all(codes.map(code=>sha256hex(code)));
   await env.DB.batch([
     env.DB.prepare('INSERT OR REPLACE INTO pc_setup(key,value) VALUES (?,?)').bind('pw_hash',hash),
     env.DB.prepare('INSERT OR REPLACE INTO pc_setup(key,value) VALUES (?,?)').bind('pw_salt',salt),
     env.DB.prepare('INSERT OR REPLACE INTO pc_setup(key,value) VALUES (?,?)').bind('sess_key',session),
     env.DB.prepare('INSERT OR REPLACE INTO pc_setup(key,value) VALUES (?,?)').bind('rate_key',rate),
-    env.DB.prepare("DELETE FROM pc_setup WHERE key = 'setup_key'")
+    env.DB.prepare('INSERT OR REPLACE INTO pc_setup(key,value) VALUES (?,?)').bind('totp_secret',secret),
+    env.DB.prepare('INSERT OR REPLACE INTO pc_setup(key,value) VALUES (?,?)').bind('totp_last_counter',String(counter)),
+    env.DB.prepare('INSERT OR REPLACE INTO pc_setup(key,value) VALUES (?,?)').bind('totp_recovery_hashes',JSON.stringify(recoveryHashes)),
+    env.DB.prepare("DELETE FROM pc_setup WHERE key IN ('setup_key','pending_pw_hash','pending_pw_salt','pending_totp_secret','pending_totp_expires')")
   ]);
-  return json({ ok: true }, 200, { 'Set-Cookie': sessionCookie(await issueSession(env)) });
+  return json({ok:true,recovery_codes:codes},200,{'Set-Cookie':sessionCookie(await issueSession(env))});
 }
 async function login(request, env) {
   if (!sameOrigin(request)) return json({ error: 'Origin rejected' }, 403);
-  var storedHash = await secretValue(env, 'pw_hash'), salt = await secretValue(env, 'pw_salt');
-  if (!storedHash || !salt || !await secretValue(env, 'sess_key')) return json({ error: 'Admin access is not configured yet' }, 503);
-  if (!await rateLimit(env, request, 'admin_login_attempts', 10, 900)) return json({ error: 'Too many attempts. Try again later.' }, 429);
+  var storedHash = await secretValue(env, 'pw_hash'), salt = await secretValue(env, 'pw_salt'), totpSecret = await secretValue(env,'totp_secret');
+  if (!storedHash || !salt || !totpSecret || !await secretValue(env, 'sess_key')) return json({ error: 'Admin access is not fully configured yet' }, 503);
+  if (!await rateLimit(env, request, 'admin_login_attempts', 5, 900)) return json({ error: 'Too many attempts. Try again later.' }, 429);
   var body; try { body = await request.json(); } catch (_) { return json({ error: 'Invalid request' }, 400); }
   var password = String(body.password || ''), validPassword = await verifyPassword(password, storedHash, salt);
   if (!validPassword) return json({ error: 'Incorrect password' }, 401);
+  var code=String(body.code||'').trim().toUpperCase(),counter=null;
+  if (/^\\d{6}$/.test(code)) {
+    counter=await totpCounter(totpSecret,code);
+    if(counter===null||counter<=Number(await secretValue(env,'totp_last_counter')||0))return json({error:'Authenticator code is invalid or has already been used.'},401);
+    await env.DB.prepare('INSERT OR REPLACE INTO pc_setup(key,value) VALUES (?,?)').bind('totp_last_counter',String(counter)).run();
+  } else {
+    var hashes=JSON.parse(await secretValue(env,'totp_recovery_hashes')||'[]'),candidate=await sha256hex(code),index=hashes.findIndex(hash=>constantTimeEqual(hash,candidate));
+    if(index<0)return json({error:'Enter a current 6-digit authenticator code or an unused recovery code.'},401);
+    hashes.splice(index,1);
+    await env.DB.prepare('INSERT OR REPLACE INTO pc_setup(key,value) VALUES (?,?)').bind('totp_recovery_hashes',JSON.stringify(hashes)).run();
+  }
   if (storedHash.indexOf('pbkdf2-sha256$') !== 0) {
     var upgradedSalt = base64url(crypto.getRandomValues(new Uint8Array(16)));
     var upgradedHash = await passwordHash(password, upgradedSalt);
@@ -104,16 +146,19 @@ async function login(request, env) {
   }
   var key = await ipKey(env, request, 'admin_login_attempts');
   await env.DB.prepare('DELETE FROM admin_login_attempts WHERE ip_hash = ?').bind(key).run();
+  await rotateSessionSecret(env);
   return json({ ok: true }, 200, { 'Set-Cookie': sessionCookie(await issueSession(env)) });
 }
 async function adminApi(request, env, url) {
   var path = url.pathname;
   if (path === '/admin/api/status' && request.method === 'GET') return json({ setup_required: !(await secretValue(env, 'pw_hash')) });
   if (path === '/admin/api/setup' && request.method === 'POST') return setupAdmin(request, env);
+  if (path === '/admin/api/setup/confirm' && request.method === 'POST') return confirmAdminSetup(request, env);
   if (path === '/admin/api/login' && request.method === 'POST') return login(request, env);
   if (path === '/admin/api/logout' && request.method === 'POST') {
     if (!sameOrigin(request)) return json({ error: 'Origin rejected' }, 403);
     if (!await verifyAdmin(request, env)) return json({ error: 'Unauthorized' }, 401);
+    await rotateSessionSecret(env);
     return json({ ok: true }, 200, { 'Set-Cookie': 'pc_admin=; Path=/admin; HttpOnly; Secure; SameSite=Strict; Max-Age=0' });
   }
   if (!await verifyAdmin(request, env)) return json({ error: 'Unauthorized' }, 401);
