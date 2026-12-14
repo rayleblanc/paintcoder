@@ -184,6 +184,8 @@
     } else if (kind === 'crypto') {
       copyBtn(labels.actions.copyBtc, BTC);
       copyBtn(labels.actions.copyUsdt, USDT);
+      row.appendChild(el('p', 'pc-comp-wallet-address', { text: 'BTC: ' + BTC }));
+      row.appendChild(el('p', 'pc-comp-wallet-address', { text: 'USDT (BEP-20): ' + USDT }));
       var note = el('p', 'pc-comp-net-note');
       note.innerHTML = '<span>' + labels.networkBtc + '</span> · <span>' + labels.networkUsdt + '</span>';
       row.appendChild(note);
@@ -203,6 +205,8 @@
     if (labels.answers[kind]) {
       box.appendChild(buildActions(kind, labels));
     }
+    box.setAttribute('role', 'status');
+    box.setAttribute('aria-live', 'polite');
     panelBody.appendChild(box);
     if (box.scrollIntoView) {
       try { box.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); } catch (_) {}
@@ -262,6 +266,8 @@
     actions.appendChild(dismissBtn);
     bubble.appendChild(actions);
     root.appendChild(bubble);
+    state.proactiveDismissed = true;
+    saveState(state);
 
     openBtn.addEventListener('click', function () {
       bubble.remove();
