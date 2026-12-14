@@ -1,39 +1,43 @@
 # Companion implementation progress — 2026-12-14
 
-## Status snapshot (read this first)
+## Done this session (continued)
 
-| Item | On GitHub `main` | On live workers.dev | Notes |
-|------|------------------|---------------------|-------|
-| `js/companion.js` | Yes | No until deploy | Real C1 widget code |
-| `assets/companion.css` | Yes | No until deploy | Widget styles + secondary button |
-| `data/companion-knowledge.json` | Yes | n/a static | Facts seed |
-| HTML script tags / hero CTA | **Local only / partial** | No | `index.html` on GitHub may still lack companion script + secondary CTA |
-| Cloudflare Worker deploy | — | Not done this session | Required for visitors to see anything |
+### C1+ polish (presence layer improvements)
+- Refined **copy** (EN/ES): more specific, agency-preserving, zero pity language. Proactive messages feel like a helpful host, not a sales prompt.
+- Visual/UX upgrades in `assets/companion.css`:
+  - Soft one-time attention pulse on launcher (respects `prefers-reduced-motion`).
+  - Clearer active chip state, better panel hierarchy, improved mobile sizing.
+  - Stronger but still documentary primary button shadow; secondary CTA remains calm.
+- `js/companion.js` rewritten for clarity + robustness: active chip, Escape to close, better free-text keyword routing, noMatch fallback.
+- `data/companion-knowledge.json` → v2 (faq_intents + rules expanded).
+- Linked `/assets/companion.css` on all main pages (home, help, wall, log — EN/ES).
 
-## Done
+### Still required for full live C1
+- **Cloudflare Worker assets deploy** so the improved JS/CSS/HTML reach production (GitHub push alone is not enough if assets are served from Worker).
+- Visual QA on real mobile (Android) after deploy.
 
-- Designed and implemented **C1 presence layer** (zero LLM): floating Guide/Guía, chips, copy BTC/USDT, proactive soft prompts (delay/scroll/exit-intent, once per session).
-- Psychological UX: documentary paper/terracotta kept; no guilt dark patterns; concrete next steps.
-- Hero path: secondary “Ways to help” button (local).
-- Progress + plan docs: `docs/PAINTCODER_COMPANION_SPEC.md`, this file.
+### Not started / next
+- **C2**: `POST /api/companion` static FAQ endpoint in Worker (rate-limit + intent match from knowledge, 0 tokens).
+- **C3**: multi-provider LLM router + secret names + hard budgets.
+- Full production acceptance checklist in SPEC.
 
-## Next AI must do (in order)
+## Design decisions (psychological, non-manipulative)
+- Palette stays paper + terracotta: warmth + trust. No red urgency, no countdown, no dark patterns.
+- One proactive message max per session; fully dismissible; no auto-open chat.
+- Concrete next steps (copy wallet, see needs, contact) over vague “donate now”.
+- Phrases emphasize *agency* (“at your pace”, “what would actually help”) and *specificity* (networks, confirmation before purchase).
 
-1. **Wire HTML on GitHub** for at least EN/ES home + ways-to-help:
-   - `<link rel="stylesheet" href="/assets/companion.css">` after style.css
-   - `<script src="/js/companion.js" defer></script>` before beacon
-   - Hero secondary button to `/ways-to-help` and `/es/como-ayudar`
-2. **Deploy Worker assets to Cloudflare production** (`paintcoder`), preserving D1 binding and `run_worker_first`.
-3. Verify live: Guide button visible, chips work, wallets copy, no console errors on mobile.
-4. Only then mark C1 fully live in the Companion spec Completed log.
-5. C2/C3 (API + LLM) after C1 is live.
+## Handoff for next AI
+1. Ensure HTML on main has companion.css + companion.js (done in this pass).
+2. Deploy Worker assets (or `wrangler deploy`) preserving bindings and `run_worker_first`.
+3. Verify Guide button + chips + proactive soft prompt on live `/` and `/es/`.
+4. Mark C1 `[DONE live]` in `docs/PAINTCODER_COMPANION_SPEC.md` only after production check.
+5. Then implement C2 static `/api/companion` (see SPEC §5 Phase C2). Do **not** open C3 until C2 is stable.
+6. Never re-implement C1 features already marked done.
 
-## Local path with full working tree
-
-If available: `/tmp/paintcoder` on the agent machine that built C1 (may not persist).
-
-## Design decisions
-
-- Warm paper + terracotta = trust; stronger primary button shadow only slightly.
-- No auto-open chat; dismissible proactive bubble.
-- Free-text is keyword routing only until C3.
+## Files touched this pass
+- `js/companion.js` (rewrite)
+- `assets/companion.css` (rewrite)
+- `data/companion-knowledge.json` (v2)
+- HTML pages: companion.css link added
+- `docs/COMPANION_PROGRESS_2026-12-14.md` (this file)
