@@ -69,3 +69,17 @@ A public 128-bit hexadecimal IndexNow key has been generated and committed as th
 A GitHub Actions workflow, `.github/workflows/indexnow.yml`, has been added on the PR branch. After the PR is merged and Cloudflare has deployed the key file, the workflow waits for that file to become publicly readable and POSTs the 10 canonical production URLs from the bilingual sitemap to `https://api.indexnow.org/indexnow`. It also supports manual `workflow_dispatch`.
 
 Status: **prepared, not submitted**. The workflow has not run against Production because PR #5 is still a draft and Production has not been updated. The workflow currently submits the canonical core page set; future posts published directly through the D1-backed mobile admin do not trigger this GitHub workflow automatically. A future Worker-side notification can extend that path after the release is stable.
+
+## PR Preview and structured-data QA
+
+A fresh public fetch of the isolated PR preview confirmed:
+
+- The dynamic sitemap contains **10 canonical production URLs**: English/Spanish homepages, help guides, updates archives, transparency pages, and the English/Spanish published-post routes.
+- No legacy `.html` URLs appear in the PR sitemap.
+- The preview's help guide has the correct extensionless production canonical and Open Graph URL.
+- The preview sitemap advertises the production hostname, not the preview hostname.
+- Preview `robots.txt` disallows private admin routes and selected training crawlers while allowing dedicated search/answer crawlers such as OAI-SearchBot, Claude-SearchBot and PerplexityBot. The preview remains noindex by its separate preview response policy; never submit the preview host.
+- Static source validation parsed the homepage's `WebSite` and `Person` JSON-LD, and the bilingual help pages' `FAQPage` JSON-LD successfully. Their canonical and hreflang URLs point to the matching production routes.
+- The dynamic post renderer emits `BlogPosting` JSON-LD and per-language canonical metadata.
+
+This verifies the branch/preview implementation, not the deployed production site. The production canonical mismatch remains until an approved release.
