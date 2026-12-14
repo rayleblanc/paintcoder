@@ -1,14 +1,30 @@
 (function(){
-  var q=new URLSearchParams(location.search).get('contact');
+  var form=document.getElementById('contact-form');
   var box=document.getElementById('contact-status');
-  if(!box||!q)return;
-  var es=document.documentElement.lang==='es';
-  var messages={
-    sent:es?'Mensaje enviado. Gracias por escribirme. Te responderé personalmente.':'Message sent. Thanks for writing. I will reply personally.',
-    error:es?'No se pudo enviar el mensaje. Inténtalo de nuevo o usa el contacto alternativo.':'Your message could not be sent. Please try again or use the alternative contact method.',
-    'not-configured':es?'El formulario todavía no está activado. Escríbeme más tarde.':'The message form is not activated yet. Please contact me another way for now.'
-  };
-  box.hidden=false;
-  box.textContent=messages[q]||messages.error;
-  box.className='card '+(q==='sent'?'success':'notice');
+  if(!form||!box)return;
+  form.addEventListener('submit',async function(event){
+    event.preventDefault();
+    var button=form.querySelector('button[type="submit"]');
+    var original=button.textContent;
+    var es=document.documentElement.lang==='es';
+    button.disabled=true;
+    button.textContent=es?'Enviando…':'Sending…';
+    box.hidden=true;
+    try{
+      var response=await fetch(form.action,{method:'POST',body:new FormData(form),headers:{Accept:'application/json'}});
+      var result=await response.json();
+      if(!response.ok||!result.success)throw new Error('Submission failed');
+      box.textContent=es?'Mensaje enviado. Gracias por escribirme. Te responderé personalmente.':'Message sent. Thanks for writing. I will reply personally.';
+      box.className='card success';
+      box.hidden=false;
+      form.reset();
+    }catch(error){
+      box.textContent=es?'No se pudo enviar el mensaje. Comprueba tu conexión e inténtalo de nuevo.':'Your message could not be sent. Check your connection and try again.';
+      box.className='card notice';
+      box.hidden=false;
+    }finally{
+      button.disabled=false;
+      button.textContent=original;
+    }
+  });
 })();
