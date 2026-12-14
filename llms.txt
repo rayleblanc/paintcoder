@@ -16,7 +16,7 @@
 - [Cómo ayudar, Español](https://paintcoder.raybg.workers.dev/es/como-ayudar.html): equivalent Spanish guide.
 - The owner asks people to contact him before buying or shipping. No home address is published.
 - ITG Envíos currently lists a special Isla de la Juventud destination rate for its Cuba Express service; confirm item acceptance, customs and final delivery cost directly.
-- Ogbesa lists EcoFlow stations and solar kits with delivery included in displayed prices; exact Isla de la Juventud coverage must be confirmed before purchase.
+- Ogbesa's published coverage table includes home delivery to Isla de la Juventud. Its current EcoFlow listings include River 2 ($280 sea / $300 air) and Delta 3 Classic ($640 sea / $700 air); reconfirm prices and stock before purchase.
 - Fast AM Services lists solar and electric mobility products; availability and delivery must be confirmed directly.
 - Zelle requires both sender and recipient to have U.S. bank accounts and is not a direct route to a recipient with only a Cuban bank account.
 - OFAC authorizes certain donative remittances to Cuban nationals subject to conditions; not every payment provider or wallet is suitable.
