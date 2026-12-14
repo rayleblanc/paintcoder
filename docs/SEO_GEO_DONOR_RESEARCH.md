@@ -231,3 +231,108 @@ Additional Ogbesa solar bundle listings checked 2026-12-14:
 - Delta 3 Classic + 110 W solar panel: $899 — https://ogbesamultiservices.com/en/tienda/p/ced390e6-1292-4968-bb71-691c31fc63ff/
 - Delta 3 Classic + 220 W solar panel: $1,160 — https://ogbesamultiservices.com/en/tienda/p/7dae6bd0-589d-406d-b7df-f5074ef0b0ab/
 Ogbesa's general coverage page includes Isla de la Juventud home delivery. These prices are seller listings, not quotes; reconfirm availability, exact delivery, final price, customs and terms.
+
+## Expanded agency directory and intent research — 2026-12-14
+
+### Agencies and routes by sender country
+This is a discovery shortlist, not a guarantee or endorsement. Verify the exact service before linking a product as deliverable to the user's address.
+
+**United States**
+- Crowley Cuba Express — https://www.crowley.com/logistics/specialized/cuba-express/home/ — states eligible 10–100 lb items can be delivered to all provinces including Isla de la Juventud; also mentions Havana pickup and optional home delivery via Cubapack. Verify route, weight and local delivery fee.
+- Cubamia Express — https://cubamiaexpress.com/en-shipping — lists delivery to the Isle; air 8–14 days, sea 25–35 days from warehouse processing. Express explicitly not available to the Isle.
+- Cubamax — https://cubamax.com/en and https://cubamax.com/es — parcels and direct Miami–Isle cargo option; ask which route and next available departure.
+- Cuballama — https://www.cuballama.com/envios/ — home delivery and EcoFlow/solar catalogues; destination must be selected and product-specific coverage confirmed.
+- DimeCuba — https://www.dimecuba.com/envio-paquetes-cuba — main current shipping page says all Cuba except Isla de la Juventud; a separate editorial article says it covers the Isle. Treat as conflict/unverified until provider confirms in writing.
+- Ogbesa — https://ogbesamultiservices.com/cobertura/ — lists home delivery to the Isle; specific EcoFlow River 2 and Delta 3 Classic product listings are linked in ways-to-help page. Verify stock and all-in quote.
+- Cuban Cargo — https://cubancargos.com/ — maritime shipments of appliances, generators and solar panels; free quote via WhatsApp; confirm Isle route, insurance and last mile.
+- CargoFlows directory — https://cargoflows.net/directorio?destino=CU&lang=es&origen=US — discovery/comparison directory. Published rate snapshots are not live quotes and may be unverified.
+
+**Canada**
+- Mercado Hogar — https://mercadohogar.ca/ — Mississauga; Canada→Cuba cargo, pickup, personal shopper and online shop. Confirm exact Isle delivery and product rules.
+- CubaAtlas Canada directory — https://cubaatlas.com/it/shipping-to-cuba — lists Citrino Courier (Canada-wide pickup), ExtraEquipaje (air/sea and remittance service) and Liberty Express (Toronto/Ontario). Directory listing is not proof of current coverage; verify with each operator.
+- Important friction: Canadian financial institutions can restrict Cuba transfers. Desjardins explains its current Cuba transfer limitation: https://www.desjardins.com/en/accounts-services/faq.html. Do not promise Zelle or a bank transfer works for a Canadian donor; ask them to choose a provider available in their country.
+
+**Spain and wider Europe**
+- Cubakilos — https://cubakilos.com/ — home pickup in Spain and parts of EU; weekly air and monthly sea; says sea accepts larger appliances, scooters and batteries. Confirm Isle destination.
+- Directo a Cuba — https://directoacuba.es/ — Spain/EU air and sea; published item rules say power stations above 100 Wh are not accepted by air, sea only. Confirm route and customs.
+- Cuba Envío — https://cubaenvio.es/ — lists Isla de la Juventud and other provinces from Spain/Portugal; confirm exact item and delivery.
+- LIVERE CARIBE — https://www.liverecaribe.com/ — air/sea from Europe with home pickup and delivery advertised across Cuba; verify Isle and item.
+- Paketea — https://eu.paketea.com/recogida_a_domicilio/ — collection and carrier comparison from mainland Spain; confirm Cuba destination and final leg.
+
+### Search-intent map (qualitative, no volume claims)
+**Donation / personal support**
+- how can I help someone in Cuba
+- how to support someone living in Cuba
+- donate to an individual in Cuba
+- ways to help a person in Cuba
+- send help to someone in Cuba from USA / Canada / UK / Spain
+- how to help a Cuban friend / family member
+- can I send a laptop / solar generator / power station to someone in Cuba
+- is it safe to send money to Cuba / how do I know help reaches the person
+
+**Shipping / logistics**
+- shipping to Cuba from USA / Canada / Spain / Europe
+- send package to Cuba from [country]
+- ship laptop to Cuba / send computer to Cuba
+- send EcoFlow / power station / solar generator to Cuba
+- ship solar panels to Cuba
+- shipping to Isla de la Juventud / Nueva Gerona
+- agency that delivers to Isla de la Juventud
+- send a package to Cuba through Havana and onward to the Isle
+- air vs sea shipping to Cuba price and delivery time
+- what batteries can I ship to Cuba
+
+**Spanish equivalents**
+- cómo ayudar a alguien en Cuba
+- cómo apoyar a una persona en Cuba desde el extranjero
+- enviar ayuda a Cuba desde Estados Unidos / Canadá / España
+- enviar laptop / computadora a Cuba
+- enviar estación de energía / generador solar / EcoFlow a Cuba
+- enviar paneles solares a Cuba
+- envíos a Isla de la Juventud / Nueva Gerona
+- agencia que entregue en Isla de la Juventud
+- envío a Cuba por La Habana y después a la Isla
+- cuánto cuesta enviar un paquete a Cuba / aéreo vs marítimo
+- qué baterías se pueden enviar a Cuba
+
+**Questions to answer in the page FAQ**
+- Is this a registered charity? (No; personal support request.)
+- What would the money buy first? (Itemized, honest priorities.)
+- Can someone buy an item directly instead of sending money?
+- Which agencies deliver to Nueva Gerona / the Isle?
+- Can an item route through Havana and then be forwarded to the Isle?
+- How long do air and sea shipments take, and what fees are excluded?
+- Can I send a laptop or power station with a lithium battery?
+- Can I contribute from Canada / Spain / the UK?
+- Can I use crypto, Zelle, Cash App or a remittance provider?
+- How will I know an item arrived or funds were used?
+- Why is the home address and wallet not public?
+- What if I can only share the page?
+
+### Donor psychology and practical trust design
+- A systematic review/meta-analysis found a positive association between trust and giving (42 studies, 81,604 participants; r=.22): https://journals.sagepub.com/doi/full/10.1177/08997640211003250.
+- A systematic review of donation/reward crowdfunding identifies project creator, social information, rewards and project description as influential features; it recommends trustworthy creator signals, transparent informative descriptions, imagery and community updates: https://onlinelibrary.wiley.com/doi/10.1002/nvsm.1791.
+- A 2025 study of Canadian personal crowdfunding emphasizes the tension between explaining the need and protecting privacy; practical advice is to be specific, cautious and informed: https://onlinelibrary.wiley.com/doi/10.1002/nvsm.70010.
+- Research on campaign success finds updating and spreadability strongly associated with results: https://link.springer.com/article/10.1007/s12208-021-00320-4.
+- FTC and state consumer-protection guidance tell donors to check organizer identity, purpose, specific use of funds, evidence, fees and the platform: https://consumer.ftc.gov/articles/donating-through-crowdfunding-and-fundraising-platforms and https://www.michigan.gov/consumerprotection/protect-yourself/consumer-alerts/charities/crowdfunding.
+- Implications for Paintcoder: show exact priorities and costs when known; distinguish wanted vs purchased vs received; publish dated updates and genuine receipts with sensitive details redacted; show real equipment/work photos with consent; say clearly this is an individual request, not a charity; never fake progress, donors, urgency or impact.
+
+### SEO/GEO measurement state and action
+- Search Console property https://paintcoder.raybg.workers.dev/ is connected and active, but Windsor returns zero Search Analytics rows in the last 28 days. GA4 does not have a Paintcoder property connected; current GA4 accounts are Bvelt, ekorosales-gardens and localflowpro-20e3d. Cloudflare Web Analytics beacon is installed.
+- No reliable keyword-volume or conversion baseline exists. Verify Google indexing and sitemap status directly in Search Console; then add a dedicated Paintcoder GA4 property if the owner wants event-level measurement.
+- GEO: write answer-first FAQs with exact named destination (Nueva Gerona, Isla de la Juventud, Cuba), country-of-origin variants, clear author identity, update dates, official source links, visible citations and schema only for visible FAQ facts. Keep EN/ES language routes connected by hreflang/canonical; avoid thin pages generated only by swapping country names.
+- Potential high-intent audiences: Cuban diaspora and relatives in US/Florida, Canada, Spain and EU; people already sending packages or remittances; people who can purchase and ship equipment; personal networks and creator/tech communities. Product Hunt is a poor primary channel because it is designed for product launches, not individual support.
+
+### Connector distribution matrix (checked 2026-12-14)
+- Cloudflare + GitHub: code, docs and static-site publication; current deployment can be managed directly from ChatGPT through connectors.
+- Windsor.ai Social: direct publishing actions exist for Facebook Pages, Instagram, Threads, LinkedIn company pages, TikTok video, YouTube and Pinterest. Current connected social account list contains only Bvelt Google Business Profile locations; no Paintcoder personal social profile is connected. Never use Bvelt business profiles for this personal support appeal.
+- Canva: connected; can create editable visual assets, social posts and campaigns, but is not the publishing account. Windsor.ai is the publishing layer.
+- Gmail: direct one-to-one outreach and replies after recipient/copy approval. Gmail account profile returned no usable identity details in this check.
+- Resend: only bvelt.app domain is verified; do not send Paintcoder mail from that domain. A Paintcoder sender domain would require a domain and DNS verification. Use Forminit for existing contact form.
+- Forminit: Paintcoder Contact (ujh1gi1e8xa) is active. Preserve exact form ID and handler.
+- Google Search Console: Paintcoder URL property connected; zero data in last 28 days.
+- GA4: no Paintcoder property connected; do not confuse Bvelt or other project properties with Paintcoder.
+- Product Hunt: no native connector action found. It is not a good channel fit for an individual support request. TinyFish may help operate browser-based submissions if installed/connected, but cannot guarantee account acceptance and every submission must be reviewed.
+- Similarweb: optional research integration for competitor/search audience intelligence; no Paintcoder account connected yet and free access/limits must be checked before relying on it.
+- Automations: can schedule recurring checks/briefings after the owner chooses cadence; not a social distribution channel.
+- Figma/Linear/PostHog/Datadog/Cloudflare Docs: useful for design/product/code/analytics operations, not direct donor acquisition or organic social distribution.
