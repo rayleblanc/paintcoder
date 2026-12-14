@@ -2,7 +2,7 @@
 
 A house painter in Cuba teaching himself to code with AI, from a phone, on 3 hours of power a day. Static site: no build, no backend, tiny pages. English first, Spanish second.
 
-Live (once deployed): https://paintcoder.pages.dev
+Live (once deployed): https://paintcoder.raybg.workers.dev
 
 ## Strategy in one minute
 - **Most wanted: a laptop and a portable power station (EcoFlow type).** Shipped items first, money second.
@@ -12,10 +12,10 @@ Live (once deployed): https://paintcoder.pages.dev
 - **Contact:** form, email, Telegram. **Proof:** the wall (photos) and the public ledger.
 - Details and ready-to-post drafts: [`docs/STRATEGY.md`](docs/STRATEGY.md). Rules for AI agents: [`AGENTS.md`](AGENTS.md).
 
-## Deploy on Cloudflare Pages (free)
+## Deploy on the existing Cloudflare Worker (free)
 1. Cloudflare dashboard, Workers & Pages, Create, Pages, Connect to Git, pick this repo.
 2. Framework preset: None. Build command: empty. Output directory: `/`.
-3. Project name `paintcoder` gives `paintcoder.pages.dev`. If taken, pick another and find/replace `https://paintcoder.pages.dev` in all files.
+3. Project name `paintcoder` gives `paintcoder.pages.dev`. If taken, pick another and find/replace `https://paintcoder.raybg.workers.dev` in all files.
 
 ## Before launch
 - [ ] Replace `YOUR_USDT_BEP20_ADDRESS`, `YOUR_USDT_TRC20_ADDRESS`, `YOUR_BTC_ADDRESS`, `YOUR_EMAIL`, `YOUR_TELEGRAM` in `index.html` and `es/index.html`.
@@ -26,7 +26,7 @@ Live (once deployed): https://paintcoder.pages.dev
 
 ## Post photos and updates from your phone (the wall)
 1. GitHub, Settings, Developer settings, Personal access tokens, Fine-grained tokens, Generate new token. Repository access: only `paintcoder`. Permissions, Repository: **Contents: Read and write**. Choose the longest expiry.
-2. Open `https://paintcoder.pages.dev/admin/`, paste the token once (it stays in that phone's browser).
+2. Open `https://paintcoder.raybg.workers.dev/admin/`, paste the token once (it stays in that phone's browser).
 3. Write a post (English, and Spanish if you want), pick up to 4 photos, tap Post. Photos are shrunk on the phone before upload, so they cost little data.
 4. The same page updates the progress bar and the ledger. Changes are live in about a minute.
 
