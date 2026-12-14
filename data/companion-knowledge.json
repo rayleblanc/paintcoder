@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "updated": "2026-12-14",
   "profile": {
     "name": "Rainer",
@@ -30,10 +30,17 @@
       "network": "BNB Smart Chain BEP-20 only"
     }
   },
+  "faq_intents": {
+    "story": ["who", "story", "cuba", "isla", "painter", "historia", "quién", "dónde"],
+    "needs": ["need", "laptop", "power", "solar", "internet", "prioridad", "necesidad", "ayuda más"],
+    "crypto": ["btc", "bitcoin", "usdt", "crypto", "wallet", "address", "bep-20", "red"],
+    "contact": ["contact", "email", "telegram", "message", "contacto", "mensaje", "formulario"]
+  },
   "rules": [
     "Never invent facts, hardship, or received amounts",
     "Confirm shipping before anyone buys",
     "Personal support request, not a charity",
-    "No LLM call on page load"
+    "No LLM call on page load",
+    "One proactive invitation per session maximum"
   ]
 }
