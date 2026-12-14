@@ -24,7 +24,6 @@
 <div id="totp-enrollment" hidden><p class="muted small">Añade esta clave a una aplicación de autenticación (Aegis, Google Authenticator, 2FAS, etc.). Guárdala como “Paintcoder”.</p><label for="totp-secret">Clave de autenticación</label><input id="totp-secret" readonly><button id="copy-totp-secret" class="text-button" type="button">Copiar clave</button><label for="totp-code">Código de 6 dígitos</label><input id="totp-code" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6}" maxlength="6"><p class="muted small">La clave solo se muestra durante la configuración inicial. Confirma el código generado por tu aplicación.</p></div>
 <button class="button" id="setup-submit" type="submit">Continuar →</button></form>
 <div id="recovery-panel" hidden><h3>Códigos de recuperación</h3><p class="muted small">Guárdalos fuera del teléfono. Cada código funciona una sola vez. No volverán a mostrarse.</p><pre id="recovery-codes"></pre><button id="recovery-saved" class="button" type="button">Ya los guardé →</button></div>
-</form>
 </section>
 <section id="login-panel" class="admin-card" hidden>
 <h2>Iniciar sesión</h2>
@@ -55,8 +54,7 @@
 <label for="photos">Fotografías (hasta 4)</label><input id="photos" name="photos" type="file" accept="image/*" multiple>
 <p class="muted small">Las fotos se reducen y comprimen en tu teléfono antes de subirlas. Cada imagen debe quedar por debajo de 1,8 MB.</p>
 <div id="photo-preview" class="photo-preview" hidden></div>
-<label for="alt-en">Descripción accesible de las fotos en inglés</label><input id="alt-en" name="alt_en" maxlength="180">
-<label for="alt-es">Descripción accesible de las fotos en español</label><input id="alt-es" name="alt_es" maxlength="180">
+<p class="muted small">Escribe una descripción distinta para cada foto; aparecerá como texto alternativo y pie de foto.</p>
 <label for="post-status">Estado de publicación</label><select id="post-status" name="status"><option value="draft">Guardar como borrador</option><option value="published">Publicar ahora</option></select>
 <div class="form-actions"><button class="button" type="submit">Guardar historia →</button><button class="text-button" id="clear-post" type="button">Limpiar</button></div>
 </form>
