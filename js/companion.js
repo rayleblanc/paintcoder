@@ -266,6 +266,10 @@
     state.opened = true;
     state.proactiveDismissed = true;
     saveState(state);
+    var input = panel && panel.querySelector('.pc-comp-input');
+    if (input) {
+      try { input.focus({ preventScroll: true }); } catch (_) { input.focus(); }
+    }
   }
 
   function closePanel(root) {
@@ -273,7 +277,10 @@
     var panel = root.querySelector('.pc-comp-panel');
     if (panel) panel.setAttribute('aria-hidden', 'true');
     var launcher = root.querySelector('.pc-comp-launcher');
-    if (launcher) launcher.setAttribute('aria-expanded', 'false');
+    if (launcher) {
+      launcher.setAttribute('aria-expanded', 'false');
+      launcher.focus();
+    }
   }
 
   function showProactive(root, text, labels, state) {
