@@ -144,3 +144,12 @@ See docs/SEO_GEO_DONOR_RESEARCH.md for research, audience hypotheses, donor ques
 - Target segments: diaspora/relatives who already send to Cuba; US/Florida, Canada, Spain/EU; people who can buy equipment directly; tech/creator communities that appreciate an honest personal story. Do not pitch Paintcoder as a startup launch, product, painting service or course.
 - Query strategy: donor intent + logistics intent + equipment intent, in English and Spanish. Keyword list and exact questions are in docs/SEO_GEO_DONOR_RESEARCH.md. These are qualitative hypotheses until GSC/keyword data verifies them.
 - Build confidence with verifiable personal facts, itemized priorities, transparent use-of-funds updates, real media with consent, and clear payment/contact options. Do not manufacture an emergency or social proof.
+
+
+## 2026-12-14 — public crypto addresses confirmed by Rainer
+- Bitcoin (native Bitcoin network): `bc1q39rtf7w2jm5c2ttag28rykxvgt6p6l4q86etqj`.
+- Tether (USDT) on BNB Smart Chain (BEP-20) only: `0x533Fb6fb014421852184DB97e6b6E5Ae2f08D207`.
+- These are public receiving addresses supplied directly by Rainer for display on the bilingual Ways to Help pages. Never change letter case or network labels.
+- State clearly that BTC uses the Bitcoin network and USDT uses BNB Smart Chain BEP-20 only. Warn against sending the wrong asset/network; crypto transfers are generally irreversible.
+- Do not describe the USDT address as TRC-20, ERC-20 or multi-network. Do not imply that the address has been independently verified or that a transfer has arrived.
+- For first-time transfers, suggest donors verify the address and consider a small test transfer. Do not publish private keys, seed phrases or home address.
