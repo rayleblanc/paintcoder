@@ -1,24 +1,24 @@
 # Strategy
 
 ## Verdict
-Go, with realistic expectations. The page is the easy part. What decides the result is whether real people see your story, believe it and can help in one tap. Appeals that work have **proof, a specific ask, regular updates and someone with reach sharing them**.
+Go, with realistic expectations. The page is one part of the system. Results depend on qualified reach, verifiable proof, a specific ask and a reliable way to respond. Appeals that work have **proof, a specific ask, regular updates and someone with reach sharing them**.
 
 ## Audience (decision by Rainer, with a caveat)
-- **Primary: ordinary U.S. citizens.** More disposable income, fewer relatives to support, and a story that fits them: a house painter who builds tools for U.S. contractors. Good places: contractor and painting-trade groups, vibecoding/indie-maker communities, general Reddit, X, short video.
-- **Long shot, taken seriously: a retiree or a wealthy person.** You cannot target them; you reach them through amplifiers: creators who feature people building something against the odds, journalists (human-interest and tech press), and big accounts that repost. The page already has a "fund a whole stage" card and a quotable one-line story.
-- **Secondary: Cuban diaspora.** They rarely donate to strangers (they support their own families), but they know how to ship to Cuba. Keep one post for them; ask for logistics help, not money.
+- **Primary test audiences: U.S. painting/contractor communities and independent software-builder communities.** This is a hypothesis to test with real referral and response data, not an assumption that all U.S. residents are likely donors.
+- **Long shot, taken seriously: a retiree or a wealthy person.** Reach them through credible amplifiers: creators, journalists and community leaders who can verify the story and choose whether to share it.
+- **Secondary: Cuban diaspora.** Keep the diaspora as an important logistics and distribution audience; do not assume how likely any individual is to contribute.
 - Caveat: nationality is not the driver, reach is. Re-check this assumption with real results.
 
 ## What to ask for
 1. **Items first**: laptop, portable power station. A concrete object is easier to say yes to than an open amount, and the donor can picture it.
-2. Money in any form: USDT, Bitcoin, other coins, Zelle via a contact.
+2. Other help only through methods currently verified and clearly explained on the site. Crypto remains hidden until addresses are verified; Zelle details, if available, are shared privately.
 3. A share. Free, and the most common real help.
 
 ## Psychology applied on the page
 - Identifiable person (name, place, face, age) beats abstract numbers.
 - Agency: you are working and building, not only asking.
 - Specific ask with a ladder ($600, $2,000, $5,000) and tangible tiers; the progress bar uses the goal-gradient effect.
-- One main action: orange button; address with Copy; a message form for everything else.
+- One primary action: help with the laptop and reliable power. A secondary action lets visitors ask questions or offer practical help.
 - Proof and transparency: public ledger, photos of work and of every purchase.
 - Reciprocity and closure: thank publicly, show what the gift became, then name the next goal.
 - Colors: calm teal for trust, orange for the one action.
@@ -27,11 +27,11 @@ Go, with realistic expectations. The page is the easy part. What decides the res
 1. **Your own trade**: Facebook groups and forums of painting contractors and home-improvement pros (U.S.). Angle: "a painter like you, in Cuba, building a tool for contractors".
 2. **Builder communities**: r/vibecoding, r/SideProject, r/ChatGPTCoding, Indie Hackers, X (#buildinpublic), Dev.to, Hacker News (as a build story, not a plea).
 3. **Short video**: 30–60 s clips painting and coding on the phone, with the power-on hours visible. TikTok, Reels, YouTube Shorts.
-4. **Creators and journalists**: short, personal, verifiable emails (see template). Many ignore; a few reply. This is the only road to the "millionaire on a beach".
+4. **Creators and journalists**: short, personal, verifiable emails (see template). Many ignore; a few reply. This is a high-variance channel; prioritize relevant creators and journalists who can independently assess the story.
 5. **Diaspora** and your own network.
 
 ## Posting cadence
-Post on the wall every few days: a photo, a small build, a purchase, a thank-you. Silence kills these pages. Post on the wall first, then share the link.
+Publish when there is a real update: a photo of work, a software milestone, an item received, a purchase or a clear status change. Do not invent a cadence or manufacture activity. Post on the wall first, then share the link.
 
 ## Draft posts (edit with your real details)
 
