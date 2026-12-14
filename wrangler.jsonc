@@ -5,12 +5,29 @@
   "compatibility_date": "2026-12-14",
   "workers_dev": true,
   "preview_urls": true,
-  "previews": {},
-  "observability": { "enabled": true },
+  "previews": {
+    "d1_databases": [
+      {
+        "binding": "DB",
+        "database_name": "paintcoder-content-preview",
+        "database_id": "7cb82445-9cb8-40e0-989a-b53ff21c08cd"
+      }
+    ]
+  },
+  "observability": {
+    "enabled": true
+  },
   "assets": {
     "directory": ".",
     "binding": "ASSETS",
-    "run_worker_first": ["/api/*", "/admin*", "/media/*", "/posts/*", "/es/posts/*", "/sitemap.xml"]
+    "run_worker_first": [
+      "/api/*",
+      "/admin*",
+      "/media/*",
+      "/posts/*",
+      "/es/posts/*",
+      "/sitemap.xml"
+    ]
   },
   "d1_databases": [
     {
@@ -21,5 +38,7 @@
       "migrations_dir": "migrations"
     }
   ],
-  "vars": { "SITE_URL": "https://paintcoder.raybg.workers.dev" }
+  "vars": {
+    "SITE_URL": "https://paintcoder.raybg.workers.dev"
+  }
 }
