@@ -61,3 +61,10 @@ Title/description/canonical/hreflang, Open Graph + Twitter card, JSON-LD (WebSit
 - Atom feed from `wall.json`.
 - A "Bvelt build log" page with real screenshots.
 - Thank-you wall with supporters' consent.
+
+
+## Cloudflare deployment safety
+
+- The production Worker Build trigger runs `npx wrangler deploy` and is configured for `main`. Do not call the production manual-build endpoint with a feature branch: it can deploy that branch to the live Worker even when the trigger's push filter only includes `main`.
+- Feature branches and pull requests must use the dedicated preview trigger, whose deploy command is `npx wrangler preview`. Verify the active production deployment after any Cloudflare build action.
+- A preview build is not proof of production deployment or Forminit end-to-end delivery. Do not merge or deploy the contact-form change until a real test submission is visible in the Forminit inbox.
