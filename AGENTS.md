@@ -22,7 +22,7 @@ Get him out of survival mode through shipped items first, money second.
 7. **Wall**: photos and posts published from `/admin/` on his phone, shown on `/wall.html` and as "Latest" on the home pages.
 
 ## Hard constraints (do not break)
-1. **Weight**: public pages under ~40 KB, no frameworks, no web fonts, no advertising trackers or marketing pixels. Cloudflare Web Analytics is the only optional first-party measurement beacon; no external chat widgets. Cloudflare Worker static assets at https://paintcoder.raybg.workers.dev; no build step currently.
+1. **Weight**: public pages under ~40 KB, no frameworks, no web fonts, no advertising trackers or marketing pixels. Cloudflare Web Analytics is the only optional first-party measurement beacon; no external chat widgets. Cloudflare Worker static assets at https://paintcoder.raybg.workers.dev. `wrangler.jsonc` defines the assets-only deployment and `.assetsignore` excludes internal docs.
 2. **Static + JSON**: content that changes lives in `data/*.json` (`site.json`, `wall.json`, `ledger.json`) and is rendered by `js/site.js`. No backend.
 3. **Editable from an Android phone** (the `/admin/` panel or GitHub web editor/app).
 4. **Bilingual**: English primary (`/`), Spanish `/es/`. Keep them in sync. `wall.html`, `log.html` are bilingual.
