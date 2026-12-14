@@ -123,4 +123,4 @@ Do not merge or claim the project is complete until:
 - Forminit form ID ujh1gi1e8xa and the existing SDK handler are retained.
 - Old support/campaign content is preserved at /support.html and /es/apoyar.html; homepage becomes the personal blog.
 - No production deploy, merge or production Worker setting change performed.
-- Remaining verification: Worker build/preview, D1 binding behavior in preview, login secret configuration, admin CRUD, photo upload, comment moderation, bilingual contact tests, responsive Android QA, security headers and production rollback-state check.
+- Remaining verification: Worker build/preview, D1 binding behavior in preview, first-run admin setup, admin CRUD, photo upload, comment moderation, bilingual contact tests, responsive Android QA, security headers and production rollback-state check.
