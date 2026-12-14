@@ -30,10 +30,10 @@ Paintcoder is a personal, bilingual editorial blog by Rainer, a house painter an
 - URL: /admin/
 - No GitHub token, GitHub API calls or manual commits in the browser.
 - The browser calls same-origin /admin/api/* endpoints.
-- Admin authentication uses Worker secrets ADMIN_PASSWORD and SESSION_SECRET. RATE_LIMIT_SECRET is used to HMAC client IPs before storing rate-limit keys; raw IP addresses are never stored in D1.
-- Sessions are HMAC-signed, HttpOnly, Secure, SameSite=Strict cookies scoped to /admin, with a seven-day expiry.
+- Admin authentication uses the non-public D1 table pc_setup. A one-time setup key gates first-run setup; the owner chooses a password of at least 24 characters. Only a salted SHA-256 password hash is stored. The Worker generates and stores HMAC session/rate-limit keys in the same server-only table. Raw IP addresses and plaintext passwords are never stored.
+- Sessions are HMAC-signed, HttpOnly, Secure, SameSite=Strict cookies scoped to /admin, with a seven-day expiry. The session signing key is generated at first setup and stored only in pc_setup.
 - Login is rate-limited. Mutating admin requests require a same-origin Origin header.
-- Never commit secrets, passwords, session cookies or tokens. Configure them as Cloudflare Worker secrets only.
+- Never commit setup keys, passwords, session cookies or tokens. The one-time setup key is stored only in D1 and is deleted after first use. The public API must never return pc_setup rows.
 - Admin features: create/edit/draft/publish posts, add up to four compressed photographs, delete posts, approve/hide/delete comments, and update WhatsApp/Telegram/email links.
 - Direct contact links remain hidden until the owner explicitly adds them in the panel.
 
