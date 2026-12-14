@@ -1,15 +1,12 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "paintcoder",
-  "main": "src/worker.js",
   "compatibility_date": "2026-12-14",
   "workers_dev": true,
   "preview_urls": true,
   "observability": { "enabled": true },
   "assets": {
     "directory": ".",
-    "binding": "ASSETS",
-    "run_worker_first": ["/api/*"],
     "not_found_handling": "404-page"
   }
 }
