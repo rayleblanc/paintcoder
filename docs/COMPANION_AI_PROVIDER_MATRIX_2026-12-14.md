@@ -11,7 +11,7 @@ Turn Companion from a deterministic FAQ into a useful bilingual visitor concierg
 | Groq | Free-plan limits are model/org specific and the account Limits page is authoritative. Responses expose rate-limit headers; 429 includes retry-after. Public tables also show Developer-tier examples, not a universal Free quota. | Fast default text concierge; short bilingual answers. | Primary external provider. Read rate-limit headers, cool down on 429, do not assume fixed RPD. |
 | Gemini Developer API | Free tier has limited model access and free input/output tokens; quota is per Google Cloud project, measured in RPM, input TPM and RPD; RPD resets midnight Pacific. Current docs recommend Gemini 3.5 Flash-Lite for high-volume cost-sensitive tasks and Gemini 3.8 Flash for harder reasoning. Free-tier content may be used to improve Google products. | High-quality fallback/reasoning, language quality, future image understanding for user-approved photos. | Secondary; only public visitor questions, never credentials/private donor data. Use stateless requests; no stored conversation. Check active project/model quota in AI Studio. |
 | OpenRouter | Free model variants ending in :free: 20 RPM and 50 RPD unless account has purchased at least $10 in credits (then 1,000 RPD). Failed requests count toward daily cap. Capacity and model availability vary. | Model diversity and alternate provider pool; model selection can change without code deploy. | Third fallback; reserve quota with a conservative internal daily cap. Use openrouter/free or pinned free model IDs; validate model availability and errors. |
-| Cloudflare Workers AI | 10,000 Neurons/day free, resets 00:00 UTC. Text generation default 300 RPM unless the model requires Workers Paid. GLM-4.7-Flash is listed as available on Workers Free; GLM-5.2/5.3 family models may require Paid. Neurons are shared account-wide. | Same-platform last-resort generation, classification and structured short outputs. | Final model fallback; reserve daily neurons with a strict local request/token ceiling. Do not select models marked Paid-only. |
+| Cloudflare Workers AI | 10,000 Neurons/day free, resets 00:00 UTC. Text generation default 300 RPM unless the model requires Workers Paid. GLM-4.7-Flash is listed as available on Workers Free; GLM-5.2/5.3 family models may require Paid. Neurons are shared account-wide. | No-key fallback for short bilingual answers and structured output. | Second provider in the default cascade; reserve daily neurons with a strict local request/token ceiling. Do not select models marked Paid-only. |
 
 ## Source documentation (official)
 - Groq rate limits: https://console.groq.com/docs/rate-limits
@@ -36,7 +36,7 @@ Turn Companion from a deterministic FAQ into a useful bilingual visitor concierg
 ## Cascade design
 1. Deterministic knowledge first. Existing intent matcher handles known facts at zero inference cost.
 2. Groq for ordinary free-text questions.
-3. Cloudflare Workers AI as a fast same-platform fallback, preserving the Google/OpenRouter daily pools.
+3. Cloudflare Workers AI as the no-key second provider fallback, preserving the Google/OpenRouter daily pools.
 4. Gemini Flash-Lite for questions needing stronger multilingual synthesis; Gemini 3.8 Flash reserved for high-complexity requests, not routine FAQ.
 5. OpenRouter free as final external diversity pool. Its 50/day free limit is scarce and failed requests count.
 6. If all providers fail, return a useful bilingual static fallback with the correct contact/help route. Never show a raw provider error.
