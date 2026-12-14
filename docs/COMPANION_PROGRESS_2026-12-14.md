@@ -1,43 +1,46 @@
 # Companion implementation progress — 2026-12-14
 
-## Done this session (continued)
+## Status snapshot
 
-### C1+ polish (presence layer improvements)
-- Refined **copy** (EN/ES): more specific, agency-preserving, zero pity language. Proactive messages feel like a helpful host, not a sales prompt.
-- Visual/UX upgrades in `assets/companion.css`:
-  - Soft one-time attention pulse on launcher (respects `prefers-reduced-motion`).
-  - Clearer active chip state, better panel hierarchy, improved mobile sizing.
-  - Stronger but still documentary primary button shadow; secondary CTA remains calm.
-- `js/companion.js` rewritten for clarity + robustness: active chip, Escape to close, better free-text keyword routing, noMatch fallback.
-- `data/companion-knowledge.json` → v2 (faq_intents + rules expanded).
-- Linked `/assets/companion.css` on all main pages (home, help, wall, log — EN/ES).
+| Item | GitHub `main` | Live workers.dev | Notes |
+|------|---------------|------------------|-------|
+| `js/companion.js` (C1+ + API client) | This session | After deploy | Free-text tries `/api/companion` then local |
+| `assets/companion.css` | Yes | Yes (file live) | Presence UI |
+| HTML wiring (CSS + script + secondary CTA) | This session | After deploy | home, help, wall, log EN/ES |
+| `POST /api/companion` static (C2) | This session | After deploy | 0 tokens, intent match |
+| `data/companion-knowledge.json` v2 | Yes | n/a | faq_intents |
 
-### Still required for full live C1
-- **Cloudflare Worker assets deploy** so the improved JS/CSS/HTML reach production (GitHub push alone is not enough if assets are served from Worker).
-- Visual QA on real mobile (Android) after deploy.
+## Done this continuation
 
-### Not started / next
-- **C2**: `POST /api/companion` static FAQ endpoint in Worker (rate-limit + intent match from knowledge, 0 tokens).
-- **C3**: multi-provider LLM router + secret names + hard budgets.
-- Full production acceptance checklist in SPEC.
+### HTML wiring (was the missing piece)
+- Linked `/assets/companion.css` on all main pages.
+- Injected `/js/companion.js` on home, help, wall, log (EN/ES).
+- Secondary hero CTA: "Ways to help" / "Cómo ayudar".
 
-## Design decisions (psychological, non-manipulative)
-- Palette stays paper + terracotta: warmth + trust. No red urgency, no countdown, no dark patterns.
-- One proactive message max per session; fully dismissible; no auto-open chat.
-- Concrete next steps (copy wallet, see needs, contact) over vague “donate now”.
-- Phrases emphasize *agency* (“at your pace”, “what would actually help”) and *specificity* (networks, confirmation before purchase).
+### C2 — Static FAQ API
+- Added `companionStatic` + intent matcher in `src/index.js`.
+- Route: `POST /api/companion` (also OPTIONS).
+- Rate-limit soft (20 / 10 min); fails open to static if rate table missing.
+- Returns `{ reply, intent, actions[], provider: "static" }`.
+- Frontend free-text calls API first; falls back to local chips/keywords.
 
-## Handoff for next AI
-1. Ensure HTML on main has companion.css + companion.js (done in this pass).
-2. Deploy Worker assets (or `wrangler deploy`) preserving bindings and `run_worker_first`.
-3. Verify Guide button + chips + proactive soft prompt on live `/` and `/es/`.
-4. Mark C1 `[DONE live]` in `docs/PAINTCODER_COMPANION_SPEC.md` only after production check.
-5. Then implement C2 static `/api/companion` (see SPEC §5 Phase C2). Do **not** open C3 until C2 is stable.
-6. Never re-implement C1 features already marked done.
+### Copy / UX (already in repo)
+- Agency-preserving EN/ES phrases, one proactive max, dismissible.
+- `nomatch` answer pushes to contact form.
 
-## Files touched this pass
-- `js/companion.js` (rewrite)
-- `assets/companion.css` (rewrite)
-- `data/companion-knowledge.json` (v2)
-- HTML pages: companion.css link added
-- `docs/COMPANION_PROGRESS_2026-12-14.md` (this file)
+## Next (strict order)
+
+1. **Deploy Worker** `paintcoder` (code + assets) preserving D1 + `run_worker_first`.
+2. Live QA mobile: Guide button visible, chips, copy wallets, free-text → API, no console errors.
+3. Mark **C1 [DONE live]** and **C2 [DONE live]** in SPEC Completed log.
+4. Only then C3 (LLM router + secret names + budgets).
+
+## Handoff rules
+- Do not re-implement C1 or C2 features.
+- Secrets: create *names* via Cloudflare connector; human pastes values only.
+- Never invent hardship, amounts received, or charity status.
+
+## Design guardrails
+- Paper + terracotta only. No red urgency.
+- One soft proactive prompt per session.
+- Concrete next steps > vague donate CTAs.
