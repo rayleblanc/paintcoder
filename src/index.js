@@ -191,7 +191,7 @@ async function adminApi(request, env, url) {
       statements.push(env.DB.prepare('DELETE FROM post_images WHERE post_id = ?').bind(id));
       for (var j = 0; j < files.length; j++) {
         var file = files[j], bytes = new Uint8Array(await file.arrayBuffer());
-        statements.push(env.DB.prepare('INSERT INTO post_images (id,post_id,mime_type,alt_en,alt_es,data,size_bytes,sort_order,created_at) VALUES (?,?,?,?,?,?,?,?,?)').bind(randomId(),id,file.type,String(form.get('alt_en') || '').slice(0,180),String(form.get('alt_es') || '').slice(0,180),bytes,bytes.byteLength,j,now));
+        statements.push(env.DB.prepare('INSERT INTO post_images (id,post_id,mime_type,alt_en,alt_es,data,size_bytes,sort_order,created_at) VALUES (?,?,?,?,?,?,?,?,?)').bind(randomId(),id,file.type,String(form.get('alt_en_' + j) || form.get('alt_en') || '').slice(0,180),String(form.get('alt_es_' + j) || form.get('alt_es') || '').slice(0,180),bytes,bytes.byteLength,j,now));
       }
     }
     await env.DB.batch(statements);
