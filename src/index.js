@@ -17,15 +17,17 @@ function constantTimeEqual(a, b) { if (typeof a !== 'string' || typeof b !== 'st
 function validImageSignature(type,bytes) { if(type==='image/jpeg')return bytes.length>=3&&bytes[0]===255&&bytes[1]===216&&bytes[2]===255; if(type==='image/png')return bytes.length>=8&&bytes[0]===137&&bytes[1]===80&&bytes[2]===78&&bytes[3]===71&&bytes[4]===13&&bytes[5]===10&&bytes[6]===26&&bytes[7]===10; if(type==='image/webp')return bytes.length>=12&&bytes[0]===82&&bytes[1]===73&&bytes[2]===70&&bytes[3]===70&&bytes[8]===87&&bytes[9]===69&&bytes[10]===66&&bytes[11]===80; return false; }
 function base32Encode(bytes) { var alphabet='ABCDEFGHIJKLMNOPQRSTUVWXYZ234567', out='', buffer=0, bits=0; for(var i=0;i<bytes.length;i++){buffer=(buffer<<8)|bytes[i];bits+=8;while(bits>=5){out+=alphabet[(buffer>>(bits-5))&31];bits-=5;}} if(bits)out+=alphabet[(buffer<<(5-bits))&31]; return out; }
 function base32Decode(value) { var alphabet='ABCDEFGHIJKLMNOPQRSTUVWXYZ234567', out=[], buffer=0, bits=0, text=String(value||'').replace(/=+$/,'').toUpperCase(); for(var i=0;i<text.length;i++){var n=alphabet.indexOf(text[i]);if(n<0)throw new Error('Invalid authenticator secret');buffer=(buffer<<5)|n;bits+=5;if(bits>=8){out.push((buffer>>(bits-8))&255);bits-=8;}} return new Uint8Array(out); }
+async function encryptSecret(env,value) { if(!env.APP_ENCRYPTION_KEY)throw new Error('Application encryption secret is not configured'); var key=await crypto.subtle.importKey('raw',fromBase64url(env.APP_ENCRYPTION_KEY),'AES-GCM',false,['encrypt']),iv=crypto.getRandomValues(new Uint8Array(12)),cipher=new Uint8Array(await crypto.subtle.encrypt({name:'AES-GCM',iv:iv},key,new TextEncoder().encode(value))); return 'enc1$'+base64url(iv)+'$'+base64url(cipher); }
+async function decryptSecret(env,value) { if(!value||value.indexOf('enc1$')!==0)return value||''; if(!env.APP_ENCRYPTION_KEY)throw new Error('Application encryption secret is not configured'); var parts=value.split('$'); if(parts.length!==3)throw new Error('Encrypted secret format is invalid'); var key=await crypto.subtle.importKey('raw',fromBase64url(env.APP_ENCRYPTION_KEY),'AES-GCM',false,['decrypt']),plain=await crypto.subtle.decrypt({name:'AES-GCM',iv:fromBase64url(parts[1])},key,fromBase64url(parts[2])); return new TextDecoder().decode(plain); }
 async function totpCounter(secret, code, now) { if(!/^\d{6}$/.test(String(code||'')))return null; var key=await crypto.subtle.importKey('raw',base32Decode(secret),{name:'HMAC',hash:'SHA-1'},false,['sign']); var center=Math.floor((now||Date.now())/30000); for(var delta=-1;delta<=1;delta++){var counter=center+delta;if(counter<0)continue;var msg=new Uint8Array(8),high=Math.floor(counter/4294967296),low=counter>>>0;msg[0]=(high>>>24)&255;msg[1]=(high>>>16)&255;msg[2]=(high>>>8)&255;msg[3]=high&255;msg[4]=(low>>>24)&255;msg[5]=(low>>>16)&255;msg[6]=(low>>>8)&255;msg[7]=low&255;var mac=new Uint8Array(await crypto.subtle.sign('HMAC',key,msg)),offset=mac[mac.length-1]&15;var binary=((mac[offset]&127)<<24)|(mac[offset+1]<<16)|(mac[offset+2]<<8)|mac[offset+3];var expected=String(binary%1000000).padStart(6,'0');if(constantTimeEqual(expected,String(code)))return counter;}return null; }
 async function revokeSessions(env) { await env.DB.prepare("INSERT INTO pc_setup(key,value) VALUES ('session_version','1') ON CONFLICT(key) DO UPDATE SET value=CAST(value AS INTEGER)+1").run(); }
 function cookie(request, name) { var raw = request.headers.get('Cookie') || ''; var parts = raw.split(';'); for (var i = 0; i < parts.length; i++) { var p = parts[i].trim(); if (p.indexOf(name + '=') === 0) return p.slice(name.length + 1); } return ''; }
 function sameOrigin(request) { var origin = request.headers.get('Origin'); return !!origin && origin === new URL(request.url).origin; }
-async function verifyAdmin(request, env) { var sessionSecret=await secretValue(env,'sess_key'); if(!sessionSecret)return false; var token=cookie(request,'pc_admin'),split=token.split('.'); if(split.length!==2)return false; try { var payload=new TextDecoder().decode(fromBase64url(split[0])),data=JSON.parse(payload),version=Number(await secretValue(env,'session_version')||0); if(!data.exp||data.exp<Math.floor(Date.now()/1000)||data.v!==version)return false; var expected=base64url(await hmac(sessionSecret,split[0])); return constantTimeEqual(expected,split[1]); } catch(_){return false;} }
+async function verifyAdmin(request, env) { var sessionSecret=env.SESSION_SIGNING_KEY||await secretValue(env,'sess_key'); if(!sessionSecret)return false; var token=cookie(request,'pc_admin'),split=token.split('.'); if(split.length!==2)return false; try { var payload=new TextDecoder().decode(fromBase64url(split[0])),data=JSON.parse(payload),version=Number(await secretValue(env,'session_version')||0); if(!data.exp||data.exp<Math.floor(Date.now()/1000)||data.v!==version)return false; var expected=base64url(await hmac(sessionSecret,split[0])); return constantTimeEqual(expected,split[1]); } catch(_){return false;} }
 function sessionCookie(token) { return 'pc_admin=' + token + '; Path=/admin; HttpOnly; Secure; SameSite=Strict; Max-Age=' + SESSION_SECONDS; }
-async function issueSession(env) { var sessionSecret=await secretValue(env,'sess_key'); if(!sessionSecret)throw new Error('Admin session secret is not configured'); var version=Number(await secretValue(env,'session_version')||0),payload=base64url(new TextEncoder().encode(JSON.stringify({exp:Math.floor(Date.now()/1000)+SESSION_SECONDS,v:version}))); return payload+'.'+base64url(await hmac(sessionSecret,payload)); }
+async function issueSession(env) { var sessionSecret=env.SESSION_SIGNING_KEY||await secretValue(env,'sess_key'); if(!sessionSecret)throw new Error('Admin session secret is not configured'); var version=Number(await secretValue(env,'session_version')||0),payload=base64url(new TextEncoder().encode(JSON.stringify({exp:Math.floor(Date.now()/1000)+SESSION_SECONDS,v:version}))); return payload+'.'+base64url(await hmac(sessionSecret,payload)); }
 function ipAddress(request) { return request.headers.get('CF-Connecting-IP') || 'unknown'; }
-async function ipKey(env, request, prefix) { var secret=await secretValue(env,'rate_key')||await secretValue(env,'sess_key')||await secretValue(env,'setup_key'); if(!secret)throw new Error('Rate-limit key is not configured'); return base64url(await hmac(secret,prefix+':'+ipAddress(request))); }
+async function ipKey(env, request, prefix) { var secret=env.RATE_LIMIT_HMAC_KEY||await secretValue(env,'rate_key'); if(!secret)throw new Error('Rate-limit secret is not configured'); return base64url(await hmac(secret,prefix+':'+ipAddress(request))); }
 async function rateLimit(env, request, table, maxHits, windowSeconds) {
   var key = await ipKey(env, request, table), now = Math.floor(Date.now() / 1000);
   var row = await env.DB.prepare('SELECT hits, window_started_at FROM ' + table + ' WHERE ip_hash = ?').bind(key).first();
@@ -74,7 +76,8 @@ async function renderPost(env, slug, lang) {
 }
 async function setupAdmin(request, env) {
   if (!sameOrigin(request)) return json({ error: 'Origin rejected' }, 403);
-  if (await secretValue(env, 'pw_hash')) return json({ error: 'Admin setup has already been completed' }, 409);
+  if (await secretValue(env,'pw_hash') && await secretValue(env,'totp_secret')) return json({error:'Admin setup has already been completed'},409);
+  if(!env.SESSION_SIGNING_KEY||!env.RATE_LIMIT_HMAC_KEY||!env.APP_ENCRYPTION_KEY)return json({error:'Admin security secrets are not configured.'},503);
   if (!await rateLimit(env, request, 'admin_login_attempts', 5, 900)) return json({ error: 'Too many setup attempts. Try again in 15 minutes.' }, 429);
   var body; try { body = await request.json(); } catch (_) { return json({ error: 'Invalid request' }, 400); }
   var supplied = String(body.setup_token || ''), expected = await secretValue(env, 'setup_key');
@@ -84,35 +87,34 @@ async function setupAdmin(request, env) {
   var pendingHash = await secretValue(env,'pending_pw_hash'), pendingSalt = await secretValue(env,'pending_pw_salt'), pendingSecret = await secretValue(env,'pending_totp_secret'), expires = Number(await secretValue(env,'pending_totp_expires')||0);
   if (pendingSecret && expires > Date.now() && pendingHash && pendingSalt) {
     if (!await verifyPassword(password,pendingHash,pendingSalt)) return json({error:'A different password is already pending. Wait for setup to expire or contact the site owner.'},409);
-    return json({totp_secret:pendingSecret,issuer:'Paintcoder',account:'owner',otpauth_uri:'otpauth://totp/Paintcoder:owner?secret='+pendingSecret+'&issuer=Paintcoder&algorithm=SHA1&digits=6&period=30'});
+    var pendingPlain=await decryptSecret(env,pendingSecret); return json({totp_secret:pendingPlain,issuer:'Paintcoder',account:'owner',otpauth_uri:'otpauth://totp/Paintcoder:owner?secret='+pendingPlain+'&issuer=Paintcoder&algorithm=SHA1&digits=6&period=30'});
   }
   var salt = base64url(crypto.getRandomValues(new Uint8Array(16))), secret = base32Encode(crypto.getRandomValues(new Uint8Array(20))), hash = await passwordHash(password,salt);
   await env.DB.batch([
     env.DB.prepare('INSERT OR REPLACE INTO pc_setup(key,value) VALUES (?,?)').bind('pending_pw_hash',hash),
     env.DB.prepare('INSERT OR REPLACE INTO pc_setup(key,value) VALUES (?,?)').bind('pending_pw_salt',salt),
-    env.DB.prepare('INSERT OR REPLACE INTO pc_setup(key,value) VALUES (?,?)').bind('pending_totp_secret',secret),
+    env.DB.prepare('INSERT OR REPLACE INTO pc_setup(key,value) VALUES (?,?)').bind('pending_totp_secret',await encryptSecret(env,secret)),
     env.DB.prepare('INSERT OR REPLACE INTO pc_setup(key,value) VALUES (?,?)').bind('pending_totp_expires',String(Date.now()+15*60*1000))
   ]);
   return json({totp_secret:secret,issuer:'Paintcoder',account:'owner',otpauth_uri:'otpauth://totp/Paintcoder:owner?secret='+secret+'&issuer=Paintcoder&algorithm=SHA1&digits=6&period=30'});
 }
 async function confirmAdminSetup(request,env) {
   if (!sameOrigin(request)) return json({error:'Origin rejected'},403);
-  if (await secretValue(env,'pw_hash')) return json({error:'Admin setup has already been completed'},409);
+  if (await secretValue(env,'pw_hash') && await secretValue(env,'totp_secret')) return json({error:'Admin setup has already been completed'},409);
+  if(!env.SESSION_SIGNING_KEY||!env.RATE_LIMIT_HMAC_KEY||!env.APP_ENCRYPTION_KEY)return json({error:'Admin security secrets are not configured.'},503);
   if (!await rateLimit(env,request,'admin_login_attempts',5,900)) return json({error:'Too many setup attempts. Try again in 15 minutes.'},429);
   var body;try{body=await request.json();}catch(_){return json({error:'Invalid request'},400);}
-  var expected=await secretValue(env,'setup_key'),supplied=String(body.setup_token||''),secret=await secretValue(env,'pending_totp_secret'),hash=await secretValue(env,'pending_pw_hash'),salt=await secretValue(env,'pending_pw_salt'),expires=Number(await secretValue(env,'pending_totp_expires')||0);
-  if(!expected||!constantTimeEqual(supplied,expected)||!secret||!hash||!salt||expires<Date.now())return json({error:'Setup expired. Start again with your one-time setup key.'},403);
-  var counter=await totpCounter(secret,String(body.code||''));if(counter===null)return json({error:'Authenticator code not accepted. Check your phone clock and try again.'},401);
+  var expected=await secretValue(env,'setup_key'),supplied=String(body.setup_token||''),secretStored=await secretValue(env,'pending_totp_secret'),hash=await secretValue(env,'pending_pw_hash'),salt=await secretValue(env,'pending_pw_salt'),expires=Number(await secretValue(env,'pending_totp_expires')||0);
+  if(!expected||!constantTimeEqual(supplied,expected)||!secretStored||!hash||!salt||expires<Date.now())return json({error:'Setup expired. Start again with your one-time setup key.'},403);
+  var secret=await decryptSecret(env,secretStored),counter=await totpCounter(secret,String(body.code||''));if(counter===null)return json({error:'Authenticator code not accepted. Check your phone clock and try again.'},401);
   var session=base64url(crypto.getRandomValues(new Uint8Array(32))),rate=base64url(crypto.getRandomValues(new Uint8Array(32))),codes=[];
   for(var i=0;i<10;i++)codes.push(base64url(crypto.getRandomValues(new Uint8Array(10))).replace(/[-_]/g,'').slice(0,12).toUpperCase());
   var recoveryHashes=await Promise.all(codes.map(code=>sha256hex(code)));
   await env.DB.batch([
     env.DB.prepare('INSERT OR REPLACE INTO pc_setup(key,value) VALUES (?,?)').bind('pw_hash',hash),
     env.DB.prepare('INSERT OR REPLACE INTO pc_setup(key,value) VALUES (?,?)').bind('pw_salt',salt),
-    env.DB.prepare('INSERT OR REPLACE INTO pc_setup(key,value) VALUES (?,?)').bind('sess_key',base64url(crypto.getRandomValues(new Uint8Array(32)))),
-    env.DB.prepare('INSERT OR REPLACE INTO pc_setup(key,value) VALUES (?,?)').bind('rate_key',base64url(crypto.getRandomValues(new Uint8Array(32)))),
     env.DB.prepare('INSERT OR REPLACE INTO pc_setup(key,value) VALUES (?,?)').bind('session_version','1'),
-    env.DB.prepare('INSERT OR REPLACE INTO pc_setup(key,value) VALUES (?,?)').bind('totp_secret',secret),
+    env.DB.prepare('INSERT OR REPLACE INTO pc_setup(key,value) VALUES (?,?)').bind('totp_secret',await encryptSecret(env,secret)),
     env.DB.prepare('INSERT OR REPLACE INTO pc_setup(key,value) VALUES (?,?)').bind('totp_last_counter',String(counter)),
     env.DB.prepare('INSERT OR REPLACE INTO pc_setup(key,value) VALUES (?,?)').bind('totp_recovery_hashes',JSON.stringify(recoveryHashes)),
     env.DB.prepare("DELETE FROM pc_setup WHERE key IN ('setup_key','pending_pw_hash','pending_pw_salt','pending_totp_secret','pending_totp_expires','sess_key','rate_key')")
@@ -121,8 +123,9 @@ async function confirmAdminSetup(request,env) {
 }
 async function login(request, env) {
   if (!sameOrigin(request)) return json({ error: 'Origin rejected' }, 403);
-  var storedHash=await secretValue(env,'pw_hash'),salt=await secretValue(env,'pw_salt'),totpSecret=await secretValue(env,'totp_secret');
-  if(!storedHash||!salt||!totpSecret||!await secretValue(env,'sess_key')||!await secretValue(env,'rate_key'))return json({error:'Admin access is not fully configured yet'},503);
+  var storedHash=await secretValue(env,'pw_hash'),salt=await secretValue(env,'pw_salt'),totpStored=await secretValue(env,'totp_secret');
+  if(!env.SESSION_SIGNING_KEY||!env.RATE_LIMIT_HMAC_KEY||!env.APP_ENCRYPTION_KEY||!storedHash||!salt||!totpStored)return json({error:'Admin access is not fully configured yet'},503);
+  var totpSecret=await decryptSecret(env,totpStored);
   if (!await rateLimit(env, request, 'admin_login_attempts', 5, 900)) return json({ error: 'Too many attempts. Try again later.' }, 429);
   var body; try { body = await request.json(); } catch (_) { return json({ error: 'Invalid request' }, 400); }
   var password = String(body.password || ''), validPassword = await verifyPassword(password, storedHash, salt);
@@ -146,6 +149,7 @@ async function login(request, env) {
       env.DB.prepare('INSERT OR REPLACE INTO pc_setup(key,value) VALUES (?,?)').bind('pw_salt', upgradedSalt)
     ]);
   }
+  if(totpStored.indexOf('enc1$')!==0){await env.DB.prepare('INSERT OR REPLACE INTO pc_setup(key,value) VALUES (?,?)').bind('totp_secret',await encryptSecret(env,totpSecret)).run();}
   var key = await ipKey(env, request, 'admin_login_attempts');
   await env.DB.prepare('DELETE FROM admin_login_attempts WHERE ip_hash = ?').bind(key).run();
   await revokeSessions(env);
@@ -153,7 +157,7 @@ async function login(request, env) {
 }
 async function adminApi(request, env, url) {
   var path = url.pathname;
-  if (path === '/admin/api/status' && request.method === 'GET') { var configured=await Promise.all(['pw_hash','pw_salt','totp_secret','sess_key','rate_key'].map(function(key){return secretValue(env,key);})); return json({setup_required:configured.some(function(value){return !value;})}); }
+  if (path === '/admin/api/status' && request.method === 'GET') { var configured=await Promise.all(['pw_hash','pw_salt','totp_secret'].map(function(key){return secretValue(env,key);})); return json({setup_required:configured.some(function(value){return !value;})||!env.SESSION_SIGNING_KEY||!env.RATE_LIMIT_HMAC_KEY||!env.APP_ENCRYPTION_KEY}); }
   if (path === '/admin/api/setup' && request.method === 'POST') return setupAdmin(request, env);
   if (path === '/admin/api/setup/confirm' && request.method === 'POST') return confirmAdminSetup(request, env);
   if (path === '/admin/api/login' && request.method === 'POST') return login(request, env);
