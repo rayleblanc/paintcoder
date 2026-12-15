@@ -163,7 +163,7 @@ test('bilingual practical explainers are interactive without JavaScript and avoi
     assert.equal((html.match(/class="need-explainer"/g) || []).length, 2);
     assert.equal((html.match(/<details class="need-explainer">/g) || []).length, 2);
     assert.match(html, /not forecasts, supplier quotes or guarantees|no pronósticos, presupuestos de proveedores ni garantías/i);
-    assert.match(html, /Neither equipment nor connectivity guarantees clients or income|Neither equipment nor connectivity guarantees|Ni el equipo ni la conectividad garantizan/i);
+    assert.match(html, /Neither equipment nor connectivity guarantees clients or income|Ni los equipos ni la conexión garantizan clientes o ingresos/i);
     assert.match(html, /contact me before|Escríbeme antes/i);
   }
   assert.match(en, /Build a more practical software-work setup/);
