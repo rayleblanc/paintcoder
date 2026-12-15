@@ -319,3 +319,28 @@ Current capability boundary:
 - The one existing inbox record is not evidence of human traffic, a contribution, a Bvelt lead, or an unresolved support request.
 
 Operational statuses: `open` = awaiting review; `in_progress` = reviewed and awaiting owner action/reply; `done` = handled; `cancelled` = spam, duplicate, withdrawn or otherwise non-actionable. Do not mark a legitimate critical comment cancelled solely because it is negative.
+
+
+## 9D. Production and Preview observability review — 2026-12-15 UTC
+
+A Cloudflare Workers Observability review was run against `paintcoder`, separating active production requests from Preview deployments.
+
+Production, rolling 24-hour window:
+- 142 request log records: 99 responses with HTTP 200 and 43 with HTTP 404.
+- All sampled production request records had `outcome=ok`; no production `level=error` records were returned.
+- The 404s were concentrated in resource/crawler probes: `/favicon.ico` (17), `/REDACTED.txt` (10), `/BingSiteAuth.xml` (7), Spanish journal aliases (`/es/novedades` and `.html`, 4 combined), plus five isolated paths (`/ledger.json`, `/v1/models`, `/api/status`, `/contact`, `/media/og`). These are request counts, not unique visitors. Some historical misses refer to assets/routes that exist in the repository; do not assume they persist after the latest deployment without a fresh check.
+- Automated/inspection signatures were present (Google Inspection Tool, Googlebot/Bingbot, HeadlessChrome and curl). Browser-like Chrome/Opera traffic also appeared. User-agent and edge geography cannot prove whether a request came from the owner, a real visitor, ChatGPT, a proxy, or a QA tool.
+- In the latest rolling hour, production had only three API GET requests (`/api/posts` twice and `/api/settings` once), all HTTP 200, all `outcome=ok`, and zero production error records. They shared an Opera/Chromium Linux browser signature and Miami edge location; attribution remains unverified.
+
+Preview-only findings, same 24-hour window:
+- 32 `Worker exceeded CPU time limit` events, all associated with old Preview branches while serving `/media/*`: 12 on `feature-paintcoder-editorial-blog`, 12 on `fix-forminit-contact`, and 8 on `fix-paintcoder-support-first`.
+- Two additional Preview invocations were cancelled.
+- No matching production CPU-limit error was observed. Treat these as Preview QA/performance debt, not a live production outage. The media path should be rechecked if a future Preview uses large D1-stored images; do not copy Preview D1 data into production for testing.
+
+Release state at review:
+- GitHub `main` head: `2842f54baa00810647519d7f1f88969737a78c21` (`Clarify Paintcoder private inbox and reply checks`).
+- Latest GitHub QA run for that commit: `49440429136`, completed successfully; the single syntax/dry-run job and all steps passed.
+- Cloudflare Worker `paintcoder`: version 103, 100% active; production D1 binding confirmed.
+- Zero open pull requests.
+
+Interpretation: no production runtime error requires an emergency code change. Keep the 404s under observation, but do not start a speculative cleanup or another audit cycle solely to eliminate crawler probes. Prioritize user-facing work (simple photo publishing and safe private-message handling) when a concrete usability gap is found.
