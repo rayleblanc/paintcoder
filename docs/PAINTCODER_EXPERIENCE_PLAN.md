@@ -1627,3 +1627,14 @@ This is a permissions/connectivity inventory, not a review of private content. N
 - The English and Spanish first story chapters use the same identity and describe the AI-assisted workflow accurately. The Companion's bilingual story answer is aligned.
 - Keep Paintcoder framed as a personal visual diary and support page, not an agency, course, art shop or generic design project. Preserve the no-pressure/voluntary participation message.
 - Regression tests assert the bilingual vibecoder identity and AI-assisted development context. No new images or video generations are required.
+
+
+## 79. Remove generated concept imagery from public homepages — 2026-12-15
+
+- PR #84 merged to main as 6aafe3f27f7e462cde20812eb04afe21657afa85.
+- Removed all Leonardo-generated concept photos from the English and Spanish homepages. Real owner-supplied photographs remain: painting/work documentation and the actual Android phone. No generated device, room, product, desk or family-home scene is presented as evidence.
+- Replaced abstract story and needs visuals with restrained, bilingual, accessible text panels. They label the topic without pretending to depict a specific device, product, home or personal space.
+- Updated the bilingual homepage introduction to identify Rainer as a vibecoder, explain the real Android/power/connectivity constraints, and state the small-business and long-term home/family goals without pressure or guaranteed outcomes.
+- GitHub QA run 49670564560 passed: 70/70 tests, including Worker/browser syntax, D1 migrations, Companion HTTP smoke test and Wrangler static-asset dry-run. IndexNow run 49670564552 succeeded.
+- Cloudflare build e48f1a53-4a37-4a0b-95ca-a4c5bf5eb62b completed successfully. Deployment 0ded4e5d-4d62-409f-b3d1-9c4bbf7cdb15 serves Worker version f369f2f8-c78c-4719-b2d9-024b88e1c7d0 at 100%.
+- No new image/video generation credits were used.
