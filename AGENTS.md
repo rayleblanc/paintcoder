@@ -446,3 +446,12 @@ All other mission, audience, ethical psychology, Cuba access, zero-budget, bilin
 - Do not prioritize Cuba Compassion Project as a direct beneficiary route if its no-family-support-abroad priority does not fit the owner's real circumstances. Never conceal family context to qualify.
 - ERA, Computers 4 People, Digitunity, Laptops Without Borders and The On It Foundation were screened: their current eligibility/coverage does not provide a direct individual laptop route to Cuba. r/Assistance is conditional on its strict account-age, karma and activity rules; do not evade them.
 - Three Gmail outreach drafts were saved, not sent: Island Impact Fund, Support the Cuban People and CubaCare. The NAE draft failed due to Gmail rate limiting and was not retried. See docs/SEO_GEO_DONOR_RESEARCH.md for details.
+
+
+## 47. Cuba developer networks and equipment program screen — 2026-12-15
+
+- CuCoders (cucoders.dev) is a strong free professional-network route: profiles, jobs, apps, events, resources and Telegram for Cuban developers/tech entrepreneurs. Use it for accurate Bvelt visibility, peer feedback, collaboration, mentorship and work leads—not as a donation forum.
+- Sysadmins de Cuba is a narrower Linux/network/security/open-source community with Telegram and GitHub; useful for technical peers and possible equipment contacts. Desarrolladores Habana is a Google Group with a visible archive mostly from 2015–2020; check current activity before investing time.
+- QVA Hackers & Helpers / Cuba Startup Community may connect independent Cuban tech builders with global mentors, clients and supporters, but uses QvaPay/Slyk and a $QVA community coin. Its own page warns that it is not legal advice or transaction authorization and requires sanctions screening/qualified OFAC counsel. Treat it as networking only initially; no token, transfer or payment without independent compliance review.
+- CMRC's refurbished-laptop program currently says it is not accepting new projects or support for additional pastors/churches. World Computer Exchange serves organizations, not individuals, and its donation campaign requires a U.S.-based registered nonprofit partner. Neither is a direct individual laptop route.
+- Full source links, eligibility and cautions are recorded in docs/SEO_GEO_DONOR_RESEARCH.md.
