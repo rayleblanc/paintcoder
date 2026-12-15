@@ -699,3 +699,11 @@ The owner clarified that ordinary publishing must not be restricted to a fixed h
 - English/Spanish deterministic answers, offline browser fallback and AI system guidance now tell visitors that the public contact section lists Telegram, email and the private Forminit form.
 - The existing contact action still navigates to the contact section; it does not expose private contact values inside the chat.
 - QA passed. Cloudflare Workers Build `361bae19-bedf-451f-8054-d63913a30219` succeeded. Worker version 194 is deployed to 100% traffic and retains the production D1 binding.
+
+
+## 54. Media and device-access correction — 2026-12-15
+
+- Device availability is: HP laptop usable only during electricity windows; Android phone is the primary device. Do not describe the owner as having no computer at all, and do not assume continuous laptop access.
+- HeyGen Video 2 (`b092fb9f986a4b0899ab619ef4fc791a`) completed successfully: 15 seconds, vertical 9:16, 768p, no narration or on-screen text. It is a reusable visual master; it has not been published. The connector did not expose the remaining Free allowance after generation, so the exact balance is unknown. No paid credits or upgrade.
+- The video remains a HeyGen-produced asset. Respect the applicable production workflow restriction: do not publish it directly from the HeyGen workflow. Do not claim cross-platform publication until another permitted, verified distribution path actually returns post IDs/URLs.
+- Latest `main` commit at review: `52fcf9669500af85817cbba8e015d533c6cc7a8f`. Latest Paintcoder QA run #328 completed successfully. No open PRs were present at review. This documentation correction is being handled separately on a short-lived branch.
