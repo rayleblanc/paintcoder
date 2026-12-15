@@ -728,3 +728,34 @@ PR #60 is merged to `main` (`1b33de29dd6bc04120065e1299741cc52d5fabbc`). The pro
 Current device truth: Rainer owns no laptop or desktop computer. The laptop used briefly for about one week was borrowed and returned. Android is the primary work device. A complete suitable computer is the primary equipment request; compatible RAM/SSD/HDD/monitor/peripherals may help after compatibility checks. Backup power (EcoFlow or alternative), solar charging and connectivity are complementary; ownership of a power station is not confirmed. Never imply an existing computer or EcoFlow is owned.
 
 The live EN/ES homepages and help page were fetched successfully and contain the corrected equipment story, Cuba map and responsive story cards. The owner-evidence API returns 401 without authentication. Remaining checks: real Android visual acceptance and an independent visitor submission test. Companion C6/C7/C8/C9-intake/C10 first slice is deployed; automated external opportunity research/digest remains future work.
+
+
+## 56. Verified release, essentials and remaining gates — 2026-12-15 20:14 UTC
+
+Main is `e4c03e913988c5add3a67189cf897494b0873290`; PR #61/#62 are merged and no PRs are open. QA #410 (`49634353970`) passed 56/56 tests, including Worker/browser syntax, four local D1 migrations, Companion HTTP smoke tests, Wrangler validation and no-deploy build. Non-blocking logs: Node punycode and node-domexception deprecations, plus GitHub Actions Node 20 runtime warnings.
+
+Cloudflare confirms the latest deployment `0ceeacad-49ec-433d-85d9-5c13eb958f08` assigns version `5369f04b-a04c-4cf5-a15f-388a3bff03dc` (Worker version 214) 100% traffic, created 2026-12-15 20:02:33 UTC. This supersedes the stale PR bot comment that still showed "Building" at 20:01.
+
+Observability (2026-12-14 20:00 to 2026-12-15 20:00 UTC): 1,740 Paintcoder events, 0 active issues and 0 HTTP 5xx. Statuses: 200=530, 307=1,181, 404=10, 401=6, 403=4, 304=3, 301=2, status 0=4. The 404 sample consists of unsupported `/v1/models` and `OPTIONS /v1/chat/completions` probes; 401s include unauthenticated owner-only API requests; sampled 403s include Companion requests without an allowed Origin. These are expected rejection/probe patterns, not evidence of broken main pages.
+
+Forminit Contact (`ujh1gi1e8xa`) is active/public/V1 and has zero delivery/workflow issues in 7 days. One existing ChatGPT-referred QA submission was recorded; no independent visitor submission is proven.
+
+Personal needs:
+- The EN/ES holiday homepage note already asks for suitable clothes/shoes and modest Christmas Eve/New Year's Eve meals. It expires automatically after 2026-12-31 and is removed at 2027-01-01 00:00 Cuba time. Do not extend without fresh approval.
+- The bilingual Ways to Help pages also include food, clothes and shoes. Clothing/shoe sizes and exact item preferences are not recorded. Confirm sizes, fit, item, seller, stock, payment and Nueva Gerona delivery before any purchase; no order or recharge has been placed.
+- The independent home/family goal is integrated in EN/ES and Companion. US$7,000–10,000 (up to ~US$20,000 for a particularly good home) is an owner-reported local estimate, not a verified market average or a live fundraising target. No one supporter is expected to buy the home.
+- No laptop/desktop is owned. Android is the primary work device. A suitable complete computer is primary; backup power, solar and connectivity are complementary. EcoFlow ownership is unknown.
+
+Visual: PR #60's warm/light redesign, story chapters and genuine photos are merged; story layout collapses at 980px and the holiday card at 760px; local images and no external fonts. CI protects responsive and bilingual content. Actual Android visual/keyboard/desktop-mode/slow-network acceptance remains unverified.
+
+Remaining:
+1. Controlled no-cost production-origin Companion inference with provider/counter evidence (C3).
+2. Privacy-safe analytics; no GA4 Measurement ID and Search Console returned zero rows for the last 28 days (sitemap rows zero for 30 days). This does not prove non-indexing.
+3. Real Android acceptance and bounded soft-launch observation.
+4. Genuine independent visitor form submission.
+5. C9 automated external opportunity research/digest (future work; current triage is shipped).
+6. Threads and LinkedIn connection.
+7. Instagram-only retry post 470095141 was queued for 16:20 Atlantic/Bermuda after cross-post 469947948 failed only on Instagram; verify its final status.
+8. Flexible publishing automation is enabled, next weekly safety check 2026-12-16 19:00 America/Havana, with no run history yet. It is a safety net, not a quota. Publish ad hoc when useful and verified.
+
+Do not claim a physical Android test, live inference, independent visitor, indexing, Instagram retry or opportunity digest without evidence. Keep zero-budget defaults and bounded maintenance.
