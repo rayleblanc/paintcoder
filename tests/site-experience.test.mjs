@@ -97,3 +97,13 @@ test('contact form separates Bvelt business inquiries from personal support mess
   assert.ok(en.includes('action="https://forminit.com/f/ujh1gi1e8xa"'));
   assert.ok(es.includes('action="https://forminit.com/f/ujh1gi1e8xa"'));
 });
+
+ 
+test('admin settings form includes the hidden field expected by the settings loader', () => {
+  const html = readFileSync('admin/index.html', 'utf8');
+  const admin = readFileSync('js/admin.js', 'utf8');
+  assert.match(html, /id="whatsapp" name="whatsapp"/);
+  assert.ok(admin.includes("$('whatsapp').value"));
+  assert.match(html, /id="telegram"/);
+  assert.match(html, /id="email"/);
+});
