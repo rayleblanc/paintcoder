@@ -202,3 +202,15 @@ The Forminit form `Paintcoder Contact` (`ujh1gi1e8xa`) is active/public/V1. The 
 Important correction: a form may support a sender/email field in general, but that does not mean a particular submission contains a usable email address. Inspect each submission's actual fields before creating any reply. If a valid address exists, Gmail may prepare a draft for owner review; never infer a recipient or auto-send. If there is no address, leave the conversation in Forminit and do not fabricate a response channel.
 
 Forminit currently supplies private inbox listing/detail, read/star flags, statuses (`open`, `in_progress`, `done`, `cancelled`) and internal notes. It does not provide a direct reply action. There is no Paintcoder owner-facing inbox UI or automatic reply flow implemented. Keep the private inbox workflow separate from Bvelt customer systems. The detailed operating boundary is in `docs/PAINTCODER_EXPERIENCE_PLAN.md` §9B.
+
+
+## 9D. Latest Cloudflare/GitHub log review (2026-12-15 UTC)
+
+- Active production Worker `paintcoder`: version 103 at 100%; production D1 binding intact.
+- Latest `main` commit: `2842f54baa00810647519d7f1f88969737a78c21`. GitHub QA run `49440429136` completed successfully; all steps passed. No open PRs.
+- Rolling 24h production request logs: 142 records (99 HTTP 200, 43 HTTP 404); zero production error-level records and all observed production outcomes `ok`.
+- Most 404s were favicon/auth-file probes or isolated crawler/resource paths. Historical misses for the Spanish journal aliases and Bing auth file were not present in the latest rolling hour; verify again only if they recur.
+- Rolling 1h: three production API GETs (`/api/posts` x2, `/api/settings` x1), all 200, zero errors. The shared Opera/Chromium signature and Miami edge location do not prove user/assistant/human attribution.
+- Preview only: 32 CPU-limit events on `/media/*` across three old Preview branches (12 + 12 + 8), plus two cancelled invocations. No corresponding production CPU-limit errors. Keep Preview media performance as a test note; never use production D1 for test writes.
+- Do not report request counts as people. User-agent, country, and city are not reliable identity evidence. The one Forminit submission remains a ChatGPT-referrer QA record, not an independent visitor or lead.
+- No production emergency fix is justified by these logs. Avoid speculative changes to remove crawler 404s; focus on concrete publishing and private-response usability.
