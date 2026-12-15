@@ -374,3 +374,20 @@ test('Paintcoder 2026 design system removes orange across legacy, Companion and 
   assert.match(en, /design-2026\.css/);
   assert.match(es, /design-2026\.css/);
 });
+
+
+test('Leonardo concept imagery is clearly illustrative and separate from the real photo gallery', () => {
+  const en = readFileSync('index.html', 'utf8');
+  const es = readFileSync('es/index.html', 'utf8');
+  const css = readFileSync('design-2026.css', 'utf8');
+  for (const html of [en, es]) {
+    assert.equal((html.match(/class="need-visual"/g) || []).length, 4);
+    assert.equal((html.match(/class="story-illustration/g) || []).length, 2);
+    const generated = [...html.matchAll(/<img\\b[^>]*src="https:\\/\\/cdn\\.leonardo\\.ai[^"]*"[^>]*>/g)].map(match => match[0]);
+    assert.equal(generated.length, 6);
+    for (const image of generated) assert.match(image, /alt="[^"]*(?:Illustrative|illustrativ)/i);
+    assert.equal((html.match(/class="life-card/g) || []).length, 5);
+  }
+  assert.match(css, /\.need-visual/);
+  assert.match(css, /\.story-illustration/);
+});
