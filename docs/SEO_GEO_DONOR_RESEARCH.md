@@ -425,3 +425,56 @@ This audit reviewed the currently available ChatGPT connectors, Windsor.ai's rel
 - Pinterest free Business account: https://help.pinterest.com/en/business/article/get-a-business-account
 - Bing URL submission and IndexNow: https://www.bing.com/webmasters/help/URL-Submission-62f2860b
 - OpenSEO hosted pricing: https://openseo.so/pricing
+
+
+## Organic donor acquisition research and first published campaign — 2026-12-15
+
+### What fundraising platforms actually do
+- GoFundMe's own help center says the platform supplies the campaign page, editing tools, updates, recurring donations and sharing guidance, but does not find donors for an individual fundraiser. The organizer is responsible for storytelling and distribution: https://support.gofundme.com/hc/en-us/articles/4405037344411-How-fundraising-works
+- GoFundMe recommends a concise, specific title (60 characters; action + person + cause), a story that answers who/what/where/why/how funds will be used, clear photos, repeated sharing across relevant channels and personal outreach: https://support.gofundme.com/hc/en-us/articles/14232621866267-Choosing-a-title-and-customizing-your-link and https://support.gofundme.com/hc/en-us/articles/13163352843931-Four-key-actions-for-your-GoFundMe-fundraiser
+- GoFundMe Pro's July 2025–June 2026 nonprofit acquisition analysis reports organic social channels brought more first-time donors than organic search, paid search or paid social in its measured sample. Instagram accounted for 56% of first-time gifts in the measured channels; Instagram and Facebook together accounted for nearly 80% of organic-social first-time gifts. This is platform-specific nonprofit data, not a forecast for Paintcoder, but it supports testing organic social and supporter-led sharing before spending on ads: https://pro.gofundme.com/c/blog/where-donors-find-nonprofits-acquisition-data/
+- GoFundMe also reports supporter-led challenge fundraisers grew fourfold year over year and donors to them fivefold in its measured period. Transferable principle: make it easy for a supporter to introduce the story in their own words; do not manufacture a challenge or ask people to fundraise without their consent.
+- FundRazr highlights one-click sharing, a visible donation feed and verifiable milestones. Paintcoder can borrow low-friction sharing and dated updates, but must not imitate donation feeds, progress thermometers or milestones until real support has been received and recorded: https://fundrazr.com/pages/how-it-works
+- GlobalGiving offers discoverability, donor/corporate connections and training to vetted nonprofit partners, but explicitly says membership does not guarantee new donors and it does not fund individuals or for-profit businesses. Paintcoder is an individual personal support request, so GlobalGiving is not an application route unless an eligible independent nonprofit partner genuinely owns and implements a relevant project: https://support.globalgiving.org/hc/en-us/articles/360033367672-How-does-GlobalGiving-work and https://support.globalgiving.org/hc/en-us/articles/39772852954132-How-can-a-nonprofit-join-GlobalGiving
+- GlobalGiving's internal search ranking rewards program participation, regular project reports, donor count and donation volume. We can transfer only the editorial lesson—keep meaningful updates current and useful—not the artificial pursuit of volume or activity: https://support.globalgiving.org/hc/en-us/articles/360033367812-How-can-I-increase-my-project-s-search-rank
+- GoFundMe Pro's SEO guide recommends one relevant keyword theme, a readable URL, useful content and natural language rather than keyword stuffing or generic high-volume terms: https://pro.gofundme.com/c/blog/seo-nonprofits/
+
+### Paintcoder strategy extracted from those models
+1. Distribution beats buying visibility at this stage. Prioritize organic posts, useful community participation, supporter shares and personal, relevant introductions. No paid ads, boosts, subscriptions or credits.
+2. Create a shareable story, not a repetitive donation request. Each post should have one distinct angle: phone-first software development, hands-on work, equipment/power, daily essentials, Cuba delivery logistics, access barriers, or a verified update.
+3. Make sharing easy. Use the homepage for the personal story and /ways-to-help for practical routes. Link each Pin/post to the most relevant page or section, not always the homepage.
+4. Use specific, searchable wording. Natural phrases include self-taught software developer in Cuba, help someone in Cuba, send a laptop to Isla de la Juventud, Nueva Gerona, practical support in Cuba, and ways to help a person in Cuba. These are qualitative intent phrases; no search-volume claims have been established.
+5. Use authentic photographs. Prefer the owner's published work and phone photographs over generic stock imagery. Never imply a photo depicts food, a laptop, solar equipment or a delivery unless it actually does.
+6. Build trust through dated evidence. A useful update explains what changed, what remains difficult and what was actually received. Never use a progress bar, donor counter, testimonial, receipt or matching claim without proof.
+7. Supporter-led amplification is a target, not an assumption. Invite people to share with a relevant developer, retired IT professional, business owner, church, community group or Cuba-logistics contact. Never scrape lists or mass-message strangers.
+8. Segment by motivation, not stereotypes. Diaspora communities remain one potential route, but family remittance obligations mean they should not be treated as a guaranteed donor pool. Also reach retirees, former technology workers, local-business owners, open-source builders, churches, creators and equipment donors through relevant public communities and warm introductions.
+9. Keep the distinction clear: Paintcoder is a personal support request, not a registered charity; contributions are not tax-deductible, investments or loans. Do not use nonprofit-only platforms or imply eligibility.
+
+### First approved organic campaign — actual connector results
+The owner explicitly authorized a five-piece initial campaign. Before publishing, the connected Facebook Page had no scheduled posts. Public image assets were taken from the site's own real-photo gallery; no synthetic proof or stock photos were used.
+
+Facebook Page — Things I Think (Windsor account 847820485088678)
+- Published photo post: phone/software-work image, post ID 847820485088678_122156840325160573, photo ID 122156840295160573.
+- Published photo post: real work photograph, everyday-stability message, post ID 847820485088678_122156840409160573, photo ID 122156840385160573.
+
+Pinterest — account rainerblanco, board Paintcoder — Practical Help in Cuba (board ID 677721512615894651)
+- Published Pin: Self-Taught Software Developer in Cuba — https://www.pinterest.com/pin/677721443979267413/
+- Published Pin: From Local Trade Work to Software Development — https://www.pinterest.com/pin/677721443979267415/
+- Published Pin: Practical Support for a More Stable Life in Cuba — https://www.pinterest.com/pin/677721443979267416/
+
+The Windsor connector confirmed all five publications. The Pinterest URLs are recorded as returned by the connector; external crawler access was unavailable during this check, so public rendering and analytics are not yet independently verified. No impressions, clicks, saves, donors or conversions are claimed.
+
+### Connector state correction
+- Pinterest Organic is now connected in Windsor.ai as account rainerblanco; the existing board 677721512615894651 was used successfully.
+- Facebook Organic remains connected as Things I Think, account 847820485088678.
+- The daily publishing automation Publicar Paintcoder cada noche is active and configured for two Facebook posts plus three Pinterest Pins per execution. Its history had no recorded run at the time checked. Recheck its actual run records and avoid duplicate content.
+- Canva remains available for editable creative assets, but the first campaign used authentic existing site photographs; no AI-generated images were needed.
+- Do not publish to YouTube, Instagram, LinkedIn, Threads or TikTok until the intended Paintcoder account is connected and verified.
+- Publishing success means a connector-confirmed platform ID/URL. It does not mean a post was seen or generated help.
+
+### Next experiments — zero-cost and evidence-led
+- Test one post per distinct audience angle rather than changing many variables at once; record the post URL, publication date, topic, destination page and any available reach/saves/clicks.
+- Rework only posts with evidence of poor clarity or audience mismatch. Do not infer conversion from likes or views.
+- Prepare short, individually addressed introductions for relevant organizations and community contacts; send only after verifying the recipient and contact route. No bulk outreach.
+- Prioritize outreach to Island Impact Fund for practical work-enabling resources and to humanitarian organizations only for eligibility/referral guidance; do not imply they have accepted or funded the request.
+- Continue checking indexing and Search Console; the last connected read had no rows and is not a usable baseline.
