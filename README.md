@@ -64,7 +64,7 @@ Open `/admin/`: enter the private one-time setup key on first use and create a p
 - Use confident storytelling and memorable creative. Never deceive, shame, coerce, fabricate urgency/social proof/impact, or target individual vulnerabilities.
 - The objective is larger than donations: practical support, essentials, equipment, contacts, mentorship, paid work, clients, collaborations, grants where eligible, and a future independent business all matter. A million-dollar future may remain an open-ended aspiration, not a forecast or guarantee.
 - AI should handle most routine strategy, research, copy, bilingual adaptation, images, video, captions, alt text, repurposing and ordinary publishing on authorized connected channels. The owner handles only unavoidable manual steps and material personal decisions.
-- Current authorized organic destinations: Instagram @paint_coder, Facebook Page “Things I Think”, Pinterest board “Paintcoder — Practical Help in Cuba”. Threads remains pending connection and verification. No paid spending or unsolicited outreach without specific approval.
+- Current authorized organic destinations: connected Instagram @paint_coder, Facebook Page “Things I Think”, Pinterest board “Paintcoder — Practical Help in Cuba”, and YouTube channel rainerblanco405@gmail.com. Threads remains pending connection and verification. Publishing is opportunistic, not restricted to a fixed schedule; prioritize original vertical Reels/Shorts, with static posts as support. No paid spending or unsolicited outreach without specific approval.
 
 ## Data and privacy
 - Production D1: `paintcoder-content`; Preview D1: `paintcoder-content-preview`.
