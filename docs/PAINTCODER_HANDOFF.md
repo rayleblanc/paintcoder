@@ -719,3 +719,12 @@ The owner clarified that ordinary publishing must not be restricted to a fixed h
 - Preserve mobile-first behavior even when a phone browser requests desktop mode; collapse story and campaign grids at 980px.
 - AI visuals, if added later, must be clearly illustrative and never represent fake documentary evidence or equipment ownership.
 - Maintain low-bandwidth performance: local assets, lazy-loaded story images, no external fonts and no paid services.
+
+
+## Current release status — 2026-12-15
+
+PR #60 is merged to `main` (`1b33de29dd6bc04120065e1299741cc52d5fabbc`). The production D1 evidence/outcome migration was applied before rollout; 7 owner-evidence records are seeded and the outcome log is empty. Cloudflare build `35faecc8-b197-44b0-8e97-b0aa8e4c4c7f` succeeded and Worker version `8c1d981e-b48d-4d05-b250-50f169acde39` is at 100% traffic (deployment `dd064008-c380-4ddd-9269-06564b6d90aa`). GitHub main QA runs `49628930545` and `49628930433` passed.
+
+Current device truth: Rainer owns no laptop or desktop computer. The laptop used briefly for about one week was borrowed and returned. Android is the primary work device. A complete suitable computer is the primary equipment request; compatible RAM/SSD/HDD/monitor/peripherals may help after compatibility checks. Backup power (EcoFlow or alternative), solar charging and connectivity are complementary; ownership of a power station is not confirmed. Never imply an existing computer or EcoFlow is owned.
+
+The live EN/ES homepages and help page were fetched successfully and contain the corrected equipment story, Cuba map and responsive story cards. The owner-evidence API returns 401 without authentication. Remaining checks: real Android visual acceptance and an independent visitor submission test. Companion C6/C7/C8/C9-intake/C10 first slice is deployed; automated external opportunity research/digest remains future work.
