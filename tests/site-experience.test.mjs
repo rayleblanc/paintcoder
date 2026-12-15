@@ -188,6 +188,7 @@ test('bilingual homepage hero communicates independent work, small-business inte
   assert.match(en, /only if you choose/i);
   assert.match(en, /No one is expected to fix my life/i);
   assert.match(es, /Desarrollo software y trabajo por una vida más independiente/i);
+  assert.doesNotMatch(en + es, /vibecoder/i);
   assert.match(es, /pequeño negocio/i);
   assert.match(es, /posibilidad de formar una familia/i);
   assert.match(es, /siempre de forma voluntaria/i);
