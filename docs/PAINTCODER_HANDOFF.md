@@ -796,3 +796,11 @@ The public holiday note remains live through 2026-12-31 and automatically disapp
 - English and Spanish homepages now introduce Rainer as a vibecoder and briefly explain that he builds software with AI-assisted tools, mostly from Android, learning as he goes.
 - Story chapter 1 and the Companion's bilingual story answer are aligned with that identity.
 - Paintcoder remains a personal visual diary/support page, with voluntary/no-pressure wording intact. No new visual generation was used.
+
+
+## 60. Contact form response expectation — 2026-12-15
+
+- PR #83 merged to main at 4a6117734c324fe8ed574dab0b5469895ce82c3a. Contact success text now states in English and Spanish that a personal reply will come as soon as conditions allow.
+- Forminit form Paintcoder Contact is active/public; last seven days show no delivery/spam/workflow issues. The form remains unrestricted by Referer domain because changing that setting requires owner approval.
+- Form includes a honeypot and separate optional progress-update consent. No test submission was sent; a real visitor/device submission is still unverified.
+- Cloudflare build c3e09d99-2471-4476-a2e7-8848528ae1b2 for the PR merge was queued at last check. Verify build and production before calling this correction deployed.
