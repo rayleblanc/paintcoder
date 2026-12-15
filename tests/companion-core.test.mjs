@@ -67,6 +67,10 @@ test("public knowledge has bilingual answers and exact wallet networks", () => {
   assert.equal(knowledge.wallets.btc.network, "Bitcoin (native only)");
   assert.equal(knowledge.wallets.usdt.network, "BNB Smart Chain BEP-20 only");
   assert.ok(knowledge.faq_intents.shipping.includes("aduana"));
+  assert.ok(knowledge.faq_intents.access.includes("cloudflare"));
+  assert.match(knowledge.answers.en.access, /does not change eligibility/i);
+  assert.match(knowledge.answers.en.access, /no dashboard or payment visibility/i);
+  assert.match(knowledge.answers.es.access, /no cambia la elegibilidad/i);
 });
 
 test("all four public entry points load the Companion stylesheet and script", () => {
