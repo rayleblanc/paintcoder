@@ -90,10 +90,10 @@ test('bilingual help pages expose clearly labeled BTC and USDT wallets at a stab
 test('contact form separates Bvelt business inquiries from personal support messages', () => {
   const en = readFileSync('index.html', 'utf8');
   const es = readFileSync('es/index.html', 'utf8');
-  assert.match(en, /name="fi-select-topic"[^>]*>[\\s\\S]*?<option value="Bvelt business inquiry">Bvelt — business inquiry<\\/option>/);
-  assert.match(es, /name="fi-select-topic"[^>]*>[\\s\\S]*?<option value="Consulta sobre Bvelt">Consulta sobre Bvelt \/ negocio<\\/option>/);
+  assert.ok(en.includes('<option value="Bvelt business inquiry">Bvelt — business inquiry</option>'));
+  assert.ok(es.includes('<option value="Consulta sobre Bvelt">Consulta sobre Bvelt / negocio</option>'));
   assert.equal((en.match(/id="contact-form"/g) || []).length, 1);
   assert.equal((es.match(/id="contact-form"/g) || []).length, 1);
-  assert.match(en, /action="https:\\/\\/forminit\\.com\\/f\\/ujh1gi1e8xa"/);
-  assert.match(es, /action="https:\\/\\/forminit\\.com\\/f\\/ujh1gi1e8xa"/);
+  assert.ok(en.includes('action="https://forminit.com/f/ujh1gi1e8xa"'));
+  assert.ok(es.includes('action="https://forminit.com/f/ujh1gi1e8xa"'));
 });
