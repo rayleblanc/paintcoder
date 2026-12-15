@@ -205,3 +205,15 @@
 .support-first .story-chapter>.eyebrow{margin:0 0 9px;color:var(--terra);font-size:.67rem;letter-spacing:.09em}
 .support-first .story-chapter>p:last-child{margin-top:0}
 @media(max-width:600px){.support-first .story-chapter-nav{gap:10px 12px}.support-first .story-chapter-nav a{font-size:.74rem}}
+
+
+/* Bvelt cross-link: show active software work without changing Paintcoder's purpose. */
+.support-first .bvelt-section{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:clamp(24px,6vw,78px);align-items:start;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.support-first .bvelt-heading h2{font:500 clamp(2rem,4vw,3.35rem)/1.08 var(--serif);letter-spacing:-.045em;margin:14px 0 0}
+.support-first .bvelt-status{display:inline-block;margin-top:12px;padding:6px 9px;border:1px solid var(--blue);color:var(--blue);font-size:.65rem;font-weight:800;letter-spacing:.07em}
+.support-first .bvelt-copy>p{max-width:720px;color:#625b53;font-size:.94rem;line-height:1.75}
+.support-first .bvelt-copy .bvelt-lead{margin-top:0;font:1.16rem/1.65 var(--serif);color:#514b45}
+.support-first .bvelt-copy .bvelt-note{font-size:.78rem;color:var(--muted);border-left:2px solid var(--line);padding-left:12px}
+.support-first .bvelt-actions{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:22px}
+.support-first .bvelt-actions .button{display:inline-flex;align-items:center;gap:8px}
+@media(max-width:760px){.support-first .bvelt-section{grid-template-columns:1fr;gap:18px}.support-first .bvelt-actions{align-items:flex-start;flex-direction:column;gap:14px}}
