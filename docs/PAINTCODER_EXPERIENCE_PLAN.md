@@ -213,7 +213,7 @@ Implement in small, coherent slices. Keep the current site working and preserve 
 - [ ] Make all support paths discoverable from relevant story and journey contexts.
 - [x] Explain BTC and USDT networks immediately beside their addresses; add a direct bilingual homepage route to the exact wallet section and remove the unsupported USDC wording. Regression tests cover the published networks and anchors.
 - [x] Add a distinct Bvelt business-inquiry category to the existing private contact form in EN/ES, keeping it separate from personal-support topics and preserving the same Forminit backend.
-- [ ] Improve owner response handling and review workflow for private messages.
+- [x] Define the owner response workflow using Forminit's private inbox states, stars and internal notes; replies remain owner-reviewed Gmail drafts and are never auto-sent.
 - [ ] Preserve private contact data and moderation.
 - [ ] Track aggregate intent events only if technically and legally appropriate.
 
@@ -265,6 +265,8 @@ The owner can update the journey and respond to people from Android with low ban
 - 2026-12-15 — E4 payment clarity: corrected the homepage wording so it names only the two published routes (native BTC on Bitcoin; USDT on BNB Smart Chain / BEP-20), removed the unsupported USDC reference, and linked directly to the bilingual wallet section. The wallets remain on the dedicated help page with network warnings; no balances, payment receipt claims or on-chain verification were added. Regression tests cover both languages and the exact anchor.
 
 
+- 2026-12-15 — E4 owner inbox workflow: documented the existing Forminit private inbox as the sole contact source of truth, standardized open / in_progress / done / cancelled triage, internal notes and stars, and defined verified-recipient Gmail drafts as the owner-controlled reply path. No new database, form, public message surface, paid dependency or auto-send behavior was added. Forminit's connected actions support inbox triage but not direct replies.
+
 - 2026-12-15 — E4 contact routing: added explicit Bvelt business-inquiry categories to the existing English and Spanish contact forms. The same private Forminit backend remains in place; no second form, new database, or cross-product data integration was introduced. Forminit health check for the preceding 14 days showed no delivery/workflow issues. Regression tests verify bilingual category separation and preserve the existing endpoint. Owner response handling is documented in section 11; the Forminit inbox workflow is operational, while actual replies remain owner-sent.
 
 
@@ -292,3 +294,13 @@ Response principles:
 - Never promise support, shipping, purchases, or timelines before confirming feasibility.
 - Do not publish private messages, sender details, or attachments.
 - If the owner wants AI-assisted replies, draft them for review first. Sending remains an explicit owner action.
+
+
+### E4 owner inbox workflow — operational decision
+
+The existing Forminit inbox is the private source of truth for contact submissions; no new database, public comments feature, second form or Bvelt integration is needed. Use the built-in workflow states consistently: `open` (not reviewed), `in_progress` (reviewed / action pending), `done` (actually handled), and `cancelled` (spam, duplicate or withdrawn). Star follow-ups and use internal notes for context. Negative feedback remains valid feedback and must not be suppressed solely for being negative.
+
+Replies are owner-controlled. Review the submission and verify any supplied reply address before preparing a Gmail draft. Do not auto-send, invent recipients, expose private message content, or promise unconfirmed support/shipping/outcomes. Forminit's connected actions support private inbox review, state changes and notes, but not direct replies; Gmail draft creation is the safe bridge when a reply address exists. A status of done means the conversation/action was handled, not that a personal need was fulfilled or a contribution received. Keep the workflow lightweight on Android and preserve the existing single form for EN/ES and the Bvelt inquiry category.
+
+Acceptance: private inbox can be triaged without exposing messages publicly; all four states have documented meanings; reply requires a verified recipient and owner review; no auto-send or new paid dependency.
+

@@ -182,3 +182,14 @@ Operating sequence:
 6. Treat negative feedback as valid input unless it is spam, abuse, threats, illegal content, privacy violations, or operational safety risk.
 
 Keep Bvelt business inquiries logically separate from personal-support conversations. Do not auto-forward, sync, or transfer records between products. Do not send messages on the owner's behalf without explicit approval.
+
+
+## 7B. Private contact inbox and owner response workflow
+
+- The single active Forminit form is `Paintcoder Contact` (`ujh1gi1e8xa`). English and Spanish forms, including the Bvelt business-inquiry category, use this same private endpoint. Do not create a second form or merge Paintcoder records with Bvelt systems.
+- Owner triage is performed in Forminit's private submissions inbox. Use its workflow states consistently: `open` = not reviewed; `in_progress` = reviewed and awaiting owner action or reply; `done` = handled/closed; `cancelled` = spam, duplicate or withdrawn. Star time-sensitive or follow-up items; add concise internal notes for context. Notes are visible to people with access to the form inbox, not public visitors.
+- Read and assess a submission before replying. Negative feedback is valid feedback; do not close it merely because it is critical. Only spam, threats, abuse, illegal content, or privacy/safety violations warrant moderation.
+- Reply through the submitter's supplied channel only when the person provided a usable reply address and the message reasonably invites a response. Verify the recipient and content first. Prepare a Gmail draft for owner review; never auto-send, infer an address, expose a submission publicly, or promise help, money, shipping, delivery dates or outcomes without confirmation.
+- Forminit status/notes are internal workflow metadata, not evidence that a need was met or support was received. Keep message bodies, email addresses and attachments out of analytics and public journey posts.
+- The current Forminit connector supports listing/reading submissions, status changes, stars and internal notes; it does not itself provide a direct reply action. Gmail can prepare a draft when a verified recipient is available. Owner approval remains the send boundary.
+- Keep this workflow mobile-first: check unread/open items, review, set `in_progress`, draft a reply if appropriate, then mark `done` only after the response/action is actually complete. Leave unanswered items open or in progress rather than silently closing them.
