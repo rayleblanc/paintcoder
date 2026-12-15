@@ -245,5 +245,7 @@ The owner can update the journey and respond to people from Android with low ban
 - 2026-12-14 — Initial strategy established: evolving personal journey, Story / Journey / Make It Happen, ethical behavioral design, evidence-based progress, participation, privacy-conscious measurement, and staged delivery roadmap.
 
 - 2026-12-15 — E1 story chapter extension: the EN/ES story is now divided into five short chapters with accessible in-page navigation. Added CSS and automated assertions for all chapter links/targets. Runs #107 (PR) and #108 (post-merge main) passed; PR #12 was merged and the changes were deployed through the main auto-deploy pipeline.
-\n- 2026-12-15 — Release consolidation: PR #12 (E1 discovery) and PR #11 (C3 bounded AI cascade) were merged to `main`; main has zero open PRs. Cloudflare Worker version 93 is active at 100%, with the AI binding and `COMPANION_ENABLED=true`. No live AI inference has been sent yet; that remains a controlled verification step.\n
+
+- 2026-12-15 — Release consolidation: PR #12 (E1 discovery) and PR #11 (C3 bounded AI cascade) were merged to `main`; main has zero open PRs. Cloudflare Worker version 93 is active at 100%, with the AI binding and `COMPANION_ENABLED=true`. No live AI inference has been sent yet; that remains a controlled verification step.
+
 - 2026-12-15 — E3 first slice: all eight EN/ES need cards now explain the practical capability each item could unlock and state key limitations/non-guarantees. Added responsive visual separation and regression tests. No prices, progress claims or guaranteed outcomes were introduced.
