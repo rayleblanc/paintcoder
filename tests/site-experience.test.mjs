@@ -46,6 +46,13 @@ for (const page of pages) {
     const html = readFileSync(page.path, 'utf8');
     assert.equal((html.match(/class="need-impact"/g) || []).length, 8);
     assert.equal((html.match(/class="need-impact"><strong>/g) || []).length, 8);
+    assert.equal((html.match(/class="need-group"/g) || []).length, 2);
+    assert.equal((html.match(/class="need-card/g) || []).length, 8);
+    assert.match(html, /<details class="need-group" open>/);
+    const groups = [...html.matchAll(/<details class="need-group"(?: open)?>([\s\S]*?)<\/details>/g)];
+    assert.equal(groups.length, 2);
+    assert.equal((groups[0][1].match(/class="need-card/g) || []).length, 4);
+    assert.equal((groups[1][1].match(/class="need-card/g) || []).length, 4);
   });
 }
 

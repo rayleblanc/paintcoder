@@ -1514,3 +1514,11 @@ This is a permissions/connectivity inventory, not a review of private content. N
 - A fresh Leonardo home-concept asset was generated for 8 credits and independently returned HTTP 200 to a browser HEAD request.
 - This patch adds mobile nav wrapping/min-width guards and updates both language versions plus image regression tests. It preserves all six story chapter visuals, all eight need-card visuals and the five real photos.
 - PR QA and post-deploy browser acceptance are required before calling the issue resolved.
+
+
+## 70. Reduce remaining mobile scroll in the needs section — 2026-12-15
+- Grouped the eight illustrated practical needs into two native disclosure sections: four work/connectivity priorities open by default, and four mobility/everyday-stability goals collapsed by default.
+- All eight cards, images, explanatory impact statements and the existing footnote remain in the HTML. Nothing is removed; the second group is available on one tap.
+- Replaced positional `:nth-child` styling with the explicit `.need-primary` class so the second group does not inherit the dark hero-card treatment.
+- Added regression tests for two groups with exactly four cards each, all eight impact statements, and the first group open.
+- This reduces the initial mobile scroll without hiding the main work-enabling needs. Desktop retains the two-column card grid.
