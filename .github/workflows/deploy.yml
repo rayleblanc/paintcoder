@@ -5,6 +5,7 @@ on:
     workflows: ["Paintcoder QA"]
     types: [completed]
     branches: [main]
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -12,13 +13,13 @@ permissions:
 jobs:
   deploy:
     name: Deploy tested Worker and static assets
-    if: ${{ github.event.workflow_run.conclusion == 'success' }}
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success' }}
     runs-on: ubuntu-latest
     steps:
       - name: Check out the exact commit that passed QA
         uses: actions/checkout@v4
         with:
-          ref: ${{ github.event.workflow_run.head_sha }}
+          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
 
       - name: Set up Node.js
         uses: actions/setup-node@v4
@@ -35,7 +36,11 @@ jobs:
             echo "ready=true" >> "$GITHUB_OUTPUT"
           else
             echo "ready=false" >> "$GITHUB_OUTPUT"
-            echo "::notice title=Deployment skipped::Add the CLOUDFLARE_API_TOKEN repository secret and CLOUDFLARE_ACCOUNT_ID repository variable to enable automatic production deployments."
+            {
+              echo "## Production deployment skipped"
+              echo "Add the `CLOUDFLARE_API_TOKEN` repository secret and `CLOUDFLARE_ACCOUNT_ID` repository variable, then run this workflow again."
+              echo "Do not paste the token into a chat or commit it to the repository."
+            } >> "$GITHUB_STEP_SUMMARY"
           fi
 
       - name: Deploy Worker and static assets
