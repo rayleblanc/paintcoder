@@ -518,7 +518,7 @@ Research objective: make it possible for a supporter to purchase food/essentials
 
 ## 37. Previous computer-availability wording — corrected
 
-- An earlier revision incorrectly stated that Rainer had limited access to an HP laptop. That statement is withdrawn and must not be used as a current fact.
+- An earlier revision incorrectly suggested that a computer remained available to Rainer. That statement is withdrawn and must not be used as a current fact.
 - The public English and Spanish homepages and the bilingual Companion knowledge were updated to say that no computer is currently available for software development and that Rainer works mainly from an Android phone.
 - A computer remains a practical work-enabling need; do not imply that one is already available or owned.
 
