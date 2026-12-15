@@ -1643,3 +1643,11 @@ This is a permissions/connectivity inventory, not a review of private content. N
 ## Correction — website positioning and approved illustrations (2026-12-15)
 
 The previous “vibecoder identity” change was an overreach and is superseded. The public website, SEO metadata, structured data and Companion must present the core activity as building software/applications and working toward an independent life. “Vibecoder” is optional social-media vocabulary only, never the site's central identity. Restore and retain the previously approved Leonardo concept illustrations on both homepages (computer/workstation, backup power station, solar charging/panels and other clearly illustrative needs). The tablet/designer objection applied only to two social posts/pins; it did not authorize removing approved website imagery.
+
+
+## Social creative correction and Pinterest fix (2026-12-15)
+
+- The objection to tablet/graphic-designer imagery applied to social publications and Pins, not to the approved Leonardo concept illustrations on the bilingual website.
+- Never depict the owner as a graphic designer, digital artist, tablet user or tablet owner. His current software-development device is an Android phone. Laptop/workstation, backup-power and solar-panel illustrations are permitted only as clearly labelled future-needs concepts, not as owned equipment.
+- Metricool brand CARPE DIEM 24 (brandId 8936626): the Pinterest Pin scheduled for 2026-12-15 20:00 Atlantic/Bermuda was corrected before publication. Replaced the art-tablet/creative-desk visual with the already-approved Leonardo laptop-workspace illustration; updated alt text to state it is conceptual and not equipment currently owned. Updated Metricool post id 470341470, UUID -5025126619084994592; provider status remained PENDING at verification.
+- A separate 15:52 multi-network Reel/Pin (“My Office Has Flexible Hours”) is already PUBLISHED across Facebook, Instagram, Pinterest, TikTok and YouTube and has an AI-generated-person declaration. Its actual frames were not visually verified in this workflow; do not claim it was corrected or delete/repost it without checking the actual media and confirming the desired action.
