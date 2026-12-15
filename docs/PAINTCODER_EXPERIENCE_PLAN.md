@@ -211,7 +211,7 @@ Implement in small, coherent slices. Keep the current site working and preserve 
 
 ### E4 — Participation and conversion
 - [ ] Make all support paths discoverable from relevant story and journey contexts.
-- [ ] Explain BTC and USDT networks immediately beside their addresses.
+- [x] Explain BTC and USDT networks immediately beside their addresses; add a direct bilingual homepage route to the exact wallet section and remove the unsupported USDC wording. Regression tests cover the published networks and anchors.
 - [ ] Improve contact / question / offer-an-item flow and owner response handling.
 - [ ] Preserve private contact data and moderation.
 - [ ] Track aggregate intent events only if technically and legally appropriate.
@@ -259,3 +259,6 @@ The owner can update the journey and respond to people from Android with low ban
 - 2026-12-15 — E3 first slice: all eight EN/ES need cards now explain the practical capability each item could unlock and state key limitations/non-guarantees. Added responsive visual separation and regression tests. No prices, progress claims or guaranteed outcomes were introduced. PR #14 was merged to `main`; runs #113 and #114 passed, and the updated assets are active in Worker version 95 at 100%.
 
 - 2026-12-15 — Bvelt cross-link: added a bilingual homepage section and navigation anchor presenting Bvelt as a separate product in production and actively evolving. It links directly to `https://bvelt.app/` and routes interested contractors/local-service businesses to the existing private contact form. Copy explicitly keeps Paintcoder's personal-support purpose separate and makes no unverified customer/result claims. Regression tests cover both languages. PR #16 was merged to `main` as `468147bc7b2d32f03c7411fc3954b49c1ace735a`; GitHub Actions run #121 passed. Cloudflare build `503703b0-f530-4c5c-a83e-4a807405d045` completed successfully and deployed Worker version 97 at 100%. Version metadata confirms the production D1 binding, AI binding and `COMPANION_ENABLED=true`.
+
+
+- 2026-12-15 — E4 payment clarity: corrected the homepage wording so it names only the two published routes (native BTC on Bitcoin; USDT on BNB Smart Chain / BEP-20), removed the unsupported USDC reference, and linked directly to the bilingual wallet section. The wallets remain on the dedicated help page with network warnings; no balances, payment receipt claims or on-chain verification were added. Regression tests cover both languages and the exact anchor.
