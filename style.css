@@ -191,3 +191,15 @@
 .support-first .experience-path-link{margin-top:auto;padding-top:6px;color:var(--terra);font-size:.78rem;font-weight:700}
 @media(max-width:700px){.support-first .experience-path{grid-template-columns:1fr;gap:9px;padding-top:16px;padding-bottom:16px}.support-first .experience-path-card{padding:17px}.support-first .experience-path-card strong{font-size:1.35rem}}
 @media(prefers-reduced-motion:reduce){.support-first .experience-path-card{transition:none}.support-first .experience-path-card:hover{transform:none}}
+
+
+/* E1 story chapters: compact in-page navigation for the bilingual narrative. */
+.support-first .story-chapter-nav{display:flex;flex-wrap:wrap;gap:8px 14px;padding:16px 0 20px;margin-bottom:8px;border-bottom:1px solid var(--line)}
+.support-first .story-chapter-nav>.eyebrow{flex-basis:100%;margin:0 0 2px}
+.support-first .story-chapter-nav a{display:inline-flex;align-items:baseline;gap:7px;color:var(--ink);font-size:.78rem;line-height:1.45;text-decoration:none}
+.support-first .story-chapter-nav a:hover{color:var(--terra);text-decoration:underline;text-underline-offset:3px}
+.support-first .story-chapter-nav a span{color:var(--terra);font-variant-numeric:tabular-nums;font-size:.7rem}
+.support-first .story-chapter{scroll-margin-top:24px;padding:10px 0 2px}
+.support-first .story-chapter>.eyebrow{margin:0 0 9px;color:var(--terra);font-size:.67rem;letter-spacing:.09em}
+.support-first .story-chapter>p:last-child{margin-top:0}
+@media(max-width:600px){.support-first .story-chapter-nav{gap:10px 12px}.support-first .story-chapter-nav a{font-size:.74rem}}
