@@ -38,7 +38,9 @@ Paintcoder is evolving from a static personal support page into an open journey 
 
 ## Paintcoder Companion
 
-Phased implementation plan, API budget rules and secret names: [`docs/PAINTCODER_COMPANION_SPEC.md`](docs/PAINTCODER_COMPANION_SPEC.md). Presence and static answers ship before any LLM. Do not treat it as a generic chatbot.
+- **Phase status (done vs open):** [`docs/COMPANION_PHASE_STATUS.md`](docs/COMPANION_PHASE_STATUS.md)
+- Behavioral plan, API budgets and secret names: [`docs/PAINTCODER_COMPANION_SPEC.md`](docs/PAINTCODER_COMPANION_SPEC.md)
+- C0–C3 and the C6–C10 first implementation slice are closed for reimplementation. Do not treat the Companion as a generic chatbot.
 
 ## Stack
 - Cloudflare Workers Static Assets and a small Worker API.
@@ -81,9 +83,9 @@ Open `/admin/`: enter the private one-time setup key on first use and create a p
 - `/admin/`: private publishing and moderation.
 
 ## Development and release safety
-Read `AGENTS.md` and relevant `docs/*` before changes. Never deploy a feature branch to production. Use Preview D1 for previews. Owner approval for material production releases. Companion work follows `docs/PAINTCODER_COMPANION_SPEC.md`.
+Read `AGENTS.md` and relevant `docs/*` before changes. Never deploy a feature branch to production. Use Preview D1 for previews. Owner approval for material production releases. Companion work follows `docs/PAINTCODER_COMPANION_SPEC.md` and phase status in `docs/COMPANION_PHASE_STATUS.md`.
 
 ## Current source of truth
 The ordered project plan, audience priority, truthful-story rules, donor/shipping requirements, verified connectors, QA gates and next steps are maintained in [`AGENTS.md`](AGENTS.md). Always re-check live connectors and Cloudflare deployment state before publishing or releasing.
 
-**Paintcoder Companion** (visitor host / advocate while offline): phased implementation plan, API budget rules and secret names are in [`docs/PAINTCODER_COMPANION_SPEC.md`](docs/PAINTCODER_COMPANION_SPEC.md). Presence and static answers ship before any LLM. Do not treat it as a generic chatbot.
+**Paintcoder Companion** (visitor host / advocate while offline): phase closeout in [`docs/COMPANION_PHASE_STATUS.md`](docs/COMPANION_PHASE_STATUS.md); behavioral plan and budgets in [`docs/PAINTCODER_COMPANION_SPEC.md`](docs/PAINTCODER_COMPANION_SPEC.md). Presence and static answers ship before any LLM. Do not treat it as a generic chatbot.
