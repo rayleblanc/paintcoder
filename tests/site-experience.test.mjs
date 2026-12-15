@@ -58,5 +58,6 @@ for (const page of pages) {
     assert.match(html, page.language === 'es' ? /EN PRODUCCIÓN/ : /IN PRODUCTION/);
     assert.match(html, page.language === 'es' ? /producto independiente de Paintcoder/ : /separate product from Paintcoder/);
     assert.match(html, page.language === 'es' ? /Hablar conmigo sobre Bvelt/ : /Talk with me about Bvelt/);
+    assert.match(html, page.language === 'es' ? /Si tienes un negocio de servicios locales/ : /If you run a contracting or local service business/);
   });
 }
