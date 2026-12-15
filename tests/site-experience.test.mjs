@@ -403,21 +403,23 @@ test('Paintcoder 2026 design system removes orange across legacy, Companion and 
 
 
 
-test('homepage visuals are illustrative, Android-first and never depict an unowned laptop', () => {
+test('homepage visuals keep Android truth and label future laptop equipment as illustrative', () => {
   const en = readFileSync('index.html', 'utf8');
   const es = readFileSync('es/index.html', 'utf8');
   const css = readFileSync('design-2026.css', 'utf8');
   for (const html of [en, es]) {
     assert.equal((html.match(/class="need-visual(?:\s[^"]*)?"/g) || []).length, 8);
     assert.equal((html.match(/class="story-chapter-visual(?:\s[^"]*)?"/g) || []).length, 6);
-    assert.equal((html.match(/phone-reality-visual/g) || []).length, 2);
+    assert.equal((html.match(/phone-reality-visual/g) || []).length, 0);
     assert.equal(html.split('class="life-card').length - 1, 4);
     const generated = html.split('<img').slice(1).map(tag => tag.slice(0, tag.indexOf('>'))).filter(tag => tag.includes('cdn.leonardo.ai'));
-    assert.equal(generated.length, 11);
-    assert.equal((html.match(/cdn\.leonardo\.ai/g) || []).length, 11);
+    assert.equal(generated.length, 13);
+    assert.equal((html.match(/cdn\.leonardo\.ai/g) || []).length, 13);
     for (const image of generated) assert.ok(/illustrative|ilustrativ/i.test(image), 'Approved concept visuals must be labelled illustrative');
     const imageTags = [...html.matchAll(/<img\b[^>]*>/gi)].map((match) => match[0]);
-    assert.ok(!imageTags.some((image) => /laptop workspace|espacio de trabajo.*laptop/i.test(image)));
+    const laptopConcepts = imageTags.filter((image) => /laptop workspace|espacio de trabajo.*laptop/i.test(image));
+    assert.equal(laptopConcepts.length, 2);
+    assert.ok(laptopConcepts.every((image) => /illustrative|ilustrativa/i.test(image)));
     assert.match(html, /Android phone|Móvil Android/);
   }
   assert.ok(css.includes('.need-visual'));
@@ -433,7 +435,7 @@ test('mobile navigation cannot expand the viewport and replacement home image is
   const css = readFileSync('design-2026.css', 'utf8');
   for (const [html, phrase] of [[en, 'LONG-TERM GOAL'], [es, 'META A LARGO PLAZO']]) {
     assert.ok(html.includes(phrase));
-    assert.equal((html.match(/cdn\.leonardo\.ai/g) || []).length, 11);
+    assert.equal((html.match(/cdn\.leonardo\.ai/g) || []).length, 13);
     assert.ok(!html.includes('1f1f8d13-0de3-6bc0-866d-20e106734625'));
   }
   assert.match(css, /\.site-nav \.nav-links\{display:flex;flex:1 1 100%;width:100%;min-width:0;max-width:100%;flex-wrap:wrap/);
@@ -504,8 +506,9 @@ test('Spanish homepage and help navigation stays on Spanish routes', () => {
 test('homepage retains the approved Leonardo concept illustrations for practical needs', () => {
   for (const path of ['index.html', 'es/index.html']) {
     const html = readFileSync(path, 'utf8');
-    assert.equal((html.match(/cdn\.leonardo\.ai/g) || []).length, 11);
+    assert.equal((html.match(/cdn\.leonardo\.ai/g) || []).length, 13);
     assert.match(html, /portable backup power station and solar panel|estación portátil de energía y un panel solar/i);
+    assert.match(html, /laptop workspace|espacio de trabajo.*laptop/i);
     assert.match(html, /Illustrative image|Imagen ilustrativa|ilustrativa/i);
     assert.doesNotMatch(html, /tablet/i);
   }
