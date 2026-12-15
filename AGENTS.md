@@ -21,7 +21,7 @@ It is **not** a charity, a painting-services storefront, a painting/coding cours
 - Primary acquisition hypothesis: people in the US and Canada who already help individuals; Europe (especially Spain) secondary. Cuban supporters remain welcome.
 - English primary; Spanish complete equivalent.
 - Direct, dignified, specific. No pity, guilt, sensationalism or false urgency.
-- Facts only: age 36, Cuba, paints houses, teaches himself software from an Android phone, and currently has no computer available for development. Electricity/internet limits only if still accurate. Country-based access barriers are real but must be described precisely. No invented hardship, charity status, tax deductibility, donor counts or testimonials.
+- Facts only: age 36, Cuba, paints houses, teaches himself software from an Android phone, and has an HP laptop that is usable only during electricity windows; Android remains the primary device. Electricity/internet limits only if still accurate. Country-based access barriers are real but must be described precisely. No invented hardship, charity status, tax deductibility, donor counts or testimonials.
 - Location is Nueva Gerona, Isla de la Juventud, Cuba — never invent another country.
 
 ## 2A. Cuba-specific digital access barriers — owner-confirmed
@@ -35,7 +35,7 @@ It is **not** a charity, a painting-services storefront, a painting/coding cours
 
 ## 3. Needs and support routes
 
-Work-enabling priorities: capable laptop, portable power station, compatible solar/charging, reliable connectivity, local transport, and dependable phone/headphones. Everyday needs are equally real and must never be omitted from the story or outreach: food, clothing, shoes/footwear, household essentials and flexible practical/financial help. Do not frame basic daily needs as less important simply because equipment enables work.
+Work-enabling priorities: reliable power for the existing HP laptop, compatible solar/charging, reliable connectivity, local transport, and dependable phone/headphones. Confirm the laptop's specifications before recommending any upgrade or replacement. Everyday needs are equally real and must never be omitted from the story or outreach: food, clothing, shoes/footwear, household essentials and flexible practical/financial help. Do not frame basic daily needs as less important simply because equipment enables work.
 
 - $2,000 first-stage figure is a historical initial goal, not a verified full budget. No progress bars without ledger proof.
 - Crypto: publish only owner-confirmed addresses and exact networks. BTC native; USDT BEP-20 only if that is what the live help pages state.
@@ -138,7 +138,7 @@ Live EN/ES pages, contact, admin, SEO basics, mobile, low-bandwidth.
 Admin login, photo publish, comments, contact settings. No private data leaks.
 
 ### P3 — Donor clarity and logistics
-Laptop + power first; shipping directory honest; no invented payment handles.
+Reliable power and connectivity for the existing HP laptop first; confirm specifications before suggesting hardware upgrades; shipping directory honest; no invented payment handles.
 
 ### P4 — Measured social
 Facebook Page and YouTube connected via Windsor when available. Owner approves every post. No mass unsolicited messages. No paid ads by default.
@@ -346,7 +346,7 @@ This section supersedes older status snapshots above when they conflict. It is a
 
 ### Current factual baseline — owner-confirmed
 - Rainer lives in Nueva Gerona, Isla de la Juventud, Cuba. VPN/geolocation can misidentify the country; do not rewrite the location based on IP-derived context.
-- He currently has NO laptop or computer available for software development and works mainly from an Android phone. A previously used laptop was borrowed and has been returned. Any laptop/computer reference must describe a current need or a possible voluntary offer, never current access or ownership.
+- Current owner correction (2026-12-15): he has an HP laptop but can use it only during electricity windows; Android remains the primary device. An earlier borrowed laptop was returned, but that historical fact must not be generalized into a claim that he has no computer now. Do not imply continuous laptop access or ownership details beyond the owner's current confirmation.
 - Electricity and internet constraints are approximate and changeable; older values (about three hours of electricity and 200 kb/s) must be framed as owner-reported estimates, not universal daily measurements.
 - Country-based barriers include service reachability, provider eligibility, identity/account verification, card/payment acceptance, billing, online-store checkout/delivery and payout. These are distinct failure points. A VPN may help with basic reachability but does not create legal eligibility, residency, KYC, supported payment credentials, billing access or withdrawal rights.
 - Never claim every Cloudflare, Firebase, Google or AI product is blocked. Verify each named product, feature, account, billing path and intended use separately.
@@ -404,7 +404,7 @@ This is the newest verified state at this checkpoint and supersedes section 12's
 - GitHub Actions on that commit: Paintcoder QA run #253 succeeded; Paintcoder IndexNow run #37 succeeded.
 - Cloudflare Workers Build `38b5ae17-516b-4a80-b125-ffc796d1b46b` completed with `build_outcome=success`, for exact commit `21bfb08699fe4b317d4a149a48e8d4f6615f6d5f`.
 - Cloudflare deployment `0b99956a-9acb-4f7e-8581-bb8f8fa6ac6e` assigned Worker version `beb5ae56-5eff-477b-b38c-a5a11b0245a2` 100% traffic, created 2026-12-15 14:05:53 UTC.
-- Production fetch verified `/`, `/es/` and `/llms.txt`. EN/ES canonical metadata and the public copy now state no computer is currently available; Spanish no longer implies occasional laptop access. Public `llms.txt` reflects the phone-first situation, everyday needs, voluntary support routes and transparency rules.
+- Historical production fetch verified `/`, `/es/` and `/llms.txt` with the then-current no-computer wording. That statement is superseded by the owner's 2026-12-15 correction: an HP laptop is now available during electricity windows. Update public EN/ES pages, Companion knowledge and `llms.txt` together.
 - No raw visitor messages, IPs, provider keys or payment credentials were inspected or copied.
 
 ### Companion status — implementation versus operational proof
@@ -548,7 +548,7 @@ The owner clarified that ordinary publishing must not be restricted to a fixed h
 - Prioritize original vertical short-form video: Instagram Reels and Facebook Reels first, with YouTube Shorts when the finished asset and connected channel support it. Use concise story-led hooks, clear narration/captions and a real next step. Reuse/adapt a strong master video across channels only when format, copy and audience fit.
 - Supporting posts, carousels and Pinterest Pins remain useful, but should complement rather than displace video production. Do not pass off a still image as a Reel.
 - The owner has standing authorization for routine, truthful organic posts on the connected Instagram @paint_coder, Facebook Page “Things I Think”, Pinterest board “Paintcoder — Practical Help in Cuba”, and connected YouTube channel. Threads is not connected and remains unavailable until verified.
-- HeyGen Free currently reports 3 of 3 monthly video allowances remaining (checked 2026-12-15); do not buy credits or upgrade. The previously prepared faceless story script still requires explicit owner approval before generation. After generation, inspect the render, confirm public video URL/format, then publish and record each platform's returned ID/URL.
+- HeyGen Free allowance was observed as 3/3 before the second generation; after Video 2 completed, the connector did not expose the remaining count. Do not infer a balance, buy credits or upgrade. Video 2 is complete and unpublished; do not publish it directly from the HeyGen animated-short workflow.
 - Latest confirmed ad-hoc publication: Facebook Page “Things I Think”, post ID `847820485088678_122156853231160573`, about realistic response delays caused by electricity, internet and mobile-data limitations. This is a confirmed publication, not evidence of reach or engagement.
 - The flexible distribution automation `6b20be78898c81919a4cbfa701bfc4cf` was updated successfully: its weekly check is explicitly a safety net; priority is reviewed short-form video, then suitable supporting organic posts. Its next scheduled check remains Wednesday, 2026-12-16 at 19:00 America/Havana.
 - Never invent reach, views, saves, clicks, supporters or outcomes. Record platform-confirmed IDs and URLs; report analytics only after reading them from the connected source.
@@ -569,3 +569,10 @@ The owner approved a short-lived, bilingual homepage note for the 2026 holiday p
 - Cloudflare Worker removes the marked section from homepage HTML at or after 2027-01-01 00:00 Cuba local time (UTC−05:00), so it is no longer visible after the holiday period. HTML is already served with no-store cache headers.
 - Do not extend the expiry or reuse the seasonal wording in a later year without asking the owner. Any later campaign requires fresh, date-appropriate facts and approval.
 - QA includes bilingual content and Worker expiry assertions. Verify production after merge/deploy; do not claim deployment until Cloudflare confirms it.
+
+
+## 54. Owner correction: HP laptop access and media state — 2026-12-15
+
+- Current device reality: Rainer has an HP laptop but can use it only during electricity windows. The Android phone remains the primary device for most work. This supersedes the earlier December 15 note that the borrowed laptop had been returned and no computer was available; that earlier note was accurate at the time but is no longer current.
+- Public copy must not say he has no computer. Explain that power cuts limit laptop use and that reliable power/connectivity are the practical work-enabling needs. Do not claim the HP laptop is new, powerful or fully adequate; confirm its specifications before recommending upgrades or replacement.
+- HeyGen Video 2 (`b092fb9f986a4b0899ab619ef4fc791a`) is completed: 15 seconds, 9:16, 768p, no narration or on-screen text. It is not published. Remaining Free allowance is unknown; do not buy credits or upgrade. Do not publish directly from the HeyGen animated-short workflow.
