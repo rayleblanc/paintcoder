@@ -386,7 +386,7 @@ test('Leonardo concept imagery is clearly illustrative and separate from the rea
     assert.equal((html.match(/class="story-illustration/g) || []).length, 2);
     const generated = html.split('<img').slice(1).map(tag => tag.slice(0, tag.indexOf('>'))).filter(tag => tag.includes('cdn.leonardo.ai'));
     assert.equal(generated.length, 6);
-    for (const image of generated) assert.match(image, /alt="[^"]*illustrativ/i);
+    for (const image of generated) assert.match(image, /alt="[^"]*(?:illustrativ|ilustrativ)/i);
     assert.equal((html.match(/class="life-card/g) || []).length, 5);
   }
   assert.match(css, /\.need-visual/);
