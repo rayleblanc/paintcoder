@@ -27,7 +27,7 @@ Conoce la historia: https://paintcoder.raybg.workers.dev/es/
 
 ## 4. Longer editorial introduction — English
 
-Paintcoder is a personal project from Nueva Gerona, Isla de la Juventud, Cuba. Rainer currently paints houses to earn a living and teaches himself software development, often using an Android phone because electricity, connectivity and access to a computer are limited.
+Paintcoder is a personal project from Nueva Gerona, Isla de la Juventud, Cuba. Rainer currently paints houses to earn a living and teaches himself software development mainly from an Android phone; he does not currently have a computer available for development, while electricity and connectivity are also limited.
 
 His goal is not unusual: to build a more stable life, eventually have a home of his own, start a family and have room to work, learn and plan for the future. He is actively working toward that future. Paintcoder is a way to explain the journey honestly, show real work and progress, make practical needs visible and invite voluntary participation from people anywhere.
 
@@ -37,7 +37,7 @@ Paintcoder is an individual personal-support project, not a registered charity o
 
 ## 5. Presentación editorial — Español
 
-Paintcoder es un proyecto personal desde Nueva Gerona, Isla de la Juventud, Cuba. Actualmente Rainer pinta casas para ganarse la vida y aprende desarrollo de software por su cuenta, a menudo utilizando un móvil Android porque el acceso a la electricidad, la conexión y una computadora es limitado.
+Paintcoder es un proyecto personal desde Nueva Gerona, Isla de la Juventud, Cuba. Actualmente Rainer pinta casas para ganarse la vida y aprende desarrollo de software por su cuenta principalmente desde un móvil Android; ahora mismo no tiene una computadora disponible para desarrollar, y también enfrenta limitaciones de electricidad y conexión.
 
 Su objetivo no es extraordinario: construir una vida más estable, tener algún día una casa propia, formar una familia y contar con espacio para trabajar, aprender y planificar el futuro. Está trabajando activamente para acercarse a esa vida. Paintcoder permite explicar el camino con honestidad, mostrar el trabajo y los avances reales, hacer visibles las necesidades prácticas e invitar a participar voluntariamente a personas de cualquier lugar.
 
