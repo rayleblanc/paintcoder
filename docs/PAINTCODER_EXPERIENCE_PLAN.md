@@ -571,3 +571,35 @@ These are candidate opportunities the assistant should surface and test proactiv
 - Use qualified offers, usable introductions, completed support and confirmed outcomes as success measures. Search impressions, page views, shares and messages are leading signals only.
 - Do not start all 13 ideas. Select at most one or two small tests at a time, document why they were chosen, and close or reject each test based on evidence.
 
+## 19. Operational evidence snapshot and next execution order — 2026-12-15
+
+This snapshot separates implementation/release evidence from audience outcomes. Refresh it when the underlying state changes; do not treat these values as permanent.
+
+### Release verification
+- Proactive opportunity backlog commit a788ad1a88a7238658b8ad5c840a841d05d99af2 and Companion behavior commit 70818ea5d6bc937ab4359d4ab43b8366a1db8462 are on main.
+- GitHub Paintcoder QA runs #169 (49446338955) and #170 (49446346737) completed successfully. Both passed syntax checks, deterministic Companion tests, Wrangler configuration validation, isolated local-D1 Companion HTTP smoke tests and non-deploy Worker/static-asset builds.
+- Cloudflare Workers Builds for both commits completed with outcome success; each corresponding deployment reached 100%. Latest observed active deployment version was befdfdfc-62d7-4c53-b9c3-1fab5074b26c at 100% (2026-12-15 02:24:59 UTC). This verifies deployment, not visitor outcomes.
+- No PRs were opened for these documentation changes. Continue to avoid abandoned PRs.
+
+### Production and acquisition evidence
+- Cloudflare Workers Observability, rolling 24-hour read at 2026-12-15 around 02:28 UTC: 1,755 events across several Workers; paintcoder accounted for 744 events in the returned daily bins. This is event volume, not unique visitors or proof of human traffic.
+- Worker Observability reported zero active detected issues for service paintcoder at the time of the read.
+- A read-only 24-hour query returned 60 HTTP 404 events, all grouped as 404s and none as 5xx. Main paths were /favicon.ico (24), /REDACTED.txt (11), /BingSiteAuth.xml (7), /assets/me.jpg (6), /v1/models (4), /es/novedades.html (2), /es/novedades (2), and four one-off probes (/ledger.json, /media/og, /contact, /api/status). Last observed 404 in that query was 2026-12-14 15:01 UTC. Several paths look like scanner/crawler probes or stale aliases; user-agent evidence was not included in this aggregation, so do not label every request as bot traffic. Recheck current routes before changing code.
+- Forminit has one form, Paintcoder Contact. Inbox count was one: a known QA submission already marked cancelled; there were no real visitor inquiries evidenced by this inbox read. Forminit's 7-day form health check returned zero forms with errors/warnings. Do not treat the QA submission as a lead.
+- Windsor.ai Search Console is connected for https://paintcoder.raybg.workers.dev/. Its last-28-day Search Analytics read returned zero rows. This does not prove the site is unindexed; it means this connector/property returned no Search Analytics data in that query. Verify property coverage, sitemap status, indexing and whether a canonical custom domain should be the primary Search Console property before making SEO claims.
+
+### Next execution order — bounded, evidence-led
+1. Close public journey verification: test current production English/Spanish home, ways-to-help, story/journal, sitemap, robots, canonical/hreflang, images and contact route using a browser/HTTP method that can reach the Worker. Separate expected bot probes from genuine broken visitor links.
+2. Resolve search visibility evidence: confirm the intended canonical host and Search Console property; inspect sitemap submission/download and page indexing data; add/verify Bing Webmaster only if it can be done free and without a card. Record exact property, dates and evidence. No claims of rankings or AI visibility without data.
+3. Improve the existing private intake: ensure the public contact route clearly accepts questions, criticism, compatible item offers, supplier introductions and practical expertise; test the full submission-to-inbox path without leaving fake leads. Keep Forminit as the single inbox.
+4. Owner-approved need facts: before product/need pages, confirm exact current needs, compatible specifications, acceptable used/refurbished alternatives, relative priority and realistic sourcing/delivery constraints. No assumptions about Cuba shipping or customs.
+5. Run one small discovery test: choose one problem-led article or need page using verified search evidence and first-hand facts. Measure qualified contacts/offers and confirmed outcomes separately from impressions and clicks.
+
+### What is not yet proven
+- No confirmed real visitor or supporter is evidenced by the current Search Console and Forminit reads.
+- No confirmed contribution is evidenced by the above telemetry.
+- Current live public-route behavior and Search Console indexing are not verified by the latest tool reads.
+- Owner-approved product specifications and delivery routes still need confirmation before publishing item-specific acquisition pages.
+
+Do not restart completed E3 or C3 implementation. Do not build all backlog ideas at once. Finish the five bounded steps above, update this snapshot, and then move into light maintenance and evidence-based acquisition.
+
