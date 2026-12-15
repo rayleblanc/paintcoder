@@ -379,9 +379,11 @@ This section supersedes older status snapshots above when they conflict. It is a
 - Keep one canonical plan. New ideas belong in the experience plan as hypotheses with mechanism, cost, risk, smallest test and success measure; they do not automatically become implementation tasks. Once launch blockers are closed, prefer maintenance and measured experiments over an endless feature backlog.
 
 ### Bounded remaining work — ordered, not a parallel roadmap
-1. **Release PR #44 — complete:** merged as `20b1aadd4a443b678fe720bed272fdd1b0fd0d4c`; GitHub QA run #245 passed; Cloudflare Workers Build `78dca08f-1951-419f-a94c-778cebfdb47c` succeeded and deployed version `e8d34c15-4787-4df7-872e-b0888b08412a` at 100% (2026-12-15 13:55 UTC). The English homepage, Spanish homepage and `/llms.txt` were fetched from production. The Spanish page still had one stale phrase implying occasional laptop access in a practical explainer; PR #45 fixes that final wording and must be verified after merge.
-2. **Correct Spanish laptop claim:** PR #45 removes the stale phrase implying occasional laptop access from `es/index.html`. Run CI, verify the diff, merge only when green, then verify the live Spanish page. Do not claim this correction is in production before that check.
-3. **Companion live smoke:** after the same-origin 403 fix deploys, from the public production origin only, submit one simple free-text question expected to use Groq and one complex question expected to use Gemini; verify returned provider labels and D1 provider counters. The prior browser test was rejected with 403 before provider selection and did not test key validity. Never POST to a Preview URL that may bind to production D1. Keep AI spend/budget safeguards and static fallback.
+1. **PR #44 country-access story:** complete and production-verified.
+2. **PR #45 Spanish laptop-access correction:** complete, merged and production-verified. The public Spanish page no longer implies occasional laptop access.
+3. **PR #46 same-origin Companion browser fix:** complete, merged and production-verified. Browser requests now pass same-origin checks without weakening cross-site rejection.
+4. **PR #47 documentation synchronization:** complete, merged; QA #254 passed with isolated local D1 and HTTP contract smoke tests. Its documentation-only Cloudflare build was still running at the last checkpoint; do not call that build released until verified.
+5. **Companion provider diagnosis:** active work is the privacy-safe diagnostic patch in `fix/companion-safe-provider-diagnostics`. PR #48 was closed without merge; its branch must not be treated as production code. See section 14 for the exact safe release/test sequence.
 4. **Owner-only administration:** the public status endpoint previously reported `setup_required: true`. Rainer must personally complete private admin setup (strong password and second factor) through the secure UI. Never request, create, store or transmit credentials in chat.
 5. **Owner operations:** verify the Android photo editor, story draft/publish flow, existing-gallery preservation, comments moderation and contact settings with owner-controlled test content. Do not invent posts or public milestones.
 6. **Contact autonomy:** Forminit remains the single private intake. Its only previously observed record was a cancelled QA submission, not a real inquiry. Verify current workflow health and notification delivery; do not create a second inbox, auto-send personal replies or expose message data. Gmail may prepare a draft only for a verified recipient and owner review.
@@ -425,3 +427,30 @@ This is the newest verified state at this checkpoint and supersedes section 12's
 8. **Discovery pilots:** at most two zero-cost experiments at once, with platform rules, audience fit, privacy risks, success criteria and stop criteria recorded.
 
 All other mission, audience, ethical psychology, Cuba access, zero-budget, bilingual parity, privacy and reopen rules in section 12 remain authoritative. Do not reopen completed work absent reproducible defects, changed facts, new evidence or explicit owner request.
+
+
+## 14. Companion provider failure diagnosis — 2026-12-15
+
+### Confirmed production evidence
+- After the same-origin fix deployed, Cloudflare telemetry recorded two browser-origin `POST /api/companion` requests with HTTP 200. The actual production D1 aggregate counters recorded Groq=2 and Gemini=1, and both providers received 90-second cooldown entries.
+- This proves provider attempts occurred, not that a complete AI response succeeded. A 90-second cooldown is the generic exception/temporary-failure path; it does not prove invalid credentials or an HTTP 401/403/429.
+- PR #48, which first proposed safe diagnostics, is closed without merge. Do not claim its code was deployed. The active follow-up branch is `fix/companion-safe-provider-diagnostics`.
+
+### Diagnostic patch under review
+- Adds Worker warnings with only provider identifier, HTTP status where available, whether response text exists, elapsed milliseconds and exception class name.
+- Never log question text, visitor IP, response body, headers, API key, stack trace, email, phone or other personal data.
+- Does not alter provider names, model names, cascade order, timeouts, quotas, secrets or user-facing fallback.
+- The patch is not production evidence until CI passes, it is merged and Cloudflare deployment is confirmed.
+
+### Exact next action
+1. Review the diagnostic diff and run the existing QA workflow. If QA passes, merge the patch and verify Cloudflare production deployment.
+2. Only after deployment, make one simple question and one complex question from the public production page, intentionally and with the normal visitor UI. Do not use a Worker Preview URL: its D1 binding may be production.
+3. Inspect only the new privacy-safe diagnostic fields and aggregate D1 counters. Distinguish timeout/network exception, HTTP status, empty response and provider success. Do not inspect or copy messages, IPs, response bodies or secrets.
+4. If the error class is a timeout, investigate latency/timeout budget before changing provider/model. If HTTP 401/403, investigate secret binding/access without reading the secret. If 404/model error, verify provider-supported model names. If 429, inspect retry-after/caps. Change only the evidence-supported cause.
+5. Preserve deterministic FAQ routing, static fallback, kill switch, provider caps and current cascade order until the evidence justifies a narrow change.
+
+### Updated remaining-work priority
+- Completed: PR #44 country-access story, PR #45 Spanish laptop wording, PR #46 same-origin browser fix, PR #47 canonical documentation synchronization.
+- Current engineering blocker: safe provider diagnostics and one controlled live provider verification.
+- Then: owner-only admin setup; Android content/gallery/moderation QA; Forminit intake/notification check; Paintcoder Search Console indexing; owner-confirmed needs/logistics budget; owner-approved media kit and actual distribution-run verification; at most two zero-cost acquisition pilots.
+- Do not reopen completed work absent a reproducible defect, contradictory evidence, changed owner fact or explicit owner request.
