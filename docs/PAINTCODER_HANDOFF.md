@@ -759,3 +759,12 @@ Remaining:
 8. Flexible publishing automation is enabled, next weekly safety check 2026-12-16 19:00 America/Havana, with no run history yet. It is a safety net, not a quota. Publish ad hoc when useful and verified.
 
 Do not claim a physical Android test, live inference, independent visitor, indexing, Instagram retry or opportunity digest without evidence. Keep zero-budget defaults and bounded maintenance.
+
+
+## 57. Practical goods and housing opportunity leads — 2026-12-15
+
+Nercado's Ropa y Moda catalog lists men's/women's clothing and footwear, with advertised delivery to Isla de la Juventud; its delivery page lists Nueva Gerona. Catalog examples include men's shoes size 42 / 26.3 cm at US$31.86 and women's shoes size 40 / 25.5 cm at US$31.86. These are only examples; the owner's sizes are unknown. Exact availability, delivery charge and ETA require selecting Nueva Gerona at checkout. No order or seller contact has been made and Nercado is not a Paintcoder partner. Nercado also lists food/meat products and advertises delivery to 27 island localities; this is a conditional option for holiday ingredients, not a guaranteed order.
+
+Bembete's current island feed shows a Nueva Gerona home advertised at US$26,000; a separate result page shows US$8,000 and US$12,000 listings dated 2026-08-12. Casas Oasis' three-bedroom US$7,500 listing is off-market/expired January 2026. These examples make the owner's US$7,000–10,000 estimate plausible but do not create a verified live listing or market average. Check legal title, condition, utility status and total price before any property lead is actionable.
+
+The public holiday note remains live through 2026-12-31 and automatically disappears on 2027-01-01 00:00 Cuba time. It covers clothes, shoes and modest Christmas Eve/New Year's Eve meals. Do not extend it without fresh approval. The owner must confirm garment type/size and shoe size/foot length before any specific item shortlist or purchase.
