@@ -106,7 +106,7 @@ test('private admin contact workflow keeps its JavaScript settings controls pres
     assert.match(html, new RegExp('id="' + id + '"'));
   }
   assert.match(html, /id="whatsapp" name="whatsapp"/);
-  assert.match(admin, /\\$\\('whatsapp'\\)\\.value/);
+  assert.ok(admin.includes("$('whatsapp').value"));
 });
 
 test('private inbox guidance documents manual replies and internal follow-up', () => {
