@@ -1533,3 +1533,12 @@ This is a permissions/connectivity inventory, not a review of private content. N
 - Structural QA passed (PR #71 QA run #446). Screenshot URLs were generated, but their pixels were not independently inspected in this environment; do not claim a human visual review or physical Android acceptance.
 - The repository's new `Deploy Paintcoder` GitHub workflow run `49657302687` completed successfully but skipped its deploy step because `CLOUDFLARE_API_TOKEN` and/or `CLOUDFLARE_ACCOUNT_ID` is not configured in GitHub. A separate Wrangler deployment subsequently brought PR #71 to production. To make future deployments repeatable from GitHub Actions, configure those two settings; never put the token in chat or source control.
 - Separate market research is documented in `docs/CUBA_TRADE_INTERMEDIATION_RESEARCH_2026-12-15.md`.
+
+
+## 72. Social publishing and commercial-opportunity follow-up — 2026-12-15
+- A new authentic photo post using the real stone-floor work photo was scheduled in Metricool for 18:05 Atlantic/Bermuda on Facebook, Instagram, Pinterest (reusing the previously verified Paintcoder board ID) and TikTok. It is not to be marked published until each network status is confirmed. YouTube Shorts is excluded from this still-image post.
+- A faceless HeyGen Video Agent session titled `Paintcoder Social` was started using the user's prior authorization to maximize the free monthly allowance. Video ID `648ef94904c0430d836ab49c85df26bc`; status was still pending at the latest check. Account allowance still displayed 3/3 Video Agent videos while rendering; do not count it as consumed or publish until completion and status verification.
+- TinyFish Facebook and Instagram sign-in setup cards were created on the default profile. Profile editing remains blocked until the user signs in through those cards and chooses to save the authenticated sessions. Never request or accept passwords in chat.
+- Threads and LinkedIn remain unconnected; no publication to those networks is confirmed.
+- The Cuba trade research document now explicitly notes the mismatch between a fully text-only work preference and the Canadian Trade Commissioner Service's advice that face-to-face relationships and at least one market visit are normally needed. Best initial fit is market research/buyer intelligence and written sales support, not full-cycle field sales.
+- The earlier 97-credit Leonardo figure is an intermediate count. PR #70 introduced another replacement image; exact total credits after that generation were not independently confirmed.
