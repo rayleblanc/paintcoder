@@ -250,3 +250,14 @@ This is a mobile publishing workflow improvement; do not use R2 or paid services
 - Cloudflare Workers Build `490555fa-7aff-40e6-8d4c-03f61ff71241` completed successfully. The secret-only follow-up deployment is version `2c7e1803-9bd8-4a00-a232-507bdebca21a` at 100%. Production smoke verification of the newly shipped bilingual content remains a separate release check; do not claim it from build success alone.
 - The three optional external provider secret slots now exist in Production with empty values: `COMPANION_GROQ_API_KEY`, `COMPANION_GEMINI_API_KEY`, `COMPANION_OPENROUTER_API_KEY`. The owner only needs to paste real keys into Cloudflare Secrets when ready. Until then, Workers AI remains the no-key fallback. No API values were exposed or committed.
 - Next work is not another E3 redesign. Close the current release checks, then prioritize the remaining high-value journey/progress, owner inbox response, SEO/GEO verification and Companion live smoke tests. Mark each closed item in the canonical plan; once the bounded launch blockers are closed, move to maintenance rather than extending the roadmap indefinitely.
+
+
+## 10A. Product-intent SEO/GEO acquisition
+
+- Do not target only donation queries. Also reach people already researching products that overlap with verified owner needs: laptop, phone, portable power station/EcoFlow-type device, solar/power accessories, practical electric mobility and crypto contribution methods.
+- The bridge is voluntary and contextual: a shopper may choose to fund/source a compatible item or connect a supplier. Never guilt, imply they should buy two, fabricate urgency, or pretend Paintcoder is a store, affiliate or product-review site.
+- Publish only a small number of substantial need pages after the owner confirms exact specs, priority, acceptable alternatives and realistic delivery/customs/last-mile logistics. No doorway pages or invented product prices/reviews.
+- Each page explains why the item matters, verified compatibility, unknowns, shipping feasibility, how to ask before buying, and both practical and financial ways to help. Keep the financial-support CTA obvious.
+- Use English-first acquisition with Spanish parity, canonical/hreflang/sitemap consistency, answer-first content, original evidence and accurate entity facts. Use structured data only when it truthfully describes the content; never mark Paintcoder as a merchant or claim guaranteed AI visibility.
+- Measure product-intent discovery separately from qualified offers, contacts and confirmed contributions. Impressions, clicks, wallet copies and chat messages are not donations.
+- Follow the bounded rollout in the canonical experience plan. Do not expand into an endless SEO content factory.
