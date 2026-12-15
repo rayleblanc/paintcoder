@@ -520,3 +520,10 @@ Research objective: make it possible for a supporter to purchase food/essentials
 - Recent user context confirms limited access to an HP laptop; regular use is constrained by electricity and availability. Ownership and the laptop's condition are not established, so public copy must not say that Rainer owns it, and must not claim he has no laptop at all.
 - Updated English and Spanish homepages to say “limited access to an HP laptop” and explain that a reliable computer available consistently remains a practical work need. The main device used for development is still the Android phone.
 - Updated bilingual Companion knowledge and `llms.txt` to preserve the same distinction. No claims about ownership, model, condition or replacement purchase were added.
+
+
+## 38. Static HTML cache freshness — 2026-12-15
+
+- After the direct-grocery update deployed successfully, production's canonical `/ways-to-help` route continued returning an older cached HTML body, while a cache-busted query URL returned the new Supermarket23 content. The Worker deployment was at 100%, so this was a static HTML cache-freshness issue rather than a missing GitHub merge.
+- Added the canonical public HTML routes to `assets.run_worker_first` and changed the final static-asset response path to apply `Cache-Control: no-store, no-cache, must-revalidate, max-age=0` plus `Cloudflare-CDN-Cache-Control: no-store` to HTML responses only. Non-HTML assets keep their existing caching behavior.
+- CI must validate Wrangler configuration and the local Worker/asset path. After deployment, verify canonical English/Spanish pages without query parameters. Do not claim the cache issue is fixed until those live checks show the new copy.
