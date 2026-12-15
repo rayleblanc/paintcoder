@@ -217,3 +217,44 @@ The owner has delegated strategic judgment and asked for an ambitious, creative,
 6. Review results, stop ineffective channels, and scale only what produces qualified, respectful, completed support.
 
 This strategy is a direction and experiment backlog, not evidence that any audience, donor, partner, conversion rate or outcome already exists.
+
+
+## 26. Owner clarification and next strategy — 2026-12-15
+
+The owner clarified that Paintcoder should communicate a universal, ordinary human aspiration: a stable home, family, food, clothing, health, meaningful work and dignity. The owner is not asking to be portrayed as a charity case or rescued; he chose a collaborative route toward goals shared by many people. The experience must show agency, honest circumstances and an open invitation to participate.
+
+### Required experience
+- First screen should explain who, what, why and how to participate within 10–20 seconds.
+- Use a self-directed short story path: story preview → why practical needs matter → choose a way to help → see evidence/updates.
+- Visitors should not be trapped, forced into chat, pressured or guilted. No forced modal, countdown, exit trap, fake urgency or fake social proof.
+- Keep the primary financial-support route easy to reach while making goods, services, advice, introductions, opportunities and sharing equally understandable.
+- A 30-second story is a design hypothesis to test, not a guaranteed conversion formula.
+
+### Autonomous but personal contact
+- The owner's personal reply is valuable and trust-building, but electricity, bandwidth, Android-first use and limited availability require automation support.
+- Deterministic bilingual answers should handle stable FAQs and navigation without AI. AI may retrieve approved facts, translate, classify, summarize, detect spam and draft replies.
+- Routine low-risk factual answers may be automated only when grounded in approved current facts. Personal, financial, health, shipping, high-value or ambiguous matters should be queued for owner review.
+- Never send a message pretending to be the owner or auto-publish personal statements. Do not promise instant or 24/7 replies.
+- Keep one private inbox, compact batched digests, low-data mobile workflow, static fallback, rate limits and budget controls. No raw-message logs or visitor profiling.
+
+### Open-ended discovery and unconventional tech
+Explore multiple roles for APIs, AI and platforms rather than treating them only as standard marketing channels. Candidate hypotheses include:
+- Public machine-readable fact summary, JSON-LD, OG metadata, RSS/Atom, citeable progress feed, canonical/hreflang, sitemap and IndexNow.
+- One approved update repurposed into EN/ES web story, plain-text share/email excerpt, low-weight image card, newsletter/media brief and structured summary; AI transforms approved facts, never invents claims.
+- Search/AI answer discovery, topic communities, Reddit/forums, build-in-public/GitHub-safe artifacts, newsletters, small creators, diaspora/community publications, maker directories, visual discovery, optional still/subtitle-first video, and permission-based QR/print distribution.
+- Browser/API research to find public community rules, editorial submission criteria, supplier catalogues and delivery facts; never harvest private contacts or auto-message.
+- AI for question clustering, multilingual search intent, fact-check checklists, duplicate detection, accessibility, alt-text drafts, link checks, compression and owner inbox triage.
+- Cloudflare cache/static fallback and CI for bilingual parity, links and freshness. Use only maintainable free/no-card services.
+- Participation formats: one useful thing, need-to-capability cards, public non-sensitive open questions, verified progress receipts, direct local purchase, repair/sourcing/service/job introductions.
+
+All are hypotheses, not proof of audience demand. Test one or two at a time; document cost, audience fit, risks, smallest test, outcome and stop/scale criteria. No individual targeting or sensitive profiling. Make the same information available to everyone and let visitors self-select.
+
+### Next execution order
+1. Audit first-screen EN/ES story and visitor path against the 30-second story hypothesis.
+2. Audit Companion/contact behavior and specify autonomous-vs-owner response boundaries and batched digest.
+3. Verify missing/present share/discovery infrastructure (OG, structured data, feeds, canonical/hreflang, sitemap, IndexNow).
+4. Prepare an owner-approved bilingual media kit and low-bandwidth share version; drafts only until approval.
+5. Choose one search-led resource and one community/ally pilot; obtain owner approval before external distribution.
+6. Finish an owner-confirmed itemized budget before setting a new public goal or progress bar.
+
+No outreach, purchases, personal disclosures, public media-kit release or owner-voice messages are authorized by this strategy alone.
