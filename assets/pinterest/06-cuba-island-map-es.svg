@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1500" viewBox="0 0 1000 1500" role="img" aria-labelledby="title desc">
+<title id="title">Una isla aparte. Más pasos para llegar.</title><desc id="desc">Nueva Gerona está en la Isla de la Juventud, al suroeste de la isla principal de Cuba. Map of Cuba with Isla de la Juventud highlighted and Nueva Gerona marked.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff9f2"/><stop offset="1" stop-color="#f0f8f8"/></linearGradient>
+ <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e5f2f3"/><stop offset="1" stop-color="#d9edf0"/></linearGradient>
+ <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#183847" flood-opacity=".10"/></filter>
+</defs>
+<rect width="1000" height="1500" fill="url(#bg)"/>
+<text x="78" y="92" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="800" letter-spacing="4" fill="#167f86">UBICACIÓN · CARIBE OCCIDENTAL</text>
+<text x="78" y="160" font-family="Inter,Arial,sans-serif" font-size="51" font-weight="800" letter-spacing="-2" fill="#1d2939">Una isla aparte. Más pasos para llegar.</text>
+<text x="80" y="205" font-family="Inter,Arial,sans-serif" font-size="22" fill="#536176">Nueva Gerona está en la Isla de la Juventud, al suroeste de la isla principal de Cuba.</text>
+<rect x="58" y="245" width="884" height="485" rx="30" fill="url(#sea)" stroke="#d4e5e8" stroke-width="2" filter="url(#shadow)"/>
+<path d="M127.1,424.4L136.0,410.4L154.5,406.9L178.4,403.4L198.9,398.1L219.5,394.6L243.4,390.2L263.9,370.0L284.5,357.8L305.0,346.4L323.5,320.1L342.6,306.9L366.6,309.5L389.2,306.9L411.1,310.4L438.4,313.1L462.4,306.9L489.7,308.7L517.1,315.7L544.5,317.4L571.8,316.6L602.6,315.7L626.6,328.0L657.4,331.5L684.7,342.0L715.5,352.5L739.5,359.5L760.0,357.8L777.1,375.3L799.7,385.8L818.2,408.6L838.7,451.6L868.1,504.2L864.0,526.1L845.5,543.6L821.6,565.5L797.6,578.7L770.3,571.7L742.9,583.1L715.5,574.3L684.7,583.1L653.9,587.5L623.2,580.5L592.4,576.9L565.0,561.2L541.1,565.5L517.1,583.1L486.3,578.7L458.9,583.1L428.2,576.9L400.8,569.9L373.4,561.2L342.6,554.2L315.3,521.7L291.3,498.0L263.9,489.3L240.0,477.9L212.6,468.2L192.1,456.0L168.2,448.9L145.6,441.1Z" fill="#167f86" stroke="#0f5961" stroke-width="5" stroke-linejoin="round"/>
+<text x="610" y="505" font-family="Inter,Arial,sans-serif" font-size="48" font-weight="800" letter-spacing="8" fill="#ffffff" opacity=".9">CUBA</text>
+<path d="M241.4,424.4L250.3,417.4L261.9,413.9L274.2,415.6L286.5,420.9L297.5,431.4L300.2,443.7L292.7,452.5L281.1,456.8L267.4,456.0L255.1,448.9L246.8,438.4Z" fill="#efbc64" stroke="#ba7834" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="273.8" cy="422.0" r="10" fill="#e56b4f" stroke="#fff" stroke-width="5"/>
+<path d="M273.8 422.0 l -72 -28" stroke="#e56b4f" stroke-width="3" fill="none"/>
+<text x="191.8" y="391.0" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="800" fill="#923f2c">NUEVA GERONA</text>
+<circle cx="309.1" cy="349.2" r="7" fill="#1d2939" stroke="#fff" stroke-width="3"/>
+<text x="325.1" y="355.2" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" fill="#1d2939">Batabanó</text>
+<path d="M317.1 367.2 Q 289.1 415.2 273.8 410.0" stroke="#e56b4f" stroke-width="3" stroke-dasharray="8 10" fill="none"/>
+<text x="277.1" y="433.2" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="800" fill="#167f86">GOLFO DE BATABANÓ</text>
+<circle cx="273.8" cy="422.0" r="34" fill="none" stroke="#e56b4f" stroke-width="3" stroke-dasharray="5 6"/>
+<rect x="90" y="770" width="820" height="390" rx="28" fill="#ffffff" stroke="#dfe7eb" stroke-width="2" filter="url(#shadow)"/>
+<text x="132" y="825" font-family="Inter,Arial,sans-serif" font-size="19" font-weight="800" letter-spacing="3" fill="#b94f35">ISLA DE LA JUVENTUD</text>
+<path d="M282.5,953.3L341.8,930.3L419.3,918.8L501.4,924.5L583.5,941.8L656.4,976.3L674.7,1016.6L624.5,1045.3L547.0,1059.7L455.8,1056.8L373.7,1033.8L319.0,999.3Z" fill="#efbc64" stroke="#ba7834" stroke-width="5" stroke-linejoin="round"/>
+<circle cx="498.4" cy="945.4" r="13" fill="#e56b4f" stroke="#fff" stroke-width="5"/>
+<path d="M498.4 945.4 l 46 -34" stroke="#e56b4f" stroke-width="4" fill="none"/>
+<text x="553.4" y="906.4" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="800" fill="#923f2c">NUEVA GERONA</text>
+<text x="132" y="1125" font-family="Inter,Arial,sans-serif" font-size="16" fill="#536176">Capital de la Isla de la Juventud</text>
+<rect x="58" y="1200" width="884" height="180" rx="26" fill="#fff0e8" stroke="#f1cbbb" stroke-width="2"/>
+<text x="98" y="1255" font-family="Inter,Arial,sans-serif" font-size="21" font-weight="800" fill="#1d2939">La Isla de la Juventud está separada del territorio principal.</text>
+<text x="98" y="1296" font-family="Inter,Arial,sans-serif" font-size="21" font-weight="800" fill="#1d2939">Viajar o recibir equipos requiere coordinar una conexión adicional.</text>
+<text x="98" y="1342" font-family="Inter,Arial,sans-serif" font-size="17" fill="#536176">Rainer vive en Nueva Gerona. Los horarios y las entregas deben comprobarse en cada caso.</text>
+<text x="80" y="1430" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="800" fill="#167f86">≈ 3 h de electricidad en un día habitual · ≈ 200 kb/s cuando la conexión funciona</text>
+<text x="80" y="1470" font-family="Inter,Arial,sans-serif" font-size="13" fill="#6b7685">Mapa esquemático, no a escala. Los puntos muestran referencias geográficas, no una ruta de transporte.</text>
+</svg>
