@@ -181,3 +181,13 @@ test('bilingual homepage hero communicates universal goals and voluntary partici
   assert.doesNotMatch(en, /A PERSONAL APPEAL/);
   assert.doesNotMatch(es, /UNA PETICIÓN PERSONAL/);
 });
+
+
+test('machine-readable public facts use only the current approved payment routes', () => {
+  const llms = readFileSync('llms.txt', 'utf8');
+  assert.match(llms, /home, a family, health, stability, meaningful work and dignity/i);
+  assert.match(llms, /Bitcoin \(BTC\): native Bitcoin network only/);
+  assert.match(llms, /USDT\): BNB Smart Chain \(BEP-20\) only/);
+  assert.doesNotMatch(llms, /USDC/);
+  assert.match(llms, /not a registered charity/);
+});
