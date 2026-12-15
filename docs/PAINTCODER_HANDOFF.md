@@ -341,3 +341,25 @@ No outreach, purchases, personal disclosures, public media-kit release or owner-
 1. Confirm the first scheduled publishing automation run and its five actual posts (or precise shortfall).
 2. Investigate the existing Forminit workflow for a neutral receipt acknowledgement without creating a second inbox or auto-sending owner-voice messages.
 3. Continue the owner-approved itemized needs budget, including food, clothing, shoes, connectivity, energy and equipment, with confirmed local prices and delivery caveats.
+
+
+## 32. Nightly schedule correction and editorial outreach research — 2026-12-15
+
+### Publishing schedule correction
+- Owner clarified the five-publication target is for the night, before sleep. The active automation was moved from a flexible 19:00 America/Havana target to a flexible 23:00 America/Havana target.
+- Automation ID remains `6b20be78898c81919a4cbfa701bfc4cf`; update call confirmed success. Next run reported as 2026-12-15 23:00 -05:00. No execution has yet been recorded as of this update.
+- The automation still targets 2 distinct Facebook Page posts and 3 distinct Pinterest Pins, 5 total. This is a target; actual published count must be verified from run output and connector IDs. Do not claim the nightly run succeeded until then.
+- Keep Facebook Page and dedicated Pinterest board as authorized channels. No group publishing, account profile edits or new external outreach was authorized by the schedule change.
+
+### Independent publication research
+- The Conversationalist: current submissions page describes a global, outside-US-focused, independent nonprofit publication emphasizing firsthand lived experience, political/opinionated/global journalism, and pays $1/word. It does not accept AI-generated writing or marketing/sponsored content. Rolling submissions include Soapbox (max 1,000 words) and Old Friends (max 1,500 words). Potential fit only if the owner independently authors the piece and the angle genuinely matches its editorial scope. No pitch sent.
+  - Guidelines: https://conversationalist.org/submissions-guidelines/
+- Longreads: accepts nonfiction pitches from writers worldwide. Personal essays are considered only as completed drafts and currently pay $500; reported features start at $0.50/word. It explicitly rejects any pitch/submission written or edited using generative AI. Potential fit for a deeply reported or personal technology-and-humanity story, but the owner must write and edit it without AI assistance under the stated policy. No submission sent.
+  - Guidelines: https://longreads.com/submissions/
+- Open Secrets Magazine: current November 2026 call accepts original 1,000–2,500-word personal essays from subscribers anywhere in the world; free or paid subscription is accepted, and the current deadline is January 31, 2027 (subject to early closure). It explicitly prohibits generative AI writing in any part of the essay and requires the essay to remain unpublished before submission. The call pays for selected essays (see current call); investigate exact rate and subscription terms before deciding. No submission sent.
+  - Guidelines: https://opensecretsmagazine.com/p/writing-guidelines-personal-essays-open-secrets
+- Periódico Cubano accepts reader contributions, including chronicles, commentary and photo reports, and allows real name, anonymity or pseudonym. However, submissions are unpaid and the author grants distribution rights; therefore treat it as optional visibility, not an income channel. No submission sent.
+  - Guidelines: https://www.periodicocubano.com/colabora-con-nosotros/
+- Editorial ethics: do not submit AI-written or AI-edited material to outlets whose guidelines prohibit it. Assistant may help identify outlets and discuss story angles, but the owner's personal essay must remain his own writing where required. Never submit or contact an editor without owner approval.
+- Best near-term opportunities to investigate further: The Conversationalist and Longreads for paid work, with Open Secrets as a possible paid personal essay if the owner independently writes it and accepts the subscriber/exclusivity conditions. Periódico Cubano is a no-fee visibility option only.
+- No editorial pitch, article, application, message, subscription or external contact has been sent or purchased.
