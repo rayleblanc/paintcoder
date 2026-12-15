@@ -52,3 +52,13 @@ html{scroll-behavior:smooth;scroll-padding-top:20px}body{background:var(--paper)
  .support-first .journal-section .life-card-phone img{max-height:300px}
  .support-first .gallery-hint{display:block;margin:0 0 12px;color:#52627d;font-size:.78rem;font-weight:700}
 }
+
+
+/* Final narrow-screen navigation guard: prevent long link rows from widening the page. */
+@media(max-width:680px){
+ .site-nav{display:flex;flex-wrap:wrap;align-items:flex-start;gap:8px;min-width:0;max-width:100%;box-sizing:border-box}
+ .site-nav .wordmark{flex:0 0 auto}
+ .site-nav .nav-links{display:flex;flex:1 1 100%;width:100%;min-width:0;max-width:100%;flex-wrap:wrap;justify-content:flex-start;gap:4px 14px;box-sizing:border-box}
+ .site-nav .nav-links a{flex:0 1 auto;min-width:0;white-space:normal;overflow-wrap:anywhere}
+ .site-nav .nav-links .language-link{flex:0 0 auto}
+}
