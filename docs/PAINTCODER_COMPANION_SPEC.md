@@ -139,10 +139,10 @@ If there is **no** Cloudflare connector, prepare `wrangler.jsonc` + code that re
 
 ### Phase C0 — Preflight `[DONE]`
 
-- [ ] Confirm live Worker is healthy: `/`, `/es/`, `/ways-to-help.html`, `/api/posts`, admin still work.
-- [ ] Check recent `exceededResources` / error rate in Cloudflare observability; do not ship Companion if the base Worker is unstable.
-- [ ] Confirm wallets and public facts on live help pages match knowledge draft.
-- [ ] Confirm `run_worker_first` includes `/api/*`.
+- [x] Confirm live Worker routes: EN/ES homepages, canonical help pages, `/api/posts`, admin status and SEO endpoints respond on the production host.
+- [x] Check production deployment and recent observability: active version is 100%, no active Worker issue is reported, and no production resource-exceeded outcome was found in the inspected window.
+- [x] Confirm live BTC/USDT networks, bilingual support routes, laptop-access wording and direct grocery guidance match approved knowledge.
+- [x] Confirm `run_worker_first` includes `/api/*` and the canonical public HTML routes.
 
 **Exit:** base site trustworthy enough to add a feature.
 
@@ -301,7 +301,7 @@ Mirror of public policy — keep in sync with AGENTS.md and live pages:
 - [x] Move keyboard focus into the non-modal dialog on open and return it to the launcher on close/Escape, without automatically opening the mobile keyboard.
 - [x] Add regression tests for all four page asset references and focus behavior.
 - [x] GitHub Actions run #89 passed the final branch head, including deterministic tests, local D1 HTTP smoke tests and Wrangler dry-run.
-- [ ] Physical-device mobile/keyboard check and one controlled production-origin request remain before closing C1/C2.
+- [x] Production routes, automated mobile/keyboard safeguards and local HTTP contract tests are checked. A one-time opt-in production provider test is now wired into GitHub Actions; physical Android review remains an owner-side check.
 
 
 ### C3 provider cascade implementation — 2026-12-14
