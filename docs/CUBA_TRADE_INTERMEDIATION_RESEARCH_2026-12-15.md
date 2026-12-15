@@ -207,3 +207,37 @@ A high shelf price in Cuba is not proof of a high net margin. The Canadian Trade
 `net contribution = realized sale price - (supplier cost + freight + insurance + import/customs costs + authorized importer/agent fees + transport to Isla de la Juventud + storage + bank/FX costs + taxes + warranty/returns + bad-debt allowance)`
 
 Only proceed if the buyer's confirmed price ceiling and expected order volume leave a positive contribution after every cost. Do not buy stock, accept deposits personally or promise a delivery date before the licensed importer confirms the route and inventory.
+
+
+## 10. First Canadian network and leads to verify
+
+A concrete starting point has emerged: the **Chambre of Commerce and Industry Canada-Cuba (CCICC)**. Its current site published a Cuban Investment Forum notice for November 13, 2026 and lists the chamber's public contact as `info@ccicubacanada.org`. It presents itself as a network of Canadian and Cuban-Canadian entrepreneurs with experience in Cuba. Its individual membership is listed at CAD 120; with the user's zero-budget constraint, do not pay for membership now. Start with a short free inquiry.
+
+- [CCICC — official website](https://ccicubacanada.org/en/)
+- [CCICC — contact and privacy page](https://ccicubacanada.org/politique-de-confidentialite/)
+- [CCICC — 2026 Cuba Investment Forum notice](https://ccicubacanada.org/en/cuban-investment-forum-mississauga-2026/)
+
+### Lead 1 — Cayer Construction Inc. (Ottawa)
+
+The CCICC board profile names Paul Colto as commercial representative for Cayer Construction Inc. and describes historical trade missions and exports of construction materials from Canada to Cuba. A current Ottawa directory listing also shows a Cayer Construction at 2595 Blackwell Street, phone 613-740-0055, and a 2024–2027 union agreement lists Cayer Construction (3247481 Canada Inc.).
+
+**Assessment:** strongest product fit because of construction materials and the user's hands-on experience. But the CCICC profile is about 10 years old; the current directory and union listing do not prove that the same company still exports to Cuba or that the named representative is still responsible. Treat it as a lead to verify, not as a confirmed current partner.
+
+Sources:
+- [CCICC — Board of Administrators](https://ccicubacanada.org/en/about-us/board-of-administrators/)
+- [Ottawa contractor listing](https://aubaine.ca/en/directory/contractors-construction/ottawa?page=2&vue=liste)
+- [2024–2027 construction labour agreement listing](https://img1.wsimg.com/blobby/go/18b7bb9a-1a3b-48ab-8265-03966d2c295a/downloads/52c9a162-e680-4d50-abd4-0a9a6042f7d2/CRC2041-WACCA_Agreement.2024_2027.pdf)
+
+### Lead 2 — Terracam / Lussier Group (Quebec)
+
+The CCICC profile describes Terracam as an exporter of heavy vehicles, parts and transport components, and says its Cuba activity had exceeded 25 years at the time of the profile. This could fit a later parts-and-maintenance category, but the board biography is old and current Cuba operations must be verified.
+
+### Lead 3 — Reiter Petroleum
+
+The CCICC profile says its Cuba activity has been managed since 2012. It is less suitable as a first target because energy-sector transactions create additional U.S. sanctions exposure. Do not approach as a priority without compliance screening.
+
+### Recommended first outreach
+
+Write to the CCICC first, not to a random investor. Ask whether any Canadian member currently exports construction/maintenance materials to Cuba and would consider a paid local market-research or sales-support resource for Isla de la Juventud. Also ask whether Cayer Construction remains active in the Cuban market. Do not claim to hold import/wholesale authorization, do not request investment, and do not promise sales volume. The offer is local buyer intelligence and written follow-up, under the legal structure of the partner.
+
+No outreach has been sent. Contacting these organizations requires the user's approval.
