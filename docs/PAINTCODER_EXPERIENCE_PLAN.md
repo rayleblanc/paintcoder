@@ -1522,3 +1522,9 @@ This is a permissions/connectivity inventory, not a review of private content. N
 - Replaced positional `:nth-child` styling with the explicit `.need-primary` class so the second group does not inherit the dark hero-card treatment.
 - Added regression tests for two groups with exactly four cards each, all eight impact statements, and the first group open.
 - This reduces the initial mobile scroll without hiding the main work-enabling needs. Desktop retains the two-column card grid.
+
+
+## 70. Separate commercial opportunity research
+- Added a separate research memo at docs/CUBA_DISTRIBUTION_OPPORTUNITY.md rather than inserting an unvalidated wholesale-business promise into the public Paintcoder story.
+- Core recommendation: start as a local B2B sales and demand-validation representative for an existing, licensed wholesaler; do not buy container inventory or act as an unlicensed TCP wholesaler.
+- The memo covers Decree 160/2026, Resolution 24/2026, Decree-Law 133/2026, Resolution 126/2026, U.S. sanctions/payment risks, product-niche selection, a 30-day no-inventory pilot, unit economics and risks.
