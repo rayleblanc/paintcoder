@@ -1,0 +1,23 @@
+name: Companion production smoke (one-off)
+
+on:
+  push:
+    branches:
+      - smoke/companion-production-20261215
+
+permissions:
+  contents: read
+
+jobs:
+  production-smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Check out smoke harness
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Send two bounded production Companion questions
+        run: node scripts/companion-production-smoke.mjs
