@@ -1498,3 +1498,10 @@ This is a permissions/connectivity inventory, not a review of private content. N
 - Mobile and desktop page scrapes confirmed route availability and image-source presence. Firecrawl generated screenshots, but the screenshot pixels were not independently inspected in this environment. Do not claim full visual inspection, keyboard/focus acceptance or physical Android acceptance. Structural CSS checks confirm desktop alternating image/text layout, mobile stacked chapter layout, native disclosures and horizontal snap gallery.
 - Five real documentary photographs remain unchanged. The portrait is not in the hero. The six narrative chapters and eight practical-needs cards each have contextual imagery. Five local photos and eight concept assets are represented in the page; the chapter 3 replacement brings documented Leonardo usage to 97 credits.
 - See `docs/CUBA_TRADE_INTERMEDIATION_RESEARCH_2026-12-15.md` for the separate Cuban wholesale/import opportunity research and recommended no-capital employment/service model.
+
+
+## 67. Post-deployment browser acceptance findings — 2026-12-15
+- After PR #66 deployment, a live browser run at 390 px found the navigation links could expand the page beyond the viewport. Added a mobile flex-wrap/min-width guard and a regression test.
+- The live browser requested the previous Leonardo home illustration and received HTTP 403 even though the merged source had moved to another generated asset. To avoid relying on that potentially unavailable CDN object, generated a replacement image (8 free Leonardo credits) and updated both language pages and regression tests.
+- The five documentary photos all returned HTTP 200. The image check also confirmed the hero contains no inline portrait. The Open Graph preview still uses the real portrait for social sharing.
+- Re-run the browser acceptance after this patch. It must open all six chapter disclosures and verify every image has a nonzero naturalWidth; also verify body/document scroll width does not exceed the viewport at 390 px and 1440 px.
