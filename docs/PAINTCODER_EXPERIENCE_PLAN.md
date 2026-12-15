@@ -13,7 +13,7 @@ The visitor experience should go beyond a static biography and a list of wallets
 Core promise:
 > This is a real person starting from a specific set of circumstances, working toward a more capable and independent future, and documenting what actually changes along the way.
 
-The story and experience are the means; practical help remains the central outcome. Do not turn the site into a business pitch or imply that Bvelt or any other project has already produced income unless documented.
+The story and experience are the means; practical help remains the central outcome. Bvelt is a separate product being built in parallel: it may appear as a concise, factual proof of active software work and a route for interested local-service businesses, but it must never turn Paintcoder into a Bvelt sales site. Describe Bvelt as **in production and actively developing/evolving**, not as finished. Never imply that Bvelt has produced income, customers, or business outcomes unless documented.
 
 ## 2. Experience model
 
@@ -66,6 +66,13 @@ Use a simple navigation and information architecture; avoid a maze of new pages.
 - No checkout or payment processor is implied unless separately verified and approved.
 
 The Companion is the connective host across these areas: it answers questions and points to the next useful step. It must not become the whole product.
+
+### A related product, not a fourth Paintcoder area — Bvelt
+- Bvelt (`https://bvelt.app/`) is a separate product for contractors and local service businesses.
+- Its status wording is **in production and actively developing**. Do not call it finished or imply every capability is complete.
+- A compact homepage section may explain what Bvelt is, link directly to the live product, and invite relevant business owners to make contact.
+- Paintcoder remains a personal support journey. Keep Bvelt's customer acquisition and business data separate from Paintcoder's support/contact records.
+- Do not invent customer counts, testimonials, revenue, case studies, product capabilities, or results. Use only current, verifiable product facts.
 
 ## 4. Narrative and positioning experiments
 
@@ -186,6 +193,7 @@ Implement in small, coherent slices. Keep the current site working and preserve 
 - [x] Organize the story into five short, navigable chapters in both languages, with in-page links and responsive styling.
 - [x] Add clear transitions from story to journey and practical needs through the chapter index and existing three-path navigation.
 - [x] Preserve fast loading, no autoplay, no blocking modal, and accessible navigation; the implementation adds no page-load AI request or blocking interaction.
+- [x] Add a compact bilingual Bvelt cross-link: identify it as a separate product in production, link to `bvelt.app`, and invite relevant local-service business owners to make contact without changing Paintcoder's personal-support purpose.
 
 ### E2 — Journey and proof of progress
 - [ ] Create a chronological journey view using existing publishing/admin capabilities where possible. (Existing `/wall` archive and D1 post publishing are the foundation; E1 improves homepage discovery.)
@@ -249,3 +257,5 @@ The owner can update the journey and respond to people from Android with low ban
 - 2026-12-15 — Release consolidation: PR #12 (E1 discovery) and PR #11 (C3 bounded AI cascade) were merged to `main`; main has zero open PRs. Cloudflare Worker version 95 is active at 100%, with the AI binding and `COMPANION_ENABLED=true`. No live AI inference has been sent yet; that remains a controlled verification step.
 
 - 2026-12-15 — E3 first slice: all eight EN/ES need cards now explain the practical capability each item could unlock and state key limitations/non-guarantees. Added responsive visual separation and regression tests. No prices, progress claims or guaranteed outcomes were introduced. PR #14 was merged to `main`; runs #113 and #114 passed, and the updated assets are active in Worker version 95 at 100%.
+
+- 2026-12-15 — Bvelt cross-link: added a bilingual homepage section and navigation anchor presenting Bvelt as a separate product in production and actively evolving. It links directly to `https://bvelt.app/` and routes interested contractors/local-service businesses to the existing private contact form. Copy explicitly keeps Paintcoder's personal-support purpose separate and makes no unverified customer/result claims. Regression tests cover both languages.
