@@ -481,3 +481,35 @@ Research objective: make it possible for a supporter to purchase food/essentials
 
 ### Next step
 - Build a private itemized essentials shortlist: food/household first (possible direct order through Supermarket23), then clothing/shoes through a local seller after confirming sizes and stock, followed by internet/data and power/equipment. Record current product link, price/date, delivery fee, payment method, stock status and owner-confirmed compatibility. No public price target until this list is verified.
+
+
+## 36. Launch conversion audit and direct grocery route — 2026-12-15
+
+### Public-site verification
+- Production checks confirmed the English and Spanish homepages, English and Spanish help pages, updates pages and transparency pages are served. The live sitemap lists 10 canonical URLs; `llms.txt` includes the public English/Spanish help routes and approved facts. `robots.txt` permits OAI-SearchBot and blocks GPTBot; this distinguishes search discovery from model-training crawling.
+- The Spanish homepage's first-screen actions previously lacked the direct equivalent of the English “Ways to help” CTA. Added a visible “Formas de ayudar” button linking to `/es/como-ayudar`.
+- Added Supermarket23 as a concrete direct grocery route in both help pages and the Companion's bilingual `ways` answer. Official help pages list delivery to Isla de la Juventud (up to one day after order approval), a published $7.52 delivery fee paid at checkout, and $50/$100/$150 gift cards shareable with family/friends in Cuba for independent purchases. The exact Nueva Gerona address, stock and final fee must still be checked at checkout. No test order has been placed; the store is independent and not a Paintcoder partner or endorsement.
+  - Store: https://www.supermarket23.com/
+  - Delivery zones: https://help.supermarket23.com/hc/en-us/articles/27257655367195-Delivery-Zones-and-Times
+  - Payment methods/gift cards: https://help.supermarket23.com/hc/en-us/articles/27256721082395-Payment-Options
+
+### Companion and owner administration
+- Production Worker `paintcoder` has `COMPANION_ENABLED=true`; secret bindings exist for Groq, Gemini and OpenRouter. The code's current Groq model ID `openai/gpt-oss-20b` and Gemini IDs `gemini-3.8-flash` / `gemini-3.5-flash-lite` are listed by current provider documentation. This validates model identifiers and secret-binding presence, not successful live inference; a controlled production-origin Companion response test remains pending.
+- Public `GET /admin/api/status` currently returns `setup_required: true`. The owner must complete the initial private admin setup (password and second factor) personally; do not create, request or store credentials in chat. Public visitor pages and the private admin setup are separate concerns.
+- Forminit `Paintcoder Contact` remains active/public/V1. Its only inbox item is the already cancelled and privately annotated QA submission; it is not a real visitor inquiry, donor, customer or lead. Owner notification delivery succeeded. No workflow runs are recorded; no auto-reply or automated personal response is claimed.
+
+### Acquisition measurement
+- The GA4 connector has an active account named Paintcoder, and Search Console has the Paintcoder URL-prefix property active. Properly scoped requests returned no rows for the last 14 days (GA4) and last 28 days (Search Console). This means there is not yet a usable measurement baseline; do not translate “no rows” into a definitive claim that nobody visited.
+- Unscoped analytics pulls included Bvelt and other properties. Never attribute those rows or impressions to Paintcoder. Future reports must scope the GA4 account and Search Console property explicitly.
+- Continue to measure qualified conversations, confirmed offers, delivered goods/services and verified financial support separately from impressions, followers and clicks.
+
+### Owner confirmation required before further public copy changes
+- The current public story describes software development as phone-first and says “no laptop.” Confirm current laptop availability and working condition before revising that statement or reprioritizing equipment needs. Do not guess or expose private details.
+- Public contact details should also be confirmed by the owner before changing structured data or publishing a different email address.
+
+### Next close-out order
+1. Complete owner-only admin setup; do not share credentials in chat.
+2. Run one controlled live Companion question from the public homepage and verify provider/fallback behavior without using a Preview URL that may bind to production D1.
+3. Confirm laptop status and the public contact address with the owner before changing factual copy.
+4. Verify this PR's CI, merge only after QA, then confirm the active 100% Cloudflare deployment. No production deployment is claimed before that verification.
+5. Verify the first scheduled nightly publishing run by actual platform IDs/URLs; the schedule is active but no recorded run exists yet.
