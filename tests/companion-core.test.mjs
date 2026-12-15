@@ -165,3 +165,16 @@ test("Cuba import and wholesale idea is secondary, exploratory and never present
   assert.match(response.reply, /solo una idea/i);
   assert.deepEqual(response.actions.map(action => action.href), ["/es/#contacto", "/es/como-ayudar"]);
 });
+
+
+test("visitor guide exposes the optional trade topic but never interrupts with an unsolicited popup", () => {
+  const source = readFileSync(new URL("../js/companion.js", import.meta.url), "utf8");
+  const knowledge = JSON.parse(readFileSync(new URL("../data/companion-knowledge.json", import.meta.url), "utf8"));
+  assert.match(source, /trade: 'Explore a possible trade collaboration'/);
+  assert.match(source, /trade: 'Explorar una posible colaboración comercial'/);
+  assert.match(source, /kind === 'opportunity' \|\| kind === 'trade'/);
+  assert.match(knowledge.answers.en.trade, /not an active import business/i);
+  assert.match(knowledge.answers.es.trade, /no un negocio de importación activo/i);
+  assert.doesNotMatch(source, /showProactive|pc-comp-proactive-open|labels\.proactive|addEventListener\('mouseout'/);
+  assert.ok(knowledge.rules.some(rule => /No unsolicited popup/.test(rule)));
+});

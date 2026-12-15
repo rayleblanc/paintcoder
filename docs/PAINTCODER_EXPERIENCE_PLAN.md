@@ -1559,3 +1559,10 @@ This is a permissions/connectivity inventory, not a review of private content. N
 - TikTok recovery post scheduled for 18:12 uses an existing 1024px Leonardo Android-phone concept image and has `isAigc=true`. At the latest Metricool check the provider state was `AWAITING_CONFIRMATION` with detailed status `Published:7719656895929272321`; treat as platform-reported published, but await final Metricool confirmation before claiming fully confirmed.
 - The HeyGen Video Agent video remains pending/rendering; do not publish or count a free allowance as consumed until completion and a successful status.
 - Previous 15:52 reel remains published on Facebook, Instagram, Pinterest, TikTok and YouTube.
+
+
+## 70. Companion presentation and optional trade topic — 2026-12-15
+- The trade/importer idea is now available as an optional topic inside the bilingual Companion chip list and its free-text intent. It remains absent from public-page marketing copy. The answer is explicitly exploratory, not an active import business, and does not promise stock, sales, customs, delivery or payment outcomes.
+- Removed the timed, scroll-depth and exit-intent invitation bubbles that previously prompted visitors to open the guide. The floating guide launcher remains visitor-initiated; no chat prompt overlays the page.
+- Styled the 404 and legacy redirect surfaces with the same navy/cobalt/teal/acid-lime design system.
+- Added regression coverage for the optional trade chip, bilingual answer and absence of unsolicited prompts.

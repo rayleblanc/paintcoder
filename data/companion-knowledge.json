@@ -271,7 +271,7 @@
     "Confirm shipping before anyone buys",
     "Personal support request, not a charity",
     "No LLM call on page load",
-    "One proactive invitation per session maximum",
+    "No unsolicited popup or proactive prompt; visitors open the guide only when they choose.",
     "Never recommend using a VPN, false location, borrowed identity or another person's payment account to bypass provider eligibility or legal restrictions. Distinguish technical access from account eligibility and payment/withdrawal capability."
   ],
   "answers": {
