@@ -197,6 +197,9 @@ test('bilingual homepage hero communicates independent work, small-business inte
   const knowledge = JSON.parse(readFileSync('data/companion-knowledge.json', 'utf8'));
   assert.match(knowledge.answers.en.story, /vibecoder/);
   assert.match(knowledge.answers.es.story, /vibecoder/);
+  assert.match(en, /jobTitle":"House painter and vibecoder/);
+  assert.match(es, /jobTitle":"Pintor de casas y vibecoder/);
+  assert.match(readFileSync('llms.txt', 'utf8'), /identifies as a vibecoder/);
   assert.doesNotMatch(en, /A PERSONAL APPEAL/);
   assert.doesNotMatch(es, /UNA PETICIÓN PERSONAL/);
   assert.ok(en.includes('https://www.instagram.com/paint_coder/'));
