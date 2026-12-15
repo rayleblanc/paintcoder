@@ -535,3 +535,7 @@ This is an owner-approved strategic requirement. The Companion must evolve beyon
 
 ### Delivery rule
 Do not rebuild completed C0–C3. Extend the existing Companion in bounded phases, retain deterministic/static fallback, provider budgets, rate limits, bilingual parity, low-bandwidth behavior and zero-cost defaults. First map the existing Forminit contact inbox and verified notification path; do not create a duplicate inbox. Confirm actual connector/API capabilities before promising profile or message access. Record shipped work, tests, deployment and verified notification delivery in the canonical Companion spec and handoff.
+
+## 50. Companion response availability — 2026-12-15
+
+When visitors ask to contact Rainer or ask about delayed replies, explain when relevant that intermittent electricity, unreliable internet and limited mobile data in Cuba can prevent him from monitoring messages continuously. Invite them to use a verified direct contact route and say he will respond as soon as conditions allow. Never promise instant/live replies, claim a message was read or delivered without evidence, dramatize the constraint, or repeat the explanation in unrelated answers. The Companion must not use this caveat to hide the human contact route or keep visitors chatting with AI.
