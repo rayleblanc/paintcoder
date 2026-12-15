@@ -97,3 +97,25 @@ test('contact form separates Bvelt business inquiries from personal support mess
   assert.ok(en.includes('action="https://forminit.com/f/ujh1gi1e8xa"'));
   assert.ok(es.includes('action="https://forminit.com/f/ujh1gi1e8xa"'));
 });
+
+
+test('private admin contact workflow keeps its JavaScript settings controls present', () => {
+  const html = readFileSync('admin/index.html', 'utf8');
+  const admin = readFileSync('js/admin.js', 'utf8');
+  for (const id of ['whatsapp', 'telegram', 'email', 'settings-form']) {
+    assert.match(html, new RegExp('id="' + id + '"'));
+  }
+  assert.match(html, /id="whatsapp" name="whatsapp"/);
+  assert.match(admin, /\\$\\('whatsapp'\\)\\.value/);
+});
+
+test('private inbox guidance documents manual replies and internal follow-up', () => {
+  const html = readFileSync('admin/index.html', 'utf8');
+  const docs = readFileSync('docs/CONTACT_SETUP.md', 'utf8');
+  assert.match(html, /bandeja privada de Forminit/);
+  assert.match(html, /No se publica nada automáticamente/);
+  assert.match(html, /notas privadas/);
+  assert.match(docs, /in_progress/);
+  assert.match(docs, /Bvelt business inquiry/);
+  assert.match(docs, /Replies are manual/);
+});
