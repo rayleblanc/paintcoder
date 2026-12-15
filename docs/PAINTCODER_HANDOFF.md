@@ -280,3 +280,11 @@ No outreach, purchases, personal disclosures, public media-kit release or owner-
 - Reddit rules vary by subreddit; read each rule set before posting. No mass cross-posting.
 - Hacker News Show HN is not a fundraiser channel and its guidelines prohibit AI-written/AI-edited submissions; reserve it for a substantive Bvelt/technical artifact authored by the owner, only if he can participate.
 - Sources and rationale are recorded in experience plan section 27. No outreach, application, partnership or purchase has occurred.
+
+
+## 28. Media kit and contact status — 2026-12-15
+- Internal bilingual media kit draft is in docs/PAINTCODER_MEDIA_KIT_DRAFT.md (commit e05504a68bae28458b2ab68ad4ca3898696bbfca). It is not public or approved for outreach. It contains short/long EN/ES copy, support routes, story angles, facts, photo permissions and owner review checklist.
+- Forminit has one active V1 public Paintcoder Contact form (ujh1gi1e8xa), no uploads and no allowed-domain restriction. Last 7 days: zero health warnings/errors; one QA test submission ("Hola") is cancelled, not a real inquiry. Owner notification email succeeded.
+- No visitor-facing auto-acknowledgement or automatic personal reply is evidenced in current Forminit activity; the form has a workflow but no workflow runs. Companion covers FAQs; personal matters go to the owner through the existing form. Do not create another inbox or auto-impersonate Rainer.
+- Potential next step after owner review: inspect whether Forminit's existing free workflow can send a neutral receipt acknowledgement and/or a compact owner digest. Do not change allowed_domains on the live form without owner approval.
+- No media kit outreach, application, partnership request or personal message has been sent.
