@@ -61,3 +61,27 @@ for (const page of pages) {
     assert.match(html, page.language === 'es' ? /Si tienes un negocio de servicios locales/ : /If you run a contracting or local service business/);
   });
 }
+
+
+test('homepage payment guidance matches the only published crypto routes', () => {
+  const en = readFileSync('index.html', 'utf8');
+  const es = readFileSync('es/index.html', 'utf8');
+  assert.match(en, /Bitcoin \(BTC\) on the Bitcoin network or USDT on BNB Smart Chain \(BEP-20\)/);
+  assert.match(es, /Bitcoin \(BTC\) por la red Bitcoin o USDT por BNB Smart Chain \(BEP-20\)/);
+  assert.doesNotMatch(en, /USDC/);
+  assert.doesNotMatch(es, /USDC/);
+  assert.match(en, /href="\/ways-to-help#money-options"/);
+  assert.match(es, /href="\/es\/como-ayudar#money-options"/);
+});
+
+test('bilingual help pages expose clearly labeled BTC and USDT wallets at a stable anchor', () => {
+  for (const path of ['ways-to-help.html', 'es/como-ayudar.html']) {
+    const html = readFileSync(path, 'utf8');
+    assert.match(html, /id="money-options"/);
+    assert.match(html, /Bitcoin \(BTC\)/);
+    assert.match(html, /Tether \(USDT\)/);
+    assert.match(html, /BNB Smart Chain/);
+    assert.match(html, /BEP-20/);
+    assert.match(html, /data-wallet-address/);
+  }
+});
