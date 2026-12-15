@@ -23,6 +23,7 @@ test("matches English and Spanish intents", () => {
   assert.equal(matchCompanionIntent("USDT BEP-20", intents), "crypto");
   assert.equal(matchCompanionIntent("Why is Upwork blocked in Cuba?", intents), "access");
   assert.equal(matchCompanionIntent("¿Necesito VPN para usar Stripe desde Cuba?", intents), "access");
+  assert.equal(matchCompanionIntent("Is Firebase available in Cuba?", intents), "access");
   assert.equal(matchCompanionIntent("quiero leer tu historia", intents), "story");
   assert.equal(matchCompanionIntent("quiero escribirte", intents), "contact");
   assert.equal(matchCompanionIntent("How can I help?", intents), "ways");
