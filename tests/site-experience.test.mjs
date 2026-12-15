@@ -290,7 +290,9 @@ test('bilingual story chapters are scannable, illustrated and preserve the five 
     const hs = html.indexOf('<header class="help-hero">');
     const he = html.indexOf('</header>', hs);
     const hero = html.slice(hs, he);
-    assert.ok(!hero.includes('/assets/photos/') && !hero.includes('cdn.leonardo.ai'));
+    assert.ok(hero.includes('/assets/photos/03-paint-shirt.jpg'));
+    assert.ok(!hero.includes('/assets/photos/01-stone-floor.jpg'));
+    assert.ok(!hero.includes('cdn.leonardo.ai'));
     for (const photo of ['01-stone-floor.jpg','02-interior-scaffold.jpg','03-paint-shirt.jpg','04-roof-by-the-water.jpg','05-phone.jpg']) {
       assert.ok(html.includes('/assets/photos/' + photo));
     }
