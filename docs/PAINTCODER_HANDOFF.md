@@ -258,3 +258,11 @@ All are hypotheses, not proof of audience demand. Test one or two at a time; doc
 6. Finish an owner-confirmed itemized budget before setting a new public goal or progress bar.
 
 No outreach, purchases, personal disclosures, public media-kit release or owner-voice messages are authorized by this strategy alone.
+
+
+### Current implementation slice — PR #36
+- Branch: experience/universal-life-hero; PR #36 targets main.
+- Implements the universal-life hero in both languages, the deterministic Companion ways-to-participate route, human-vs-automation wording, grounded AI guardrails, and corrected machine-readable public facts.
+- Corrected a material llms.txt inconsistency: it previously mentioned USDC, while the public site supports only BTC native and USDT BEP-20.
+- Added regression coverage for EN/ES hero copy, ways intent/navigation, personal reply expectations and machine-readable wallet routes.
+- Status at handoff: PR open; final QA is running. Not merged or production-verified yet. Merge only after green QA, then verify Cloudflare deployment at 100% and live bilingual pages.
