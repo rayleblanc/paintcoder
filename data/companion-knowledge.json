@@ -50,7 +50,27 @@
       "painter",
       "historia",
       "quién",
-      "dónde"
+      "dónde",
+      "vpn",
+      "restricted country",
+      "platform blocked",
+      "blocked in cuba",
+      "stripe",
+      "upwork",
+      "ai studio",
+      "google ai studio",
+      "access to work",
+      "payment access",
+      "restricciones",
+      "bloqueado",
+      "bloqueadas",
+      "plataformas de empleo",
+      "stripe",
+      "upwork",
+      "ia",
+      "inteligencia artificial",
+      "acceso a pagos",
+      "cobrar"
     ],
     "needs": [
       "need",
@@ -126,11 +146,12 @@
     "Confirm shipping before anyone buys",
     "Personal support request, not a charity",
     "No LLM call on page load",
-    "One proactive invitation per session maximum"
+    "One proactive invitation per session maximum",
+    "Never recommend using a VPN, false location, borrowed identity or another person's payment account to bypass provider eligibility or legal restrictions. Distinguish technical access from account eligibility and payment/withdrawal capability."
   ],
   "answers": {
     "en": {
-      "story": "Rainer is 36 and lives in Nueva Gerona, Isla de la Juventud, Cuba. He paints houses to support himself and teaches himself software development mainly from an Android phone; he currently has no computer available for development. Like many people, he hopes to have a home of his own, build a family and live with greater stability and dignity. Paintcoder shares that real journey and invites voluntary participation; it is not a registered charity.",
+      "story": "Rainer is 36 and lives in Nueva Gerona, Isla de la Juventud, Cuba. He paints houses to support himself and teaches himself software development mainly from an Android phone; he currently has no computer available for development. Like many people, he hopes to have a home of his own, build a family and live with greater stability and dignity. Paintcoder shares that real journey and invites voluntary participation; it is not a registered charity. He also faces country-specific barriers: Upwork explicitly excludes people located in Cuba; Stripe lists Cuba among prohibited/high-risk jurisdictions; and Google's published availability lists exclude Cuba from Google AI Studio and the Gemini API. Some websites may require a VPN to reach, but a VPN does not change eligibility, legal restrictions, verification, billing or withdrawal rules. A cousin paid for Bvelt's domain and helped with an initial Stripe setup, but the account is not Rainer's: he has no dashboard or settings access and cannot independently verify payments. He is seeking compliant work and payment routes that he can control himself.",
       "needs": "Practical needs include food, groceries, clothing, shoes, mobile data, a router, reliable regular access to a capable laptop or desktop PC, monitor, RAM, SSD/HDD, compatible parts, portable power and solar charging, local mobility and everyday essentials. Rainer currently has no computer available for software development and works mainly from an Android phone. Financial help, a direct local purchase, a useful item, repair, advice, expertise, an introduction, an opportunity or sharing can all be useful. Confirm the exact need and delivery before buying or shipping.",
       "shipping": "Please contact Rainer before buying or sending anything. Confirm the exact item, carrier, battery rules, customs, total cost and final delivery to the Isle of Youth. Recipient details are shared privately; no home address is published.",
       "crypto": "Bitcoin is accepted on the native Bitcoin network only. USDT is accepted on BNB Smart Chain (BEP-20) only. BTC address: bc1q39rtf7w2jm5c2ttag28rykxvgt6p6l4q86etqj. USDT address: 0x533Fb6fb014421852184DB97e6b6E5Ae2f08D207. Verify the asset, network and full address before sending; transfers are generally irreversible.",
@@ -138,7 +159,7 @@
       "ways": "There is no single right way to participate. You can help financially through the exact public routes, arrange a verified local purchase in Cuba, offer food, clothes, shoes, data, equipment, a repair or service, share expertise, make an introduction, suggest an opportunity, ask a question or share the story. There is no minimum and no pressure. Only confirmed receipts and delivered goods or services count as support. A direct grocery option is Supermarket23: its official help pages list delivery to Isla de la Juventud, a published $7.52 delivery fee paid at checkout, and $50, $100 or $150 gift cards that can be shared with family or friends in Cuba for independent purchases. Confirm the Nueva Gerona address, stock and final fee before paying; Paintcoder has not placed a test order."
     },
     "es": {
-      "story": "Rainer tiene 36 años y vive en Nueva Gerona, Isla de la Juventud, Cuba. Pinta casas para mantenerse y aprende desarrollo de software por su cuenta principalmente desde un móvil Android; actualmente no tiene una computadora disponible para desarrollar. Como tantas personas, espera tener una casa propia, formar una familia y vivir con más estabilidad y dignidad. Paintcoder comparte ese camino real e invita a participar voluntariamente; no es una organización benéfica registrada.",
+      "story": "Rainer tiene 36 años y vive en Nueva Gerona, Isla de la Juventud, Cuba. Pinta casas para mantenerse y aprende desarrollo de software por su cuenta principalmente desde un móvil Android; actualmente no tiene una computadora disponible para desarrollar. Como tantas personas, espera tener una casa propia, formar una familia y vivir con más estabilidad y dignidad. Paintcoder comparte ese camino real e invita a participar voluntariamente; no es una organización benéfica registrada. También enfrenta barreras específicas por país: Upwork excluye expresamente a personas ubicadas en Cuba; Stripe incluye a Cuba entre las jurisdicciones prohibidas o de alto riesgo; y las listas publicadas por Google no incluyen a Cuba entre las regiones disponibles para Google AI Studio y la API de Gemini. Algunas páginas pueden requerir una VPN para abrir, pero una VPN no cambia la elegibilidad, las restricciones legales, la verificación, la facturación ni las reglas para retirar fondos. Un primo pagó el dominio de Bvelt y ayudó a hacer posible una configuración inicial de Stripe, pero la cuenta no es de Rainer: no tiene acceso al panel ni a la configuración y no puede verificar los pagos de forma independiente. Está buscando vías legales de trabajo y cobro que pueda controlar por sí mismo.",
       "needs": "Las necesidades prácticas incluyen comida, compras básicas, ropa, zapatos, datos móviles, router, acceso regular a una laptop o PC de escritorio capaz, monitor, RAM, SSD/disco duro, piezas compatibles, energía portátil y carga solar, movilidad local y artículos cotidianos. Rainer actualmente no tiene una computadora disponible para desarrollar software y trabaja principalmente desde un móvil Android. También puede ayudar una aportación económica, una compra local directa, un artículo útil, una reparación, un consejo, conocimientos, un contacto, una oportunidad o compartir la página. Confirma la necesidad y la entrega antes de comprar o enviar.",
       "shipping": "Contacta con Rainer antes de comprar o enviar algo. Hay que confirmar el artículo exacto, la agencia, las reglas para baterías, aduana, coste total y entrega final en la Isla de la Juventud. Los datos del destinatario se comparten en privado; no se publica una dirección particular.",
       "crypto": "Bitcoin se acepta únicamente en la red Bitcoin nativa. USDT se acepta únicamente en BNB Smart Chain (BEP-20). Dirección BTC: bc1q39rtf7w2jm5c2ttag28rykxvgt6p6l4q86etqj. Dirección USDT: 0x533Fb6fb014421852184DB97e6b6E5Ae2f08D207. Verifica el activo, la red y la dirección completa antes de enviar; las transferencias suelen ser irreversibles.",
