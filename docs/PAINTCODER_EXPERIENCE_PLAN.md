@@ -138,6 +138,47 @@ The goal is not to maximize time-on-site. The goal is to help the right visitor 
 - Do not expose private messages or visitor emails in public updates.
 - No public profiles, likes, follower counts, endless feed, public comment wall, or social-network mechanics in this strategy.
 
+## 8A. Visitor-centered participation — meaningful help, not social networking
+
+Paintcoder has one primary outcome: **receive real, useful support that improves the owner's living and working conditions**. The visitor experience is a strategic means to earn understanding, trust and voluntary action; it must never replace that outcome.
+
+Treat the visitor as a participant in a human exchange, not as a wallet or a conversion metric. Someone in Russia, Europe, North America or elsewhere may arrive with money, crypto experience, professional knowledge, a useful contact, a practical idea, time, or only curiosity. Every honest form of help is welcome, but the site should make the financially useful path easy to find for visitors who are ready and able to contribute.
+
+Design for these visitor outcomes:
+- **Understand:** quickly see who the owner is, what is difficult, what is being built, what is needed, and what is verifiably true.
+- **Contribute in their own way:** offer money/crypto, equipment, a useful contact, advice, an opportunity, a thoughtful conversation, or a share.
+- **Feel respected:** no guilt, pressure, fake intimacy, public donor ranking, forced account, or demand for recognition.
+- **See the consequence:** return to a concise, evidence-based journey update and understand what changed, what did not, and what remains.
+- **Choose to return:** make the experience worth remembering through honest progress and a genuine human exchange, not engagement tricks. A visitor who cannot contribute today may choose to help financially later; never pressure or track them personally to produce that outcome.
+
+### Audience and positioning
+- Primary reach: English-speaking markets and Europe, including people with disposable income, crypto holders, retirees, professionals, builders and globally minded individuals. Do not assume every visitor is wealthy or crypto-literate.
+- English is the principal acquisition language; Spanish remains fully supported. Keep the language plain, internationally understandable and culturally respectful.
+- Make crypto routes credible to experienced users: exact asset, chain, address, irreversible-transfer warning, copy/manual fallback, and clear statement that a displayed address is not proof of receipt.
+- Build trust for financially capable visitors through evidence, transparent needs, clear logistics, credible owner communication and visible follow-through—not luxury styling, inflated claims or manufactured urgency.
+- Do not target or segment people using sensitive traits, inferred wealth, nationality stereotypes or personal financial profiling.
+
+### Practical participation ladder
+Offer a small number of clear actions in the context where they make sense:
+1. **Financial support** — the primary conversion path; make priority needs and verified BTC / USDT routes easy to reach without hiding them behind chat.
+2. **Practical support** — equipment or goods only after owner confirmation of compatibility, transport, customs and last-mile feasibility.
+3. **Knowledge and opportunity** — a useful idea, professional advice, introduction, work opportunity or feedback, including help relevant to Bvelt when the visitor independently chooses that route.
+4. **Conversation** — a private question or thoughtful message through the existing contact path / Companion. It is a human connection, not a public discussion product.
+5. **Sharing and returning** — share the story or revisit meaningful updates. Never imply this is equivalent to money received.
+
+The Companion should act as a calm bilingual host: understand the visitor's question, explain relevant facts, offer the most useful next step, and leave room for the visitor to decide. It may explain that non-financial help is welcome, but must not divert a financially ready visitor away from the clear contribution path. It must not flatter, guilt, emotionally profile, simulate friendship, or congratulate someone for a contribution. No persistent visitor profile or cross-session persuasion.
+
+### Conversion discipline
+- Keep a clear, visible primary financial-support CTA and exact wallet/help destination on key pages. Non-financial actions are additional paths, not a replacement for the project's objective.
+- Make needs concrete: what the item/resource enables, why it is prioritized, what is compatible, what is unknown, and how to contact the owner before purchase/shipping.
+- Explain the personal story without reducing it to hardship. Show active work and Bvelt as a separate product in production, not as proof of revenue or success.
+- Use trust signals that can be verified: authentic owner-approved photos, dated updates when known, real milestones, transparent ledger entries and responsive private contact.
+- Measure progression from qualified visit to useful action, contact, verified contribution and repeat visit when possible. Do not optimize for chat volume, time-on-site, raw wallet copies or clicks alone.
+- A conversation, wallet copy, form submission, share click or return visit is not a donation. Report actual received support only when confirmed.
+
+### Scope boundary
+This is a focused personal-support experience, **not a social network**. Keep the existing private contact route, Companion, chronological journey and transparency ledger. Do not add public profiles, follower counts, likes, public comments, donor leaderboards, direct messaging between visitors, public chat rooms, streaks, points, badges, gamification, or an endless feed. Do not add a feature unless it measurably improves trust, understanding, practical help or completed contributions.
+
 ## 9. Measurement and learning
 
 Prefer privacy-conscious aggregate measurements. Measure useful outcomes, not vanity.
@@ -205,9 +246,9 @@ Implement in small, coherent slices. Keep the current site working and preserve 
 ### E3 — Explore possibilities
 - [x] Explain what each of the eight current needs enables, which practical limitation it addresses, and what it does not guarantee; keep the explanation bilingual and understandable without JavaScript.
 - [x] Add two lightweight bilingual native `<details>` explainers: how laptop, power, solar and connectivity complement each other; and how phone, local mobility and essentials support day-to-day stability. Both work without JavaScript and avoid prices, forecasts or guarantees.
-- [ ] Scenarios must be labeled illustrative, not forecasts or guarantees.
+- [x] Scenarios are labeled illustrative, not forecasts or guarantees; the two shipped explainers contain no forecasts, prices or guarantees.
 - [ ] Avoid calculators that invent equipment prices, shipping costs, or income outcomes.
-- [ ] Ensure the page remains understandable without JavaScript.
+- [x] Ensure the page remains understandable without JavaScript; both native `<details>` explainers work without JavaScript.
 
 ### E4 — Participation and conversion
 - [ ] Make all support paths discoverable from relevant story and journey contexts.
@@ -222,6 +263,15 @@ Implement in small, coherent slices. Keep the current site working and preserve 
 - [ ] Compare the ambitious positioning against a direct stability-and-work headline if traffic allows.
 - [ ] Remove features that add friction or maintenance without helping understanding or support.
 - [ ] Revisit the roadmap from evidence, not trend-chasing.
+
+## 10A. Delivery closure and anti-loop rules
+
+- The owner’s objective is to get Paintcoder finished and receiving real support, not to maintain an indefinitely expanding roadmap. Work in short, outcome-based slices and prefer closing the current release over adding another feature.
+- When a slice ships, update its checklist to `[x]`, record the PR/commit, QA result and active production deployment in this plan and `AGENTS.md`, and remove obsolete next-step wording. A completed task must not remain listed as upcoming.
+- Do not reopen completed work for cosmetic preference or speculative improvements. Reopen only for a reproducible defect, security/privacy issue, materially broken conversion path, or explicit owner request.
+- No new phase, parallel strategy document, redesign or dependency unless it directly improves credibility, discovery, support conversion, owner operations or SEO/GEO reach and has a bounded acceptance test.
+- Keep one prioritized backlog. Finish, test, merge to `main`, verify production and close it before starting another material slice. Do not leave abandoned PRs or branches as a substitute for completion.
+- Track remaining work as **release blockers**, **high-value completion items**, or **later/optional**. Once blockers and high-value items are closed, declare the current site complete; future work becomes maintenance and evidence-led iteration, not an endless launch phase.
 
 ## 11. Non-goals
 
@@ -364,3 +414,14 @@ These request totals are not visitor counts. Google InspectionTool, Bingbot, cur
 - Added two bilingual, native HTML disclosure explainers immediately after the practical-needs list. They connect the individual needs into understandable pathways without adding calculators, prices, forecasts, AI calls or external dependencies.
 - The explainers are readable with JavaScript disabled, keyboard-operable through native `<details>`, responsive, and clearly labeled as illustrative rather than predictions or guarantees.
 - Regression coverage verifies both languages, both disclosures, the no-guarantee language and the key equipment relationships.
+
+
+## 14. Visitor experience strategy and release discipline — decision recorded
+
+- The visitor is a participant in a human exchange, not merely a donor prospect. Financial support remains the primary objective; conversation, ideas, practical help, useful contacts, opportunities and sharing are valid additional forms of support.
+- The target reach remains English-speaking markets and Europe, with particular relevance to crypto holders, financially capable individuals, retirees and professionals. Do not stereotype or infer an individual's wealth; make the financial route clear and trustworthy for those ready to use it.
+- The Companion is a calm bilingual host that helps visitors understand, ask, explore and choose a useful next step. It is not a persuasion engine, simulated friend, social network or substitute for the visible financial-support path.
+- A satisfying, respectful experience may make someone remember Paintcoder and return when they are able to help financially. Treat this as a possible natural result, never as a behavioral manipulation target.
+- Scope stays bounded: no public profiles, likes, follower counts, public chat, donor rankings, gamification or endless feed. Prioritize credibility, meaningful participation, completed contributions, owner response and evidence-based updates.
+- Delivery anti-loop rule: every completed slice is checked off and recorded with its commit, CI and production deployment. Do not reopen completed tasks absent a reproducible defect or explicit owner request. Once release blockers and high-value completion items are closed, declare the current site complete and move to maintenance.
+
