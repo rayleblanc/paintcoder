@@ -434,3 +434,40 @@ These request totals are not visitor counts. Google InspectionTool, Bingbot, cur
 - Cloudflare Production Worker `paintcoder`: created secret bindings `COMPANION_GROQ_API_KEY`, `COMPANION_GEMINI_API_KEY` and `COMPANION_OPENROUTER_API_KEY` with empty values. They are safe slots, not configured provider credentials; the Companion continues to use the built-in Workers AI fallback until real keys are pasted into Cloudflare Secrets. No API key values were supplied, viewed or committed.
 - Cloudflare confirms the secret update produced a 100% deployment: Worker version `2c7e1803-9bd8-4a00-a232-507bdebca21a`, deployment `f990aa25-8ddd-4e3f-b4be-de996a7f568d`, created 2026-12-15 02:16:55 UTC. The active version still needs its normal post-release smoke check; do not infer that external providers are active.
 - GitHub docs commits: experience plan `f47517c78f177fd642b41226c29e02c419c798c0`; AGENTS `af16f177a1032d362dd67dd7b693a226224e2cf5`; Companion spec `fe25e2a967eddf9f61f1b43d293f5ce905a68fa1`. The latest QA run was still in progress at handoff; record its final outcome after it completes.
+
+
+## 16. Product-intent discovery — reach people already researching needed items
+
+### Strategic decision
+Paintcoder must not rely only on searches from people explicitly looking to donate. Also reach people already researching or buying categories that overlap with the owner's verified practical needs: laptops, mobile phones, portable power stations (including EcoFlow-type devices), solar/power accessories, electric bicycles or mopeds where relevant, and crypto contribution methods. A person comparing a laptop for themselves may naturally recognize the opportunity to help someone else obtain a compatible one. This is a discovery bridge, not a guilt tactic or a claim that every shopper should buy two.
+
+### Search-intent clusters
+- **Direct support intent:** help someone in Cuba, support an independent developer, send a laptop/phone, Bitcoin or USDT contribution, transparent personal support.
+- **Product research intent:** best laptop for software development / low-power work; reliable smartphone; portable power station for laptop and connectivity; solar-compatible power setup; practical electric mobility. Use only topics connected to a real, owner-confirmed need.
+- **Gift / duplicate-purchase intent:** buy a laptop for someone else, meaningful practical gift, donate a used/refurbished laptop, gift a phone or power station. Explain how to offer an item or fund a confirmed need without implying that a purchase or shipment is automatically feasible.
+- **Crypto intent:** how to support with Bitcoin or USDT, correct network/asset, wallet safety and transparent receipt confirmation.
+
+### Landing-page and content rules
+- Build a small number of substantive, bilingual (English-first with Spanish parity) need pages or sections, not hundreds of SEO doorway pages. Each must answer a genuine search question and link to the main story, the exact verified need, practical support route and financial contribution route.
+- For each item category, state: why it matters; the actual minimum/compatible specifications; acceptable alternatives (new/used/refurbished only if owner-approved); what is known vs unknown; delivery, customs, compatibility and last-mile limitations; and how to ask before buying or shipping.
+- Make it natural for a visitor who was already shopping to consider helping: “If you're already comparing one for yourself, you can also help fund or source a compatible one for this project.” Use calm optional language; no guilt, artificial urgency, “buy two” pressure, fake scarcity or implication that a purchase is expected.
+- Keep the primary financial-support CTA visible. A visitor may contribute the cost, offer a compatible item, connect a supplier, or ask a question. Do not route a financially ready visitor into unnecessary chat.
+- Never present Paintcoder as an online store, product review publisher, affiliate site or reseller. No product checkout, invented product prices, fabricated reviews, unsupported recommendations, affiliate links or Product structured data suggesting items are for sale by Paintcoder.
+- Do not publish product-specific landing content until the need, specification and logistics have been confirmed by the owner. Do not imply direct shipment to Cuba is possible without checking current carrier, customs and delivery feasibility. Prefer funding/locally feasible acquisition when direct delivery is uncertain.
+
+### SEO and GEO execution
+- Research actual query language for the English-speaking market and relevant European markets; use Search Console, Bing Webmaster tools and available analytics/connectors where authorized. Separate informational, comparison, gifting, direct-support and crypto intents.
+- Use descriptive titles/H1s, concise answer-first introductions, clear entity naming, internal links, canonical URLs, hreflang, XML sitemap and accurate Open Graph metadata. Preserve existing technical SEO; do not change canonical or locale behavior casually.
+- Make pages easy for search engines and answer engines to cite: original first-hand context, explicit owner-approved facts, concrete specifications, dates where known, short direct answers, transparent unknowns, author/owner identity and links to primary evidence.
+- Use appropriate structured data only when it truthfully describes the page (for example Article, BreadcrumbList, Person/Organization where justified). Do not mark Paintcoder as a merchant, invent ratings/reviews, or use schema as a ranking trick.
+- GEO means making facts extractable and attributable by answer engines, not keyword stuffing or claiming guaranteed AI visibility. Keep a consistent English/Spanish entity description and source-of-truth facts across site, sitemap and public profiles.
+- Track organic impressions/clicks and query groups, qualified contact/offer, confirmed contributions and repeat supporters separately. Product-page traffic, rankings, impressions, wallet copies and Companion chats are not contributions.
+
+### Bounded rollout / anti-loop
+1. First confirm the owner-approved item list, priority order, specs and delivery constraints.
+2. Create one reusable need-page template and publish only the highest-priority 2–3 item categories that have enough verified facts.
+3. Add contextual links from the main story, needs section and Companion; maintain one obvious financial-support route.
+4. Verify crawlability, canonical/hreflang, sitemap, mobile/low-bandwidth rendering and Search Console/Bing discovery.
+5. Review query and conversion evidence after a meaningful data window. Keep, revise or remove pages based on evidence; do not create an endless content calendar.
+6. Close this rollout when the small set of pages is indexed, fact-checked and connected to working support/contact flows. Further content is maintenance, not a new launch phase.
+
