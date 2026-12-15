@@ -1208,3 +1208,10 @@ The owner explicitly rejects a rigid posting timetable. The weekly automation is
 - HeyGen Free allowance checked 2026-12-15: 3/3 video generations remaining. The previously drafted faceless Paintcoder story still requires explicit script approval before generation; no paid credits or upgrade.
 - Confirmed new Facebook post: `847820485088678_122156853231160573`, explaining that electricity, internet and mobile-data constraints can delay replies. This confirms publication only, not reach or engagement.
 - Automation `6b20be78898c81919a4cbfa701bfc4cf` was updated to treat the weekly run as a safety net, prioritize reviewed short-form video, and allow ad-hoc publishing. Next check remains 2026-12-16 19:00 America/Havana.
+
+
+## 36. Companion reply expectations shipped; next implementation baseline — 2026-12-15
+
+The visitor Companion's English/Spanish contact answers and local browser fallback now explain that power cuts, intermittent internet and limited mobile data can prevent continuous message monitoring. The visitor is directed to the private contact form and told that Rainer will reply as soon as conditions allow; no instant reply is promised. Reply-delay wording is included in deterministic contact intent matching and the AI system policy. PR #51 merged as `33883c7f85a3956fab50e3c110e48f6bd79affef`; QA passed and Cloudflare Worker v191 is deployed at 100% traffic.
+
+The next Companion work is C6–C10, which remain open. The current public knowledge JSON is not a private owner memory or provenance system. D1 has no owner profile/source-consent ledger tables. The existing Forminit Contact form is active; a self-test notification was confirmed in Forminit activity and Gmail, but it is not an independent visitor test. Forminit has no recent delivery warnings, so do not create duplicate notification paths. Dedicated handoff queue/deduplication, visitor opt-in continuity, opportunity intelligence and privacy-safe outcome analytics remain unimplemented.
