@@ -15,9 +15,11 @@ for (const [path, marker] of [
 async function request(message, options = {}) {
   const headers = {
     "Content-Type": options.contentType || "application/json",
-    Origin: options.origin || BASE,
     "CF-Connecting-IP": options.ip || "198.51.100.20"
   };
+  if (!options.omitOrigin) headers.Origin = options.origin || BASE;
+  if (options.referer) headers.Referer = options.referer;
+  if (options.fetchSite) headers["Sec-Fetch-Site"] = options.fetchSite;
   return fetch(endpoint, {
     method: options.method || "POST",
     headers,
@@ -51,6 +53,11 @@ assert(unknownBody.intent === "unknown" && unknownBody.degraded === true, "Unkno
 
 const rejectedOrigin = await request("bitcoin", { origin: "https://attacker.example", ip: "198.51.100.23" });
 assert(rejectedOrigin.status === 403, "Cross-origin request must be rejected; got " + rejectedOrigin.status);
+
+const sameOriginWithoutOrigin = await request("bitcoin", { omitOrigin: true, referer: BASE + "/", fetchSite: "same-origin", ip: "198.51.100.29" });
+assert(sameOriginWithoutOrigin.status === 200, "Same-origin browser request without Origin but with same-origin Referer must pass; got " + sameOriginWithoutOrigin.status);
+const crossOriginWithoutOrigin = await request("bitcoin", { omitOrigin: true, referer: "https://attacker.example/", fetchSite: "cross-site", ip: "198.51.100.30" });
+assert(crossOriginWithoutOrigin.status === 403, "Cross-origin request without Origin must still be rejected; got " + crossOriginWithoutOrigin.status);
 
 const wrongContentType = await request("bitcoin", { contentType: "text/plain", ip: "198.51.100.24" });
 assert(wrongContentType.status === 415, "Non-JSON request must be rejected; got " + wrongContentType.status);
