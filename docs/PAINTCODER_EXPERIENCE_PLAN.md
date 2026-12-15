@@ -1552,3 +1552,10 @@ This is a permissions/connectivity inventory, not a review of private content. N
 - Added the 2026 stylesheet and shared responsive editorial rules to all six legacy public routes (English/Spanish updates, transparency and ways-to-help). Updated their browser theme color to the current palette.
 - Added a separate bilingual Companion intent for the Cuba importer/wholesale/resale idea. It is explicitly exploratory, not an active business or core Paintcoder objective; no inventory, container financing, customs handling or delivery promises. The bot directs real inquiries to Rainer and requires independent legal, payment and logistics checks.
 - Added automated regression tests for portrait selection, visible home goal, shared page stylesheet, journey-card contrast and the new secondary trade intent. Await CI and live browser visual acceptance before merging/deploying.
+
+
+## 73. Confirmed social publication results — 2026-12-15
+- 18:05 real-photo post: Facebook, Instagram and Pinterest show `PUBLISHED`. Instagram succeeded with the direct production photo URL. TikTok rejected that 1400×1195 image because its dimensions exceeded the platform limit.
+- TikTok recovery post scheduled for 18:12 uses an existing 1024px Leonardo Android-phone concept image and has `isAigc=true`. At the latest Metricool check the provider state was `AWAITING_CONFIRMATION` with detailed status `Published:7719656895929272321`; treat as platform-reported published, but await final Metricool confirmation before claiming fully confirmed.
+- The HeyGen Video Agent video remains pending/rendering; do not publish or count a free allowance as consumed until completion and a successful status.
+- Previous 15:52 reel remains published on Facebook, Instagram, Pinterest, TikTok and YouTube.
