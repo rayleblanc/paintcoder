@@ -1,4 +1,6 @@
-# Paintcoder — operating and distribution strategy
+# Paintcoder — historical operating and distribution summary
+
+> **Superseded:** retain this file for historical context only. `AGENTS.md` and `docs/PAINTCODER_EXPERIENCE_PLAN.md` are the canonical mission and strategy. For current donor/SEO/GEO research use `docs/SEO_GEO_DONOR_RESEARCH.md`. If this summary conflicts with those files, follow the canonical documents and do not revive old targets, schedules or approval rules.
 
 ## North-star objective
 Help Rainer improve his real living and working conditions in Nueva Gerona, Isla de la Juventud, Cuba, through practical in-kind support, verified financial help when a workable route exists, and wider reach. Support should be a bridge toward greater self-reliance, not a promise that a gift guarantees income or success.
