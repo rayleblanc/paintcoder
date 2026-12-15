@@ -467,7 +467,7 @@ The Windsor connector confirmed all five publications. The Pinterest URLs are re
 ### Connector state correction
 - Pinterest Organic is now connected in Windsor.ai as account rainerblanco; the existing board 677721512615894651 was used successfully.
 - Facebook Organic remains connected as Things I Think, account 847820485088678.
-- The daily publishing automation Publicar Paintcoder cada noche is active and configured for two Facebook posts plus three Pinterest Pins per execution. Its history had no recorded run at the time checked. Recheck its actual run records and avoid duplicate content.
+- The daily publishing automation Distribución semanal Paintcoder is active and configured for two Facebook posts plus three Pinterest Pins per execution. Its history had no recorded run at the time checked. Recheck its actual run records and avoid duplicate content.
 - Canva remains available for editable creative assets, but the first campaign used authentic existing site photographs; no AI-generated images were needed.
 - Do not publish to YouTube, Instagram, LinkedIn, Threads or TikTok until the intended Paintcoder account is connected and verified.
 - Publishing success means a connector-confirmed platform ID/URL. It does not mean a post was seen or generated help.
