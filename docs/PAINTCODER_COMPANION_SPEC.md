@@ -321,7 +321,7 @@ The Companion supports Paintcoder's primary objective—real financial and pract
 
 - Ask/answer only what helps the visitor understand the story, needs, evidence, logistics or ways to help.
 - Keep one clear next step at a time. Offer financial support when contextually appropriate and always make it easy to reach; offer advice, contacts, practical help, conversation or sharing when those fit better.
-- Never use guilt, emotional profiling, fake closeness, artificial urgency, donor praise, gamification or persistent persuasion.
+- The Companion may explain the genuine positive meaning of helping and the satisfaction of making a difference. Never use guilt, personal vulnerability profiling, fake closeness, artificial urgency, premature donor praise, gamification or persistent persuasion. Any acknowledgement must be truthful, optional and based on verified support.
 - The Companion is not a social network, public forum or public messaging system. Existing private contact and chronological journey remain the human interaction layer.
 - A wallet copy, chat, click, form submission or share is not a received contribution. Only confirmed receipts/outcomes may be described as such.
 - Preserve bilingual parity, low-bandwidth behavior, static fallback and owner-controlled responses.
