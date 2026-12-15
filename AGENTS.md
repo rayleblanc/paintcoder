@@ -242,7 +242,11 @@ This is a mobile publishing workflow improvement; do not use R2 or paid services
 - Forminit remains the single private intake. Its sole QA submission is already read/cancelled and privately annotated; it is not a real inquiry or lead. No automatic replies or data transfer to Bvelt.
 
 
-## 10. Latest continuation — E3 practical explainers
-- The next E3 slice adds two bilingual, native HTML explainers after the needs grid: a practical software-work setup (laptop, power, compatible solar and connectivity) and everyday stability/local mobility (phone, transport and essentials).
-- They are illustrative only: no supplier prices, forecasts, promised income, delivery guarantees or invented milestones. They work without JavaScript and add no third-party service or database.
-- Release gate: verify bilingual parity, native keyboard interaction, no-JS content, full GitHub QA, merge to `main`, then verify the active 100% Cloudflare deployment and production D1 binding. Do not leave a completed PR open.
+## 10. Latest continuation — E3 practical explainers CLOSED
+
+- E3's two bilingual native HTML explainers are complete and merged to `main` via PR #32, commit `30a9a2b41d4ace8c2ad588696e36ce1b7b274972`. They explain the practical software-work setup (laptop, power, compatible solar and connectivity) and everyday stability/local mobility (phone, transport and essentials).
+- They are illustrative only: no supplier prices, forecasts, promised income, delivery guarantees or invented milestones. They work without JavaScript, are keyboard-operable, and add no third-party service or database.
+- GitHub QA #49443907788 passed 33/33 tests and the Companion HTTP smoke suite; Wrangler dry-run read 331 assets (63.12 KiB; gzip 16.45 KiB).
+- Cloudflare Workers Build `490555fa-7aff-40e6-8d4c-03f61ff71241` completed successfully. The secret-only follow-up deployment is version `2c7e1803-9bd8-4a00-a232-507bdebca21a` at 100%. Production smoke verification of the newly shipped bilingual content remains a separate release check; do not claim it from build success alone.
+- The three optional external provider secret slots now exist in Production with empty values: `COMPANION_GROQ_API_KEY`, `COMPANION_GEMINI_API_KEY`, `COMPANION_OPENROUTER_API_KEY`. The owner only needs to paste real keys into Cloudflare Secrets when ready. Until then, Workers AI remains the no-key fallback. No API values were exposed or committed.
+- Next work is not another E3 redesign. Close the current release checks, then prioritize the remaining high-value journey/progress, owner inbox response, SEO/GEO verification and Companion live smoke tests. Mark each closed item in the canonical plan; once the bounded launch blockers are closed, move to maintenance rather than extending the roadmap indefinitely.
