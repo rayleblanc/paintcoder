@@ -344,3 +344,20 @@ test('C6 and C10 private append-only records are tested and owner-only controls 
   assert.match(adminJs, /loadEvidence/);
   assert.match(adminJs, /loadOutcomes/);
 });
+
+
+test('home and family goal is explicit, bilingual and not a house-funding campaign', () => {
+  const en = readFileSync('index.html', 'utf8');
+  const es = readFileSync('es/index.html', 'utf8');
+  const llms = readFileSync('llms.txt', 'utf8');
+  const knowledge = JSON.parse(readFileSync('data/companion-knowledge.json', 'utf8'));
+  assert.match(en, /36 and currently live with my mother/i);
+  assert.match(es, /Tengo 36 años y actualmente vivo con mi madre/i);
+  assert.match(en, /US\\$7,000–10,000/);
+  assert.match(es, /7,000–10,000 USD/);
+  assert.match(en, /I don't expect one person to buy a house for me/i);
+  assert.match(es, /No espero que una sola persona me compre una casa/i);
+  assert.match(knowledge.answers.en.story, /does not expect one person to buy it/i);
+  assert.match(knowledge.answers.es.story, /No espera que una sola persona se la compre/i);
+  assert.match(llms, /not a fixed fundraising target/i);
+});
