@@ -228,3 +228,9 @@ This is a mobile publishing workflow improvement; do not use R2 or paid services
 - Production 404s include missing `favicon.ico` and the Spanish journal aliases from earlier versions; the favicon and route-alias fixes are now included in production v105. Remaining probes include Bing verification, crawler/security probes and non-published paths. Do not treat all 404s as broken visitor journeys.
 - The 148 production events are not 148 visitors. Browser-like user agents, Google InspectionTool, Bingbot, curl and preview referrals appear in the data; attribution to the owner, ChatGPT or independent humans is not reliable. The `chatgpt.com` referral evidence observed was on Preview hosts, not proof of production visits.
 - Forminit remains the single private intake. Its sole QA submission is already read/cancelled and privately annotated; it is not a real inquiry or lead. No automatic replies or data transfer to Bvelt.
+
+
+## 10. Latest continuation — E3 practical explainers
+- The next E3 slice adds two bilingual, native HTML explainers after the needs grid: a practical software-work setup (laptop, power, compatible solar and connectivity) and everyday stability/local mobility (phone, transport and essentials).
+- They are illustrative only: no supplier prices, forecasts, promised income, delivery guarantees or invented milestones. They work without JavaScript and add no third-party service or database.
+- Release gate: verify bilingual parity, native keyboard interaction, no-JS content, full GitHub QA, merge to `main`, then verify the active 100% Cloudflare deployment and production D1 binding. Do not leave a completed PR open.
