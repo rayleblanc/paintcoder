@@ -279,3 +279,9 @@ Before each meaningful work slice:
 - Finish in `main`; run relevant QA, inspect production logs, verify the active 100% Cloudflare deployment, and leave no abandoned open PRs.
 
 A useful assistant is expected to anticipate opportunities and recommend the next best action—not wait for the owner to discover and request every improvement.
+
+## 10C. Canonical cross-chat handoff
+- Read docs/PAINTCODER_HANDOFF.md at the start of a new chat or when another AI takes over. It summarizes the mission, guardrails, owner constraints, completed work, verified state and next bounded actions.
+- Keep it synchronized with docs/PAINTCODER_EXPERIENCE_PLAN.md, docs/PAINTCODER_COMPANION_SPEC.md and this file after meaningful changes.
+- The experience plan remains the strategy source of truth; the handoff is a concise continuation index, not a competing roadmap.
+
