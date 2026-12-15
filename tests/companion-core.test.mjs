@@ -4,6 +4,7 @@ import { readFileSync } from "node:fs";
 import { matchCompanionIntent, normalizeCompanionText, buildCompanionResponse } from "../src/companion-core.mjs";
 
 const intents = {
+  trade: ["importers", "wholesale", "mayoristas", "compraventa"],
   access: ["vpn", "stripe", "upwork", "firebase", "online stores", "restricciones", "bloqueado"],
   story: ["who", "story", "historia", "quién"],
   needs: ["laptop", "power", "necesidades"],
@@ -63,7 +64,7 @@ test("unknown intent returns a contact route, not an invented answer", () => {
 test("public knowledge has bilingual answers and exact wallet networks", () => {
   const knowledge = JSON.parse(readFileSync(new URL("../data/companion-knowledge.json", import.meta.url), "utf8"));
   for (const locale of ["en", "es"]) {
-    for (const intent of ["story", "needs", "ways", "shipping", "crypto", "contact", "access", "opportunity"]) {
+    for (const intent of ["story", "needs", "ways", "shipping", "crypto", "contact", "access", "trade", "opportunity"]) {
       assert.ok(knowledge.answers[locale][intent], locale + " answer missing: " + intent);
     }
   }
@@ -151,4 +152,16 @@ test("opportunity knowledge is bilingual and asks for Cuba eligibility and payme
   assert.ok(knowledge.faq_intents.opportunity.includes("oportunidad de trabajo"));
   assert.match(knowledge.answers.en.opportunity, /Cuba eligibility/);
   assert.match(knowledge.answers.es.opportunity, /elegibilidad por ubicación \(incluido si aceptan candidatos residentes en Cuba\)/);
+});
+
+
+test("Cuba import and wholesale idea is secondary, exploratory and never presented as an active business", () => {
+  const knowledge = JSON.parse(readFileSync(new URL("../data/companion-knowledge.json", import.meta.url), "utf8"));
+  assert.equal(matchCompanionIntent("Can I connect you with a wholesaler importing goods to Cuba?", knowledge.faq_intents), "trade");
+  assert.equal(matchCompanionIntent("¿Conoces importadores y mayoristas para compraventa en Cuba?", knowledge.faq_intents), "trade");
+  assert.match(knowledge.answers.en.trade, /not an active import business/i);
+  assert.match(knowledge.answers.es.trade, /no un negocio de importación activo/i);
+  const response = buildCompanionResponse("trade", "es", knowledge);
+  assert.match(response.reply, /solo una idea/i);
+  assert.deepEqual(response.actions.map(action => action.href), ["/es/#contacto", "/es/como-ayudar"]);
 });

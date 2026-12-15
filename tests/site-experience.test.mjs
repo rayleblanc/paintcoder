@@ -279,7 +279,7 @@ test('bilingual story chapters are scannable, illustrated and preserve the five 
   const es = readFileSync('es/index.html', 'utf8');
   const css = readFileSync('design-2026.css', 'utf8');
   for (const [html, prefix] of [[en, 'story'], [es, 'historia']]) {
-    assert.equal(html.split('class="life-card').length - 1, 5);
+    assert.equal(html.split('class="life-card').length - 1, 4);
     assert.equal(html.split('class="story-chapter story-chapter-fold').length - 1, 6);
     assert.equal(html.split('class="story-chapter-visual"').length - 1, 6);
     assert.ok(html.includes('<details class="story-chapter story-chapter-fold" id="' + prefix + '-chapter-1" open>'));
@@ -426,4 +426,32 @@ test('mobile navigation cannot expand the viewport and replacement home image is
   }
   assert.match(css, /\.site-nav \.nav-links\{display:flex;flex:1 1 100%;width:100%;min-width:0;max-width:100%;flex-wrap:wrap/);
   assert.match(css, /overflow-wrap:anywhere/);
+});
+
+
+test('the owner is introduced with a clear solo portrait and the long-term home goal is visible before the collapsed chapters', () => {
+  const en = readFileSync('index.html', 'utf8');
+  const es = readFileSync('es/index.html', 'utf8');
+  for (const [html, phrase] of [[en, 'a modest home of my own'], [es, 'una vivienda modesta e independiente']]) {
+    assert.ok(html.includes('/assets/photos/03-paint-shirt.jpg'));
+    assert.match(html, /class="hero-portrait"/);
+    assert.match(html, /Portrait of Rainer alone|Retrato de Rainer solo/i);
+    assert.ok(html.includes(phrase));
+    assert.equal((html.match(/assets\/photos\/03-paint-shirt\.jpg/g) || []).length, 1);
+    assert.equal((html.match(/class="life-card/g) || []).length, 4);
+  }
+});
+
+test('internal public pages load the shared 2026 design system', () => {
+  for (const path of ['wall.html', 'log.html', 'ways-to-help.html', 'es/novedades.html', 'es/transparencia.html', 'es/como-ayudar.html']) {
+    const html = readFileSync(path, 'utf8');
+    assert.match(html, /href="\/design-2026\.css"/, path + ' must load the current design system');
+    assert.match(html, /theme-color" content="#f4f7ff"/, path + ' must use the current theme color');
+  }
+});
+
+test('journey cards enforce readable contrast on blue and teal backgrounds', () => {
+  const css = readFileSync('design-2026.css', 'utf8');
+  assert.match(css, /experience-path-card:nth-child\(2\)>strong[^}]*color:#fff!important/);
+  assert.match(css, /experience-path-card:nth-child\(3\)>strong[^}]*color:#062f3c!important/);
 });

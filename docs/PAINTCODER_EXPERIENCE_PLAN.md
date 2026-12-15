@@ -1542,3 +1542,13 @@ This is a permissions/connectivity inventory, not a review of private content. N
 - Threads and LinkedIn remain unconnected; no publication to those networks is confirmed.
 - The Cuba trade research document now explicitly notes the mismatch between a fully text-only work preference and the Canadian Trade Commissioner Service's advice that face-to-face relationships and at least one market visit are normally needed. Best initial fit is market research/buyer intelligence and written sales support, not full-cycle field sales.
 - The earlier 97-credit Leonardo figure is an intermediate count. PR #70 introduced another replacement image; exact total credits after that generation were not independently confirmed.
+
+
+## 73. Portrait, contrast, shared page design and secondary trade idea — 2026-12-15
+- Inspected all five original user photographs directly. The best solo portrait is `assets/photos/03-paint-shirt.jpg`: face clearly visible, no other person in frame, blue work shirt. The former first gallery image (stone-floor selfie) includes a coworker and was not suitable as the primary portrait.
+- Replaced the abstract hero artwork with a dedicated, uncropped portrait card in English and Spanish. The solo portrait is now introduced before the day-to-day constraints. Removed its duplicate from the documentary gallery; the other four real work/device photos remain there. Jobsite photos that include coworkers remain explicitly captioned as work scenes, not solo portraits.
+- Made the independent home/family goal visible in the story introduction, in addition to the existing full explanation and clearly labeled illustrative home image in chapter 3. It remains a long-term personal goal, not a house-funding campaign.
+- Made all nested labels, headings and links in the blue and teal journey cards use high-contrast foreground colors instead of inheriting muted gray text.
+- Added the 2026 stylesheet and shared responsive editorial rules to all six legacy public routes (English/Spanish updates, transparency and ways-to-help). Updated their browser theme color to the current palette.
+- Added a separate bilingual Companion intent for the Cuba importer/wholesale/resale idea. It is explicitly exploratory, not an active business or core Paintcoder objective; no inventory, container financing, customs handling or delivery promises. The bot directs real inquiries to Rainer and requires independent legal, payment and logistics checks.
+- Added automated regression tests for portrait selection, visible home goal, shared page stylesheet, journey-card contrast and the new secondary trade intent. Await CI and live browser visual acceptance before merging/deploying.
