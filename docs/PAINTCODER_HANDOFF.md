@@ -80,3 +80,7 @@ Explore problem-led search content, relevant communities (only where participati
 - DimeCuba's laptop page currently exposes no usable price and no Isle-specific confirmation; the previous $80 statement is withdrawn. Its general delivery policy does not prove coverage for Nueva Gerona. Crowley's page includes the Isle but is dated 2023, so current availability must be reconfirmed.
 - English and Spanish ways-to-help copy has been corrected to distinguish current public listings from confirmed delivery. Full evidence, source URLs, caveats and the next validation step are recorded in section 20 of docs/PAINTCODER_EXPERIENCE_PLAN.md.
 - No provider was contacted, no quote received, no purchase made and no shipment arranged. Do not imply otherwise.
+
+
+### Copy correction after source review — 2026-12-14
+- Follow-up copy pass removed remaining unverified descriptions of Cubamax as a confirmed direct-air route from English and Spanish link labels, directory bullets and FAQ text. The public December promotion remains described as a current promotion; the July 2026 weekly route remains attributed to third-party reporting, not a verified current timetable.
