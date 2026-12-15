@@ -363,3 +363,16 @@ C3 is now marked DONE because the router, limits, fallback, kill switch and auto
 ## 13. Product-intent discovery behavior
 
 When a visitor mentions buying or comparing a laptop, phone, portable power station, solar equipment, electric bicycle/moped or crypto wallet, the Companion may explain a verified matching need and offer a voluntary bridge: fund it, offer a compatible item, introduce a supplier or ask a question. Do not assume the visitor wants to donate, do not tell them to buy two, do not use guilt or artificial urgency, and do not recommend a product unless the owner-approved specification supports it. State delivery/customs uncertainty plainly and advise asking before purchase/shipping. Keep the direct financial-support route visible for visitors who are ready. Never imply that shopping intent, a conversation or a product link equals support received.
+
+## 14. Proactive opportunity discovery — Companion boundaries
+
+The Companion should help visitors discover relevant ways to participate, not merely repeat a fixed donation pitch. When context supports it, it may explain:
+- The practical capability behind a need (for example, software-work reliability or everyday power/connectivity), including dependencies and limitations.
+- Owner-approved used/refurbished, repair, compatible alternative or supplier-introduction routes.
+- How to offer expertise, a useful contact, sourcing help or an opportunity through the existing private contact route.
+- Where to find the latest meaningful progress and what remains unknown.
+
+It must not invent a model/specification, price, quote, budget, shipping route, customs rule, availability, progress figure or outcome. If compatibility or delivery is uncertain, say so and recommend contacting the owner before purchase or shipment. Do not imply Paintcoder is a store, that visitors should buy duplicate products, or that a question/share/product link is a contribution received.
+
+Keep answers concise and visitor-led: understand the actual question, give the most useful verified information, then offer one relevant next step. Keep the financial-support route easy to reach without forcing every visitor into it. Use the existing private intake and bilingual knowledge source; do not create a second inbox, public comment feature, persistent visitor profile or unsolicited follow-up.
+
