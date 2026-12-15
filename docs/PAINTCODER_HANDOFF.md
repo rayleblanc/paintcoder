@@ -269,3 +269,14 @@ No outreach, purchases, personal disclosures, public media-kit release or owner-
 - Production is verified. Cloudflare Build ID `35dbb4d8-2630-4567-b848-5f29a5f9b5dc` completed successfully. Code release version 140 (`e1c4ea01-437b-42f7-9acb-66f5e7448b71`) and follow-up documentation version 141 (`bbc7df3c-c6f0-4ba2-9e28-0318b1a41a2f`) are active at 100%; latest deployment ID at this check was `ffbb6723-2809-41e9-b19b-30c5749ff45c`.
 - Version 141 retains production D1 `f65c5f13-5bf7-411f-9521-53489b583d71` and ASSETS. Live EN/ES hero, meta/OG descriptions, visitor paths, Companion JS/knowledge and llms.txt were fetched and verified. Companion explains voluntary participation and that Rainer replies personally when available; stale USDC guidance is gone.
 - IndexNow #29 succeeded. No open PRs.
+
+
+## 27. External channel screen — 2026-12-15
+- Give2Cuba is a possible exploratory contact because it publicly lists direct basic-needs support, support for independent Cuban artists/media workers and donor-directed grants for projects. It has not confirmed eligibility for Paintcoder, a software-work setup or delivery to Nueva Gerona. Ask only with owner approval.
+- Cuba Compassion Project prioritizes extreme-poverty and urgent humanitarian cases. This is not a fit for portraying Paintcoder as a charity case; do not apply by exaggerating hardship.
+- JustUsedTech's laptop/mentorship programme is aimed at underserved youth aged 18–35 and its current operations are US/Nigeria; the owner is 36 and in Cuba, so no direct eligibility is established.
+- ERA does not accept individual computer requests for shipment outside Canada. Do not submit an ineligible request.
+- Proclaim Cuba and CMRC laptop programmes are church/pastor/seminary/school focused; no individual route confirmed.
+- Reddit rules vary by subreddit; read each rule set before posting. No mass cross-posting.
+- Hacker News Show HN is not a fundraiser channel and its guidelines prohibit AI-written/AI-edited submissions; reserve it for a substantive Bvelt/technical artifact authored by the owner, only if he can participate.
+- Sources and rationale are recorded in experience plan section 27. No outreach, application, partnership or purchase has occurred.
