@@ -95,3 +95,10 @@ Explore problem-led search content, relevant communities (only where participati
 - QA #177, #178 and #179 passed; IndexNow #23, #24 and #25 passed. Latest QA #179 included syntax, deterministic Companion, Wrangler, isolated local-D1 HTTP smoke and non-deploy build steps.
 - Final live production fetch succeeded for English `/ways-to-help` and Spanish `/es/como-ayudar`; both now distinguish advertised offers from confirmed delivery. Open PR count is zero.
 - No provider has been contacted and no quote, purchase or shipment exists. Prioritize written item-specific quotes from Ogbesa and ITG; keep battery eligibility, final landed cost and delivery to Nueva Gerona unconfirmed until the providers answer.
+
+
+### Search Console diagnosis — 2026-12-15
+- Windsor.ai has two connected Search Console properties: `https://paintcoder.raybg.workers.dev/` (the Paintcoder canonical host) and `sc-domain:bvelt.app` (a separate Bvelt property; do not attribute its metrics to Paintcoder).
+- Paintcoder's property returned zero Search Analytics rows for the last 28 days and zero Sitemaps rows for the last 30 days. The connector trial allows only 30 days of history; older-range requests were rejected. Therefore sitemap submission/history and indexing are still unverified, not proven absent.
+- The separate `bvelt.app` property returned 14 brand-query rows (one click, 14 impressions) during the same window. These are Bvelt-domain signals, not Paintcoder traffic.
+- Next SEO action: verify sitemap submission and URL indexing directly in the Paintcoder Search Console property. Do not claim indexing or rankings from IndexNow workflow success; IndexNow sends notifications, not proof of indexing.

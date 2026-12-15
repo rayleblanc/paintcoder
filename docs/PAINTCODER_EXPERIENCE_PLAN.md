@@ -663,3 +663,13 @@ Reviewed public provider pages/search results on 2026-12-14. Public content extr
 - Cuballama is not described as a reliable door-to-door Isle route; DimeCuba's old $80 price was removed; Crowley remains dated 2023 and requires reconfirmation.
 - No provider was contacted, no quote received, no purchase made and no shipment arranged. This research authorizes none of those actions.
 - Do not expand product pages or supplier directories yet. Next practical action is to obtain written, item-specific quotes from Ogbesa and ITG, then compare full landed cost, delivery to Nueva Gerona and battery acceptance. If quotes cannot be obtained, retain the uncertainty and do not guess.
+
+
+## 22. Search Console property and indexing diagnosis — 2026-12-15
+
+- Rechecked Windsor.ai Search Console connected accounts and confirmed two distinct properties: `https://paintcoder.raybg.workers.dev/` (Paintcoder's canonical host) and `sc-domain:bvelt.app` (the separate Bvelt domain property). Never combine or attribute the Bvelt data to Paintcoder.
+- Paintcoder property: Search Analytics returned 0 rows for the last 28 days. Sitemaps returned 0 rows for the last 30 days.
+- A request for older sitemap history was rejected because the current Windsor.ai trial only includes the last 30 days. This is a connector-history limit; it does not prove the sitemap was never submitted or that Google has not indexed the site.
+- The separate Bvelt property returned 14 rows for brand variants (`bvelt`, `velt`, `v e l t`, `bvel`): one click and 14 impressions. This is unrelated to Paintcoder and must not be used as Paintcoder acquisition evidence.
+- The live Paintcoder sitemap and robots.txt were previously fetched successfully; the public sitemap contains 10 URLs and robots.txt references it. That proves availability, not Google submission or indexing.
+- Next action: inspect the exact Paintcoder property in Google Search Console, confirm the sitemap submission record and URL inspection/index coverage. Keep this distinct from IndexNow runs #23–25, which succeeded but do not prove search indexing. Do not publish SEO ranking claims until Search Analytics supplies Paintcoder rows.
