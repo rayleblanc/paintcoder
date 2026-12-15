@@ -225,3 +225,24 @@ test('Companion offers a deterministic ways-to-participate path in both language
   assert.ok(knowledge.answers.en.ways);
   assert.ok(knowledge.answers.es.ways);
 });
+
+
+test('temporary holiday support note is bilingual and Worker removes it after the local expiry', () => {
+  const en = readFileSync('index.html', 'utf8');
+  const es = readFileSync('es/index.html', 'utf8');
+  const worker = readFileSync('src/index.js', 'utf8');
+  for (const html of [en, es]) {
+    assert.equal((html.match(/data-seasonal-campaign="holiday-2026"/g) || []).length, 1);
+    assert.match(html, /clothes|ropa/i);
+    assert.match(html, /shoes|zapatos/i);
+    assert.match(html, /Christmas Eve|Nochebuena/);
+  }
+  assert.match(en, /roast pork, yuca and congrí/);
+  assert.match(en, /fried egg/);
+  assert.match(es, /cerdo asado, yuca y congrí/);
+  assert.match(es, /huevo frito/);
+  assert.match(worker, /SEASONAL_CAMPAIGN_EXPIRES_AT = Date\.parse\('2027-01-01T00:00:00-05:00'\)/);
+  assert.match(worker, /Date\.now\(\) >= SEASONAL_CAMPAIGN_EXPIRES_AT/);
+  assert.match(worker, /data-seasonal-campaign=/);
+  assert.ok(worker.includes("assetBody = assetBody.replace(/<section\\b"));
+});
