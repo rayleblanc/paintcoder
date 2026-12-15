@@ -105,6 +105,18 @@ Delivery order and acceptance criteria live in the experience plan. Do not creat
 - E3 first slice is merged via PR #14 (`34ecf75a69e5b2c7533d7f0bcf88d50f43ea75f6`): all eight need cards explain what each need could enable and the relevant limitations/non-guarantees in both languages. Runs #113 and #114 passed; Cloudflare version 95 is active at 100% with the updated static assets.
 - Release workflow: finish a coherent slice, run full QA and inspect production/preview logs, then merge it to `main`; do not leave completed work parked in an open PR. `main` auto-deploys, so verify the resulting Cloudflare production version and its bindings after each merge. Never call a change deployed until the active 100% deployment confirms it. Preview URLs may bind to production D1: never use them for POST smoke tests.
 
+
+
+## 5C. Visitor-centered participation and conversion
+
+- Paintcoder's primary outcome remains real financial and practical support for the owner. A visitor-centered experience earns trust and makes useful action easier; it does not replace the objective with chat, social engagement or entertainment.
+- Welcome useful help in many forms: financial/crypto contributions, compatible goods, professional ideas, contacts, opportunities, conversation and sharing. Keep the primary financial-support route visible and straightforward for visitors ready to contribute.
+- Target English-speaking markets and Europe, including crypto holders, retirees, professionals and people with financial capacity, without stereotyping or profiling visitors. English-first acquisition with full Spanish parity.
+- Companion is a calm bilingual host: answer accurately, explain the next useful step and respect the visitor's choice. Never guilt, flatter, simulate intimacy, pressure, congratulate donations, or use persistent profiles/cross-session persuasion.
+- No public social network: no profiles, follower counts, likes, public comments/chat, donor rankings, streaks, points, badges or endless feed. Keep the existing private contact flow and chronological journey.
+- Wallet copy, chat, form submission, shares and visits are intent signals—not proof of a contribution. Financial help counts only when receipt is confirmed. Keep updates evidence-based and donor privacy protected.
+- Every shipped slice must be marked complete in the canonical plan and this handoff with commit, QA and production deployment evidence. Do not reopen completed work without a reproducible defect or explicit owner request. Finish and verify the current release before starting another slice; no endless redesign loop.
+
 ## 6. Execution plan (ordered)
 
 ### P0 — Source of truth
