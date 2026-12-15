@@ -523,3 +523,20 @@ PR #52 (`4af2c4b9cd5b33944f5ad51701c92fdbe1514fff`) adds explicit references to 
 ## Current owner equipment fact — 2026-12-15
 
 Rainer currently owns no laptop or desktop computer and works primarily from an Android phone. A laptop used briefly was borrowed for about one week and has been returned. A suitable complete laptop or desktop is a primary equipment need. A compatible power station (EcoFlow or alternative), solar charging and connectivity are complementary because grid electricity is available for approximately three hours on a typical day. RAM, SSD/HDD, monitor and peripherals may help after compatibility with a workable computer setup is checked. Do not state or imply that a computer or EcoFlow is already owned.
+
+
+## C6–C10 first implementation slice — 2026-12-15
+
+The first bounded implementation is in PR #60. It extends the existing Companion rather than creating a second agent or contact inbox.
+
+| Capability | Implemented in this slice | Explicit boundary |
+|---|---|---|
+| C6 — owner knowledge and provenance | D1 pc_owner_evidence is append-only and records fact key, value, status, source type/reference, consent scope, observed time and optional expiry. Only the newest explicitly public, non-unknown fact per key reaches the Companion AI. | This is a structured fact ledger, not a complete biography or unrestricted account-ingestion system. Owner must curate corrections and freshness. |
+| C7 — human handoff | Reuses the existing Forminit Contact form, private inbox and already-configured notification route. Companion and opportunity actions link to the verified contact section; owner panel links to Forminit and documents manual review/reply states. | Chat messages are not silently copied or forwarded. No duplicate D1 alert queue or new notification provider is introduced. Earlier owner self-test is not an independent visitor test. |
+| C8 — visitor continuity | Optional unchecked checkbox on EN/ES contact forms requests occasional manual progress updates; purpose, no fixed schedule and withdrawal route are disclosed. | No automatic newsletter, campaign or recurring email is sent. Consent is captured with the Forminit submission; any future automation requires a separate verified workflow and unsubscribe test. |
+| C9 — opportunity intelligence | Deterministic opportunity intent, bilingual answers and dedicated contact-form topic for paid work, projects, mentoring, introductions and collaborations. Visitors are prompted for Cuba eligibility, role, skills, compensation/payment, timing and a public source link. | This is an intake and qualification prompt, not an automated web research, ranking or owner digest service. Do not claim a job or offer is verified from the visitor's description alone. |
+| C10 — outcome learning | D1 pc_outcome_events is append-only; records event type, evidence quality, short summary, non-personal evidence reference and date. Owner-only panel shows events and aggregate counts. | No visitor PII, raw chat archive, public success counter or automatic claims about funds received. Only manually reviewed, evidence-backed events should be entered. |
+
+Migration 0004_companion_evidence_outcomes.sql is additive and included in the complete local migration run. The QA workflow applies the full local D1 migration history before HTTP smoke tests. Owner endpoints require an admin session and the smoke test asserts they return 401/403 without one. The AI sees only the newest public-scoped evidence and never sees internal-only source references.
+
+Release boundary: after PR merge, apply/verify migration 0004 on the production D1 database before relying on the new Companion evidence query, then verify the Cloudflare Worker deployment and bilingual live pages. The initial implementation does not close the longer-term research/digest automation or the independent visitor submission test.
