@@ -471,3 +471,71 @@ Paintcoder must not rely only on searches from people explicitly looking to dona
 5. Review query and conversion evidence after a meaningful data window. Keep, revise or remove pages based on evidence; do not create an endless content calendar.
 6. Close this rollout when the small set of pages is indexed, fact-checked and connected to working support/contact flows. Further content is maintenance, not a new launch phase.
 
+
+
+## 17. Proactive strategy and opportunity discovery — standing responsibility
+
+Paintcoder's owner should not have to originate every growth, product, trust, accessibility or operational idea. The AI/developer supporting this project is responsible for actively identifying useful opportunities, explaining trade-offs, proposing priorities and carrying approved work through verification. This is a standing responsibility, not a one-time brainstorming exercise.
+
+### Opportunity areas to examine
+
+Review these areas as one connected system; do not assume the current list is exhaustive:
+
+1. **Audience and discovery**
+   - Search intent beyond donation queries: product research, practical problem-solving, remote-work equipment, power resilience, mobile connectivity, independent work, crypto support, and people looking for a meaningful direct way to help.
+   - Communities, directories, newsletters, forums, creator ecosystems and relevant publications where the story may be shared appropriately.
+   - Search snippets, image search, entity consistency, crawlability, language targeting, and factual extractability by search engines and AI assistants.
+   - Referral partnerships or introductions that can happen through genuine relevance rather than unsolicited mass outreach.
+2. **Visitor experience and conversion**
+   - Whether a first-time visitor can understand the person, the goal, current needs, credibility and next step in under a minute.
+   - Whether financial support is visible without pressure, and whether non-financial help has clear routes.
+   - Whether a visitor can verify wallet/network details, understand uncertainty, ask a question, and see what happened afterward.
+   - Reduce friction on mobile, slow connections, older devices and translation boundaries.
+3. **Needs and practical fulfillment**
+   - Discover funding, second-hand/refurbished equipment, compatible alternatives, local/regional sourcing, supplier introductions, repair, warranties and practical delivery routes.
+   - Evaluate total landed cost and feasibility, not just advertised price. For Cuba, verify customs, carrier, battery and last-mile constraints before suggesting direct shipment.
+   - Keep needs ranked by practical impact and dependency: a device is useful only if power, connectivity, repairability and delivery make it usable.
+4. **Trust and evidence**
+   - Improve proof through owner-approved photos, dated progress when known, transparent distinction between confirmed/reported/planned/unknown, and concise explanations of what support changed.
+   - Identify claims that need evidence, missing context that could confuse visitors, and privacy/security risks.
+   - Make negative feedback and questions easy to submit and possible to answer privately.
+5. **Distribution and relationships**
+   - Identify a small set of relevant communities, organizations, independent professionals, equipment suppliers, crypto educators and potential allies.
+   - Prefer permission-based, personalized participation and shareable assets over spam, paid ads or broad automated outreach.
+   - Consider guest features, interviews, resource lists or introductions only when the owner can participate comfortably and the format is safe and useful.
+6. **Operations and resilience**
+   - Keep publishing, photo upload, inbox triage and replies workable from Android and on low bandwidth.
+   - Prefer existing free/no-card services and connectors. Avoid new infrastructure unless it solves a demonstrated blocker.
+   - Reduce owner effort, repetitive manual work, failure recovery and deployment risk.
+
+### How to turn an idea into action
+
+For each meaningful opportunity, record:
+- **Visitor/owner problem:** what real friction or unmet need it addresses.
+- **Mechanism:** how it could produce discovery, trust, a useful offer, a confirmed contribution or a better owner workflow.
+- **Evidence:** what is known, what is only a hypothesis, and what can be checked with current tools/data.
+- **Cost and constraints:** money, time, maintenance, connectivity, electricity, device limitations, language, geography, legal/shipping uncertainty and privacy.
+- **Smallest test:** the cheapest reversible experiment that can validate or reject the idea.
+- **Success measure:** a meaningful outcome, not vanity metrics.
+- **Decision:** ship, test, defer or reject, with a short reason.
+
+Prioritize with this order:
+1. Removes a real blocker to receiving or responsibly handling support.
+2. Improves trust, clarity, or completion of a useful visitor action.
+3. Opens a credible, relevant discovery channel.
+4. Reduces owner workload or improves reliability.
+5. Cosmetic or speculative improvements only when the above are healthy.
+
+A simple score may help compare ideas (impact, evidence, feasibility, owner effort and risk), but do not create a scoring bureaucracy. High-impact low-cost ideas should be surfaced early; uncertain ideas should be tested cheaply rather than built on assumption.
+
+### Operating cadence and guardrails
+
+- Before each implementation slice, perform a brief proactive opportunity scan across the areas above and relevant current evidence/connectors. Present only the strongest few opportunities, not a giant undifferentiated list.
+- Do not wait for the owner to suggest an obvious acquisition channel, audience, trust improvement, usability fix or practical alternative.
+- When the owner shares a new idea, connect it to the broader system, identify adjacent opportunities, and update the canonical plan when it changes strategy.
+- Use live GitHub, Cloudflare, Search Console/Bing, analytics, Forminit, Resend and other already-connected sources when they can answer a real question. Never infer human visitors, support received, indexing success or outcomes from weak signals.
+- Do not let research become an excuse to delay delivery. Time-box discovery, select the smallest useful action, and close it with QA and production verification.
+- No endless audits, speculative feature lists, content factories, new phases for their own sake, paid dependencies, or abandoned PRs. Keep work in `main`, verify the active production deployment, review logs, and close completed items in the canonical documents.
+- The owner retains control over personal disclosures, public content, purchases, outreach, replies and material production actions. Never publish or contact people on the owner's behalf without the required approval.
+
+The standard is not "wait for the owner to ask what else". The standard is to bring forward well-founded opportunities and execute the best ones responsibly.
