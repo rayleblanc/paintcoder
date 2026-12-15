@@ -193,3 +193,12 @@ Keep Bvelt business inquiries logically separate from personal-support conversat
 - Forminit status/notes are internal workflow metadata, not evidence that a need was met or support was received. Keep message bodies, email addresses and attachments out of analytics and public journey posts.
 - The current Forminit connector supports listing/reading submissions, status changes, stars and internal notes; it does not itself provide a direct reply action. Gmail can prepare a draft when a verified recipient is available. Owner approval remains the send boundary.
 - Keep this workflow mobile-first: check unread/open items, review, set `in_progress`, draft a reply if appropriate, then mark `done` only after the response/action is actually complete. Leave unanswered items open or in progress rather than silently closing them.
+
+
+## 9C. Current owner inbox reality — 2026-12-14
+
+The Forminit form `Paintcoder Contact` (`ujh1gi1e8xa`) is active/public/V1. The live inbox check found one record, already read and `cancelled`. Its submitted field names are `topic`, `message`, `tracking`, and `sender`; this record contains no usable reply email. Do not expose its content or personal data, do not change its status for testing, and do not attempt to reply. One record is not proof of a human visitor, donor, customer or Bvelt lead.
+
+Important correction: a form may support a sender/email field in general, but that does not mean a particular submission contains a usable email address. Inspect each submission's actual fields before creating any reply. If a valid address exists, Gmail may prepare a draft for owner review; never infer a recipient or auto-send. If there is no address, leave the conversation in Forminit and do not fabricate a response channel.
+
+Forminit currently supplies private inbox listing/detail, read/star flags, statuses (`open`, `in_progress`, `done`, `cancelled`) and internal notes. It does not provide a direct reply action. There is no Paintcoder owner-facing inbox UI or automatic reply flow implemented. Keep the private inbox workflow separate from Bvelt customer systems. The detailed operating boundary is in `docs/PAINTCODER_EXPERIENCE_PLAN.md` §9B.
