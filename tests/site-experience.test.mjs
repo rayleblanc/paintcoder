@@ -456,3 +456,18 @@ test('journey cards enforce readable contrast on blue and teal backgrounds', () 
   assert.match(css, /experience-path-card:nth-child\(2\)>strong[^}]*color:#fff!important/);
   assert.match(css, /experience-path-card:nth-child\(3\)>strong[^}]*color:#062f3c!important/);
 });
+
+
+test('bilingual homepage hero is concise and the portrait/reality cards have compact responsive layouts', () => {
+  const en = readFileSync('index.html', 'utf8');
+  const es = readFileSync('es/index.html', 'utf8');
+  const css = readFileSync('design-2026.css', 'utf8');
+  const enDeck = en.match(/class="hero-deck">([\s\S]*?)<\/p>/)?.[1] || '';
+  const esDeck = es.match(/class="hero-deck">([\s\S]*?)<\/p>/)?.[1] || '';
+  assert.ok(enDeck.length < 430);
+  assert.ok(esDeck.length < 430);
+  assert.match(css, /@media\(min-width:981px\)/);
+  assert.match(css, /\.support-first \.hero-visual\{grid-template-columns:minmax\(0,1fr\) minmax\(0,1fr\)/);
+  assert.match(css, /\.support-first \.reality-card\{grid-template-columns:repeat\(3,minmax\(0,1fr\)\)/);
+  assert.match(css, /\.support-first \.reality-card>\.small\{display:none\}/);
+});

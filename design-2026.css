@@ -139,3 +139,26 @@ html{scroll-behavior:smooth;scroll-padding-top:20px}body{background:var(--paper)
 .support-first .experience-path-card:nth-child(3) .eyebrow,
 .support-first .experience-path-card:nth-child(3) .experience-path-link{color:#062f3c!important}
 .support-first .experience-path-card:focus-visible{outline:3px solid #101d3a;outline-offset:4px}
+
+
+/* Compact the hero without hiding the person or the facts that establish trust. */
+@media(min-width:981px){
+ .support-first .hero-visual{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch}
+ .support-first .hero-portrait{grid-template-columns:minmax(0,1fr);align-content:start;min-height:0;padding:10px;gap:8px}
+ .support-first .hero-portrait img{width:100%;height:220px;max-height:220px;object-fit:cover;object-position:center 24%}
+ .support-first .hero-portrait figcaption{padding:0 5px;font-size:.76rem;line-height:1.35}
+ .support-first .reality-card{grid-template-columns:minmax(0,1fr);align-content:start;gap:7px;padding:12px}
+ .support-first .reality-card>.eyebrow,.support-first .reality-card>.small{grid-column:auto}
+ .support-first .reality-stat{padding:6px 8px}
+ .support-first .reality-stat strong{font-size:1.05rem}
+ .support-first .reality-stat span{font-size:.7rem;line-height:1.35}
+}
+@media(max-width:680px){
+ .support-first .hero-portrait img{max-height:330px}
+ .support-first .reality-card{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;padding:10px}
+ .support-first .reality-card>.eyebrow{grid-column:1/-1}
+ .support-first .reality-card>.small{display:none}
+ .support-first .reality-stat{min-width:0;padding:7px 6px}
+ .support-first .reality-stat strong{font-size:.95rem}
+ .support-first .reality-stat span{font-size:.7rem;line-height:1.3;overflow-wrap:anywhere}
+}
