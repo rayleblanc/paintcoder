@@ -181,6 +181,8 @@ Implement in small, coherent slices. Keep the current site working and preserve 
 ### E1 — Story discovery
 - [ ] Improve the first screen so the visitor understands the person, the ambition, and the invitation to explore.
 - [x] Add a bilingual three-path discovery block (Story / Journey / Make It Happen) immediately after the hero, with matching navigation anchors.
+- [x] Add clear transitions from the homepage to story, journey updates and practical needs.
+- [x] Add regression tests for bilingual entry points, unique homepage IDs and the single updates mount point; GitHub Actions run #101 passed.
 - [ ] Organize the story into short, navigable chapters.
 - [ ] Add clear transitions from story to journey and practical needs.
 - [ ] Preserve fast loading, no autoplay, no blocking modal, and accessible navigation.
