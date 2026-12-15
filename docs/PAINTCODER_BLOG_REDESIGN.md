@@ -4,12 +4,12 @@
 Paintcoder is a personal support page with a visual diary. It exists to explain Rainer's real circumstances in Nueva Gerona, Cuba; make specific practical needs visible; invite direct contact; and document genuine updates and use of support. It is not a painting or programming course, a vibecoding portfolio, or a service storefront.
 
 ## Approved visual direction
-**A + B: visual diary + documentary editorial.** The earlier A + C creator-notebook framing was a poor fit for the site's primary purpose and is superseded.
+**Current direction: modern visual story + documentary diary.** The site should feel contemporary, bright, warm and trustworthy — not like a funeral page, old blog or dark dashboard. Use concise chapters, strong typography, clean white cards, coral action accents and teal/blue trust accents.
 
 - Warm, human, documentary visual language; restrained terracotta accent and neutral paper background.
 - First screen states who is asking, where he lives, the practical constraints, and how to help.
-- Concrete needs are visible before the archive: laptop, portable power station, solar panel, internet/mobile data, electric bicycle, phone/headphones, food, clothes, shoes and flexible financial support.
-- Laptop and portable power are the main work-enabling priorities.
+- Concrete needs are visible before the archive: a complete laptop or desktop computer (none currently owned), compatible portable power station, solar charging, internet/mobile data, electric bicycle, phone/headphones, food, clothes, shoes and flexible financial support. Compatible RAM, SSD/HDD, monitor and peripherals may help after the exact computer setup is checked.
+- A suitable laptop or desktop is the primary missing work tool. Backup power (EcoFlow or alternative) and solar charging are complementary because grid electricity is available only a few hours per day. Do not claim any computer or power station is already owned.
 - Carry forward the previous public page's $2,000 first-stage target as a qualified initial goal, not a supplier quote or verified full budget. No fabricated raised amount, progress bar, donor count, testimonial or success claim.
 - Mobile uses a consistent single-column layout for need cards and photo stories; consistent photo ratios and spacing prevent a lopsided page with only one or two posts.
 - English primary, Spanish equivalent.
@@ -40,3 +40,11 @@ The Preview database currently contains two owner-uploaded photos attached to po
 - Do not merge or deploy production without explicit owner approval.
 - A successful build does not establish Android visual QA, image upload QA, comment moderation or Forminit end-to-end delivery.
 - Verify responsive layout, image descriptions, photo upload, post lifecycle, comments, contact settings and both language contact forms before release.
+
+
+## Current visual implementation requirements — 2026-12-15
+
+- Use the owner's genuine photographs alongside the story chapters, with short captions and lazy loading. Use conceptual AI imagery only when it can be clearly labelled illustrative; never portray a synthetic image as a real event or a computer he owns.
+- Replace long prose walls with readable chapter cards and responsive layouts. At phone/desktop-mode widths, headings and paragraphs must stack instead of leaving half the screen blank.
+- The holiday note is a temporary campaign card; its height must follow its content and its copy/actions must wrap rather than clip.
+- The theme is light, high-contrast and contemporary, with warm white, coral action, teal/blue trust and restrained amber. No dark-only presentation or funeral-like palette.
