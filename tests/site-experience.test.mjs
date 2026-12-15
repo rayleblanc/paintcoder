@@ -498,6 +498,13 @@ test('Spanish homepage and help navigation stays on Spanish routes', () => {
 });
 
 
+test('contact form confirmation does not promise an immediate reply', () => {
+  const script = readFileSync('js/contact.js', 'utf8');
+  assert.match(script, /Te responderé personalmente en cuanto las condiciones lo permitan/);
+  assert.match(script, /I will reply personally as soon as conditions allow/);
+});
+
+
 test('contact copy explains response delays caused by power and connectivity in both languages', () => {
   const en = readFileSync('index.html', 'utf8');
   const es = readFileSync('es/index.html', 'utf8');
