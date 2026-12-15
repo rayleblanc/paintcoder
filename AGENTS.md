@@ -285,3 +285,17 @@ A useful assistant is expected to anticipate opportunities and recommend the nex
 - Keep it synchronized with docs/PAINTCODER_EXPERIENCE_PLAN.md, docs/PAINTCODER_COMPANION_SPEC.md and this file after meaningful changes.
 - The experience plan remains the strategy source of truth; the handoff is a concise continuation index, not a competing roadmap.
 
+
+
+## 10D. Latest production verification — 2026-12-15 03:06 UTC
+
+This section supersedes older release snapshots above where they describe the active production Worker or journal route status.
+
+- Journal routing defect found in production telemetry: /wall and /es/novedades returned HTTP 307 because the Worker rewrote extensionless paths to .html while the asset handler could redirect back to the extensionless path.
+- Fixed in PR #33, squash commit b0b3b09936fe9d0421a4a62cf3c790c9888b8bcf: removed both routes from assets.run_worker_first and removed the redundant Worker rewrites. Cloudflare Static Assets now resolves the extensionless archive routes directly.
+- GitHub QA #187 passed on the PR head; post-merge QA #188 passed all 33 deterministic tests, isolated local-D1 Companion HTTP checks, bilingual journal-route HTTP smoke tests, Wrangler validation and dry-run build. IndexNow #28 succeeded. PR #33 is merged; no open PRs remain.
+- Latest production deployment verified through Cloudflare Worker deployment metadata: deployment 0dca4043-e4f5-42db-b1a6-c79a459d615a, Worker version fef6fe8f-96a6-4e71-a0c0-56d7b3ce798c, 100% traffic, created 2026-12-15 03:05:40 UTC. Production D1 remains paintcoder-content (f65c5f13-5bf7-411f-9521-53489b583d71). Cloudflare active Worker issues: 0.
+- Live production fetches now successfully return /wall (English) and /es/novedades (Spanish), with correct page titles, canonicals and language metadata. Keep both routes in the 10-URL sitemap.
+- Google Search Console UI, property https://paintcoder.raybg.workers.dev/: /sitemap.xml submitted and last read 14 Dec 2026; status Correcto; 9 discovered pages, 0 videos, no sitemap errors/warnings. Page indexing coverage still says data is processing; it does not yet provide indexed/error/excluded counts. Do not describe 9 discovered as 9 indexed. Windsor Search Console connector returned no Paintcoder rows in this check; the authenticated GSC UI is the evidence for sitemap status.
+- Forminit remains the only private contact inbox. The public EN/ES form is embedded on both homepages and notification delivery succeeded for the single QA submission; that submission is cancelled and is not a real inquiry or lead.
+- Next bounded work: verify the Search Console indexing report after processing; prepare an owner-confirmed itemized equipment/delivery budget before retaining or changing the public $2,000 planning figure or introducing any progress bar. Do not publish dental specifics without explicit approval of exact wording.
