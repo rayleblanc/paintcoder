@@ -778,3 +778,4 @@ The public holiday note remains live through 2026-12-31 and automatically disapp
 - Branch: fix/es-navigation-and-journey-links. Await CI and review before merging/deploying.
 - The owner approved the current Canva H3 Max video task and its use. The Canva preview still requires sign-in in the inspection environment, so do not claim visual QA, embed it, or publish it until a reviewable render and public media URL/export are available. No replacement generation without fresh approval.
 - Physical Android visual, keyboard and slow-connection acceptance remains unverified.
+- The English and Spanish contact sections now explain that power cuts, intermittent internet and limited mobile data may delay message checks; Rainer will reply as soon as conditions allow. This matches the existing bilingual Companion answer without promising an immediate response.
