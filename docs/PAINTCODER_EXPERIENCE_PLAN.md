@@ -183,8 +183,8 @@ Implement in small, coherent slices. Keep the current site working and preserve 
 - [x] Add a bilingual three-path discovery block (Story / Journey / Make It Happen) immediately after the hero, with matching navigation anchors.
 - [x] Add clear transitions from the homepage to story, journey updates and practical needs.
 - [x] Add regression tests for bilingual entry points, unique homepage IDs and the single updates mount point; GitHub Actions run #101 passed.
-- [ ] Organize the story into short, navigable chapters.
-- [ ] Add clear transitions from story to journey and practical needs.
+- [x] Organize the story into five short, navigable chapters in both languages, with in-page links and responsive styling.
+- [x] Add clear transitions from story to journey and practical needs through the chapter index and existing three-path navigation.
 - [ ] Preserve fast loading, no autoplay, no blocking modal, and accessible navigation.
 
 ### E2 — Journey and proof of progress
@@ -239,6 +239,8 @@ The owner can update the journey and respond to people from Android with low ban
 ## Change log
 
 - 2026-12-14 — Baseline mapping confirmed existing bilingual story, updates archive, admin photo publishing, D1 image storage, help routes, transparency log and Companion. Identified and documented duplicate homepage `latest-list` IDs that could hide published updates from the visible section.
-- 2026-12-14 — E1 discovery slice: added bilingual Story / Journey / Make It Happen entry cards and navigation anchors, removed the redundant hidden `latest-list` placeholder so the visible recent-updates list can be populated by `site.js`, and added responsive/reduced-motion styling. Validated by GitHub Actions run #101: all tests, local Worker smoke tests, Wrangler configuration validation and the no-deploy build passed.
+- 2026-12-14 — E1 discovery slice: added bilingual Story / Journey / Make It Happen entry cards and navigation anchors, removed the redundant hidden `latest-list` placeholder so the visible recent-updates list can be populated by `site.js`, and added responsive/reduced-motion styling. The story is now split into five bilingual chapters with a compact in-page index. Regression coverage includes the chapter links and anchors. GitHub Actions run #101 validated the initial discovery slice; the chapter extension is awaiting its own CI run.
 
 - 2026-12-14 — Initial strategy established: evolving personal journey, Story / Journey / Make It Happen, ethical behavioral design, evidence-based progress, participation, privacy-conscious measurement, and staged delivery roadmap.
+
+- 2026-12-15 — E1 story chapter extension: the EN/ES story is now divided into five short chapters with accessible in-page navigation. Added CSS and automated assertions for all chapter links/targets. Awaiting CI run #104.
