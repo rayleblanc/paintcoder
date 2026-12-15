@@ -305,7 +305,7 @@ test('Companion handoff, consent and opportunity intake are explicit and bilingu
   assert.ok(knowledge.answers.es.opportunity);
   assert.match(companion, /Offer work or an opportunity/);
   assert.match(companion, /Ofrecer trabajo u oportunidad/);
-  assert.match(companion, /do not own a laptop or desktop computer/);
+  assert.match(companion, /does not own a laptop or desktop computer/);
 });
 
 test('Cuba geography visual uses bilingual local map assets and explains the transport connection accurately', () => {
