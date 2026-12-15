@@ -1,4 +1,6 @@
-# Companion implementation progress — 2026-12-14
+# Companion implementation progress — historical snapshot (2026-12-14)
+
+> This is a historical handoff snapshot. Its original “Next (strict order)” section is superseded. For current phases and status, use `docs/PAINTCODER_COMPANION_SPEC.md`.
 
 ## Status snapshot
 
@@ -44,3 +46,11 @@
 - Paper + terracotta only. No red urgency.
 - One soft proactive prompt per session.
 - Concrete next steps > vague donate CTAs.
+
+
+## Superseding status — 2026-12-15
+
+- C1/C2/C3 code exists on main; C1/C2 live mobile/keyboard verification and one controlled production inference still need explicit verification. Do not infer completion from code presence.
+- C3 provider router and budget tests are implemented; external provider secret values remain private and successful live inference/provider identity has not been confirmed in this record.
+- PR #51 shipped the bilingual electricity/internet/mobile-data reply explanation and deterministic response-delay intent. QA passed; Cloudflare Worker v191 is live at 100% traffic.
+- C6–C10 remain open; see the canonical Companion spec for the audit baseline and next steps.
