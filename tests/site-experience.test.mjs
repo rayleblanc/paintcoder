@@ -18,6 +18,11 @@ for (const page of pages) {
     assert.match(html, new RegExp(`href="#${page.journey}"`));
     assert.match(html, new RegExp(`href="#${page.needs}"`));
     assert.match(html, /experience-path-card/g);
+    const storySlug = page.language === 'es' ? 'historia' : 'story';
+    for (let chapter = 1; chapter <= 5; chapter += 1) {
+      assert.match(html, new RegExp('href="#' + storySlug + '-chapter-' + chapter + '"'));
+      assert.match(html, new RegExp('id="' + storySlug + '-chapter-' + chapter + '"'));
+    }
     assert.match(html, new RegExp(`id="${page.journey}"`));
   });
 
