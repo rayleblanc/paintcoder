@@ -267,17 +267,20 @@ test('bilingual public pages accurately state that no computer is currently owne
   assert.match(llms, /does not currently own a laptop or desktop computer/);
 });
 
-test('story chapters pair the bilingual narrative with relevant genuine local photographs and responsive styles', () => {
+test('story chapters use a separate real-photo gallery, natural image proportions and no illustrative map', () => {
   const en = readFileSync('index.html', 'utf8');
   const es = readFileSync('es/index.html', 'utf8');
-  const css = readFileSync('style.css', 'utf8');
-  assert.match(en, /story-chapter-1[\s\S]*story-chapter-visual/);
-  assert.match(es, /historia-chapter-1[\s\S]*story-chapter-visual/);
-  assert.match(en, /06-cuba-island-map\.svg/);
-  assert.match(es, /06-cuba-island-map-es\.svg/);
-  assert.match(css, /@media\(max-width:980px\)/);
-  assert.ok(css.includes('.support-first .holiday-note-inner{grid-template-columns:minmax(0,1fr)}'));
-  assert.match(css, /overflow-wrap:anywhere/);
+  const css = readFileSync('design-2026.css', 'utf8');
+  for (const html of [en, es]) {
+    assert.equal((html.match(/class="life-card/g) || []).length, 5);
+    assert.doesNotMatch(html, /story-chapter-visual|06-cuba-island-map/);
+    for (const photo of ['01-stone-floor.jpg','02-interior-scaffold.jpg','03-paint-shirt.jpg','04-roof-by-the-water.jpg','05-phone.jpg']) {
+      assert.ok(html.includes('/assets/photos/' + photo));
+    }
+  }
+  assert.match(css, /object-fit:contain/);
+  assert.match(css, /aspect-ratio:auto/);
+  assert.match(css, /@media\(max-width:680px\)/);
 });
 
 test('bilingual help pages contain one authoritative Open Graph type, title and description', () => {
@@ -308,21 +311,15 @@ test('Companion handoff, consent and opportunity intake are explicit and bilingu
   assert.match(companion, /does not own a laptop or desktop computer/);
 });
 
-test('Cuba geography visual uses bilingual local map assets and explains the transport connection accurately', () => {
+test('Cuba geography stays in factual story text but the inaccurate schematic map is not rendered', () => {
   const en = readFileSync('index.html', 'utf8');
   const es = readFileSync('es/index.html', 'utf8');
-  const mapEn = readFileSync('assets/pinterest/06-cuba-island-map.svg', 'utf8');
-  const mapEs = readFileSync('assets/pinterest/06-cuba-island-map-es.svg', 'utf8');
-  assert.match(en, /assets\/pinterest\/06-cuba-island-map\.svg/);
-  assert.match(es, /assets\/pinterest\/06-cuba-island-map-es\.svg/);
+  assert.doesNotMatch(en, /06-cuba-island-map\.svg/);
+  assert.doesNotMatch(es, /06-cuba-island-map-es\.svg/);
   assert.match(en, /Gulf of Batabanó/);
   assert.match(es, /golfo de Batabanó/);
   assert.match(en, /additional transport connection/);
   assert.match(es, /conexión de transporte adicional/);
-  assert.match(mapEn, /NUEVA GERONA/);
-  assert.match(mapEs, /NUEVA GERONA/);
-  assert.match(mapEn, /not to scale/);
-  assert.match(mapEs, /no está a escala/);
 });
 
 test('C6 and C10 private append-only records are tested and owner-only controls exist', () => {
@@ -360,4 +357,16 @@ test('home and family goal is explicit, bilingual and not a house-funding campai
   assert.match(knowledge.answers.en.story, /does not expect one person to buy it/i);
   assert.match(knowledge.answers.es.story, /No espera que una sola persona se la compre/i);
   assert.match(llms, /not a fixed fundraising target/i);
+});
+
+test('Paintcoder 2026 design system removes the orange identity and uses vivid high-contrast colors', () => {
+  const css = readFileSync('design-2026.css', 'utf8');
+  const en = readFileSync('index.html', 'utf8');
+  const es = readFileSync('es/index.html', 'utf8');
+  assert.match(css, /--terra:#245bff/);
+  assert.match(css, /--gold:#d9ff59/);
+  assert.doesNotMatch(css, /#e56b4f|#b94f35|#995239|#c84f36|#a9422c/i);
+  assert.match(css, /prefers-reduced-motion:reduce/);
+  assert.match(en, /design-2026\.css/);
+  assert.match(es, /design-2026\.css/);
 });
