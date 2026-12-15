@@ -180,3 +180,26 @@
 @media(prefers-reduced-motion:reduce){.pc-companion *{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
 
 .pc-comp-wallet-address{flex-basis:100%;margin:0;color:var(--ink);font: .72rem/1.45 ui-monospace,SFMono-Regular,Consolas,monospace;overflow-wrap:anywhere;user-select:all}
+
+
+/* E1 discovery path: three clear entry points, no social-feed mechanics. */
+.support-first .experience-path{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding-top:22px;padding-bottom:22px;border-bottom:1px solid var(--line)}
+.support-first .experience-path-card{display:flex;flex-direction:column;align-items:flex-start;gap:10px;min-width:0;padding:20px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;transition:border-color .18s ease,transform .18s ease}
+.support-first .experience-path-card:hover{border-color:var(--terra);transform:translateY(-2px)}
+.support-first .experience-path-card strong{font:500 1.45rem/1.12 var(--serif);letter-spacing:-.025em}
+.support-first .experience-path-card>span:not(.eyebrow):not(.experience-path-link){font-size:.83rem;line-height:1.6;color:var(--muted)}
+.support-first .experience-path-link{margin-top:auto;padding-top:6px;color:var(--terra);font-size:.78rem;font-weight:700}
+@media(max-width:700px){.support-first .experience-path{grid-template-columns:1fr;gap:9px;padding-top:16px;padding-bottom:16px}.support-first .experience-path-card{padding:17px}.support-first .experience-path-card strong{font-size:1.35rem}}
+@media(prefers-reduced-motion:reduce){.support-first .experience-path-card{transition:none}.support-first .experience-path-card:hover{transform:none}}
+
+
+/* E1 story chapters: compact in-page navigation for the bilingual narrative. */
+.support-first .story-chapter-nav{display:flex;flex-wrap:wrap;gap:8px 14px;padding:16px 0 20px;margin-bottom:8px;border-bottom:1px solid var(--line)}
+.support-first .story-chapter-nav>.eyebrow{flex-basis:100%;margin:0 0 2px}
+.support-first .story-chapter-nav a{display:inline-flex;align-items:baseline;gap:7px;color:var(--ink);font-size:.78rem;line-height:1.45;text-decoration:none}
+.support-first .story-chapter-nav a:hover{color:var(--terra);text-decoration:underline;text-underline-offset:3px}
+.support-first .story-chapter-nav a span{color:var(--terra);font-variant-numeric:tabular-nums;font-size:.7rem}
+.support-first .story-chapter{scroll-margin-top:24px;padding:10px 0 2px}
+.support-first .story-chapter>.eyebrow{margin:0 0 9px;color:var(--terra);font-size:.67rem;letter-spacing:.09em}
+.support-first .story-chapter>p:last-child{margin-top:0}
+@media(max-width:600px){.support-first .story-chapter-nav{gap:10px 12px}.support-first .story-chapter-nav a{font-size:.74rem}}

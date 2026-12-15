@@ -1,0 +1,246 @@
+# Paintcoder — Experience & Growth Plan
+
+> **Strategic product plan.** Read `AGENTS.md` first. This document defines the visitor experience and ethical growth direction; `docs/PAINTCODER_COMPANION_SPEC.md` remains the implementation plan for the Companion. Do not create parallel strategy documents. Update this file as decisions are made and mark shipped work complete.
+>
+> Last updated: 2026-12-14.
+
+## 1. Product direction
+
+Paintcoder remains a **personal support project**, not a charity, social network, public forum, creator platform, or generic portfolio. Its primary objective is to help improve the owner's real living and working conditions through practical support, financial contributions through owner-confirmed routes, useful contacts, opportunities, and wider reach.
+
+The visitor experience should go beyond a static biography and a list of wallets. It should become an **open, evolving personal journey** that people can discover, understand, explore, follow, and support.
+
+Core promise:
+> This is a real person starting from a specific set of circumstances, working toward a more capable and independent future, and documenting what actually changes along the way.
+
+The story and experience are the means; practical help remains the central outcome. Do not turn the site into a business pitch or imply that Bvelt or any other project has already produced income unless documented.
+
+## 2. Experience model
+
+Organize the experience around six visitor questions:
+
+1. **Discover — Who is this person, and why is this interesting?**
+   - A strong, concise first-screen hook.
+   - Personal voice, place, present reality, and ambition.
+   - An invitation to explore rather than an immediate demand for money.
+2. **Understand — What is the actual situation?**
+   - Clear first-person story, constraints, context, and aspirations.
+   - Specific facts without pity, exaggeration, invented urgency, or voyeurism.
+3. **Explore — What is being attempted, needed, or made possible?**
+   - Projects and practical needs.
+   - Explain what a resource enables, what remains uncertain, and what it does not guarantee.
+   - Optional interactive scenarios that help visitors understand possibilities without pretending to predict outcomes.
+4. **Follow — What has changed since the last visit?**
+   - A chronological, lightweight journey / progress log.
+   - Authentic owner-supplied photos, concise updates, completed milestones, setbacks, lessons, and next steps.
+   - Publish only when there is something meaningful to report; no obligation to post constantly.
+5. **Participate — What can I do?**
+   - Financial contribution, BTC, USDT on the exact supported network, practical goods, contacts, advice, opportunities, or sharing.
+   - Clear next steps and shipping caveats.
+   - Questions and suggestions through the existing private contact route or Companion; no public social feed required.
+6. **See what happened — What did the support actually change?**
+   - Update the journey and transparency ledger when support is received and used.
+   - Show evidence where available and explain uncertainty where not.
+   - Never imply a donation was received, a purchase was made, or a result occurred without confirmation.
+
+## 3. Three top-level experience areas
+
+Use a simple navigation and information architecture; avoid a maze of new pages.
+
+### A. The Story
+- The person, the island, the starting point, the values, and the ambition.
+- Short, readable chapters with a clear narrative arc.
+- The ambition can be bold and memorable, but must be framed as a goal, not an achievement or promise.
+
+### B. The Journey
+- Work in progress, projects, milestones, real photographs, setbacks, and outcomes.
+- Chronological archive rather than a social-media feed.
+- Each update should answer: what happened, why it matters, what evidence exists, and what comes next.
+- The owner can publish from the existing Android-friendly admin. Keep photo publishing simple and low-bandwidth.
+
+### C. Make It Happen
+- Prioritized needs and what each one enables.
+- Ways to contribute: money, equipment, practical goods, contacts, advice, opportunities, or sharing.
+- Exact wallet address and network labels, clear irreversible-transfer warning, and copy/manual-copy fallback.
+- Contact before shipping, especially batteries and delivery to Isla de la Juventud.
+- No checkout or payment processor is implied unless separately verified and approved.
+
+The Companion is the connective host across these areas: it answers questions and points to the next useful step. It must not become the whole product.
+
+## 4. Narrative and positioning experiments
+
+Test positioning as an editorial hypothesis, not as a factual claim. A bold ambition may create curiosity and memorability if the page immediately makes clear that it is a future goal.
+
+Possible English direction:
+> **A rather ambitious goal: building a million-dollar future from a small Cuban island.**
+>
+> I'm not there, and I'm not pretending to be. I'm starting with what I have, showing the work, and seeing how far this journey can go.
+
+Spanish equivalent should preserve the meaning and honesty, not translate awkwardly.
+
+Rules:
+- Never say or imply that the owner is already a millionaire.
+- Never guarantee a million-dollar outcome, income, employment, or business success.
+- Do not make the ambition the only reason to help; practical needs and the human story remain clear.
+- Test this against a more direct headline focused on building a more stable life and working future. Compare meaningful actions, not just clicks.
+- Do not use fake popularity, fake supporters, fake activity, fabricated testimonials, countdowns, false scarcity, guilt, or fear.
+
+## 5. Behavioral design: earn attention, do not manipulate
+
+Use these mechanisms transparently:
+
+| Mechanism | Product application | Guardrail |
+|---|---|---|
+| Curiosity | Chapters, meaningful details, optional scenario exploration | No clickbait or hidden material facts |
+| Visible progress | Timeline and verified milestones | No invented percentages or progress bars |
+| Personal relevance | Explain how each need changes practical capability | No guaranteed outcomes |
+| Identification | First-person voice, authentic photos, specific context | No staged hardship or borrowed identities |
+| Trust | Clear wallet networks, evidence, ledger, candid setbacks | No false verification or implied charity status |
+| Agency | Multiple ways to help and ask questions | No pressure or guilt |
+| Return motivation | Occasional meaningful updates and changed milestones | No engagement bait or notification spam |
+
+The goal is not to maximize time-on-site. The goal is to help the right visitor understand the project, trust what is presented, and choose a meaningful next step.
+
+## 6. Trust, evidence, and transparency rules
+
+- Distinguish **confirmed**, **owner-reported**, **planned**, and **unknown** information.
+- Do not publish donation totals, contributor counts, percentages, testimonials, receipts, shipping availability, prices, or delivery promises without evidence.
+- A wallet address being displayed does not mean a payment was received. Never claim on-chain verification unless actually performed against a reliable source.
+- When support is received, record the date, asset/amount only if appropriate to disclose, intended use, and outcome. Protect donor privacy; publish no identifying information without permission.
+- The transparency log must distinguish a promise, a received contribution, a purchase, and a completed outcome.
+- Paintcoder is a personal request, not a registered charity; do not imply tax deductibility.
+- Do not publish the owner's private street address, credentials, wallet seed phrase, or sensitive personal information.
+- For goods and shipping, ask the owner to confirm specifications, transport, customs, battery restrictions, cost, and last-mile delivery before anyone purchases.
+
+## 7. Photos, updates, and owner workflow
+
+- Use authentic photographs supplied or explicitly approved by the owner. Never generate or source stock imagery to depict the owner, home, work, living conditions, supporters, donations, or outcomes.
+- Make photo upload and publishing easy from Android and resilient on slow connections.
+- Compress before upload, preserve readable quality, and provide visible upload progress / retry where feasible.
+- Every photo needs accurate alt text and a caption limited to what is known. Do not infer date, location, identity, purchase, recipient, or event from pixels alone.
+- Use consistent image ratios, predictable crops, symmetrical card layouts, and one-column mobile layouts.
+- Updates should be short and useful. No daily-post obligation.
+- Preserve the existing admin, D1 storage approach, and working contact flow unless a measured requirement justifies change. No R2 or card-required service by default.
+
+## 8. Participation and conversation
+
+- Keep the existing Companion as the first layer for common questions and navigation.
+- Provide a simple private way to ask a question, suggest an idea, offer an item, or share an opportunity.
+- Owner should be able to review and respond from a low-bandwidth, mobile-friendly workflow.
+- Negative feedback and criticism are allowed; do not hide legitimate criticism merely because it is negative. Apply moderation only for spam, abuse, threats, illegal content, privacy violations, or operational safety.
+- Do not expose private messages or visitor emails in public updates.
+- No public profiles, likes, follower counts, endless feed, public comment wall, or social-network mechanics in this strategy.
+
+## 9. Measurement and learning
+
+Prefer privacy-conscious aggregate measurements. Measure useful outcomes, not vanity.
+
+Candidate events:
+- story chapter opened;
+- journey update opened;
+- needs / ways-to-help opened;
+- wallet copy attempted (not proof of payment);
+- contact route opened or form submitted;
+- Companion opened and useful intent category (not raw message);
+- visitor returns to a newer journey update, where measurement can be implemented without invasive tracking.
+
+Rules:
+- No raw messages, email addresses, wallet balances, seed phrases, or raw IPs in analytics.
+- Avoid cross-site tracking, fingerprinting, and unnecessary third-party analytics.
+- Distinguish bot/crawler traffic from likely human activity where available; never call a request a person without evidence.
+- A wallet copy is an intent signal, not a donation.
+- Run small headline/layout experiments only when there is enough traffic to interpret them; otherwise use qualitative feedback.
+- Keep analytics within free/no-card limits and document actual data retention.
+
+## 9A. Existing product baseline (verified before implementation)
+
+The first implementation should reuse the current system rather than duplicate it:
+
+| Experience capability | Existing implementation | Gap to address |
+|---|---|---|
+| Story | EN `/` and ES `/es/` homepages, story sections and real owner-supplied photographs | Clearer visitor orientation and chapter-like navigation |
+| Journey | `/wall` and `/es/novedades`, D1-backed posts, `/api/posts`, `/media/:id`, and the private admin publisher | Present the archive as an evolving journey; improve discovery from the homepage |
+| Make It Happen | Homepage needs, `/ways-to-help`, `/es/como-ayudar`, wallet instructions and private contact form | Connect each stage to the most relevant practical next step |
+| Transparency | `/log`, `/es/transparencia`, D1-backed ledger JSON | Keep evidence states and outcomes distinct |
+| Conversation | Companion and Forminit private contact flow | Route visitors from questions to the right section without exposing messages |
+| Owner publishing | `/admin/`, existing D1 image BLOBs and browser-side image compression | Preserve the Android-friendly workflow; no new storage vendor by default |
+
+A baseline code review found the homepages had a duplicate `id="latest-list"` in each language. The public script uses `getElementById`, so the hidden placeholder appeared before the visible list and could prevent recent posts from rendering in the intended homepage section. E1 removes the redundant placeholder and gives the actual updates section a stable journey anchor. Existing publishing and D1 image storage are reused.
+
+## 10. Delivery roadmap
+
+Implement in small, coherent slices. Keep the current site working and preserve bilingual parity.
+
+### E0 — Strategy and content foundation
+- [ ] Adopt this experience model as the canonical direction in AGENTS.md and README.
+- [x] Map current pages/components to Story, Journey, Make It Happen; reuse existing home, wall, help, transparency, Companion, contact, admin and D1 publishing paths.
+- [ ] Write the EN/ES story outline and select the opening-positioning hypothesis.
+- [ ] Define a small content schema for journey updates: title, date (only when known), language, summary, body, approved images, evidence state, milestone relation, and next step.
+- [ ] Ensure every claim has an evidence state and owner approval.
+
+### E1 — Story discovery
+- [ ] Improve the first screen so the visitor understands the person, the ambition, and the invitation to explore.
+- [x] Add a bilingual three-path discovery block (Story / Journey / Make It Happen) immediately after the hero, with matching navigation anchors.
+- [x] Add clear transitions from the homepage to story, journey updates and practical needs.
+- [x] Add regression tests for bilingual entry points, unique homepage IDs and the single updates mount point; GitHub Actions run #101 passed.
+- [x] Organize the story into five short, navigable chapters in both languages, with in-page links and responsive styling.
+- [x] Add clear transitions from story to journey and practical needs through the chapter index and existing three-path navigation.
+- [ ] Preserve fast loading, no autoplay, no blocking modal, and accessible navigation.
+
+### E2 — Journey and proof of progress
+- [ ] Create a chronological journey view using existing publishing/admin capabilities where possible. (Existing `/wall` archive and D1 post publishing are the foundation; E1 improves homepage discovery.)
+- [ ] Support meaningful milestone states: planned, in progress, completed, blocked; never imply a completed result prematurely.
+- [ ] Add real photos and concise updates through the admin.
+- [ ] Connect received support and actual uses to the transparency ledger only when confirmed.
+- [ ] Make setbacks and lessons publishable without framing every update as a fundraising appeal.
+
+### E3 — Explore possibilities
+- [ ] Add one or two lightweight interactive explainers for practical needs and what they enable.
+- [ ] Scenarios must be labeled illustrative, not forecasts or guarantees.
+- [ ] Avoid calculators that invent equipment prices, shipping costs, or income outcomes.
+- [ ] Ensure the page remains understandable without JavaScript.
+
+### E4 — Participation and conversion
+- [ ] Make all support paths discoverable from relevant story and journey contexts.
+- [ ] Explain BTC and USDT networks immediately beside their addresses.
+- [ ] Improve contact / question / offer-an-item flow and owner response handling.
+- [ ] Preserve private contact data and moderation.
+- [ ] Track aggregate intent events only if technically and legally appropriate.
+
+### E5 — Learn and refine
+- [ ] Review qualified human engagement, contact quality, actual contributions, and return visits.
+- [ ] Compare the ambitious positioning against a direct stability-and-work headline if traffic allows.
+- [ ] Remove features that add friction or maintenance without helping understanding or support.
+- [ ] Revisit the roadmap from evidence, not trend-chasing.
+
+## 11. Non-goals
+
+- No Facebook clone, public social network, endless feed, follower system, or engagement bait.
+- No fake charity identity, tax-deductible language, or investment framing.
+- No fabricated progress, donor activity, reviews, testimonials, urgency, or social proof.
+- No forced daily updates, invasive notifications, exit-intent pressure, or guilt mechanics.
+- No paid ads, card-required services, or recurring paid APIs without explicit approval.
+- No redesign for its own sake. Preserve existing working architecture and ship measured improvements.
+
+## 12. Definition of a successful experience
+
+A visitor can quickly answer:
+1. Who is this person?
+2. What is he trying to change?
+3. Why are these needs important?
+4. What has genuinely happened so far?
+5. How can I help in a way that suits me?
+6. How will I know what happened next?
+
+The owner can update the journey and respond to people from Android with low bandwidth and limited electricity. The site stays honest, fast, bilingual, accessible, and inexpensive to operate.
+
+---
+
+## Change log
+
+- 2026-12-14 — Baseline mapping confirmed existing bilingual story, updates archive, admin photo publishing, D1 image storage, help routes, transparency log and Companion. Identified and documented duplicate homepage `latest-list` IDs that could hide published updates from the visible section.
+- 2026-12-14 — E1 discovery slice: added bilingual Story / Journey / Make It Happen entry cards and navigation anchors, removed the redundant hidden `latest-list` placeholder so the visible recent-updates list can be populated by `site.js`, and added responsive/reduced-motion styling. The story is now split into five bilingual chapters with a compact in-page index. Regression coverage includes the chapter links and anchors. GitHub Actions run #101 validated the initial discovery slice; the chapter extension is awaiting its own CI run.
+
+- 2026-12-14 — Initial strategy established: evolving personal journey, Story / Journey / Make It Happen, ethical behavioral design, evidence-based progress, participation, privacy-conscious measurement, and staged delivery roadmap.
+
+- 2026-12-15 — E1 story chapter extension: the EN/ES story is now divided into five short chapters with accessible in-page navigation. Added CSS and automated assertions for all chapter links/targets. Awaiting CI run #104.
