@@ -183,3 +183,27 @@ No se debe confundir margen bruto con beneficio. La escasez puede elevar el prec
 El siguiente paso no es comprar nada. Es preparar una oferta profesional en inglés y español, identificar sucursales extranjeras con facultades comerciales reales y validar una primera categoría de productos con compradores concretos.
 
 *Investigación de negocio, no asesoría legal. Antes de firmar, cobrar comisiones, importar o recibir dinero, deben comprobarse la licencia, la nomenclatura, la actividad autorizada, la contraparte y la ruta de pago con asesoría jurídica cubana y, cuando intervengan personas o bienes estadounidenses, asesoría de cumplimiento OFAC/BIS.*
+
+
+## 8. Fit with a written/asynchronous work model
+
+There is an important operational mismatch to acknowledge. The Canadian Trade Commissioner Service says Cuba is not recommended for first-time exporters or companies seeking quick sales, and that business relationships depend heavily on personal trust and face-to-face contact; it recommends at least one market visit to begin developing business. It also warns of payment delays and risk, including 360–720 day terms on some unconfirmed letters of credit for state-sector sales.
+
+That means a completely remote, text-only sales role may be difficult to win if the foreign company expects the local representative to close deals, negotiate in person or travel frequently. The better fit is narrower:
+
+- **Market research / buyer intelligence:** written demand surveys, verified buyer lists, product/price comparisons and local competitor mapping.
+- **Sales support / back office:** Spanish-language catalogues, quote follow-up, CRM records, order-status updates and after-sales coordination.
+- **Local field verification only when practical:** if the user is comfortable with it, occasional visits within Isla de la Juventud to confirm a buyer or product need; no promise of frequent Havana travel or instant availability.
+- **Partner model:** the foreign supplier or an existing Cuban commercial partner handles face-to-face negotiations and formal contracting; the user supplies local intelligence and written follow-up.
+
+Because the user has intermittent electricity and mobile data, every offer must define asynchronous response windows. Do not promise real-time support, daily phone availability or immediate customer replies. If a potential employer requires those conditions, it is not a good fit.
+
+Source: [Trade Commissioner Service — Exporting to Cuba](https://www.tradecommissioner.gc.ca/en/market-industry-info/search-country-region/country/canada-cuba-export/exporting.html)
+
+## 9. What “high margin” must mean before proceeding
+
+A high shelf price in Cuba is not proof of a high net margin. The Canadian Trade Commissioner Service explicitly highlights limited purchasing power, fragmented orders, cash constraints, payment risk and competition. Each candidate product must have its own landed-cost sheet:
+
+`net contribution = realized sale price - (supplier cost + freight + insurance + import/customs costs + authorized importer/agent fees + transport to Isla de la Juventud + storage + bank/FX costs + taxes + warranty/returns + bad-debt allowance)`
+
+Only proceed if the buyer's confirmed price ceiling and expected order volume leave a positive contribution after every cost. Do not buy stock, accept deposits personally or promise a delivery date before the licensed importer confirms the route and inventory.
