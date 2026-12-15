@@ -604,3 +604,12 @@ Research objective: make it possible for a supporter to purchase food/essentials
 - A production-origin smoke writes rate-limit and provider-counter rows. Keep it to an intentional, labeled minimal test; inspect counters/status only, never messages, IPs or secrets.
 - Prefer local isolated-D1 tests where possible. Do not invoke metered browser automation by default under the zero-budget constraint.
 - The Companion implementation is not waiting for a rewrite. The remaining task is verification only.
+
+
+## 44. Companion provider diagnostic checkpoint — 2026-12-15
+
+- PR #46's same-origin fix is deployed. Two post-fix browser-origin `POST /api/companion` requests returned HTTP 200.
+- Production Worker settings identify the live D1 binding as `f65c5f13-5bf7-411f-9521-53489b583d71`. Its aggregate `pc_setup` counters show Groq=2 and Gemini=1, with 90-second cooldown entries for both; `comment_rate_limits` shows one hashed client row. No raw IPs or messages were inspected.
+- Both providers were attempted, but the visible Companion showed one incomplete-looking response and one fallback. A complete successful AI response is not yet confirmed. The 90-second cooldown is the exception path; it does not prove invalid keys or a specific HTTP status.
+- PR #49 adds privacy-safe diagnostics: provider name, HTTP status, elapsed milliseconds, text-present flag and exception class only. It never logs message content, IPs, response bodies or credentials.
+- After PR #49 deploys, repeat one simple Groq-path and one complex Gemini-path request from the public production page. Use only safe diagnostics and aggregate counters. Do not change model names or cascade order until the failure class is known.
