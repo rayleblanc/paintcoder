@@ -413,10 +413,10 @@ test('homepage visuals are illustrative, Android-first and never depict an unown
     assert.equal((html.match(/phone-reality-visual/g) || []).length, 2);
     assert.equal(html.split('class="life-card').length - 1, 4);
     const generated = html.split('<img').slice(1).map(tag => tag.slice(0, tag.indexOf('>'))).filter(tag => tag.includes('cdn.leonardo.ai'));
-    assert.equal(generated.length, 11);
-    for (const image of generated) assert.ok(image.toLowerCase().includes('illustrative') || image.toLowerCase().includes('ilustrativa') || image.toLowerCase().includes('ilustrativo'));
-    assert.ok(html.includes('1f1f8d18-914e-6fa0-b0d8-063ad350824a'));
-    assert.ok(!html.includes('1f1f8cb8-e5ec-60e0-b23a-d858af1c0729'));
+    assert.equal(generated.length, 0);
+    assert.ok(!html.includes('cdn.leonardo.ai'));
+    assert.equal((html.match(/visual-note/g) || []).length, 11);
+    assert.ok(html.includes('Typography panel, not a photograph') || html.includes('Panel tipográfico, no fotografía'));
     const imageTags = [...html.matchAll(/<img\b[^>]*>/gi)].map((match) => match[0]);
     assert.ok(!imageTags.some((image) => /laptop workspace|espacio de trabajo.*laptop/i.test(image)));
     assert.match(html, /Android phone|Móvil Android/);
