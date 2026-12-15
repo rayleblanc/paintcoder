@@ -26,7 +26,7 @@ It is **not** a charity, a painting-services storefront, a painting/coding cours
 
 ## 3. Needs and support routes
 
-Priorities: (1) capable laptop, (2) portable power station, (3) solar/charging, (4) connectivity, (5) local transport e.g. electric bicycle, (6) phone/headphones, (7) everyday essentials, (8) flexible financial help.
+Work-enabling priorities: capable laptop, portable power station, compatible solar/charging, reliable connectivity, local transport, and dependable phone/headphones. Everyday needs are equally real and must never be omitted from the story or outreach: food, clothing, shoes/footwear, household essentials and flexible practical/financial help. Do not frame basic daily needs as less important simply because equipment enables work.
 
 - $2,000 first-stage figure is a historical initial goal, not a verified full budget. No progress bars without ledger proof.
 - Crypto: publish only owner-confirmed addresses and exact networks. BTC native; USDT BEP-20 only if that is what the live help pages state.
@@ -312,3 +312,12 @@ The owner clarified the narrative: Paintcoder should communicate a universal, or
 - These are hypotheses, not proven channels. Run no more than two experiments at once; document audience fit, zero-cost feasibility, privacy/platform risks, smallest test, meaningful outcome and stop/scale criteria.
 - Reach people by contextual relevance, not person-level targeting. Do not infer wealth, vulnerability, age, health or sensitive traits. A wealthy donor, a worker, a student, a technician or someone who only shares should all be able to participate without assumptions.
 - Full strategy and acceptance criteria: docs/PAINTCODER_EXPERIENCE_PLAN.md section 26 and docs/PAINTCODER_HANDOFF.md section 26. Keep both synchronized after meaningful decisions.
+
+
+## 11. Owner-authorized external publishing cadence — 2026-12-15
+- The owner explicitly requires at least five new Paintcoder social publications each night before sleep. This is an external distribution cadence, not an instruction to invent a new website Journey milestone every day.
+- An enabled daily automation targets approximately 19:00 in America/Havana and aims for five total publications: two distinct posts on the connected Facebook Page "Things I Think" and three distinct Pins on the dedicated Pinterest board "Paintcoder — Practical Help in Cuba". The schedule is flexible; verify each run's actual result before claiming completion.
+- Publishing is authorized on those two exact destinations only. Do not post to Facebook groups, contact people privately, change account profile identity/website, or publish on other platforms without the relevant permission and channel review.
+- Rotate topics across the full life context: food, clothing, shoes, home and stability, house-painting work, software learning, remote-work opportunities, advice, introductions, internet/mobile data, electricity, tools and equipment. English-first with Spanish parity where useful.
+- Keep all claims factual and dignified. Paintcoder is a personal initiative, not a registered charity. No fake urgency, fabricated support/results, donor counts, income, testimonials, guilt or pressure. Do not turn every publication into a cash request.
+- The first five-post batch is recorded in docs/PAINTCODER_HANDOFF.md section 30 and the distribution rule in docs/PAINTCODER_EXPERIENCE_PLAN.md section 30. Inspect the automation's run record and connector IDs/URLs; scheduled does not mean published.
