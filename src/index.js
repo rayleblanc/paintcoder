@@ -457,7 +457,7 @@ export default {
         assetHeaders.set('Cloudflare-CDN-Cache-Control', 'no-store');
         if (Date.now() >= SEASONAL_CAMPAIGN_EXPIRES_AT && (url.pathname === '/' || url.pathname === '/es' || url.pathname === '/es/')) {
           var assetBody = await assetResponse.text();
-          assetBody = assetBody.replace(/<section\\b(?=[^>]*\\bdata-seasonal-campaign=["']holiday-2026["'])[^>]*>[\\s\\S]*?<\\/section>/i, '');
+          assetBody = assetBody.replace(/<section\b(?=[^>]*\bdata-seasonal-campaign=["']holiday-2026["'])[^>]*>[\s\S]*?<\/section>/i, '');
           return new Response(assetBody, { status: assetResponse.status, statusText: assetResponse.statusText, headers: assetHeaders });
         }
         return new Response(assetResponse.body, { status: assetResponse.status, statusText: assetResponse.statusText, headers: assetHeaders });
