@@ -95,6 +95,14 @@ Strategic rules:
 
 Delivery order and acceptance criteria live in the experience plan. Do not create parallel strategy documents; update that plan and this handoff when decisions change.
 
+## 5B. Experience implementation handoff — E1
+
+- Active feature branch: `paintcoder-experience-e1-discovery`, based on `paintcoder-experience-roadmap` (which contains the strategy documentation proposed in PR #12).
+- E1 first slice adds the three visitor paths to both homepages: The Story / The Journey / Make It Happen (Spanish equivalents), with matching section anchors and responsive, reduced-motion-aware cards.
+- The homepage previously contained two `id="latest-list"` elements. `js/site.js` uses `getElementById`, so the hidden placeholder could capture the script update instead of the visible updates area. E1 removes that duplicate from both languages.
+- Existing `/wall` and `/es/novedades`, D1-backed posts, admin photo publishing, and `/media/:id` remain the journey foundation. No new feed, database table, storage vendor, analytics or production configuration is introduced.
+- PR #12 remains the strategy/documentation PR; E1 is a separate implementation PR based on its branch. Do not merge either without explicit owner release approval because `main` auto-deploys.
+
 ## 6. Execution plan (ordered)
 
 ### P0 — Source of truth
