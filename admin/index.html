@@ -69,13 +69,21 @@
 </section>
 <section class="admin-card">
 <h2>Mensajes privados</h2>
-<p class="muted small">Los mensajes del formulario llegan a Forminit con el correo de quien escribe. Abre la bandeja para leerlos y responder por correo.</p>
-<a class="text-link" href="https://app.forminit.com" target="_blank" rel="noopener">Abrir la bandeja de Forminit ↗</a>
+<p class="muted small">Los mensajes del formulario llegan a la bandeja privada de Forminit. Abre cada mensaje para leerlo y responder desde el correo que dejó la persona. No se publica nada automáticamente.</p>
+<ol class="muted small">
+<li>Filtra por tema: preguntas y apoyo personal, comentarios críticos u «Bvelt business inquiry».</li>
+<li>Usa los estados internos: abierto, en curso y resuelto. Marca «resuelto» solo cuando hayas cerrado la conversación.</li>
+<li>Añade notas privadas para recordar el seguimiento; no incluyas contraseñas ni datos sensibles innecesarios.</li>
+<li>Responde por correo cuando corresponda. No envíes una respuesta automática ni compartas el mensaje públicamente sin permiso.</li>
+</ol>
+<p class="muted small">Las consultas sobre Bvelt siguen siendo mensajes privados de Paintcoder hasta que decidas gestionarlas por separado. No se transfieren automáticamente a Bvelt.</p>
+<a class="text-link" href="https://app.forminit.com" target="_blank" rel="noopener">Abrir la bandeja privada de Forminit ↗</a>
 </section>
 <section class="admin-card">
 <h2>Vías de contacto públicas</h2>
 <p class="muted small">Los únicos contactos públicos son Telegram y correo. No se publica ningún número de teléfono.</p>
 <form id="settings-form">
+<input type="hidden" id="whatsapp" name="whatsapp" value="">
 <label for="telegram">Usuario o enlace de Telegram</label><input id="telegram" name="telegram" placeholder="Rainer90 o https://t.me/Rainer90">
 <label for="email">Correo público</label><input id="email" name="email" type="email" autocomplete="email">
 <button class="button" type="submit">Guardar vías de contacto →</button>
