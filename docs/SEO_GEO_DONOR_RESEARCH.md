@@ -538,7 +538,7 @@ The Windsor connector confirmed all five publications. The Pinterest URLs are re
 - The owner is a working house painter and self-taught software developer in Nueva Gerona, building software projects and exploring a small business of his own.
 - Support may address practical needs (food, clothes, shoes, connectivity, transport, equipment and power) and, when a clear plan and circumstances allow, contribute toward starting a small business.
 - State intended use honestly. Contributions do not guarantee business success, employment, income or any other outcome. Do not imply repayment or ownership/equity.
-- English and Spanish homepage copy was updated in GitHub to reflect this. Production deployment is pending QA; do not describe the new copy as live until production is fetched and verified.
+- English and Spanish homepage copy was updated in GitHub to reflect this. GitHub QA run #271 passed (syntax, deterministic tests, isolated local-D1 HTTP smoke and Wrangler dry-run). Production `/` and `/es/` were fetched afterward and both show the revised positioning. This verifies the copy deployment, not donor reach or conversion.
 
 ### Donor and program prospects — current screening
 
