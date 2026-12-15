@@ -95,3 +95,17 @@ This verifies the branch/preview implementation, not the deployed production sit
 - URL Inspection of the English homepage confirms it is already indexed; the live test passed and Google reports the URL is available and indexable. The manual “Request indexing” click was blocked by the daily quota (“Cuota superada”), so no new manual request was submitted. Retry after quota reset if useful.
 - Production `/admin/api/status` still returns `setup_required: true`. The owner must complete the private first-run setup directly in `/admin/` with the one-time setup key, a password of at least 24 characters and an authenticator. Never retrieve or expose the key in chat or repository files.
 - No photos or new personal stories were published. Preview photos remain excluded until third-party consent/redaction and owner approval.
+
+
+## Current Search Console and production route verification — 2026-12-15
+
+This section is the latest state and supersedes earlier historical route/deployment notes where they conflict.
+
+- Authenticated Google Search Console property confirmed: https://paintcoder.raybg.workers.dev/.
+- Sitemap /sitemap.xml is submitted. Google UI shows Sent: 14 Dec 2026; Last read: 14 Dec 2026; Status: Correcto; Discovered pages: 9; Discovered videos: 0. No sitemap errors or warnings.
+- The sitemap itself currently exposes 10 canonical URLs (English/Spanish homepages, journal archives, help pages, transparency pages and the two language versions of the published post). Google's 9 discovered-page count is not an indexed-page count.
+- Page indexing coverage is not yet available. Google UI says the data is being processed and to check again later. No indexed/excluded/error totals can be asserted yet.
+- Windsor Search Console connector returned zero Paintcoder query rows and zero sitemap rows in this check. Use the authenticated GSC UI as the source for sitemap submission status; the connector result is not proof of de-indexing.
+- A production crawl found /wall and /es/novedades returning 307. The cause was the Worker rewriting extensionless routes to .html assets while the Static Assets handler could redirect to the extensionless canonical URL. PR #33 removed those routes from run_worker_first and removed the rewrites. Post-merge QA #188 passed; IndexNow #28 succeeded.
+- Cloudflare production deployment 0dca4043-e4f5-42db-b1a6-c79a459d615a, Worker version fef6fe8f-96a6-4e71-a0c0-56d7b3ce798c, is active at 100%. Live production fetches now return both archive pages with correct canonical and language metadata. Cloudflare active Worker issues: 0.
+- IndexNow submission is only a crawl/discovery notification. It is not proof that Google or Bing indexed any page. Recheck Search Console coverage after processing completes.
