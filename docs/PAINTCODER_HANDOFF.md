@@ -150,3 +150,12 @@ Explore problem-led search content, relevant communities (only where participati
 - [Older adults, purpose and charitable giving (2026)](https://pubmed.ncbi.nlm.nih.gov/42386694/)
 - [Impulse buying in the digital age — systematic review (2024)](https://onlinelibrary.wiley.com/doi/full/10.1002/cb.2360)
 - [Trust and relationships in philanthropists' giving decisions (2024)](https://onlinelibrary.wiley.com/doi/full/10.1002/nvsm.1854)
+
+
+### Route repair and acquisition read — 2026-12-15
+- Fixed the live infinite redirect on `/wall` and `/es/novedades` in commit `b0b3b09936fe9d0421a4a62cf3c790c9888b8bcf`; both routes now resolve through Cloudflare Static Assets. QA #188 passed with local HTTP regression coverage. IndexNow #28 passed.
+- Cloudflare Build `130ef0da-87e2-4be7-b22f-c7b826d4956f` succeeded; deployment `0dca4043-e4f5-42db-b1a6-c79a459d615a`, Worker version 132 (`fef6fe8f-96a6-4e71-a0c0-56d7b3ce798c`) is active at 100%. Deployed D1 binding is production ID `f65c5f13-5bf7-411f-9521-53489b583d71`.
+- Post-deploy live fetches confirm English/Spanish journal archives, help pages and transparency page respond. Browser smoke confirmed the ledger empty state and both homepage contact forms. No new submission was created.
+- Search Console: exact Paintcoder property connected, 0 Search Analytics rows in 28 days and 0 Sitemaps rows in 30 days; public sitemap/robots reachable, homepage surfaced once in public search. Sitemap submission and page indexing remain unverified.
+- Forminit: active public form, one cancelled QA submission, notification delivered, zero 7-day health issues; no genuine inquiry evidenced.
+- Next: verify sitemap submission and URL Inspection in the actual Search Console UI, then perform one measured discovery test. Keep one private inbox and do not count clicks, visits or cancelled QA submissions as leads/contributions.
