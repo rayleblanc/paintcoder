@@ -1522,3 +1522,14 @@ This is a permissions/connectivity inventory, not a review of private content. N
 - Replaced positional `:nth-child` styling with the explicit `.need-primary` class so the second group does not inherit the dark hero-card treatment.
 - Added regression tests for two groups with exactly four cards each, all eight impact statements, and the first group open.
 - This reduces the initial mobile scroll without hiding the main work-enabling needs. Desktop retains the two-column card grid.
+
+
+## 71. Production verification after PRs #70 and #71 — 2026-12-15
+- PR #70 fixed mobile navigation overflow and refreshed the chapter 3 home concept image. Its new image URL is `1f1f8d18-914e-6fa0-b0d8-063ad350824a`.
+- PR #71 grouped the eight practical needs into two accessible disclosures: four work/connectivity priorities open by default and four mobility/everyday goals collapsed by default. All eight images and impact statements remain in the page.
+- Latest Cloudflare production deployment observed: `dd881fa4-0675-4004-98c4-378472dc3d0e`, version `034a5f47-8eb7-4a23-81aa-e91503f367fa`, 100% traffic, created 2026-12-15 21:59:41 UTC.
+- Firecrawl checked English and Spanish production routes at mobile and desktop request sizes: HTTP 200 on all four checks, 13 unique image URLs per route, both need groups present, new chapter 3 image present. All 13 unique images have individually returned HTTP 200 across the image QA checks. Five real documentary photos remain, the hero contains no portrait, all six story chapters have contextual images, and all eight need cards have images.
+- The mobile nav fix and the grouped-needs disclosure are live in production. The initial mobile scroll is shorter while the complete story and all eight goals remain available.
+- Structural QA passed (PR #71 QA run #446). Screenshot URLs were generated, but their pixels were not independently inspected in this environment; do not claim a human visual review or physical Android acceptance.
+- The repository's new `Deploy Paintcoder` GitHub workflow run `49657302687` completed successfully but skipped its deploy step because `CLOUDFLARE_API_TOKEN` and/or `CLOUDFLARE_ACCOUNT_ID` is not configured in GitHub. A separate Wrangler deployment subsequently brought PR #71 to production. To make future deployments repeatable from GitHub Actions, configure those two settings; never put the token in chat or source control.
+- Separate market research is documented in `docs/CUBA_TRADE_INTERMEDIATION_RESEARCH_2026-12-15.md`.
