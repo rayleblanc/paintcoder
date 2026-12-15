@@ -364,7 +364,7 @@ No outreach, purchases, personal disclosures, public media-kit release or owner-
 - Best near-term opportunities to investigate further: The Conversationalist and Longreads for paid work, with Open Secrets as a possible paid personal essay if the owner independently writes it and accepts the subscriber/exclusivity conditions. Periódico Cubano is a no-fee visibility option only.
 - No editorial pitch, article, application, message, subscription or external contact has been sent or purchased.
 
-## 32. Earned-media and paid-writing research — 2026-12-15
+## 33. Earned-media and paid-writing research — 2026-12-15
 
 Research-only shortlist; no pitch, email, form or outreach has been sent.
 
@@ -398,3 +398,10 @@ Research-only shortlist; no pitch, email, form or outreach has been sent.
 ### Cloudflare / QA note
 - Cloudflare architecture read at 2026-12-15 12:35 UTC observed Worker `paintcoder` deployment `a8bfe06a-3e77-4ba8-9083-b8daaadeed40`, version `8d3174d8-c673-4d16-a7e5-907ac1336d4f` at 100%. This deployment predates the docs-only commit `39c91f0523a7ddb90e3fe651105bcd7286d3295d`; do not attribute it to that commit.
 - QA run #217 (`49541187849`) for commit `39c91f0523a7ddb90e3fe651105bcd7286d3295d` was still in progress at the last check. Recheck before declaring it passed.
+
+### Independent verification addendum
+- The Conversationalist's current official guidelines confirm a $1/word rate and explicitly exclude AI-generated writing, marketing/sponsored content, and shallow feel-good stories. Its editorial remit is political, feminist, global and solutions-centered, with a strong emphasis on firsthand experience outside the US. It may be a fit only if the owner's independently authored story genuinely meets that remit; do not force a fit or use AI to write the submission. https://conversationalist.org/submissions-guidelines/
+- Longreads' current guidelines confirm $500 for completed personal essays, starting rates of $0.50/word for reported features, and $350 for reading lists. It explicitly rejects any pitch or submission written or edited using generative AI. Personal essays must be fully drafted before submission. This is not an AI-assisted writing target; only consider it if the owner independently writes the piece without AI. https://longreads.com/submissions/
+- Open Secrets' November 2026 call confirms a $50 payment for general essays after finalization, paid via Venmo, Zelle or PayPal; free or paid subscribers anywhere in the world may submit one unpublished exclusive essay of 1,000–2,500 words by January 31, 2027, unless the call closes earlier. It prohibits AI-written content. Payment accessibility from Cuba through those services is unverified, and the publication seeks deeply personal stories about topics people were taught to keep secret; do not pursue unless the owner independently wants that editorial exposure and the payment method is viable. https://opensecretsmagazine.com/p/writing-guidelines-personal-essays-open-secrets
+- The three outlets above were researched independently of the Tradewinds Brief/Despierta Cuba shortlist. No pitch or submission has been sent. A payment rate is not an offer of work or guaranteed income.
+- QA #217 for commit `39c91f0523a7ddb90e3fe651105bcd7286d3295d` completed successfully. QA #218 for commit `9d6752b80b1fc41faf3e20f68dad9842d364542a` was in progress at the last read. The newest commit `d43a2b2c98765e21fc991c9e780d7f6f53833c61` had not yet appeared in the Actions run list when checked. Recheck CI before declaring the newest documentation changes verified.
