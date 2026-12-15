@@ -266,4 +266,6 @@ No outreach, purchases, personal disclosures, public media-kit release or owner-
 - Corrected a material llms.txt inconsistency: it previously mentioned USDC, while the public site supports only BTC native and USDT BEP-20.
 - Added regression coverage for EN/ES hero copy, ways intent/navigation, personal reply expectations and machine-readable wallet routes.
 - PR #36 merged as `53fe7d11bf364e1bd30408540df96e87b044da01`; GitHub QA #202 passed all steps, including isolated local-D1 HTTP smoke tests and non-deploy build; IndexNow #29 succeeded. No open PRs.
-- Production is not yet verified for this code. Latest observed Cloudflare deployment remains Worker version 139 (`2b4adf36-f237-42cd-86f6-558fec5154c7`) at 100%, predating the merge. Continue checking the active deployment and live EN/ES pages before declaring release complete.
+- Production is verified. Cloudflare Build ID `35dbb4d8-2630-4567-b848-5f29a5f9b5dc` completed successfully. Code release version 140 (`e1c4ea01-437b-42f7-9acb-66f5e7448b71`) and follow-up documentation version 141 (`bbc7df3c-c6f0-4ba2-9e28-0318b1a41a2f`) are active at 100%; latest deployment ID at this check was `ffbb6723-2809-41e9-b19b-30c5749ff45c`.
+- Version 141 retains production D1 `f65c5f13-5bf7-411f-9521-53489b583d71` and ASSETS. Live EN/ES hero, meta/OG descriptions, visitor paths, Companion JS/knowledge and llms.txt were fetched and verified. Companion explains voluntary participation and that Rainer replies personally when available; stale USDC guidance is gone.
+- IndexNow #29 succeeded. No open PRs.
