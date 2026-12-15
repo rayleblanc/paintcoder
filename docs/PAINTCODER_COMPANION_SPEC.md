@@ -327,7 +327,7 @@ The Companion supports Paintcoder's primary objective—real financial and pract
 
 ## 12. API configuration handoff — exact names
 
-The Worker code in `src/companion-ai.mjs` reads these bindings. Cloudflare Production currently has `AI` (Workers AI) and `COMPANION_ENABLED`; the external provider key bindings below were **not present** at the last read-only check. Never create dummy/placeholder API keys or print values.
+The Worker code in `src/companion-ai.mjs` reads these bindings. Cloudflare Production currently has `AI` (Workers AI) and `COMPANION_ENABLED`; the external provider key bindings below were created as **empty secret slots** in Production. They are not active credentials until real key values are pasted. Never create dummy/placeholder API keys or print values.
 
 | Cloudflare binding | Type | Required? | Purpose / safe default |
 |---|---|---:|---|
@@ -345,5 +345,10 @@ The Worker code in `src/companion-ai.mjs` reads these bindings. Cloudflare Produ
 | `COMPANION_OPENROUTER_MODEL` | Plain text | Optional | Code default `openrouter/free` |
 | `COMPANION_CLOUDFLARE_MODEL` | Plain text | Optional | Code default `@cf/zai-org/glm-4.7-flash` |
 
-Do not add `COMPANION_DAILY_AI_BUDGET` as a substitute for the per-provider caps: the current router reads the four `COMPANION_*_DAILY_CAP` bindings and its D1 counters. Do not add secrets for providers that are not being used. The owner should only need to paste actual key values into the three secret slots after they have been created; values stay in Cloudflare and never enter chat, Git or logs. If a secret slot cannot be created without a value, leave it absent until the owner supplies that key; never use a fake placeholder. Plain-text model/cap settings may be added with safe defaults only after confirming the deployed Worker accepts them.
+Do not add `COMPANION_DAILY_AI_BUDGET` as a substitute for the per-provider caps: the current router reads the four `COMPANION_*_DAILY_CAP` bindings and its D1 counters. Do not add secrets for providers that are not being used. The three secret slots now exist with empty values; the owner only needs to paste actual key values into the corresponding Cloudflare secret fields. Values stay in Cloudflare and never enter chat, Git or logs. Never use fake placeholder credentials. Plain-text model/cap settings may be added with safe defaults only after confirming the deployed Worker accepts them.
 
+
+
+### Cloudflare secret-slot handoff — 2026-12-15
+
+Production Worker `paintcoder` now has the three empty secret bindings `COMPANION_GROQ_API_KEY`, `COMPANION_GEMINI_API_KEY`, and `COMPANION_OPENROUTER_API_KEY`. The secret mutation created Worker version `2c7e1803-9bd8-4a00-a232-507bdebca21a` and 100% deployment `f990aa25-8ddd-4e3f-b4be-de996a7f568d`. No external provider is active until its real key is entered. Workers AI remains the no-key fallback. Do not treat the empty slots as configured providers.
