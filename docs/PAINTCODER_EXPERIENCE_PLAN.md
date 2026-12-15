@@ -1120,6 +1120,22 @@ Read AGENTS.md first, then this plan, the current handoff, donor research and re
 
 ## 34. Personal intelligence and lifelong visitor accompaniment — 2026-12-15
 
+### Visitor-to-human connection: make the real person reachable
+
+The Companion is a transparent virtual assistant and a bridge to Rainer, not a substitute for human contact. Visitors should understand that a real person is behind Paintcoder and be able to reach him when they want to.
+
+- Naturally explain that Paintcoder is Rainer's personal story and work; do not pretend the AI is Rainer.
+- Provide a clear “Talk to Rainer / Contact the person behind Paintcoder” route using only owner-verified public channels. Make it easy to find in chat and on About/Contact surfaces.
+- When visitors express a wish to know Rainer, ask him something, offer help, collaborate or speak to a person, surface the direct-contact options immediately rather than forcing more bot interaction.
+- Explain what each route does and that response time depends on Rainer's connectivity and availability. No claim of live chat or instant response unless staffed.
+- If no direct channel is verified, offer the existing Paintcoder contact form and state clearly what happens after submission. Never invent contact details.
+- The Companion may help visitors compose a message or explain the best channel. It must not send their private chat content elsewhere without an explicit, informed submission.
+- Visitors may continue anonymously, contact Rainer, or leave. Do not require contact details to use the Companion.
+- Measure success by useful understanding and qualified human connections, not by maximizing chat duration or preventing exit.
+
+This is separate from owner notifications. Existing Gmail/Telegram contact notifications may already deliver form submissions; the immediate product requirement is to make the human contact path clear and trustworthy, not to build a redundant alert system.
+
+
 ### Product direction
 The Paintcoder Companion should become a coordinated agent that knows the owner's documented reality, helps discover routes forward, accompanies visitors before and after their first visit when they choose, and brings the owner into conversations that genuinely need him. It is not merely an FAQ bot, donation widget or automated sales funnel.
 
