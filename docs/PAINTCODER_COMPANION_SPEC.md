@@ -518,3 +518,8 @@ The Companion must explain Rainer's real-world availability accurately and natur
 ### Direct contact channels confirmed in Companion — 2026-12-15
 
 PR #52 (`4af2c4b9cd5b33944f5ad51701c92fdbe1514fff`) adds explicit references to the verified public contact routes in the English/Spanish knowledge, offline browser fallback and AI system guidance: Telegram, email and the private Forminit form. The contact action routes visitors to the public contact section, where the available channels are displayed; the chat does not copy raw contact values. QA passed and Cloudflare Worker v194 is live at 100% traffic. This complements, but does not replace, the C6–C10 work that remains open.
+
+
+## Current owner equipment fact — 2026-12-15
+
+Rainer currently owns no laptop or desktop computer and works primarily from an Android phone. A laptop used briefly was borrowed for about one week and has been returned. A suitable complete laptop or desktop is a primary equipment need. A compatible power station (EcoFlow or alternative), solar charging and connectivity are complementary because grid electricity is available for approximately three hours on a typical day. RAM, SSD/HDD, monitor and peripherals may help after compatibility with a workable computer setup is checked. Do not state or imply that a computer or EcoFlow is already owned.
