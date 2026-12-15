@@ -8,7 +8,6 @@
 
   var BTC = 'bc1q39rtf7w2jm5c2ttag28rykxvgt6p6l4q86etqj';
   var USDT = '0x533Fb6fb014421852184DB97e6b6E5Ae2f08D207';
-  var STORAGE_KEY = 'pc_companion_v1';
 
   function isEs() {
     return (document.documentElement.lang || '').toLowerCase().indexOf('es') === 0 ||
@@ -24,20 +23,6 @@
     return 'other';
   }
 
-  function loadState() {
-    try {
-      return JSON.parse(sessionStorage.getItem(STORAGE_KEY) || '{}') || {};
-    } catch (_) {
-      return {};
-    }
-  }
-
-  function saveState(state) {
-    try {
-      sessionStorage.setItem(STORAGE_KEY, JSON.stringify(state));
-    } catch (_) {}
-  }
-
   /* Copy: calm, specific, agency-preserving. No pity, no pressure. */
   var copy = {
     en: {
@@ -51,6 +36,7 @@
         ways: 'Ways to take part',
         needs: 'What helps most',
         opportunity: 'Offer work or an opportunity',
+        trade: 'Explore a possible trade collaboration',
         shipping: 'Shipping to the island',
         crypto: 'Crypto (BTC / USDT)',
         contact: 'Contact Rainer'
@@ -63,6 +49,7 @@
         ways: "There is no single right way to participate: financial help, a verified local purchase, food, clothes, shoes, data, equipment, a repair, a service, expertise, an introduction, an opportunity, a question or sharing. There is no minimum and no pressure. Only confirmed receipts and delivered goods or services count as support.",
         contact: "You can reach Rainer through the contact section, which lists Telegram, email and the private form. A submitted form reaches his existing private inbox and notification route; the Companion does not forward a chat message automatically. Power cuts, intermittent internet and limited mobile data availability in Cuba can prevent continuous monitoring. He will reply as soon as conditions allow; an immediate response cannot be guaranteed.",
         opportunity: "If you can offer work, a paid project, mentoring, a professional introduction or collaboration, please use the private form. Include the role, skills, Cuba eligibility (whether Cuba-based candidates are eligible), compensation and payment method, timing and a public link. Rainer will review the details and reply when conditions allow; no opportunity is considered verified until checked.",
+        trade: "This is only an idea Rainer is exploring, not an active import business. He could potentially help legitimate US- or Canada-based importers and Cuban wholesalers with remote buyer research, retailer lead lists, demand checks, written outreach, lead qualification and introductions. He is not offering to buy stock, finance containers, handle customs or guarantee shipping. Any real arrangement would first need independent checks on export rules, Cuban import requirements, payments, delivery and who is legally responsible.",
       },
       actions: {
         needs: 'See needs',
@@ -72,13 +59,6 @@
         copyUsdt: 'Copy USDT (BEP-20)',
         story: 'Read the story'
       },
-      proactive: {
-        home: 'A real person, an ordinary goal and several ways to take part — only if you choose.',
-        help: 'Not sure where to start? I can point you to the highest-impact options or the crypto details.',
-        exit: 'If you want it later: the practical help guide is one click away.'
-      },
-      openGuide: 'Open guide',
-      dismiss: 'Not now',
       copied: 'Copied',
       copyFail: 'Select and copy manually',
       placeholder: 'Ask a short question…',
@@ -101,6 +81,7 @@
         ways: 'Formas de participar',
         needs: 'Qué ayuda más',
         opportunity: 'Ofrecer trabajo u oportunidad',
+        trade: 'Explorar una posible colaboración comercial',
         shipping: 'Envíos a la Isla',
         crypto: 'Crypto (BTC / USDT)',
         contact: 'Contactar a Rainer'
@@ -113,6 +94,7 @@
         ways: "No hay una sola forma correcta de participar: ayuda económica, compra local verificada, comida, ropa, zapatos, datos, equipos, reparación, servicios, conocimientos, contactos, oportunidades, preguntas o compartir. No hay mínimo ni presión. Solo cuentan los aportes confirmados y los bienes o servicios realmente recibidos.",
         contact: "Puedes escribirle a Rainer desde la sección de contacto, donde encontrarás Telegram, correo y el formulario privado. Un formulario enviado llega a su bandeja privada y a la notificación que ya utiliza; la Guía no reenvía automáticamente el contenido de un chat. Los cortes eléctricos, la conexión intermitente y la disponibilidad limitada de datos móviles pueden impedirle revisar los mensajes de forma continua. Te responderá en cuanto las condiciones se lo permitan.",
         opportunity: "Si puedes ofrecer trabajo, un proyecto remunerado, mentoría, un contacto profesional o colaboración, utiliza el formulario privado. Incluye el puesto, habilidades, si aceptan candidatos residentes en Cuba, remuneración y método de pago, plazo y un enlace público. Rainer revisará la información y responderá cuando pueda; ninguna oportunidad se considera verificada hasta comprobarla.",
+        trade: "Es solo una idea que Rainer está explorando, no un negocio de importación activo. Podría ayudar a importadores legítimos de EE. UU. o Canadá y a mayoristas cubanos con investigación de compradores, listas de comercios, comprobación de demanda, contacto escrito, calificación de clientes y presentaciones. No ofrece comprar inventario, financiar contenedores, gestionar aduanas ni garantizar envíos. Cualquier acuerdo real tendría que comprobar primero las normas de exportación, importación en Cuba, pagos, entrega y responsabilidades legales.",
       },
       actions: {
         needs: 'Ver necesidades',
@@ -123,13 +105,6 @@
         copyUsdt: 'Copiar USDT (BEP-20)',
         story: 'Leer la historia'
       },
-      proactive: {
-        home: 'Una persona real, un objetivo cotidiano y varias formas de participar, solo si lo deseas.',
-        help: '¿No sabes por dónde empezar? Puedo señalarte las opciones de mayor impacto o los datos de crypto.',
-        exit: 'Si quieres volver más tarde: la guía práctica está a un clic.'
-      },
-      openGuide: 'Abrir guía',
-      dismiss: 'Ahora no',
       copied: 'Copiado',
       copyFail: 'Copia manualmente',
       placeholder: 'Escribe una pregunta breve…',
@@ -206,7 +181,7 @@
       note.innerHTML = '<span>' + labels.networkBtc + '</span> · <span>' + labels.networkUsdt + '</span>';
       row.appendChild(note);
       linkBtn(isEs() ? '/es/como-ayudar' : '/ways-to-help', labels.actions.help);
-    } else if (kind === 'opportunity') {
+    } else if (kind === 'opportunity' || kind === 'trade') {
       linkBtn(isEs() ? '/es/#contacto' : '/#contact', labels.actions.contact);
       linkBtn(isEs() ? '/es/como-ayudar' : '/ways-to-help', labels.actions.help);
     } else if (kind === 'contact') {
@@ -267,7 +242,7 @@
     }
   }
 
-  function openPanel(root, state) {
+  function openPanel(root) {
     root.classList.add('is-open');
     var panel = root.querySelector('.pc-comp-panel');
     if (panel) panel.setAttribute('aria-hidden', 'false');
@@ -278,9 +253,6 @@
     }
     var proactive = root.querySelector('.pc-comp-proactive');
     if (proactive) proactive.remove();
-    state.opened = true;
-    state.proactiveDismissed = true;
-    saveState(state);
     if (panel) {
       try { panel.focus({ preventScroll: true }); } catch (_) { panel.focus(); }
     }
@@ -297,44 +269,10 @@
     }
   }
 
-  function showProactive(root, text, labels, state) {
-    if (state.proactiveDismissed || state.opened) return;
-    if (root.querySelector('.pc-comp-proactive')) return;
-
-    var bubble = el('div', 'pc-comp-proactive');
-    bubble.setAttribute('role', 'dialog');
-    bubble.setAttribute('aria-label', labels.title);
-
-    var p = el('p', 'pc-comp-proactive-text', { text: text });
-    bubble.appendChild(p);
-
-    var actions = el('div', 'pc-comp-proactive-actions');
-    var openBtn = el('button', 'pc-comp-proactive-open', { type: 'button', text: labels.openGuide });
-    var dismissBtn = el('button', 'pc-comp-proactive-dismiss', { type: 'button', text: labels.dismiss });
-    actions.appendChild(openBtn);
-    actions.appendChild(dismissBtn);
-    bubble.appendChild(actions);
-    root.appendChild(bubble);
-    state.proactiveDismissed = true;
-    saveState(state);
-
-    openBtn.addEventListener('click', function () {
-      bubble.remove();
-      openPanel(root, state);
-    });
-    dismissBtn.addEventListener('click', function () {
-      bubble.remove();
-      state.proactiveDismissed = true;
-      saveState(state);
-    });
-  }
-
-
   function mount() {
     if (document.getElementById('pc-companion-root')) return;
 
     var labels = t();
-    var state = loadState();
     var kind = pageKind();
 
     var root = el('div', 'pc-companion');
@@ -365,9 +303,9 @@
     body.appendChild(el('p', 'pc-comp-intro', { text: labels.intro }));
 
     var chips = el('div', 'pc-comp-chips');
-    var chipKeys = kind === 'help' ? ['needs', 'shipping', 'crypto', 'opportunity', 'ways'] :
-      kind === 'home' ? ['story', 'needs', 'opportunity', 'ways', 'contact'] :
-      ['story', 'needs', 'shipping', 'crypto', 'opportunity', 'contact'];
+    var chipKeys = kind === 'help' ? ['needs', 'shipping', 'crypto', 'opportunity', 'trade', 'ways'] :
+      kind === 'home' ? ['story', 'needs', 'opportunity', 'trade', 'ways', 'contact'] :
+      ['story', 'needs', 'shipping', 'crypto', 'opportunity', 'trade', 'contact'];
     chipKeys.forEach(function (key) {
       var chip = el('button', 'pc-comp-chip', {
         type: 'button',
@@ -439,7 +377,7 @@
 
     launcher.addEventListener('click', function () {
       if (root.classList.contains('is-open')) closePanel(root);
-      else openPanel(root, state);
+      else openPanel(root);
     });
     closeBtn.addEventListener('click', function () {
       closePanel(root);
@@ -451,32 +389,6 @@
       }
     });
 
-    if (kind === 'home' || kind === 'help') {
-      var proactiveReady = false;
-      var delay = kind === 'home' ? 20000 : 25000;
-      window.setTimeout(function () {
-        proactiveReady = true;
-        if (state.proactiveDismissed || state.opened) return;
-        showProactive(root, kind === 'help' ? labels.proactive.help : labels.proactive.home, labels, state);
-      }, delay);
-
-      var scrolledDeep = false;
-      window.addEventListener('scroll', function () {
-        if (!proactiveReady || scrolledDeep || state.proactiveDismissed || state.opened) return;
-        var doc = document.documentElement;
-        var depth = (window.scrollY + window.innerHeight) / Math.max(doc.scrollHeight, 1);
-        if (depth > 0.55) {
-          scrolledDeep = true;
-          showProactive(root, kind === 'help' ? labels.proactive.help : labels.proactive.home, labels, state);
-        }
-      }, { passive: true });
-
-      document.addEventListener('mouseout', function (e) {
-        if (!proactiveReady || state.proactiveDismissed || state.opened) return;
-        if (e.clientY > 12 || e.relatedTarget || e.toElement) return;
-        showProactive(root, labels.proactive.exit, labels, state);
-      });
-    }
   }
 
   if (document.readyState === 'loading') {

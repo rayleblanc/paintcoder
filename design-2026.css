@@ -118,3 +118,10 @@ html{scroll-behavior:smooth;scroll-padding-top:20px}body{background:var(--paper)
 .support-first .experience-path-card:nth-child(3)>strong,.support-first .experience-path-card:nth-child(3)>span:not(.eyebrow){color:#062f3c!important;opacity:1}
 .support-first .experience-path-card:nth-child(3)>.eyebrow,.support-first .experience-path-card:nth-child(3)>.experience-path-link{color:#062f3c!important}
 .support-first .experience-path-card:nth-child(1)>strong,.support-first .experience-path-card:nth-child(1)>span:not(.eyebrow){color:#fff!important;opacity:1}
+
+
+/* Consistent branded 404 / legacy redirect surfaces. */
+.w{max-width:760px;margin:clamp(64px,12vh,140px) auto;padding:clamp(28px,6vw,56px);border:1px solid #d8e2f5;border-radius:28px;background:linear-gradient(135deg,#101d3a 0%,#173b91 68%,#087f79 100%);color:#fff;box-shadow:0 22px 60px rgba(16,29,58,.16)}
+.w h1{margin:0 0 16px;color:#fff;font:900 clamp(2.2rem,6vw,4rem)/.98 var(--sans);letter-spacing:-.065em}
+.w p{color:#e7efff}.w a{color:#d9ff59;font-weight:800;text-decoration-thickness:1px;text-underline-offset:4px}
+@media(max-width:680px){.w{margin:28px 16px;padding:24px;border-radius:20px}}
