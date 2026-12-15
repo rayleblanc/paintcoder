@@ -20,7 +20,7 @@
       "Registered charity status",
       "Tax-deductible donations"
     ],
-    "aspiration": "A home of his own, a family, stability, health, meaningful work and dignity; aspirations, not guaranteed outcomes."
+    "aspiration": "A modest independent home in Isla de la Juventud where Rainer can build a family, alongside stability, meaningful work and dignity. He is 36 and currently lives with his mother; he wants a private home before starting a family. Owner-reported local estimate: USD 7,000–10,000 for a good independent three-bedroom home, with a particularly good property potentially near USD 20,000. This is not an official market average or a fixed fundraising target. He does not expect one person to fund the house; it is a long-term goal to pursue through his own work, more stable income and opportunities."
   },
   "priorities": [
     "Food, groceries and everyday household essentials",
@@ -52,7 +52,21 @@
       "painter",
       "historia",
       "quién",
-      "dónde"
+      "dónde",
+      "home",
+      "house",
+      "housing",
+      "own home",
+      "family home",
+      "build a family",
+      "living with my mother",
+      "casa propia",
+      "vivienda",
+      "casa",
+      "formar una familia",
+      "formar familia",
+      "vivo con mi madre",
+      "hijos"
     ],
     "needs": [
       "need",
@@ -226,7 +240,7 @@
   ],
   "answers": {
     "en": {
-      "story": "Rainer is 36 and lives in Nueva Gerona, Isla de la Juventud, Cuba. He paints houses to support himself and teaches himself software development, currently working mainly from an Android phone because he does not own a laptop or desktop computer. A suitable computer is a primary need; compatible backup power and solar charging would help him use it beyond the limited grid hours. Paintcoder shares his real journey and invites voluntary participation; it is not a registered charity.",
+      "story": "Rainer is 36 and lives in Nueva Gerona, Isla de la Juventud, Cuba. He paints houses to support himself and teaches himself software development, currently working mainly from an Android phone because he does not own a laptop or desktop computer. A suitable computer is a primary need; compatible backup power and solar charging would help him use it beyond the limited grid hours. One of his biggest long-term goals is to own a modest independent home where he can build a family. He currently lives with his mother and wants a private home before starting a family. His working local estimate is around USD 7,000–10,000 for a good independent three-bedroom house, perhaps up to USD 20,000 for a particularly good property; this is an owner-reported estimate, not an official island-wide average. He does not expect one person to buy it for him. It is a long-term goal to pursue through work, stable income and opportunities. Paintcoder shares his real journey and invites voluntary participation; it is not a registered charity.",
       "needs": "Practical needs include a suitable laptop or desktop computer, a compatible power station (EcoFlow or alternative), solar charging, internet/mobile data, a router, local mobility, food, groceries, clothing, shoes and everyday essentials. RAM, an SSD/HDD, monitor, cables and peripherals may also help after compatibility with a workable computer setup is confirmed. Rainer currently works mainly from an Android phone and does not own a laptop or desktop. Confirm the exact item, compatibility and delivery before buying or shipping. Financial help, a direct local purchase, a useful item, repair, advice, expertise, an introduction, an opportunity or sharing can all be useful.",
       "shipping": "Please contact Rainer before buying or sending anything. Confirm the exact item, carrier, battery rules, customs, total cost and final delivery to the Isle of Youth. Recipient details are shared privately; no home address is published.",
       "crypto": "Bitcoin is accepted on the native Bitcoin network only. USDT is accepted on BNB Smart Chain (BEP-20) only. BTC address: bc1q39rtf7w2jm5c2ttag28rykxvgt6p6l4q86etqj. USDT address: 0x533Fb6fb014421852184DB97e6b6E5Ae2f08D207. Verify the asset, network and full address before sending; transfers are generally irreversible.",
@@ -236,7 +250,7 @@
       "opportunity": "If you can offer work, a paid project, mentoring, a professional introduction or a collaboration, thank you. The most useful next step is a short private message with the role or offer, required skills, Cuba eligibility (whether Cuba-based candidates are eligible), compensation range, payment method, timing and a public link if available. Rainer will review it and reply when electricity, internet and mobile data allow. No opportunity is assumed verified until its details are checked."
     },
     "es": {
-      "story": "Rainer tiene 36 años y vive en Nueva Gerona, Isla de la Juventud, Cuba. Pinta casas para mantenerse y aprende desarrollo de software por su cuenta, trabajando actualmente sobre todo desde un móvil Android porque no tiene laptop ni computadora de escritorio propia. Una computadora adecuada es una necesidad prioritaria; una energía de respaldo y carga solar compatibles permitirían utilizarla más allá de las pocas horas de corriente. Paintcoder comparte su camino real e invita a participar voluntariamente; no es una organización benéfica registrada.",
+      "story": "Rainer tiene 36 años y vive en Nueva Gerona, Isla de la Juventud, Cuba. Pinta casas para mantenerse y aprende desarrollo de software por su cuenta, trabajando principalmente desde un móvil Android porque no tiene laptop ni computadora de escritorio. Una computadora adecuada es una necesidad prioritaria; la energía de respaldo y la carga solar compatibles ayudarían a utilizarla más allá de las pocas horas de corriente. Una de sus metas a largo plazo más importantes es tener una vivienda independiente y modesta donde pueda formar una familia. Actualmente vive con su madre y quiere tener su propio espacio antes de comenzar esa etapa. Su estimación local orientativa es de 7.000–10.000 USD para una buena casa independiente de tres habitaciones, quizá hasta 20.000 USD por una propiedad especialmente buena; no es una media oficial de toda la Isla. No espera que una sola persona se la compre: es una meta que quiere alcanzar mediante trabajo, ingresos estables y oportunidades. Paintcoder comparte su historia real e invita a participar voluntariamente; no es una organización benéfica registrada.",
       "needs": "Las necesidades prácticas incluyen una laptop o computadora de escritorio adecuada, una estación de energía compatible (EcoFlow o alternativa), carga solar, internet/datos móviles, router, movilidad local, comida, compras básicas, ropa, zapatos y artículos cotidianos. RAM, SSD/HDD, monitor, cables y periféricos también pueden servir después de confirmar su compatibilidad con un sistema completo. Rainer trabaja principalmente desde un móvil Android y actualmente no tiene laptop ni computadora de escritorio. Confirma el artículo exacto, la compatibilidad y la entrega antes de comprar o enviar. También puede ayudar una aportación económica, una compra local directa, un artículo útil, una reparación, un consejo, conocimientos, un contacto, una oportunidad o compartir la página.",
       "shipping": "Contacta con Rainer antes de comprar o enviar algo. Hay que confirmar el artículo exacto, la agencia, las reglas para baterías, aduana, coste total y entrega final en la Isla de la Juventud. Los datos del destinatario se comparten en privado; no se publica una dirección particular.",
       "crypto": "Bitcoin se acepta únicamente en la red Bitcoin nativa. USDT se acepta únicamente en BNB Smart Chain (BEP-20). Dirección BTC: bc1q39rtf7w2jm5c2ttag28rykxvgt6p6l4q86etqj. Dirección USDT: 0x533Fb6fb014421852184DB97e6b6E5Ae2f08D207. Verifica el activo, la red y la dirección completa antes de enviar; las transferencias suelen ser irreversibles.",
