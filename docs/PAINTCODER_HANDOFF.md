@@ -513,3 +513,10 @@ Research objective: make it possible for a supporter to purchase food/essentials
 3. Confirm laptop status and the public contact address with the owner before changing factual copy.
 4. Verify this PR's CI, merge only after QA, then confirm the active 100% Cloudflare deployment. No production deployment is claimed before that verification.
 5. Verify the first scheduled nightly publishing run by actual platform IDs/URLs; the schedule is active but no recorded run exists yet.
+
+
+## 37. Corrected laptop-access wording — 2026-12-15
+
+- Recent user context confirms limited access to an HP laptop; regular use is constrained by electricity and availability. Ownership and the laptop's condition are not established, so public copy must not say that Rainer owns it, and must not claim he has no laptop at all.
+- Updated English and Spanish homepages to say “limited access to an HP laptop” and explain that a reliable computer available consistently remains a practical work need. The main device used for development is still the Android phone.
+- Updated bilingual Companion knowledge and `llms.txt` to preserve the same distinction. No claims about ownership, model, condition or replacement purchase were added.
