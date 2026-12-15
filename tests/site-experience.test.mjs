@@ -182,16 +182,21 @@ test('bilingual practical explainers are interactive without JavaScript and avoi
 test('bilingual homepage hero communicates independent work, small-business intent and voluntary participation', () => {
   const en = readFileSync('index.html', 'utf8');
   const es = readFileSync('es/index.html', 'utf8');
-  assert.match(en, /I'm building software and working toward a more independent life/i);
+  assert.match(en, /I'm a vibecoder building a more independent life from Cuba/i);
   assert.match(en, /small business/i);
   assert.match(en, /possibility of building a family/i);
   assert.match(en, /only if you choose/i);
   assert.match(en, /No one is expected to fix my life/i);
-  assert.match(es, /Desarrollo software y trabajo por una vida más independiente/i);
+  assert.match(es, /Soy vibecoder y construyo una vida más independiente desde Cuba/i);
   assert.match(es, /pequeño negocio/i);
   assert.match(es, /posibilidad de formar una familia/i);
   assert.match(es, /siempre de forma voluntaria/i);
   assert.match(es, /Nadie tiene la obligación de resolverme la vida/i);
+  assert.match(en, /AI-assisted tools/);
+  assert.match(es, /herramientas de IA/);
+  const knowledge = JSON.parse(readFileSync('data/companion-knowledge.json', 'utf8'));
+  assert.match(knowledge.answers.en.story, /vibecoder/);
+  assert.match(knowledge.answers.es.story, /vibecoder/);
   assert.doesNotMatch(en, /A PERSONAL APPEAL/);
   assert.doesNotMatch(es, /UNA PETICIÓN PERSONAL/);
   assert.ok(en.includes('https://www.instagram.com/paint_coder/'));
