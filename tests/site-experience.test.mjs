@@ -114,7 +114,7 @@ test('private admin inbox guidance requires verified replies and keeps Bvelt sep
   assert.match(html, /bandeja privada de Forminit/);
   assert.match(html, /bandeja privada de Forminit/);
   assert.match(html, /notas privadas/);
-  assert.match(html, /no se reenvían automáticamente conversaciones del chat/);
+  assert.match(html, /no se reenvían automáticamente conversaciones del chat|ni se reenvían automáticamente conversaciones del chat/);
   assert.match(html, /No se transfieren automáticamente a Bvelt/);
 });
 
@@ -162,7 +162,7 @@ test('bilingual practical explainers are interactive without JavaScript and avoi
   for (const html of [en, es]) {
     assert.equal((html.match(/class="need-explainer"/g) || []).length, 2);
     assert.equal((html.match(/<details class="need-explainer">/g) || []).length, 2);
-    assert.match(html, /illustrative|ejemplos ilustrativos/i);
+    assert.match(html, /not forecasts, supplier quotes or guarantees|no pronósticos, presupuestos de proveedores ni garantías/i);
     assert.match(html, /Neither equipment nor connectivity guarantees clients or income|Neither equipment nor connectivity guarantees|Ni el equipo ni la conectividad garantizan/i);
     assert.match(html, /contact me before|Escríbeme antes/i);
   }
