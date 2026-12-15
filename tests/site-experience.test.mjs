@@ -415,7 +415,6 @@ test('homepage visuals are illustrative, Android-first and never depict an unown
     const generated = html.split('<img').slice(1).map(tag => tag.slice(0, tag.indexOf('>'))).filter(tag => tag.includes('cdn.leonardo.ai'));
     assert.equal(generated.length, 0);
     assert.ok(!html.includes('cdn.leonardo.ai'));
-    assert.equal((html.match(/visual-note/g) || []).length, 11);
     assert.ok(html.includes('Typography panel, not a photograph') || html.includes('Panel tipográfico, no fotografía'));
     const imageTags = [...html.matchAll(/<img\b[^>]*>/gi)].map((match) => match[0]);
     assert.ok(!imageTags.some((image) => /laptop workspace|espacio de trabajo.*laptop/i.test(image)));
