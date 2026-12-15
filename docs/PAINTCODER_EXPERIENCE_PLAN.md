@@ -1416,3 +1416,57 @@ This section records public leads, not endorsements, confirmed inventory, partne
 - Casas Oasis expired US$7,500 three-bedroom listing: https://casasoasis.com/es/venta/casas-independientes/isla-de-la-juventud/isla-de-la-juventud/nueva-gerona-isla-de-la-juventud/casa-independiente-3-habitaciones-7911
 
 Do not ask the owner to repeat general needs. Ask only for the missing exact clothing/shoe sizing when a concrete item shortlist or purchase coordination is requested.
+
+
+## 61. 2026 vibrant documentary editorial redesign — in progress
+- The owner delegated the visual direction and explicitly rejected the previous pale/orange palette. The active homepage and Companion styling now use deep navy, electric cobalt, saturated teal and acid lime; orange is removed from the new design system.
+- Direction combines editorial documentary storytelling, asymmetric bento navigation and tactile expressive color, based on 2026 trend research. Avoid scroll-jacking, infinite scroll, autoplay video, heavy 3D and external fonts; preserve normal vertical scrolling with direct chapter anchors.
+- Preserve all five real photo assets in one dedicated gallery: four physical-work photos and one Android/software photo. Never replace, AI-recreate or reuse these photos elsewhere. Display natural proportions with object-fit:contain and crop-safe framing.
+- Remove the inaccurate schematic Cuba/Isla de la Juventud map from the homepage narrative. Keep geography in factual text. Map assets remain available for future social pins/posts only.
+- Current implementation branch: feat/2026-vibrant-editorial-redesign. This pass updates both language homepages, story chapter structure, the real-photo gallery, Companion colors and CSS. Do not merge/deploy until CI and mobile review pass.
+- Leonardo.Ai personal Auto Image generated five concept images (laptop workspace, backup power/solar, independent Caribbean home, everyday essentials, and Android software work). The connector reported 13 credits per image, 65 credits total, from the connected Personal workspace; no cash charge was reported by the tool. These are concept illustrations, not photographs of the owner's possessions or home. Four are integrated into both language homepages (laptop, backup power, everyday essentials, home); the Android-work illustration is used in the story. Assets currently load from Leonardo's CDN; self-hosting/optimization is a follow-up if a supported no-cost asset path is available. Keep the four real work photographs and the real phone photo separate and unchanged in the documentary gallery.
+- Clothing sizing supplied by owner: slim build; shoe size EU 42 / US 8.5; polo size L or M; shorts/trousers waist 32 or 34. Use as fit guidance only, not as a verified vendor size conversion or purchase authorization.
+
+
+## 62. Latest redesign verification — 2026-12-15
+- PR #65 remains open against main; do not deploy to production until the owner has reviewed the preview and the remaining acceptance checks are addressed.
+- Cloudflare preview is deployed at https://5db9862e-paintcoder.raybg.workers.dev (commit 25b5c864af5ae50f18a06db23ecd4e25f8d4ab46). This is a preview only; production remains unchanged.
+- GitHub Actions Paintcoder QA run #428 completed successfully for the PR head: browser/Worker syntax, deterministic Companion tests, Wrangler validation, isolated D1 migration history, local Worker/Companion HTTP smoke test, and static asset build all passed.
+- Firecrawl mobile viewport checks returned HTTP 200 for English and Spanish preview routes. Both expose the five original documentary photos once each, all five distinct Leonardo concept assets, and no schematic map. These automated scrapes are not a substitute for manual Android visual, keyboard/focus and slow-network acceptance.
+- Four concept images are embedded in needs cards and two in story chapters per language (six placements per language, five unique assets total). Laptop, backup power/solar, everyday essentials and the home concept are shown in the needs/story layout; the Android-work concept is used in the software chapter. All alt text identifies concepts as illustrative where relevant.
+- A source scan of style.css, design-2026.css, assets/companion.css, index.html and es/index.html found no orange color tokens. The word "orange" appears only in the regression test asserting its removal.
+- All five Leonardo assets are served from Leonardo's CDN at present. Do not switch to paid storage or any service requiring a card. Evaluate a free self-hosting option only if it materially improves load reliability and does not add account/billing friction.
+- Next: inspect the actual preview on Android at normal and narrow widths, verify all images render and crop as intended, test keyboard/focus and the floating Companion control, and test under a slow connection. Then decide whether to merge. No production deployment has been performed in this checkpoint.
+
+
+## 63. Connected-app inventory for Paintcoder work — 2026-12-15
+This is a permissions/connectivity inventory, not a review of private content. No passwords, tokens or account secrets are copied into this document. Do not broaden permissions or connect a new account without an explicit user action.
+
+### Available and linked for relevant work
+- Leonardo.Ai: connected; image generation and asset operations are available. Five concept images were generated for the site using the free Personal workspace allowance.
+- GitHub: connected; repository/branch/PR operations available.
+- Cloudflare: connected; Worker preview/deployment and logs operations available. Current preview deployment is separate from production.
+- Metricool: connected brand has Facebook, Instagram, Pinterest, TikTok and YouTube accounts. Threads and LinkedIn are not connected in this brand. Pinterest publication requires a real existing board name or board ID; no board ID is assumed.
+- HeyGen: connected; use free generation capacity selectively for short, reusable videos.
+- Canva: connected; use for editable social designs when a campaign-format workflow is agreed.
+- Firecrawl and TinyFish: connected; use free/available capacity for public-page inspection and browser research, avoiding unnecessary repeated scrapes.
+- Resend: connected; use only for authorized Paintcoder email workflows.
+- Figma: connected; available for design review/prototyping when needed.
+- Windsor.ai: connected; available for analytics/marketing integrations when relevant.
+- vidIQ: connected under the default read-only permission mode; use for channel research and optimization.
+- MagicPath: connected under the default read-only permission mode; available for UI prototyping.
+
+### Present but not currently usable as linked account workflows
+- CapCut: app is present, but the permission inventory reports no active connection/scopes. The owner previously reported being unable to log in; do not rely on it for publishing or editing until connection is confirmed.
+- Forminit: not installed as a ChatGPT connector in this inventory. The website's existing public form endpoint remains a separate integration and must not be confused with an installed connector.
+- Google Drive: not installed.
+- Finances: app is present, but no linked financial account connection was recorded. It is not needed for this website redesign.
+
+### Permission posture
+- Several connected apps have app-specific “Allow all actions” permissions, including GitHub, Cloudflare, Leonardo.Ai, Canva, HeyGen, Metricool, Resend, Figma, TinyFish, Firecrawl, Windsor.ai and Gmail. This allows action without an extra prompt inside those app integrations. Use only the minimum action needed for the user's stated project goals; do not treat broad permission as permission to spend money, expose private information or make unrelated changes.
+- vidIQ, MagicPath and Google Calendar inherit the global “Allow read actions” setting. Finances inherits the default and has no connected account.
+- Do not change permissions automatically. The user controls app connections and permission settings.
+
+### Publishing implications
+- Metricool's active brand supports five publishing networks: Facebook, Instagram, Pinterest, TikTok and YouTube. A cross-post can be prepared where the media format is supported, but video-only networks still require video and Pinterest requires an image plus a selected board.
+- No new post was published as part of the visual redesign checkpoint. The redesign preview is not production content. Prepare a geographically accurate Cuba/Isla de la Juventud pin separately; never use AI-generated cartography as factual geography.
