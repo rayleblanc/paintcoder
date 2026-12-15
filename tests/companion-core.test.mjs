@@ -8,6 +8,7 @@ const intents = {
   needs: ["laptop", "power", "necesidades"],
   shipping: ["shipping", "battery", "envío", "aduana"],
   crypto: ["btc", "bitcoin", "usdt", "bep-20"],
+  ways: ["help", "donate", "contribute", "ayudar", "donar", "compartir"],
   contact: ["contact", "mensaje", "formulario", "escribir", "escribirte"]
 };
 
@@ -21,6 +22,8 @@ test("matches English and Spanish intents", () => {
   assert.equal(matchCompanionIntent("USDT BEP-20", intents), "crypto");
   assert.equal(matchCompanionIntent("quiero leer tu historia", intents), "story");
   assert.equal(matchCompanionIntent("quiero escribirte", intents), "contact");
+  assert.equal(matchCompanionIntent("How can I help?", intents), "ways");
+  assert.equal(matchCompanionIntent("¿Cómo puedo ayudar?", intents), "ways");
 });
 
 test("does not guess unknown questions", () => {
@@ -53,7 +56,7 @@ test("unknown intent returns a contact route, not an invented answer", () => {
 test("public knowledge has bilingual answers and exact wallet networks", () => {
   const knowledge = JSON.parse(readFileSync(new URL("../data/companion-knowledge.json", import.meta.url), "utf8"));
   for (const locale of ["en", "es"]) {
-    for (const intent of ["story", "needs", "shipping", "crypto", "contact"]) {
+    for (const intent of ["story", "needs", "ways", "shipping", "crypto", "contact"]) {
       assert.ok(knowledge.answers[locale][intent], locale + " answer missing: " + intent);
     }
   }
