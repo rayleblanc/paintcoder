@@ -1328,3 +1328,23 @@ Sources checked 2026-12-15:
 - Canadian average home price: https://www.crea.ca/media-hub/news/canadian-home-sales-and-prices-soften-in-november/
 - Cuba asking-price dataset and Isla de la Juventud sample limitation: https://cubahabitat.com/en/market-data
 - Isla de la Juventud public listings: https://www.cubisima.com/casas/anuncios/isla-de-la-juventud
+
+
+## 62. Verified cross-platform publication and remaining release gates — 2026-12-15
+
+### Release evidence
+- PR #61 merged as `3c262d067537e4947299f987a6ef0935ac2f701c`; it adds the owner-approved home/family independence goal in English and Spanish, Companion knowledge, llms.txt, README and canonical handoff. The owner's local home-price range is explicitly labelled as an estimate, not an official island-wide average or a fundraising target.
+- PR QA #407 and post-merge main QA #408 passed. No open PRs remain.
+- Cloudflare Build `d10a9fe4-5340-4d26-b00c-3eea1680ecb1` succeeded. Deployment `4b816e02-94f1-4477-a001-1f312dfbb7ad` has Worker version `5cc5b6c1-8e58-4cb5-8e90-4ba1313f868d` at 100% traffic.
+- HeyGen Video 1 (`b2c6519058e64418b983359ca3b04114`) was published to all five connected channels: Facebook Reels, Instagram Reels, TikTok, YouTube Shorts and Pinterest. Verified URLs are recorded in AGENTS.md section 58. Threads and LinkedIn remain unconnected. HeyGen Video 2 remains unpublished.
+
+### Remaining work and truthful status
+- C0–C2: closed after production smoke verification.
+- C3: implementation is merged and enabled, but a successful controlled no-cost production-origin inference with response/provider counters has not yet been verified. Do not spend paid or metered credits to force this check.
+- C4: remains open for a privacy-safe measurement solution, actual Android visual/keyboard/slow-network acceptance and a bounded soft-launch observation. Windsor can access a Paintcoder GA4 property, but the last-30-day query returned zero rows and the website has no Measurement ID configured; do not report GA4 as active.
+- Forminit Paintcoder Contact is active/public/V1 and has no reported delivery/workflow issues in the last seven days. The one 2026-12-14 submission has `chatgpt.com` as referrer and is not proof of an independent visitor. Do not create fake submissions to satisfy the checklist.
+- C6–C10 first implementation slice is shipped. Automated external opportunity research/digest remains a future enhancement; independent visitor submission testing remains pending.
+- Real Android visual acceptance remains pending. Responsive CSS and CI checks do not prove physical-device acceptance.
+- Threads and LinkedIn are not connected. Publish only to verified connected destinations.
+
+The next work should be limited to the gates above. Do not reopen the completed visual redesign or Companion C0–C2 without a reproducible defect. If no safe, no-cost production inference path or independent visitor is available, keep those items explicitly pending and continue with maintenance rather than fabricating closure.
