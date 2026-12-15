@@ -715,3 +715,14 @@ C0–C2 are closed. C3 is implementation-complete but operationally unverified. 
 - Current bilingual route and visual corrections are on fix/es-navigation-and-journey-links; do not call them deployed until CI, merge and Cloudflare production confirmation succeed.
 - The owner approved the current Canva H3 Max video task and its use. Its preview has not yet been visually reviewed because the inspection environment requires Canva sign-in. Do not embed/publish until the rendered video is reviewable and a usable media URL/export is confirmed. No replacement video generation without separate approval.
 - The English and Spanish contact sections now explain that power cuts, intermittent internet and limited mobile data may delay message checks; Rainer will reply as soon as conditions allow. This matches the existing bilingual Companion answer without promising an immediate response.
+
+
+## 68. PR #79 production closeout — 2026-12-15
+
+- PR #79 merged to main at commit 7066ce74fe2532e3c1956c5233d6e73a7ff54097.
+- GitHub QA run 49667318118 passed 68/68 tests; local D1 migration, Companion HTTP smoke test and Wrangler dry-run succeeded.
+- Cloudflare build ada1a737-0309-4a5e-ba88-dbd11d5b1a19 succeeded. Deployment 306632a6-71b9-4701-a326-66d35a2f62e5 assigns Worker version e9ab4ef9-cc5f-42c2-92c0-3fd51a0fa7ef at 100% traffic.
+- Live EN/ES homepages and help pages were fetched without errors. Spanish route integrity, Android-first visual panels and bilingual realistic response-delay copy are deployed.
+- Do not use laptop/desktop/tablet imagery to represent the owner's present setup. Computer remains a future need. No new AI media credits were used for this release.
+- The existing Canva H3 Max video is owner-approved but remains unreviewed/unpublished until a reviewable render and public media URL/export are available. Do not generate a replacement without separate approval.
+- Physical Android visual/keyboard/slow-network acceptance and an independent visitor contact-form test remain open.
