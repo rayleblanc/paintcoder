@@ -42,6 +42,7 @@ export function validateOutcomeInput(input) {
   if (!OUTCOME_TYPES.includes(outcomeType)) return {ok:false,error:'Choose a valid outcome type.'};
   if (!OUTCOME_STATUSES.includes(evidenceStatus)) return {ok:false,error:'Choose a valid evidence status.'};
   if (summary.length < 3 || summary.length > 280) return {ok:false,error:'Outcome summary must contain 3–280 characters.'};
+  if (/\\b[\\w.+-]+@[\\w.-]+\\.[A-Za-z]{2,}\\b/.test(summary) || /\\+?\\d[\\d ()-]{7,}\\d/.test(summary)) return {ok:false,error:'Do not store visitor contact details in outcome summaries.'};
   if (evidenceRef.length > 240) return {ok:false,error:'Evidence reference is too long.'};
   if (occurredAt && !/^\d{4}-\d{2}-\d{2}(?:T\d{2}:\d{2}(?::\d{2}(?:\.\d{1,3})?)?(?:Z|[+-]\d{2}:\d{2})?)?$/.test(occurredAt)) return {ok:false,error:'Use an ISO date or timestamp.'};
   return {ok:true,value:{outcome_type:outcomeType,evidence_status:evidenceStatus,summary,evidence_ref:evidenceRef,occurred_at:occurredAt||new Date().toISOString()}};
