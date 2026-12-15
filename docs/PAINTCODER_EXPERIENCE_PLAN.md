@@ -1627,3 +1627,13 @@ This is a permissions/connectivity inventory, not a review of private content. N
 - The English and Spanish first story chapters use the same identity and describe the AI-assisted workflow accurately. The Companion's bilingual story answer is aligned.
 - Keep Paintcoder framed as a personal visual diary and support page, not an agency, course, art shop or generic design project. Preserve the no-pressure/voluntary participation message.
 - Regression tests assert the bilingual vibecoder identity and AI-assisted development context. No new images or video generations are required.
+
+
+## 78. Contact confirmation and form health — 2026-12-15
+
+- PR #83 merged to main as 4a6117734c324fe8ed574dab0b5469895ce82c3a. The successful contact-form confirmation now says in both languages that Rainer will reply personally as soon as conditions allow; it no longer implies an immediate response.
+- Forminit confirms the Paintcoder Contact form is active and public. The seven-day form-health check found zero delivery, spam-protection, workflow or integration warnings.
+- The form currently has no allowed-domain restriction. Forminit explicitly requires owner approval before restricting a live form, so this audit did not change that setting. If approved later, restrict it to the production Paintcoder hostname and any confirmed official aliases.
+- The form uses a honeypot, required email/message fields, optional name, and a separate opt-in checkbox for occasional progress updates. The update consent is not required to send a message.
+- The form success/error feedback is bilingual and announces its status through an aria-live region. Real submission from a visitor's device remains untested; no test submission was sent.
+- Cloudflare build for commit 4a6117734c324fe8ed574dab0b5469895ce82c3a was queued at the time of this note; do not claim this latest change is deployed until its build and production response are verified.
