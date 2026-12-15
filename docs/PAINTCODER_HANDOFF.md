@@ -154,7 +154,7 @@ Explore problem-led search content, relevant communities (only where participati
 
 ## Latest verified continuation state — 2026-12-15 03:06 UTC
 
-- Current main commit: b0b3b09936fe9d0421a4a62cf3c790c9888b8bcf — PR #33 merged. No open PRs.
+- Current main HEAD: 42f7043069adc7c608b3c6e72f5277b734142b99 (documentation closeout). Latest production code fix: b0b3b09936fe9d0421a4a62cf3c790c9888b8bcf — PR #33 merged. No open PRs.
 - Fixed the bilingual journal archive redirect cycle. The Worker no longer rewrites /wall or /es/novedades to their .html assets, and both paths are removed from run_worker_first. Cloudflare Static Assets now serves the extensionless routes directly.
 - GitHub QA #188: success, 33 tests passed, 0 failed; includes local HTTP smoke tests for both journal routes and the Companion contract. IndexNow #28: success.
 - Production Cloudflare deployment: 0dca4043-e4f5-42db-b1a6-c79a459d615a; Worker version fef6fe8f-96a6-4e71-a0c0-56d7b3ce798c; 100% traffic. Active Worker issues: 0.
