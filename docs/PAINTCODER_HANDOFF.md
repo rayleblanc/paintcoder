@@ -71,3 +71,12 @@ Explore problem-led search content, relevant communities (only where participati
 - QA run #171 was still in progress; its early syntax, browser JS, deterministic Companion and Wrangler checks passed, but isolated HTTP smoke/build had not yet completed.
 - Cloudflare plan build was running and AGENTS/handoff builds queued at last check. Latest observed 100% deployment remained befdfdfc-62d7-4c53-b9c3-1fab5074b26c, predating these commits. Verify queue completion and latest deployment before declaring this handoff fully deployed.
 
+
+
+### Provider verification follow-up — 2026-12-14
+- Public provider pages were rechecked for the existing /ways-to-help shortlist. Ogbesa explicitly lists home delivery to Isla de la Juventud and current EcoFlow listings/prices; ITG explicitly lists Cuba Express to the Isle at $8.99/lb, 10 lb minimum and two weekly air departures, with customs/home delivery variable by item and location. These are advertised terms, not an owner-specific quote or confirmed battery acceptance.
+- Cubamax currently advertises a December 2026 Isla promotion from $3.99/lb up to 44 lb, but the public page did not expose complete terms or a verifiable next-flight schedule. The July weekly route is reported by third-party media and is not a verified current timetable.
+- Cuballama's surfaced Isle delivery estimates (12–24 weeks on one route; 16–26 weeks on maritime Cubapack) and a no-home-delivery indication contradict broad “home delivery in all provinces” language. Its catalogue should not be presented as a confirmed door-to-door route to Nueva Gerona.
+- DimeCuba's laptop page currently exposes no usable price and no Isle-specific confirmation; the previous $80 statement is withdrawn. Its general delivery policy does not prove coverage for Nueva Gerona. Crowley's page includes the Isle but is dated 2023, so current availability must be reconfirmed.
+- English and Spanish ways-to-help copy has been corrected to distinguish current public listings from confirmed delivery. Full evidence, source URLs, caveats and the next validation step are recorded in section 20 of docs/PAINTCODER_EXPERIENCE_PLAN.md.
+- No provider was contacted, no quote received, no purchase made and no shipment arranged. Do not imply otherwise.
