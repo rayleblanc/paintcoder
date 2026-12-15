@@ -213,7 +213,7 @@ Implement in small, coherent slices. Keep the current site working and preserve 
 - [ ] Make all support paths discoverable from relevant story and journey contexts.
 - [x] Explain BTC and USDT networks immediately beside their addresses; add a direct bilingual homepage route to the exact wallet section and remove the unsupported USDC wording. Regression tests cover the published networks and anchors.
 - [x] Add a distinct Bvelt business-inquiry category to the existing private contact form in EN/ES, keeping it separate from personal-support topics and preserving the same Forminit backend.
-- [ ] Improve owner response handling and review workflow for private messages.
+- [x] Establish the owner response workflow using the existing Forminit inbox and Gmail notifications; use Forminit's private statuses/notes for tracking and send replies personally from the owner's email app.
 - [ ] Preserve private contact data and moderation.
 - [ ] Track aggregate intent events only if technically and legally appropriate.
 
@@ -292,3 +292,5 @@ Response principles:
 - Never promise support, shipping, purchases, or timelines before confirming feasibility.
 - Do not publish private messages, sender details, or attachments.
 - If the owner wants AI-assisted replies, draft them for review first. Sending remains an explicit owner action.
+
+- 2026-12-14 — E4 owner response workflow: verified that Forminit sends submission notifications to the connected Gmail inbox and supports private read/star flags, workflow statuses and team notes. Documented the Android-friendly review/reply sequence using the existing tools; no new form, database, auto-reply, paid service or cross-product data transfer. Classified the sole ChatGPT-referrer QA submission as cancelled and annotated it privately, so it is not counted as a real inquiry or lead.
