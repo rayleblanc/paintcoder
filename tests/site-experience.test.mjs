@@ -191,3 +191,15 @@ test('machine-readable public facts use only the current approved payment routes
   assert.doesNotMatch(llms, /USDC/);
   assert.match(llms, /not a registered charity/);
 });
+
+test('Companion offers a deterministic ways-to-participate path in both languages', () => {
+  const core = readFileSync('src/companion-core.mjs', 'utf8');
+  const ui = readFileSync('js/companion.js', 'utf8');
+  const knowledge = JSON.parse(readFileSync('data/companion-knowledge.json', 'utf8'));
+  assert.match(core, /ways: \[\["help", "\/ways-to-help"/);
+  assert.match(ui, /kind === 'ways'/);
+  assert.match(ui, /Ways to take part/);
+  assert.match(ui, /Formas de participar/);
+  assert.ok(knowledge.answers.en.ways);
+  assert.ok(knowledge.answers.es.ways);
+});
