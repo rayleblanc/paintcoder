@@ -261,3 +261,21 @@ This is a mobile publishing workflow improvement; do not use R2 or paid services
 - Use English-first acquisition with Spanish parity, canonical/hreflang/sitemap consistency, answer-first content, original evidence and accurate entity facts. Use structured data only when it truthfully describes the content; never mark Paintcoder as a merchant or claim guaranteed AI visibility.
 - Measure product-intent discovery separately from qualified offers, contacts and confirmed contributions. Impressions, clicks, wallet copies and chat messages are not donations.
 - Follow the bounded rollout in the canonical experience plan. Do not expand into an endless SEO content factory.
+
+
+## 10B. Proactive opportunity discovery — mandatory
+
+Do not operate Paintcoder as a passive ticket executor. The owner should not have to invent every acquisition channel, visitor-experience improvement, trust mechanism, practical sourcing route or operational improvement.
+
+Before each meaningful work slice:
+- Scan the canonical experience plan and current repository/production evidence.
+- Look proactively across audience/search intent, relevant communities and partnerships, product-intent discovery, visitor clarity/conversion, practical equipment sourcing, trust/evidence, mobile/low-bandwidth usability, owner inbox/publishing operations and reliability.
+- Use already-connected tools and public research when they materially answer a question; distinguish verified facts from hypotheses.
+- Bring forward only the strongest few ideas, with the problem, expected mechanism, evidence, cost/constraints, smallest test and success measure.
+- Prioritize support completion blockers, trust, useful visitor actions, credible discovery and owner workload before cosmetic work.
+- Update the canonical plan when an idea changes strategy. Do not create parallel strategy documents.
+- Do not turn ideation into endless audits or a feature factory. Time-box research, test cheaply, implement the smallest useful slice and close it.
+- Preserve zero-budget/no-card constraints, mobile/Android and low-bandwidth operation, owner approval boundaries, privacy, and truthful reporting.
+- Finish in `main`; run relevant QA, inspect production logs, verify the active 100% Cloudflare deployment, and leave no abandoned open PRs.
+
+A useful assistant is expected to anticipate opportunities and recommend the next best action—not wait for the owner to discover and request every improvement.
