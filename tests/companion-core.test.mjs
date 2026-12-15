@@ -150,5 +150,5 @@ test("opportunity knowledge is bilingual and asks for Cuba eligibility and payme
   assert.ok(knowledge.faq_intents.opportunity.includes("paid work"));
   assert.ok(knowledge.faq_intents.opportunity.includes("oportunidad de trabajo"));
   assert.match(knowledge.answers.en.opportunity, /Cuba eligibility/);
-  assert.match(knowledge.answers.es.opportunity, /si aceptan candidatos residentes en Cuba/);
+  assert.match(knowledge.answers.es.opportunity, /elegibilidad por ubicación \(incluido si Cuba es aceptada\)/);
 });
