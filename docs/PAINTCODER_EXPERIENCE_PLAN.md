@@ -1437,3 +1437,36 @@ Do not ask the owner to repeat general needs. Ask only for the missing exact clo
 - A source scan of style.css, design-2026.css, assets/companion.css, index.html and es/index.html found no orange color tokens. The word "orange" appears only in the regression test asserting its removal.
 - All five Leonardo assets are served from Leonardo's CDN at present. Do not switch to paid storage or any service requiring a card. Evaluate a free self-hosting option only if it materially improves load reliability and does not add account/billing friction.
 - Next: inspect the actual preview on Android at normal and narrow widths, verify all images render and crop as intended, test keyboard/focus and the floating Companion control, and test under a slow connection. Then decide whether to merge. No production deployment has been performed in this checkpoint.
+
+
+## 63. Connected-app inventory for Paintcoder work — 2026-12-15
+This is a permissions/connectivity inventory, not a review of private content. No passwords, tokens or account secrets are copied into this document. Do not broaden permissions or connect a new account without an explicit user action.
+
+### Available and linked for relevant work
+- Leonardo.Ai: connected; image generation and asset operations are available. Five concept images were generated for the site using the free Personal workspace allowance.
+- GitHub: connected; repository/branch/PR operations available.
+- Cloudflare: connected; Worker preview/deployment and logs operations available. Current preview deployment is separate from production.
+- Metricool: connected brand has Facebook, Instagram, Pinterest, TikTok and YouTube accounts. Threads and LinkedIn are not connected in this brand. Pinterest publication requires a real existing board name or board ID; no board ID is assumed.
+- HeyGen: connected; use free generation capacity selectively for short, reusable videos.
+- Canva: connected; use for editable social designs when a campaign-format workflow is agreed.
+- Firecrawl and TinyFish: connected; use free/available capacity for public-page inspection and browser research, avoiding unnecessary repeated scrapes.
+- Resend: connected; use only for authorized Paintcoder email workflows.
+- Figma: connected; available for design review/prototyping when needed.
+- Windsor.ai: connected; available for analytics/marketing integrations when relevant.
+- vidIQ: connected under the default read-only permission mode; use for channel research and optimization.
+- MagicPath: connected under the default read-only permission mode; available for UI prototyping.
+
+### Present but not currently usable as linked account workflows
+- CapCut: app is present, but the permission inventory reports no active connection/scopes. The owner previously reported being unable to log in; do not rely on it for publishing or editing until connection is confirmed.
+- Forminit: not installed as a ChatGPT connector in this inventory. The website's existing public form endpoint remains a separate integration and must not be confused with an installed connector.
+- Google Drive: not installed.
+- Finances: app is present, but no linked financial account connection was recorded. It is not needed for this website redesign.
+
+### Permission posture
+- Several connected apps have app-specific “Allow all actions” permissions, including GitHub, Cloudflare, Leonardo.Ai, Canva, HeyGen, Metricool, Resend, Figma, TinyFish, Firecrawl, Windsor.ai and Gmail. This allows action without an extra prompt inside those app integrations. Use only the minimum action needed for the user's stated project goals; do not treat broad permission as permission to spend money, expose private information or make unrelated changes.
+- vidIQ, MagicPath and Google Calendar inherit the global “Allow read actions” setting. Finances inherits the default and has no connected account.
+- Do not change permissions automatically. The user controls app connections and permission settings.
+
+### Publishing implications
+- Metricool's active brand supports five publishing networks: Facebook, Instagram, Pinterest, TikTok and YouTube. A cross-post can be prepared where the media format is supported, but video-only networks still require video and Pinterest requires an image plus a selected board.
+- No new post was published as part of the visual redesign checkpoint. The redesign preview is not production content. Prepare a geographically accurate Cuba/Isla de la Juventud pin separately; never use AI-generated cartography as factual geography.
