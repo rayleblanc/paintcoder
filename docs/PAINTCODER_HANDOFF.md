@@ -811,3 +811,10 @@ The public holiday note remains live through 2026-12-31 and automatically disapp
 ## Correction — Paintcoder public identity and website imagery (2026-12-15)
 
 The previous “vibecoder identity” direction was incorrect and is superseded. Keep the website centered on building software and applications, not on the label “vibecoder”. That term may be used occasionally in social-media posts only. Restore the approved Leonardo illustrations on the English and Spanish homepages; they represent future equipment and practical needs, not equipment already owned. The rejected tablet/designer visuals were rejected for social posts and pins only.
+
+
+## Social visual accuracy and Pinterest correction (2026-12-15)
+
+The tablet/graphic-designer objection was for social publications and Pins only; it did not authorize removing approved Leonardo website illustrations for a laptop/workstation, backup power station or solar panels. Never portray the owner as a graphic designer, digital artist, tablet user or tablet owner. His current software-development device is an Android phone. Laptop and power/solar images are allowed as clearly labelled future-needs concepts, not as current possessions. Keep “vibecoder” as occasional informal social vocabulary only; the public website and project identity remain centered on building software/applications.
+
+Metricool CARPE DIEM 24 (8936626): corrected the Pinterest Pin scheduled for 2026-12-15 20:00 Atlantic/Bermuda before publication. The image was replaced with the approved Leonardo laptop-workspace illustration, alt text explicitly says conceptual and not currently owned. Current post id 470341470, UUID -5025126619084994592, provider PENDING at verification. The separate 15:52 Reel/Pin “My Office Has Flexible Hours” is published across Facebook, Instagram, Pinterest, TikTok and YouTube; its actual frames have not been verified here, so do not claim it was fixed or delete/repost it without visual review and explicit direction.
