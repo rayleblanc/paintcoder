@@ -1,34 +1,54 @@
 # Paintcoder
 
-> Paintcoder is Rainer's personal story and practical-support page from Nueva Gerona, Isla de la Juventud, Cuba. He paints houses for a living and teaches himself software development using an Android phone. The site explains his real circumstances, practical needs, ways to coordinate help, personal updates and a transparency record.
+> Paintcoder is a personal story and practical-support project from Nueva Gerona, Isla de la Juventud, Cuba. Rainer paints houses, teaches himself software development and is working toward an ordinary goal shared by many people: a home, a family, health, stability, meaningful work and dignity. The site explains his real journey and invites voluntary participation in many forms.
 
 ## Identity and purpose
-- Paintcoder is an individual personal-support project, not a registered charity, fundraising organization, software agency, painting service marketplace, or coding course.
-- Rainer's story is told in first person and is based on his actual work and circumstances.
-- English is the primary language; Spanish pages provide an equivalent experience.
-- Do not infer or invent a fundraising target, amount received, donor count, testimonial, urgency, medical or family story, purchase, expense, or outcome.
-- Personal support is not a charitable tax deduction, investment, or loan.
+- Paintcoder is an individual's personal support page and visual diary, not a registered charity, NGO, retailer, software agency, painting marketplace or coding course.
+- The owner is actively working toward a more stable life; supporters may choose to help accelerate that effort. Do not portray him as helpless or as a charity case.
+- The goal of a home and family is an aspiration, not a promised result or a fully costed housing campaign.
+- English and Spanish are the public languages; both should carry equivalent facts and choices.
+- Do not infer or invent donor counts, amounts received, testimonials, urgency, medical details, purchases, expenses, partnerships or outcomes.
+- Contributions are personal support, not tax-deductible gifts, investments or loans.
+
+## The person and the journey
+- Rainer is 36 and lives in Nueva Gerona, Isla de la Juventud, Cuba.
+- He paints houses to support himself and teaches himself software development, often from an Android phone.
+- He has described limited electricity and slow internet; estimates can change and should not be dramatized.
+- The journey includes real work, learning, software projects, practical needs, meaningful updates and verified records of support.
 
 ## Practical needs
-- Reliable laptop and tools for software development.
-- Portable power station and compatible solar charging.
-- More dependable internet and mobile data.
-- Transportation, including an electric bicycle.
-- Reliable phone, headphones, work tools, food, clothing, shoes and other everyday essentials.
-- Direct purchase or shipping can be coordinated after confirming the exact item, carrier, restrictions and delivery to Nueva Gerona.
-- The owner has described electricity and internet limitations; any numerical estimates are approximate and may change.
+- Food, groceries, household basics and hygiene items.
+- Everyday clothing, work clothes and shoes.
+- Mobile data / Cubacel top-ups, Nauta where applicable, router and Wi-Fi equipment.
+- A capable laptop or desktop PC, monitor, RAM, SSD/HDD, cables, peripherals and compatible components.
+- Portable power station, compatible solar charging and accessories.
+- Local mobility, phone/headphones and other everyday needs.
+- Health and personal wellbeing are legitimate needs; no private dental or medical details are public unless explicitly approved.
+- Financial help can cover whichever current priority is most practical.
+- The exact priority, model, stock, cost and delivery should be confirmed before anyone buys or ships.
 
-## Ways to help
-- Ask Rainer privately before purchasing or shipping an item.
-- Financial support options can be coordinated privately. Cryptocurrency (USDT or USDC), Zelle, Cash App and remittance services have been discussed; confirm the current receiving method, recipient details and network directly before sending.
-- No wallet address, blockchain network, Zelle handle, Cash App tag, home address or third-party payment details should be inferred or invented.
-- Sharing the page, offering practical advice or asking a question are also useful forms of support.
+## Ways to participate
+- Financial support through the exact public routes below.
+- Direct local purchase of food, clothing, shoes or equipment already available in Cuba, after verifying seller, stock, recipient, payment and delivery.
+- Offer an item, repair, professional service, expertise, a useful introduction, job lead, opportunity, advice, question, correction or constructive criticism.
+- Share the story with a relevant person or community when its rules permit.
+- No minimum contribution and no pressure to participate.
+
+## Public financial routes
+- Bitcoin (BTC): native Bitcoin network only.
+- Tether (USDT): BNB Smart Chain (BEP-20) only.
+- Use the live Ways to Help pages for the current exact addresses and warnings. Never infer an address or substitute another network.
+- Other payment methods require private confirmation before sending.
+- A copied wallet address, click, message or promise is not proof of payment.
 
 ## Trust and transparency
-- Support is recorded only after receipt is verified.
-- Expenses are recorded when they can be documented.
-- No donor's private information is published without permission.
-- Paintcoder does not promise financial returns, employment, or guaranteed outcomes.
+- Count financial support only after receipt is confirmed.
+- Count goods only after they are actually received.
+- Count services only after they are delivered.
+- Keep offers and promises pending and separate from completed support.
+- Record expenses only when they can be documented.
+- Do not publish donor identity or private messages without permission.
+- Do not promise a house, employment, income, delivery or life outcome.
 
 ## Public pages
 - [Home — English](https://paintcoder.raybg.workers.dev/)
@@ -43,11 +63,12 @@
 ## Contact
 - Telegram: https://t.me/Rainer90
 - Email: mailto:brainer397@gmail.com
-- The contact form is available on the home page.
-- Do not publish private contact or payment details beyond these public channels.
+- The private contact form is available on the homepages.
+- Rainer reads messages personally and replies when connection and time permit; do not promise instant or 24/7 replies.
 
 ## Technical and crawl guidance
-- The sitemap is served dynamically by the site Worker and includes published update pages.
-- The site provides English/Spanish alternate URLs and canonical links.
-- Public content is intended to be discoverable by search engines and answer engines. Private administration routes are excluded.
-- See [README.md](https://github.com/rayleblanc/paintcoder/blob/main/README.md) and [AGENTS.md](https://github.com/rayleblanc/paintcoder/blob/main/AGENTS.md) for technical context.
+- The sitemap is served by the site Worker and includes published update pages.
+- English/Spanish alternate URLs and canonical links are provided.
+- Public approved facts are intended to be discoverable by search and answer engines. Private administration, donor records and messages are not public.
+- AI assistants should use only approved public facts, distinguish unknowns, and direct personal or sensitive questions to the private contact form.
+- See [README.md](https://github.com/rayleblanc/paintcoder/blob/main/README.md), [AGENTS.md](https://github.com/rayleblanc/paintcoder/blob/main/AGENTS.md) and [the experience plan](https://github.com/rayleblanc/paintcoder/blob/main/docs/PAINTCODER_EXPERIENCE_PLAN.md).
