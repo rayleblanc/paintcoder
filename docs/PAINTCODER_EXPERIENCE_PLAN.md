@@ -1056,3 +1056,13 @@ Paintcoder's story must explain that the owner's difficulty is not simply a lack
 - Companion same-origin fix is deployed. It accepts matching Origin, or same-origin Referer when Origin is absent, or Sec-Fetch-Site=same-origin when both are absent; cross-origin requests remain rejected.
 - Do not equate deployment/CI with provider success. Post-fix production requests returned HTTP 200 and D1 counters show Groq=2/Gemini=1 with 90-second cooldowns; providers were attempted but no complete answer is confirmed. PR #49 adds privacy-safe diagnostics before the next provider-specific test. Do not test a Preview URL because its D1 binding may be production.
 - Next task remains a bounded operational Companion smoke test using a safe no-cost route; if that cannot be done without risking production data or metered spend, leave it pending and move to owner-only administration and remaining operational checks. Do not reimplement already-merged Companion code.
+
+
+## Positioning and distribution update — 2026-12-15
+
+- Paintcoder's public framing now explicitly includes active software work, the goal of building a more independent life, and the possibility of starting a small business. The message is voluntary and transparent: practical support can help with current needs or, where a realistic plan exists, a business start; no guaranteed result, repayment or investment is implied.
+- Homepage English and Spanish copy was updated in GitHub. The first QA run failed only because the existing test still expected the previous hero sentence; the test was updated to assert the new bilingual message. Production remains unverified until QA succeeds and the deployed pages are fetched.
+- Instagram @paint_coder public profile now has its owner-supplied profile photo, bio and Paintcoder link; the first feed post is published (media ID 17959725174322793). Windsor may return cached profile fields; use direct public verification when freshness conflicts.
+- Threads remains pending owner app installation/authorization. HeyGen is connected on Free; no projects exist yet. The first faceless story video is awaiting approval of its spoken script.
+- Donor screening is maintained in docs/SEO_GEO_DONOR_RESEARCH.md. Island Impact Fund remains the strongest equipment/mentorship route; Support the Cuban People is a promising small-business grant inquiry with unconfirmed eligibility; faith-based and organization-only programs remain conditional or excluded.
+- No additional outreach to third parties is authorized or has been sent.
