@@ -668,3 +668,16 @@ Maintain separate owner and visitor data, source/consent/retention records, no h
 ## 50. Owner availability and delayed replies — 2026-12-15
 
 Rainer's response availability is affected by intermittent electricity, unreliable internet and limited mobile data in Cuba. The Companion should explain this only when relevant (contact requests, response-time questions or delayed replies), direct visitors to a verified contact route, and say he will respond as soon as conditions allow. Do not promise instant/live replies, claim read/delivery/notification without evidence, dramatize or repeat the caveat unnecessarily. Never let it become a barrier between visitors and Rainer.
+
+
+## 51. Flexible publishing and short-form video priority — 2026-12-15
+
+The owner clarified that ordinary publishing must not be restricted to a fixed hour or weekly posting window. Publish whenever a useful, timely, original and verified piece is ready; the weekly automation is only a periodic review/safety net, never the sole publishing opportunity or a quota. Do not publish merely to fill a calendar.
+
+- Prioritize original vertical short-form video: Instagram Reels and Facebook Reels first, with YouTube Shorts when the finished asset and connected channel support it. Use concise story-led hooks, clear narration/captions and a real next step. Reuse/adapt a strong master video across channels only when format, copy and audience fit.
+- Supporting posts, carousels and Pinterest Pins remain useful, but should complement rather than displace video production. Do not pass off a still image as a Reel.
+- The owner has standing authorization for routine, truthful organic posts on the connected Instagram @paint_coder, Facebook Page “Things I Think”, Pinterest board “Paintcoder — Practical Help in Cuba”, and connected YouTube channel. Threads is not connected and remains unavailable until verified.
+- HeyGen Free currently reports 3 of 3 monthly video allowances remaining (checked 2026-12-15); do not buy credits or upgrade. The previously prepared faceless story script still requires explicit owner approval before generation. After generation, inspect the render, confirm public video URL/format, then publish and record each platform's returned ID/URL.
+- Latest confirmed ad-hoc publication: Facebook Page “Things I Think”, post ID `847820485088678_122156853231160573`, about realistic response delays caused by electricity, internet and mobile-data limitations. This is a confirmed publication, not evidence of reach or engagement.
+- The flexible distribution automation `6b20be78898c81919a4cbfa701bfc4cf` was updated successfully: its weekly check is explicitly a safety net; priority is reviewed short-form video, then suitable supporting organic posts. Its next scheduled check remains Wednesday, 2026-12-16 at 19:00 America/Havana.
+- Never invent reach, views, saves, clicks, supporters or outcomes. Record platform-confirmed IDs and URLs; report analytics only after reading them from the connected source.
