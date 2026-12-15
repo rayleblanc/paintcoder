@@ -1551,7 +1551,7 @@ This is a permissions/connectivity inventory, not a review of private content. N
 - Made all nested labels, headings and links in the blue and teal journey cards use high-contrast foreground colors instead of inheriting muted gray text.
 - Added the 2026 stylesheet and shared responsive editorial rules to all six legacy public routes (English/Spanish updates, transparency and ways-to-help). Updated their browser theme color to the current palette.
 - Added a separate bilingual Companion intent for the Cuba importer/wholesale/resale idea. It is explicitly exploratory, not an active business or core Paintcoder objective; no inventory, container financing, customs handling or delivery promises. The bot directs real inquiries to Rainer and requires independent legal, payment and logistics checks.
-- Added automated regression tests for portrait selection, visible home goal, shared page stylesheet, journey-card contrast and the new secondary trade intent. Await CI and live browser visual acceptance before merging/deploying.
+- Added automated regression tests for portrait selection, visible home goal, shared page stylesheet, journey-card contrast and the new secondary trade intent. PR #74 merged after deterministic QA passed; production deployment and route/image verification are recorded in section 74 below.
 
 
 ## 73. Confirmed social publication results — 2026-12-15
@@ -1566,3 +1566,17 @@ This is a permissions/connectivity inventory, not a review of private content. N
 - Removed the timed, scroll-depth and exit-intent invitation bubbles that previously prompted visitors to open the guide. The floating guide launcher remains visitor-initiated; no chat prompt overlays the page.
 - Styled the 404 and legacy redirect surfaces with the same navy/cobalt/teal/acid-lime design system.
 - Added regression coverage for the optional trade chip, bilingual answer and absence of unsolicited prompts.
+
+
+## 74. Production closeout — portrait, internal pages, card contrast and secondary trade idea — 2026-12-15
+- PR #74 merged into `main` as `c6b3fa8f7f60e70d059d65886b431555ad603111`. The follow-up main commit `7132b6f9d7bfc8c9f87c96d1cab9c9b96f31ccbe` retained the merged work and added the optional trade-topic chip while removing unsolicited Companion invitation prompts.
+- GitHub QA run `49660020308` passed: deterministic Companion behavior, Wrangler configuration, isolated D1 migration history, Worker HTTP smoke test and static asset build.
+- Cloudflare preview build `57165968-dc97-429a-a822-26df7d27ae8b` succeeded. Preview URL: `https://7826a04e-paintcoder.raybg.workers.dev`.
+- Preview browser inspection confirmed the solo portrait, six story chapter visuals, eight need visuals and high-contrast journey cards. After lazy-load completion, all 19 rendered image elements reported nonzero naturalWidth values.
+- Final production build `84964b6f-0408-4f29-831c-f4a430d048f3` succeeded from main commit `7132b6f9d7bfc8c9f87c96d1cab9c9b96f31ccbe`. Deployed Worker version: `230b9443-d850-46d7-bbd2-a4507b59959f`. Production URL: `https://paintcoder.raybg.workers.dev`.
+- Production checks returned HTTP 200 for the homepage and all six internal English/Spanish routes. The six internal routes load `/design-2026.css` after `/style.css` and expose theme-color `#f4f7ff`. The production homepage scrape confirms the solo portrait and visible home/family goal sentence.
+- The best solo portrait is `assets/photos/03-paint-shirt.jpg`: clear face, blue work shirt, no other person. It now appears in the hero. The stone-floor and scaffold photos remain documented as actual work scenes that include a coworker; they are not used as the portrait.
+- The blue Journey card uses white text with lime labels; the teal adjacent card uses deep navy text. Preview computed styles confirmed all text children use those readable colors rather than muted gray.
+- The importer/wholesale idea remains a secondary, optional bilingual Companion topic, absent from the homepage pitch. It is described as exploratory, not an active import business, with no inventory purchase, container financing, customs handling or delivery promises. The current Companion launcher remains visitor-initiated; unsolicited timed/scroll/exit invitation prompts were removed in the follow-up main commit.
+- Remote viewport automation returned inconsistent scrollWidth readings during viewport resizing (some reflected the previous 1920 px viewport; a final 386 px reading showed no overflow). Browser checks covered mobile and desktop sizes, but this is not a claim of physical Android-device acceptance. Keep stable fixed-viewport device QA as an explicit remaining validation item.
+- No new Leonardo generation was needed; the existing user portrait was reused, so no additional Leonardo credits were consumed.
