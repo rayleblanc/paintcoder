@@ -81,3 +81,9 @@ The order is a policy, not a hard-coded assumption: providers can be reordered b
 - A controlled browser test reached `POST /api/companion` twice, but Cloudflare telemetry recorded HTTP 403 for both requests. The browser sent a same-origin `Referer` and `Sec-Fetch-Site: same-origin` but omitted the `Origin` header. The existing `sameOrigin()` check rejected the request before rate limiting or provider selection; no provider counters were incremented. This test does **not** establish that Groq/Gemini keys are invalid.
 - Fix: allow a missing `Origin` only when the `Referer` origin matches the request origin, or as a last fallback when `Sec-Fetch-Site` is exactly `same-origin`; continue rejecting mismatched Origin/Referer and cross-site requests. Regression coverage is added in `scripts/companion-smoke.mjs`.
 - Next: deploy the origin-validation fix, repeat one simple Groq-path and one complex Gemini-path request on the public production origin, then inspect only provider counters/cooldowns (never raw visitor messages or IPs).
+
+
+### Post-origin-fix provider attempt evidence — 2026-12-15
+- After the same-origin fix deployed, two browser-origin `POST /api/companion` requests returned HTTP 200.
+- Production D1 counters show Groq attempted twice and Gemini once, with 90-second cooldown entries for both. This confirms provider attempts, not successful responses.
+- A 90-second cooldown is the default exception path in the current code. It is not evidence of invalid credentials or an HTTP 401/403/429. The next diagnostics log only provider, HTTP status, elapsed time and exception class—never message text, IPs, response bodies or secrets.
