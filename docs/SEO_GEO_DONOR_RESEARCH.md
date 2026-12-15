@@ -598,3 +598,12 @@ Supporters may help for mixed reasons: empathy, values, moral identity, purpose,
 Routine creative production is AI-led. Rainer's real photo is not required in every publication. Use ChatGPT ImageGen, Canva, HeyGen, licensed stock and original illustration for conceptual visuals; generated scenes must not masquerade as documentary evidence. Ordinary organic content may be created and published on already authorized connected channels without one-by-one approval. Current authorized destinations: Instagram @paint_coder, Facebook Page “Things I Think”, Pinterest board “Paintcoder — Practical Help in Cuba”. Threads remains pending verification. No paid spend or unsolicited personal/organizational outreach without specific approval.
 
 For donor prospecting, keep verified, promising, conditional and rejected routes distinct. Diversify donors, practical support, professional contacts, work, clients, grants, business opportunities and networks. The owner should not have to generate every idea or manually create every asset; AI agents should research, produce, publish where authorized and verify outcomes.
+
+
+### Owner clarification — flexible distribution and short-form video (2026-12-15)
+
+The connected social accounts are now verified as: Instagram `paint_coder` (17841440840677897), Facebook Page `Things I Think` (847820485088678), Pinterest `rainerblanco` / board `677721512615894651`, and YouTube `rainerblanco405@gmail.com` (198962). Threads is not connected. This current connector state supersedes older table rows that said Instagram/YouTube were not connected or Pinterest was unavailable.
+
+Publishing is opportunistic, not tied to a fixed hour or weekly quota. The weekly automation is only a review/safety net. Prioritize original vertical Reels/Shorts, then use supporting feed posts and Pins when they add distinct value. The automation prompt was updated accordingly. The HeyGen Free account had 3/3 video allowances remaining when checked; no paid production is authorized. A faceless story script still awaits owner approval before generation.
+
+A Facebook post was confirmed published on 2026-12-15: `847820485088678_122156853231160573`. It explains that power cuts, internet access and mobile data can delay replies. Publication success does not establish reach or engagement.
