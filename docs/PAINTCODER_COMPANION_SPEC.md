@@ -388,3 +388,27 @@ Keep answers concise and visitor-led: understand the actual question, give the m
 - The previous 403 browser test occurred before provider selection. Do not use it as evidence that provider keys are invalid.
 - Do not POST to Worker Preview URLs because Preview may bind to production D1. Any production test must be intentional and limited; it writes normal rate-limit and provider-counter state. Prefer an isolated local D1 test in CI or a clearly labeled controlled production test. Under the zero-budget rule, do not invoke metered browser automation merely to manufacture a smoke test.
 - No Companion reimplementation is required: the remaining work is operational verification only. Keep the static deterministic FAQ fallback and kill switch intact.
+
+
+## 16. Provider exception diagnosis — 2026-12-15
+
+### Production evidence after same-origin fix
+- Two browser-origin `POST /api/companion` calls returned HTTP 200.
+- Aggregate production D1 counters recorded Groq=2 and Gemini=1, each with a 90-second cooldown entry.
+- This proves both providers were attempted, not that either returned a complete answer. The 90-second cooldown is the generic exception/temporary-failure path; it does not establish invalid keys or a 401/403/429.
+- PR #48 containing an initial diagnostic patch was closed without merge. Its code is not deployed.
+
+### Current diagnostic patch
+- Branch: `fix/companion-safe-provider-diagnostics`.
+- Logs only provider, HTTP status if available, boolean text-presence, elapsed milliseconds and exception class name.
+- No question text, IP, response body, request/response headers, credentials, stack trace or other personal data is logged.
+- No provider/model names, cascade order, timeout, quotas, secret bindings or fallback behavior are changed.
+
+### Verification sequence
+1. Pass repository QA and merge the diagnostic patch.
+2. Confirm Cloudflare deployment at 100% for the exact main commit.
+3. From the public production UI only, run one simple and one complex question. Never POST to Worker Preview URLs because their D1 binding may be production.
+4. Inspect only the safe diagnostic fields and aggregate counters. Categorize timeout/network exception, HTTP error, empty body or successful text/provider label.
+5. Make only a cause-specific change after evidence. Preserve model names and cascade order unless the observed failure requires a narrow adjustment.
+
+C3 implementation remains closed. This is provider operations diagnosis, not a rewrite.
