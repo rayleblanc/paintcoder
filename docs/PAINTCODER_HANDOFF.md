@@ -363,3 +363,38 @@ No outreach, purchases, personal disclosures, public media-kit release or owner-
 - Editorial ethics: do not submit AI-written or AI-edited material to outlets whose guidelines prohibit it. Assistant may help identify outlets and discuss story angles, but the owner's personal essay must remain his own writing where required. Never submit or contact an editor without owner approval.
 - Best near-term opportunities to investigate further: The Conversationalist and Longreads for paid work, with Open Secrets as a possible paid personal essay if the owner independently writes it and accepts the subscriber/exclusivity conditions. Periódico Cubano is a no-fee visibility option only.
 - No editorial pitch, article, application, message, subscription or external contact has been sent or purchased.
+
+## 32. Earned-media and paid-writing research — 2026-12-15
+
+Research-only shortlist; no pitch, email, form or outreach has been sent.
+
+### Best candidate: Tradewinds Brief
+- Current submission page says it accepts on-the-ground reporting, personal essays, photography and analysis from contributors across the Caribbean, Africa and the diaspora. It explicitly seeks underreported stories from the region and pays for accepted work; rates are discussed before assignment.
+- Submission requirements: two-sentence pitch, full piece or substantial draft, short author note including location/relationship to story, and rate expectation if any. It says it responds within two weeks.
+- Potential angle (hypothesis, not approved): a first-person reported piece about what it takes to build digital work from Nueva Gerona while navigating constrained electricity/connectivity, grounded in practical observations rather than a fundraising appeal. Owner must supply the authentic voice, factual details and any original reporting; do not fabricate a journalist identity or claim expertise not held.
+- Official guidelines: https://tradewindsbrief.com/about/submit/
+- This is the strongest current candidate because it offers both a relevant editorial format and potential paid work, but acceptance, rates and suitability are not guaranteed.
+
+### Secondary candidate: Despierta Cuba
+- Contact page invites collaboration proposals, topic ideas, first-hand testimony and opinion columns. It states a small team aims to respond within 48–72 business hours.
+- No contributor payment terms were found on the inspected page; treat it as visibility/community reach, not income.
+- Potential angle: a concise first-person column on learning software development while working in another trade, with practical lessons about access to digital work in Cuba. Avoid political framing unless the owner explicitly chooses it.
+- Official page: https://despiertacuba.com/contacto-y-soporte/
+
+### Lower-priority candidate: Periódico Cubano
+- It accepts reader contributions including articles, chronicles, commentary, photo reports and videos; requests unpublished work, up to three pages, preferably with evidence.
+- It explicitly states reader contributions are unpaid and distribution rights are ceded to the publication. Consider only if the owner values reach more than compensation and agrees to those terms.
+- Official guidelines: https://www.periodicocubano.com/colabora-con-nosotros/
+
+### Not suitable for AI-assisted submission: Ojalá
+- Its pitch guidelines explicitly say it does not publish work written, translated or edited using AI. Do not submit an AI-drafted or AI-edited piece there. The owner could independently write and submit in his own words if he wants, without AI involvement.
+- Official guidelines: https://ojalaweb.squarespace.com/pitch-en
+
+### Decision
+- Prepare (but do not send) a short owner-voice outline for Tradewinds Brief first. Ask the owner to supply or approve the exact lived details and write/approve the final piece. No outreach is authorized by this research.
+- Keep Despierta Cuba as a possible second outlet. Do not spend time on unpaid syndication until the paid-writing candidate is assessed.
+- Never describe a media pitch as an application, partnership, accepted commission or promised payment until the outlet confirms it.
+
+### Cloudflare / QA note
+- Cloudflare architecture read at 2026-12-15 12:35 UTC observed Worker `paintcoder` deployment `a8bfe06a-3e77-4ba8-9083-b8daaadeed40`, version `8d3174d8-c673-4d16-a7e5-907ac1336d4f` at 100%. This deployment predates the docs-only commit `39c91f0523a7ddb90e3fe651105bcd7286d3295d`; do not attribute it to that commit.
+- QA run #217 (`49541187849`) for commit `39c91f0523a7ddb90e3fe651105bcd7286d3295d` was still in progress at the last check. Recheck before declaring it passed.
