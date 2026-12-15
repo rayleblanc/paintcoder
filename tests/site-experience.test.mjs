@@ -1,0 +1,37 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+
+const pages = [
+  { path: 'index.html', story: 'story', journey: 'journey', needs: 'needs', language: 'en' },
+  { path: 'es/index.html', story: 'historia', journey: 'camino', needs: 'necesidades', language: 'es' }
+];
+
+function ids(html) {
+  return [...html.matchAll(/\\bid=["']([^"']+)["']/g)].map((match) => match[1]);
+}
+
+for (const page of pages) {
+  test(`${page.language} homepage exposes the three experience paths`, () => {
+    const html = readFileSync(page.path, 'utf8');
+    assert.match(html, new RegExp(`href="#${page.story}"`));
+    assert.match(html, new RegExp(`href="#${page.journey}"`));
+    assert.match(html, new RegExp(`href="#${page.needs}"`));
+    assert.match(html, /experience-path-card/g);
+    assert.match(html, new RegExp(`id="${page.journey}"`));
+  });
+
+  test(`${page.language} homepage has no duplicate element IDs`, () => {
+    const html = readFileSync(page.path, 'utf8');
+    const all = ids(html);
+    const duplicates = all.filter((id, index) => all.indexOf(id) !== index);
+    assert.deepEqual(duplicates, []);
+  });
+}
+
+test('homepage updates target remains unique for the existing site script', () => {
+  for (const page of pages) {
+    const html = readFileSync(page.path, 'utf8');
+    assert.equal((html.match(/id="latest-list"/g) || []).length, 1);
+  }
+});
