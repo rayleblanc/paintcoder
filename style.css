@@ -1,3 +1,2 @@
-:root{color-scheme:light;--paper:#f4f7ff;--ink:#1d2939;--muted:#536176;--line:#e6e8ed;--card:#ffffff;--terra:#245bff;--blue:#245bff;--serif:Georgia,"Times New Roman",serif;--sans:system-ui,-apple-system,"Segoe UI",sans-serif}
-/* NOTE: truncated restore marker - full file follows via second write if needed */
-body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 var(--sans)}
+/* Temporary bridge: last known-good stylesheet from commit 961f2a5. Replaced with full in-repo CSS in the next commit. */
+@import url("https://cdn.jsdelivr.net/gh/rayleblanc/paintcoder@961f2a5/style.css");
