@@ -392,3 +392,36 @@ This section supersedes older status snapshots above when they conflict. It is a
 
 ### Reopen policy
 A completed item stays closed. Reopen only for a reproducible defect, new contradictory evidence, a changed owner fact or an explicit owner request. Do not restart a broad audit because a new AI has a different preference. Record any correction with the exact affected surface, evidence, test and release status.
+
+
+## 13. Production checkpoint — 2026-12-15 14:06 UTC
+
+This is the newest verified state at this checkpoint and supersedes section 12's PR #45 and PR #44 deployment caveats.
+
+### Verified repository and release state
+- PR #45 is now merged into `main`. Its merge commit is `9c7edb3f4d8e84653a172dc3b300294565fb157d` ("Correct Spanish laptop-access wording"). The change removes the obsolete implication of occasional laptop access and updates the phone-first facts in README/AGENTS.
+- Latest `main` commit checked: `21bfb08699fe4b317d4a149a48e8d4f6615f6d5f` (same-origin Companion browser request fix).
+- GitHub Actions on that commit: Paintcoder QA run #253 succeeded; Paintcoder IndexNow run #37 succeeded.
+- Cloudflare Workers Build `38b5ae17-516b-4a80-b125-ffc796d1b46b` completed with `build_outcome=success`, for exact commit `21bfb08699fe4b317d4a149a48e8d4f6615f6d5f`.
+- Cloudflare deployment `0b99956a-9acb-4f7e-8581-bb8f8fa6ac6e` assigned Worker version `beb5ae56-5eff-477b-b38c-a5a11b0245a2` 100% traffic, created 2026-12-15 14:05:53 UTC.
+- Production fetch verified `/`, `/es/` and `/llms.txt`. EN/ES canonical metadata and the public copy now state no computer is currently available; Spanish no longer implies occasional laptop access. Public `llms.txt` reflects the phone-first situation, everyday needs, voluntary support routes and transparency rules.
+- No raw visitor messages, IPs, provider keys or payment credentials were inspected or copied.
+
+### Companion status — implementation versus operational proof
+- The same-origin fix is merged and deployed. `sameOrigin()` now accepts an explicit matching Origin; if absent, it checks Referer origin; if both are absent, it accepts only `Sec-Fetch-Site: same-origin`. Cross-origin requests remain rejected.
+- GitHub QA #253 passed, including the repository's current automated checks. This proves the code/test suite passed, not that production provider keys work.
+- A controlled production free-text inference has NOT yet been performed after the fix. Do not claim Groq/Gemini live success or key validity. The earlier 403 test happened before provider selection and did not test keys.
+- Never POST to a Worker version Preview URL: its DB binding can point to production D1. A production-origin smoke writes expected rate-limit/provider-counter rows; only perform it as an explicitly controlled, clearly labeled operational test, then inspect counters/status only. Never inspect raw messages/IPs or secrets. Avoid metered browser automation by default under the zero-budget constraint.
+- Keep C1/C2/C3 implementation closed where code and automated tests are complete; keep physical mobile/keyboard QA and live production inference as separate operational checks, not reasons to reimplement the Companion.
+
+### Remaining bounded order
+1. **Companion operational verification:** one controlled, no-cost production-origin simple question and one complex question only when a safe, transparent test path is available. Confirm response/provider labels and D1 counters; if no safe/no-cost path exists, leave the check explicitly pending rather than fabricate success.
+2. **Owner-only administration:** owner completes private setup (strong password and second factor) through the secure UI. Never request or handle credentials.
+3. **Owner operations:** Android photo editor, story draft/publish, gallery preservation, moderation and contact settings using owner-controlled test content.
+4. **Contact autonomy:** inspect current Forminit form/workflow health and notification delivery. Forminit remains the only private intake; no second inbox or automated personal replies.
+5. **Search discovery:** recheck authenticated Paintcoder Search Console indexing after processing; distinguish sitemap discovery, IndexNow, crawls and indexed URLs.
+6. **Budget/logistics:** owner-confirmed itemized list covering food/household essentials, clothes/shoes, connectivity, laptop, power/solar and transport; verify source, item/specification, date, price, stock, payment, delivery, customs/battery and last-mile feasibility. Do not change the public $2,000 planning reference or add a progress bar without an approved budget and reliable received-support ledger.
+7. **Media/distribution:** owner approval of media-kit wording/photos before pitches; verify the five-publication automation through actual Facebook/Pinterest IDs and URLs, not schedule existence.
+8. **Discovery pilots:** at most two zero-cost experiments at once, with platform rules, audience fit, privacy risks, success criteria and stop criteria recorded.
+
+All other mission, audience, ethical psychology, Cuba access, zero-budget, bilingual parity, privacy and reopen rules in section 12 remain authoritative. Do not reopen completed work absent reproducible defects, changed facts, new evidence or explicit owner request.
