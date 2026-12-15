@@ -796,3 +796,13 @@ The public holiday note remains live through 2026-12-31 and automatically disapp
 - English and Spanish homepages now introduce Rainer as a vibecoder and briefly explain that he builds software with AI-assisted tools, mostly from Android, learning as he goes.
 - Story chapter 1 and the Companion's bilingual story answer are aligned with that identity.
 - Paintcoder remains a personal visual diary/support page, with voluntary/no-pressure wording intact. No new visual generation was used.
+
+
+## 61. Public visual accuracy and PR #84 closeout — 2026-12-15
+
+- PR #84 merged at 6aafe3f27f7e462cde20812eb04afe21657afa85.
+- Removed Leonardo-generated scenes from both homepages. Keep only owner-supplied real work/Android photos; abstract goals and needs now use accessible text panels.
+- Homepage intro now clearly says vibecoder, AI-assisted software work, Android-first, power/connectivity constraints, small-business intent and long-term home/family aspiration.
+- QA 49670564560 passed 70/70 tests; IndexNow 49670564552 succeeded.
+- Cloudflare build e48f1a53-4a37-4a0b-95ca-a4c5bf5eb62b succeeded; deployment 0ded4e5d-4d62-409f-b3d1-9c4bbf7cdb15, Worker version f369f2f8-c78c-4719-b2d9-024b88e1c7d0 at 100%.
+- No new AI media credits used. Real Android visual, keyboard and slow-network acceptance remains owner-side and is not claimed as tested.
