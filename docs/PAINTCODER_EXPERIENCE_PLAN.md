@@ -925,7 +925,7 @@ Run no more than two meaningful distribution experiments at once. Use aggregate,
 This section records strategic hypotheses and owner-approved direction. It is not evidence of traffic, audience interest, donors, partnerships or results.
 
 
-### Implementation update — PR #36, awaiting final QA
+### Implementation update — PR #36 merged — 2026-12-15
 - The bilingual homepage hero has been rewritten around a home, family, stability and dignity, while retaining the owner's real work and voluntary participation. English and Spanish descriptions and Open Graph summaries now match.
 - Companion static answers and public knowledge now explain the same story, broaden practical support categories, and provide a deterministic ways-to-participate intent.
 - Companion copy makes the boundary explicit: it is an automated guide, while Rainer reads messages personally and replies when connection and time allow. It does not impersonate him or promise immediate replies. Personal coordination is routed to the existing private form.
@@ -933,4 +933,5 @@ This section records strategic hypotheses and owner-approved direction. It is no
 - Corrected llms.txt: the previous file mentioned USDC despite the live public routes being BTC native and USDT BEP-20 only. The replacement describes current needs, universal aspirations, voluntary participation and verified-receipt rules.
 - Added regression tests for bilingual hero framing, the deterministic ways intent, human-vs-automation boundary, and machine-readable payment accuracy.
 - Files: index.html, es/index.html, js/companion.js, src/companion-core.mjs, src/companion-ai.mjs, data/companion-knowledge.json, llms.txt, tests/companion-core.test.mjs, tests/site-experience.test.mjs.
-- PR: https://github.com/rayleblanc/paintcoder/pull/36. Do not call this deployed until PR QA passes, it is merged, Cloudflare confirms the active 100% version, and live EN/ES fetches confirm the content.
+- PR #36 merged as commit `53fe7d11bf364e1bd30408540df96e87b044da01`. GitHub QA #202 passed all steps, including syntax, deterministic Companion tests, isolated local-D1 HTTP smoke tests and non-deploy build. IndexNow #29 succeeded. No open PRs.
+- Cloudflare had not yet published a version containing this merge at the time of this note; latest observed active deployment remained version 139 (`2b4adf36-f237-42cd-86f6-558fec5154c7`) at 100%, predating the merge. Production verification remains pending.
