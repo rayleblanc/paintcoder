@@ -9,7 +9,7 @@ The primary outcome is real support and practical improvement, not page views, c
 - The site is a human, credible experience—not a wallet landing page, store, affiliate site, public social network or conversion bot.
 - Keep direct financial support visible. Also accept relevant equipment, sourcing help, supplier introductions, expertise, opportunities, questions and criticism.
 - A visit, share, wallet copy, chat or form submission is not a donation. Only confirmed receipts and outcomes count as support.
-- No guilt, fake urgency/scarcity, emotional profiling, simulated intimacy, donor rankings, gamification or manipulative persuasion.
+- Use positive human motivations confidently (empathy, purpose, personal satisfaction, moral identity, pride, ego, optional recognition, reciprocity/karma and belonging) without guilt, coercion, deception, vulnerability targeting, fake urgency/scarcity, donor rankings or gamification.
 - Be explicit about verified facts, owner-declared facts and unknowns. Never invent prices, quotes, budgets, shipping routes, customs rules, milestones, progress or outcomes.
 - English-first acquisition with Spanish parity. Low-bandwidth and mobile-first. No paid dependencies, card-required services or unnecessary third-party tracking.
 
@@ -23,7 +23,7 @@ Explore problem-led search content, relevant communities (only where participati
 2. Be proactive: scan audience/search intent, acquisition, trust/evidence, visitor journey, practical sourcing, inbox/publishing operations, mobile/low-bandwidth usability and reliability. The owner should not have to invent every idea.
 3. Present only the strongest few opportunities, with evidence, uncertainty, cost, smallest test and success measure. Do not produce endless brainstorms or audits.
 4. Use connected GitHub, Cloudflare, Forminit, Resend, Search Console/GA4, Canva and other authorized integrations when materially useful. Respect zero-budget/no-card constraints.
-5. Preserve owner approval for personal disclosures, purchases, public content, outreach, replies and material production actions.
+5. Routine organic content strategy, creative production and publishing on already authorized connected channels are delegated to AI under the standing content authorization. Preserve owner approval for sensitive personal disclosures, identity/profile changes, spending, purchases, legal/financial claims, applications, third-party outreach and other material decisions.
 6. Work directly in main where safe; avoid opening PRs that will be left hanging. Do not leave unfinished branches/PRs without a clear reason.
 7. Run relevant tests, inspect production telemetry/logs, verify the active Cloudflare deployment at 100%, and smoke-test the visitor journey. Build success alone is not proof of production correctness.
 8. Update canonical docs after meaningful decisions, completed work, regressions or handoffs. Record commit IDs, QA outcomes, deployment IDs/versions and what remains unverified.
@@ -202,7 +202,7 @@ The owner has delegated strategic judgment and asked for an ambitious, creative,
 
 ### Non-negotiable operating boundaries
 - Ambitious means broad experimentation, strong execution and disciplined iteration—not “any means necessary.”
-- Never use deception, fake testimonials, invented donor counts, false urgency/scarcity, guilt, manipulative emotional targeting, spam, impersonation, undisclosed affiliate links, platform-rule evasion, bought followers or fake press.
+- Never use deception, fake testimonials, invented donor counts, false urgency/scarcity, coercion, guilt or targeting of private vulnerabilities; never spam, impersonate, hide affiliate relationships, evade platform rules, buy followers or fabricate press. Positive motivation and optional truthful recognition are allowed.
 - Never contact a donor, creator, company, supplier, clinic, community moderator or media outlet; publish new personal information; change a fundraising target; or make a purchase without explicit owner approval.
 - Preserve donor and visitor privacy. Paintcoder is a personal support initiative, not a registered charity; do not imply tax deductibility or NGO status.
 - Confirm Cuba-specific sanctions, payment-provider terms, customs, shipping and battery restrictions before promoting a transaction route. Never promise delivery based only on a public catalogue.
@@ -300,7 +300,7 @@ No outreach, purchases, personal disclosures, public media-kit release or owner-
 - Continue measuring reach, clicks, meaningful replies, referrals, actual opportunities and confirmed material support separately. Do not equate impressions, followers, likes, pending offers or link clicks with contributions.
 
 
-## 30. Nightly social publishing routine — 2026-12-15
+## 30. Historical social publishing record — superseded schedule
 - Owner reiterated that Paintcoder must continue publishing, with a minimum target of five new social publications each night before sleep. This is separate from the website's chronological Journey archive: the site should only receive meaningful verified updates, while external social distribution can use a planned editorial cadence.
 - Created an enabled daily automation targeting approximately 19:00 America/Havana. It aims for five total new publications per run: 2 distinct Facebook Page posts and 3 distinct Pinterest Pins. Timing is flexible, not an exact-time guarantee. It must report actual successful counts and IDs/URLs; platform failures or lack of appropriate assets must be reported rather than hidden. No publication should be claimed without connector confirmation.
 - Automation uses only the explicitly authorized Facebook Page "Things I Think" (account 847820485088678) and the dedicated Pinterest board "Paintcoder — Practical Help in Cuba" (account alias rainerblanco; board 677721512615894651). No Facebook groups are included; group posting remains owner-led and rule-specific. Do not change profile identity, account website or other settings.
@@ -318,7 +318,7 @@ No outreach, purchases, personal disclosures, public media-kit release or owner-
 
 ## 31. Operational follow-up — 2026-12-15
 
-### Nightly publishing automation
+### Historical publishing automation snapshot (superseded by latest channel state)
 - Automation ID: `6b20be78898c81919a4cbfa701bfc4cf`; title: "Publicar Paintcoder cada noche"; enabled and active.
 - Schedule: daily, flexible target 19:00 America/Havana. Next scheduled run reported as 2026-12-15 19:00 -05:00. No completed run was recorded at the time of this check (`last_run_time: null`); therefore the first five-post batch is a separately confirmed manual execution, not proof that the automation has run.
 - The automation targets 2 Facebook Page posts and 3 Pinterest Pins per run. Verify the first scheduled run's recorded outcome and actual platform IDs before treating recurring execution as operational.
@@ -613,3 +613,18 @@ Research objective: make it possible for a supporter to purchase food/essentials
 - Both providers were attempted, but the visible Companion showed one incomplete-looking response and one fallback. A complete successful AI response is not yet confirmed. The 90-second cooldown is the exception path; it does not prove invalid keys or a specific HTTP status.
 - PR #49 adds privacy-safe diagnostics: provider name, HTTP status, elapsed milliseconds, text-present flag and exception class only. It never logs message content, IPs, response bodies or credentials.
 - After PR #49 deploys, repeat one simple Groq-path and one complex Gemini-path request from the public production page. Use only safe diagnostics and aggregate counters. Do not change model names or cascade order until the failure class is known.
+
+
+## 48. Current strategic direction — human motivation, AI-led creative and open-ended opportunity — 2026-12-15
+
+This is the latest owner-approved direction. It supersedes earlier handoff wording that required approval of every routine post, treated the owner's photo as the default visual for all content, or framed persuasion as something to avoid entirely.
+
+- North star: improve Rainer's real life, resources, independence and options. Donations are only one route. Also pursue practical goods, essentials, equipment, energy, connectivity, transport, mentorship, introductions, paid work, clients, collaborations, business opportunities, eligible grants/programmes and a future independent business.
+- Keep ambition uncapped. A million-dollar future can remain a long-term aspiration, not a forecast, current target, valuation, promise or guaranteed outcome. Never imply current income, customers, donors or business success without evidence.
+- Supporters may act from empathy, moral identity, personal values, purpose, satisfaction, karma/reciprocity, pride, ego, status, recognition, belonging, curiosity or mixed motives. Do not judge imperfect motives if the choice is informed, voluntary and genuinely useful. Make helping feel positive; offer optional truthful recognition, never require it.
+- Use persuasive storytelling, positive identity, agency, concrete impact, clear choices and creative testing. No deception, coercion, shame, guilt, false urgency/scarcity, fabricated social proof or exploitation of individual vulnerabilities (loneliness, grief, illness, age, financial insecurity, cognitive impairment).
+- Rainer's photo is not required in every post. Use real photos for identity and documentary updates; use AI-generated conceptual art, illustrations, typography-led graphics, licensed stock and faceless B-roll for ordinary campaigns. Never present illustrative scenes as proof of actual events, supporters, donations, purchases or outcomes.
+- AI handles most routine ideation, research, copy, bilingual adaptation, visual creation, video, captions, alt text, repurposing, scheduling and publishing on authorized connected channels. Routine posts do not require one-by-one approval. Manual owner involvement is reserved for app installs, authentication, identity/security, physical-world actions and material personal decisions.
+- Authorized organic destinations: Instagram @paint_coder, Facebook Page “Things I Think”, Pinterest board “Paintcoder — Practical Help in Cuba”. Threads remains pending connection and verification. No paid ads/AI/subscriptions/spend without approval. No unsolicited personal DMs, mass outreach, applications or organization pitches without specific approval.
+- Diversify routes: social, SEO/GEO, creators/editors, communities, international and professional networks, equipment programmes, work, clients, collaborations and business development. Verify eligibility and logistics; no single channel is a dependency.
+- Future agents must read AGENTS.md and docs/PAINTCODER_EXPERIENCE_PLAN.md as the primary strategic source. Produce finished assets and carry them through publication when authorized tools permit; verify actual post IDs/URLs and record outcomes. Do not ask the owner to repeat documented facts.
