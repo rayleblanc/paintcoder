@@ -150,3 +150,15 @@ Explore problem-led search content, relevant communities (only where participati
 - [Older adults, purpose and charitable giving (2026)](https://pubmed.ncbi.nlm.nih.gov/42386694/)
 - [Impulse buying in the digital age — systematic review (2024)](https://onlinelibrary.wiley.com/doi/full/10.1002/cb.2360)
 - [Trust and relationships in philanthropists' giving decisions (2024)](https://onlinelibrary.wiley.com/doi/full/10.1002/nvsm.1854)
+
+
+## Latest verified continuation state — 2026-12-15 03:06 UTC
+
+- Current main commit: b0b3b09936fe9d0421a4a62cf3c790c9888b8bcf — PR #33 merged. No open PRs.
+- Fixed the bilingual journal archive redirect cycle. The Worker no longer rewrites /wall or /es/novedades to their .html assets, and both paths are removed from run_worker_first. Cloudflare Static Assets now serves the extensionless routes directly.
+- GitHub QA #188: success, 33 tests passed, 0 failed; includes local HTTP smoke tests for both journal routes and the Companion contract. IndexNow #28: success.
+- Production Cloudflare deployment: 0dca4043-e4f5-42db-b1a6-c79a459d615a; Worker version fef6fe8f-96a6-4e71-a0c0-56d7b3ce798c; 100% traffic. Active Worker issues: 0.
+- Live production fetches confirm both archive pages now load with their intended English/Spanish content and canonical metadata.
+- Google Search Console: /sitemap.xml is submitted and read successfully (status Correcto, 9 discovered pages, no errors/warnings). The page-indexing report is still processing; discovered pages are not confirmed indexed pages. IndexNow submission is a discovery notification, not proof of indexing.
+- Contact flow: public EN/ES Forminit form is present; the only inbox item is the cancelled QA submission. Notification delivery succeeded; no real visitor enquiry has been confirmed.
+- Next: recheck GSC indexing once processing completes; create an itemized, owner-confirmed budget before publishing any progress bar or changing the $2,000 planning reference. Inter6 remains unresolved until the owner supplies the exact app/site URL. Exact dental details remain private unless explicitly approved.
