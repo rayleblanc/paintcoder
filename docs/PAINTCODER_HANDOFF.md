@@ -571,7 +571,7 @@ Research objective: make it possible for a supporter to purchase food/essentials
 ### Live test evidence
 - A controlled browser test opened the production Companion UI and submitted two generic, non-personal questions. The UI rendered its static fallback: `The question service is temporarily unavailable.`
 - Cloudflare Worker telemetry for both `POST /api/companion` requests recorded HTTP 403. The requests had a same-origin `Referer` and `Sec-Fetch-Site: same-origin`, but no `Origin` header.
-- `src/index.js` required a non-empty `Origin` header in `sameOrigin()`, so the request was rejected before rate limiting, knowledge matching or provider selection. D1 `comment_rate_limits` remained empty and no AI provider counters were incremented. The test did not reach Groq/Gemini; it does not establish that the keys are invalid.
+- `src/index.js` required a non-empty `Origin` header in `sameOrigin()`, so the initial requests were rejected before rate limiting, knowledge matching or provider selection. That initial test did not reach Groq/Gemini and did not establish whether keys were valid.
 
 ### Fix in progress
 - `sameOrigin()` now checks an explicit Origin first; if absent, it validates the Referer origin against the request origin; if Referer is also absent, it accepts only `Sec-Fetch-Site: same-origin`. Mismatched origins remain rejected.
@@ -582,3 +582,12 @@ Research objective: make it possible for a supporter to purchase food/essentials
 - CI must pass, merge, and Cloudflare deployment must succeed.
 - Repeat one simple free-text request expected to use Groq and one complex request expected to use Gemini from the public production origin. Check the returned provider label and D1 daily counters; never inspect or store raw messages/IPs.
 - If the API then reaches a provider but returns static fallback, inspect only status/cooldown and safe provider error metadata. Do not expose secrets or run POST tests against Preview URLs bound to production D1.
+
+
+## 43. Companion provider attempts after origin fix — 2026-12-15
+
+- PR #46 deployed successfully as Worker version `beb5ae56-5eff-477b-b38c-a5a11b0245a2` at 100%. Cloudflare telemetry then recorded two `POST /api/companion` requests with HTTP 200, same-origin Referer and `Sec-Fetch-Site: same-origin`. This confirms the Origin-header fix allowed the browser requests through.
+- The production Worker settings identify the live `DB` binding as `f65c5f13-5bf7-411f-9521-53489b583d71`. Read-only inspection of `pc_setup` showed `companion_ai_groq_20261215=2`, `companion_ai_gemini_20261215=1`, and 90-second cooldown entries for Groq and Gemini. `comment_rate_limits` has one hashed client row. No raw IPs or messages were inspected.
+- These counters prove Groq and Gemini were attempted; the cooldowns indicate exceptions (90-second default) rather than a confirmed 401/403/429 response. The visible Companion did not yet produce a complete confirmed AI answer. Do not label the keys invalid; owner says Groq/Gemini keys are configured, and their values were not read.
+- A new diagnostic branch adds privacy-safe logs containing provider name, HTTP status, whether text was returned, elapsed time and error class only. It never logs message text, IPs, response bodies or credentials. Use these logs to distinguish timeouts/network exceptions from provider/model errors.
+- Next: merge/deploy the diagnostics, run one simple Groq-path and one complex Gemini-path request, inspect only those safe logs and aggregate counters. Adjust timeout/model only after the failure class is known; preserve the current cascade and model names unless evidence requires a change.
