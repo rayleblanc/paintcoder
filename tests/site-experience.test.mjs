@@ -490,6 +490,16 @@ test('Spanish homepage and help navigation stays on Spanish routes', () => {
 });
 
 
+test('contact copy explains response delays caused by power and connectivity in both languages', () => {
+  const en = readFileSync('index.html', 'utf8');
+  const es = readFileSync('es/index.html', 'utf8');
+  assert.match(en, /Power cuts, intermittent internet and limited mobile data/);
+  assert.match(en, /reply as soon as conditions allow/);
+  assert.match(es, /apagones, la conexión intermitente y los datos móviles limitados/);
+  assert.match(es, /Te responderé en cuanto las condiciones lo permitan/);
+});
+
+
 test('all static public pages have unique IDs and every same-page anchor resolves', () => {
   for (const path of ['index.html', 'es/index.html', 'ways-to-help.html', 'es/como-ayudar.html', 'wall.html', 'es/novedades.html', 'log.html', 'es/transparencia.html']) {
     const html = readFileSync(path, 'utf8');
