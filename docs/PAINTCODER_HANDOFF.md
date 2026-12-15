@@ -681,3 +681,13 @@ The owner clarified that ordinary publishing must not be restricted to a fixed h
 - Latest confirmed ad-hoc publication: Facebook Page “Things I Think”, post ID `847820485088678_122156853231160573`, about realistic response delays caused by electricity, internet and mobile-data limitations. This is a confirmed publication, not evidence of reach or engagement.
 - The flexible distribution automation `6b20be78898c81919a4cbfa701bfc4cf` was updated successfully: its weekly check is explicitly a safety net; priority is reviewed short-form video, then suitable supporting organic posts. Its next scheduled check remains Wednesday, 2026-12-16 at 19:00 America/Havana.
 - Never invent reach, views, saves, clicks, supporters or outcomes. Record platform-confirmed IDs and URLs; report analytics only after reading them from the connected source.
+
+
+## 52. Shipped Companion clarification and verified contact-form notification path — 2026-12-15
+
+- PR #51 merged to main: `33883c7f85a3956fab50e3c110e48f6bd79affef`.
+- English/Spanish deterministic and AI responses now explain electricity outages, intermittent internet and limited mobile data; reply-delay questions route to the contact answer. Visitors are invited to write and told Rainer will respond as soon as conditions allow.
+- Paintcoder QA passed. Cloudflare Workers Build `97d80ce9-bf68-469a-b1be-0a3d29fed321` succeeded; Worker version 191 is deployed at 100% traffic.
+- Forminit Paintcoder Contact (`ujh1gi1e8xa`) is active/public. One self-test submission from the owner's own address is marked cancelled; Forminit logs show its notification email was sent and Gmail contains the matching notification. This verifies the owner's notification path for a self-test only, not an independent visitor submission or a complete reply loop. Forminit health check found no issues in the last 7 days.
+- The site has public contact-email and Telegram settings configured; WhatsApp is empty. The Companion's contact action routes to the public contact section, where those channels and the private form are available. Do not reveal the underlying values in private notes or logs unnecessarily.
+- C6–C10 remain open: no owner-only structured memory/provenance ledger, no dedicated handoff queue/deduplication/owner reply workflow, no visitor follow-up opt-in, no opportunity digest and no privacy-safe outcome analytics. Do not duplicate the working Forminit email notification.
