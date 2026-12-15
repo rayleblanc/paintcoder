@@ -1607,3 +1607,15 @@ This is a permissions/connectivity inventory, not a review of private content. N
 - The already-generated Canva H3 Max video is owner-approved for this current video task. Its Canva preview currently requires account sign-in in the inspection environment; do not embed or publish it until the actual render can be reviewed and a usable media URL/export is available. Do not generate a replacement without a separate approval.
 - This work is on fix/es-navigation-and-journey-links; merge and deployment remain contingent on CI. Real Android visual/keyboard/slow-network acceptance remains an owner-side validation item, not something to claim as completed.
 - The English and Spanish contact sections now explain that power cuts, intermittent internet and limited mobile data may delay message checks; Rainer will reply as soon as conditions allow. This matches the existing bilingual Companion answer without promising an immediate response.
+
+
+## 77. Production closeout — Spanish route repair and Android-first visuals — 2026-12-15
+
+- PR #79 merged to main as commit 7066ce74fe2532e3c1956c5233d6e73a7ff54097.
+- GitHub Actions QA run 49667318118 passed: 68/68 tests, browser/Worker syntax, Wrangler configuration, complete local D1 migration history, Companion HTTP smoke tests and static asset dry-run. IndexNow run 49667318032 also completed successfully.
+- Cloudflare main-push build ada1a737-0309-4a5e-ba88-dbd11d5b1a19 completed with build_outcome success. Production deployment 306632a6-71b9-4701-a326-66d35a2f62e5 assigns Worker version e9ab4ef9-cc5f-42c2-92c0-3fd51a0fa7ef at 100% traffic.
+- Live production fetches returned the English/Spanish homepages and English/Spanish help pages without errors. The deployed HTML contains the Android-first typography panels, and the contact sections now explain that outages, intermittent internet and limited mobile data can delay replies; Rainer will respond as soon as conditions allow.
+- Spanish internal links remain in Spanish, including help, updates, transparency and the correct contact anchor. The English language switch is preserved.
+- The two laptop-workspace concept images were removed from both homepages. No new AI image credits were used. The computer remains an explicitly stated future need, not a device the owner owns.
+- The current Canva H3 Max video remains owner-approved for use, but its preview requires Canva sign-in in the inspection environment. Do not embed or publish until a reviewable render and usable public media URL/export are confirmed.
+- Production deployment is confirmed. Physical Android visual/keyboard acceptance and independent visitor contact-form testing remain unverified; do not represent them as completed.
