@@ -403,7 +403,7 @@ test('Leonardo concept imagery illustrates all eight needs and all six story cha
     assert.equal(html.split('class="story-chapter-visual"').length - 1, 6);
     assert.equal(html.split('class="life-card').length - 1, 5);
     const generated = html.split('<img').slice(1).map(tag => tag.slice(0, tag.indexOf('>'))).filter(tag => tag.includes('cdn.leonardo.ai'));
-    assert.equal(generated.length, 13);
+    assert.equal(generated.length, 14);
     for (const image of generated) assert.ok(image.toLowerCase().includes('illustrative') || image.toLowerCase().includes('ilustrativa') || image.toLowerCase().includes('ilustrativo'));
     assert.ok(html.includes('1f1f8d18-914e-6fa0-b0d8-063ad350824a'));
     assert.ok(!html.includes('1f1f8cb8-e5ec-60e0-b23a-d858af1c0729'));
@@ -426,4 +426,37 @@ test('mobile navigation cannot expand the viewport and replacement home image is
   }
   assert.match(css, /\.site-nav \.nav-links\{display:flex;flex:1 1 100%;width:100%;min-width:0;max-width:100%;flex-wrap:wrap/);
   assert.match(css, /overflow-wrap:anywhere/);
+});
+
+
+test('the homepage introduces Rainer with a clear solo portrait and makes the home goal visible', () => {
+  const en = readFileSync('index.html', 'utf8');
+  const es = readFileSync('es/index.html', 'utf8');
+  for (const html of [en, es]) {
+    assert.match(html, /hero-portrait-card/);
+    assert.match(html, /assets\/photos\/03-paint-shirt\.jpg/);
+    assert.match(html, /long-term-goal/);
+    assert.match(html, /home-goal/);
+  }
+  assert.match(en, /A modest home of my own/);
+  assert.match(es, /Una casa propia y modesta/);
+  assert.match(en, /not a property Rainer owns/);
+  assert.match(es, /no es una propiedad que Rainer posea/);
+  assert.doesNotMatch(en.slice(en.indexOf('id="story-chapter-1"'), en.indexOf('</details>', en.indexOf('id="story-chapter-1"'))), /01-stone-floor\.jpg/);
+  assert.doesNotMatch(es.slice(es.indexOf('id="historia-chapter-1"'), es.indexOf('</details>', es.indexOf('id="historia-chapter-1"'))), /01-stone-floor\.jpg/);
+});
+
+test('secondary routes inherit the current visual system from the shared stylesheet', () => {
+  const css = readFileSync('style.css', 'utf8');
+  for (const selector of ['.ways-hero','.archive-main','.log-main','.hero-portrait-card','.long-term-goal']) assert.ok(css.includes(selector));
+  for (const path of ['ways-to-help.html','es/como-ayudar.html','wall.html','es/novedades.html','log.html','es/transparencia.html','404.html','support.html','es/apoyar.html']) {
+    assert.match(readFileSync(path, 'utf8'), /href="\/style\.css"/, path + ' must load shared styles');
+  }
+});
+
+test('the visitor guide has no unsolicited open-guide popup or exit-intent prompt', () => {
+  const js = readFileSync('js/companion.js','utf8');
+  const knowledge = JSON.parse(readFileSync('data/companion-knowledge.json','utf8'));
+  assert.doesNotMatch(js, /showProactive|pc-comp-proactive-open|labels\.proactive|addEventListener\('mouseout'/);
+  assert.ok(knowledge.rules.some(rule => /No unsolicited popup/.test(rule)));
 });

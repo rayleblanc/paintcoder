@@ -152,3 +152,19 @@ test("opportunity knowledge is bilingual and asks for Cuba eligibility and payme
   assert.match(knowledge.answers.en.opportunity, /Cuba eligibility/);
   assert.match(knowledge.answers.es.opportunity, /elegibilidad por ubicación \(incluido si aceptan candidatos residentes en Cuba\)/);
 });
+
+
+test("business collaboration intent is bilingual, cautious and routes to a private conversation", () => {
+  const knowledge = JSON.parse(readFileSync(new URL("../data/companion-knowledge.json", import.meta.url), "utf8"));
+  assert.ok(knowledge.faq_intents.business_collaboration.includes("mayoristas"));
+  assert.ok(knowledge.faq_intents.business_collaboration.includes("wholesaler"));
+  assert.match(knowledge.answers.en.business_collaboration, /exploratory idea/i);
+  assert.match(knowledge.answers.es.business_collaboration, /idea exploratoria/i);
+  assert.match(knowledge.answers.en.business_collaboration, /not buy containers, hold stock or collect customer money/i);
+  assert.match(knowledge.answers.es.business_collaboration, /no compraría contenedores, almacenaría mercancía ni recibiría dinero/i);
+  const intent = matchCompanionIntent("I am an importer and need a local sales representative in Cuba", knowledge.faq_intents);
+  assert.equal(intent, "business_collaboration");
+  const result = buildCompanionResponse(intent, "en", knowledge);
+  assert.match(result.reply, /legally authorized importer/i);
+  assert.deepEqual(result.actions.map(action => action.href), ["/#contact"]);
+});

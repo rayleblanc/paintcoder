@@ -24,20 +24,6 @@
     return 'other';
   }
 
-  function loadState() {
-    try {
-      return JSON.parse(sessionStorage.getItem(STORAGE_KEY) || '{}') || {};
-    } catch (_) {
-      return {};
-    }
-  }
-
-  function saveState(state) {
-    try {
-      sessionStorage.setItem(STORAGE_KEY, JSON.stringify(state));
-    } catch (_) {}
-  }
-
   /* Copy: calm, specific, agency-preserving. No pity, no pressure. */
   var copy = {
     en: {
@@ -72,13 +58,6 @@
         copyUsdt: 'Copy USDT (BEP-20)',
         story: 'Read the story'
       },
-      proactive: {
-        home: 'A real person, an ordinary goal and several ways to take part — only if you choose.',
-        help: 'Not sure where to start? I can point you to the highest-impact options or the crypto details.',
-        exit: 'If you want it later: the practical help guide is one click away.'
-      },
-      openGuide: 'Open guide',
-      dismiss: 'Not now',
       copied: 'Copied',
       copyFail: 'Select and copy manually',
       placeholder: 'Ask a short question…',
@@ -123,13 +102,6 @@
         copyUsdt: 'Copiar USDT (BEP-20)',
         story: 'Leer la historia'
       },
-      proactive: {
-        home: 'Una persona real, un objetivo cotidiano y varias formas de participar, solo si lo deseas.',
-        help: '¿No sabes por dónde empezar? Puedo señalarte las opciones de mayor impacto o los datos de crypto.',
-        exit: 'Si quieres volver más tarde: la guía práctica está a un clic.'
-      },
-      openGuide: 'Abrir guía',
-      dismiss: 'Ahora no',
       copied: 'Copiado',
       copyFail: 'Copia manualmente',
       placeholder: 'Escribe una pregunta breve…',
@@ -267,7 +239,7 @@
     }
   }
 
-  function openPanel(root, state) {
+  function openPanel(root) {
     root.classList.add('is-open');
     var panel = root.querySelector('.pc-comp-panel');
     if (panel) panel.setAttribute('aria-hidden', 'false');
@@ -278,9 +250,6 @@
     }
     var proactive = root.querySelector('.pc-comp-proactive');
     if (proactive) proactive.remove();
-    state.opened = true;
-    state.proactiveDismissed = true;
-    saveState(state);
     if (panel) {
       try { panel.focus({ preventScroll: true }); } catch (_) { panel.focus(); }
     }
@@ -297,44 +266,10 @@
     }
   }
 
-  function showProactive(root, text, labels, state) {
-    if (state.proactiveDismissed || state.opened) return;
-    if (root.querySelector('.pc-comp-proactive')) return;
-
-    var bubble = el('div', 'pc-comp-proactive');
-    bubble.setAttribute('role', 'dialog');
-    bubble.setAttribute('aria-label', labels.title);
-
-    var p = el('p', 'pc-comp-proactive-text', { text: text });
-    bubble.appendChild(p);
-
-    var actions = el('div', 'pc-comp-proactive-actions');
-    var openBtn = el('button', 'pc-comp-proactive-open', { type: 'button', text: labels.openGuide });
-    var dismissBtn = el('button', 'pc-comp-proactive-dismiss', { type: 'button', text: labels.dismiss });
-    actions.appendChild(openBtn);
-    actions.appendChild(dismissBtn);
-    bubble.appendChild(actions);
-    root.appendChild(bubble);
-    state.proactiveDismissed = true;
-    saveState(state);
-
-    openBtn.addEventListener('click', function () {
-      bubble.remove();
-      openPanel(root, state);
-    });
-    dismissBtn.addEventListener('click', function () {
-      bubble.remove();
-      state.proactiveDismissed = true;
-      saveState(state);
-    });
-  }
-
-
   function mount() {
     if (document.getElementById('pc-companion-root')) return;
 
     var labels = t();
-    var state = loadState();
     var kind = pageKind();
 
     var root = el('div', 'pc-companion');
@@ -365,9 +300,9 @@
     body.appendChild(el('p', 'pc-comp-intro', { text: labels.intro }));
 
     var chips = el('div', 'pc-comp-chips');
-    var chipKeys = kind === 'help' ? ['needs', 'shipping', 'crypto', 'opportunity', 'ways'] :
-      kind === 'home' ? ['story', 'needs', 'opportunity', 'ways', 'contact'] :
-      ['story', 'needs', 'shipping', 'crypto', 'opportunity', 'contact'];
+    var chipKeys = kind === 'help' ? ['needs', 'shipping', 'crypto', 'opportunity', 'business_collaboration', 'ways'] :
+      kind === 'home' ? ['story', 'needs', 'opportunity', 'business_collaboration', 'ways', 'contact'] :
+      ['story', 'needs', 'shipping', 'crypto', 'opportunity', 'business_collaboration', 'contact'];
     chipKeys.forEach(function (key) {
       var chip = el('button', 'pc-comp-chip', {
         type: 'button',
@@ -439,7 +374,7 @@
 
     launcher.addEventListener('click', function () {
       if (root.classList.contains('is-open')) closePanel(root);
-      else openPanel(root, state);
+      else openPanel(root);
     });
     closeBtn.addEventListener('click', function () {
       closePanel(root);
@@ -451,32 +386,6 @@
       }
     });
 
-    if (kind === 'home' || kind === 'help') {
-      var proactiveReady = false;
-      var delay = kind === 'home' ? 20000 : 25000;
-      window.setTimeout(function () {
-        proactiveReady = true;
-        if (state.proactiveDismissed || state.opened) return;
-        showProactive(root, kind === 'help' ? labels.proactive.help : labels.proactive.home, labels, state);
-      }, delay);
-
-      var scrolledDeep = false;
-      window.addEventListener('scroll', function () {
-        if (!proactiveReady || scrolledDeep || state.proactiveDismissed || state.opened) return;
-        var doc = document.documentElement;
-        var depth = (window.scrollY + window.innerHeight) / Math.max(doc.scrollHeight, 1);
-        if (depth > 0.55) {
-          scrolledDeep = true;
-          showProactive(root, kind === 'help' ? labels.proactive.help : labels.proactive.home, labels, state);
-        }
-      }, { passive: true });
-
-      document.addEventListener('mouseout', function (e) {
-        if (!proactiveReady || state.proactiveDismissed || state.opened) return;
-        if (e.clientY > 12 || e.relatedTarget || e.toElement) return;
-        showProactive(root, labels.proactive.exit, labels, state);
-      });
-    }
   }
 
   if (document.readyState === 'loading') {

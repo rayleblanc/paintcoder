@@ -1542,3 +1542,13 @@ This is a permissions/connectivity inventory, not a review of private content. N
 - Threads and LinkedIn remain unconnected; no publication to those networks is confirmed.
 - The Cuba trade research document now explicitly notes the mismatch between a fully text-only work preference and the Canadian Trade Commissioner Service's advice that face-to-face relationships and at least one market visit are normally needed. Best initial fit is market research/buyer intelligence and written sales support, not full-cycle field sales.
 - The earlier 97-credit Leonardo figure is an intermediate count. PR #70 introduced another replacement image; exact total credits after that generation were not independently confirmed.
+
+
+## 69. Site-wide visual consistency, portrait, home goal and private business guide — 2026-12-15
+- The hero and first story chapter now use `assets/photos/03-paint-shirt.jpg`: the clear solo portrait in the blue work shirt. The group selfie remains a documentary work photo in the gallery, not the introductory portrait.
+- Added a visible bilingual long-term-goal panel for a modest independent home and family. It explicitly says this is not a request for one person to buy a house. The Leonardo image is clearly labelled illustrative, not owned property.
+- Applied the current 2026 palette and page-specific layouts to every secondary route through the shared `style.css`, which all current and legacy public HTML routes already load. This avoids fragile per-page stylesheet drift.
+- Removed timed, scroll-triggered and exit-intent “Open guide” invitation bubbles. The Companion remains available through its visitor-initiated launcher only.
+- Added a bilingual `business_collaboration` Companion intent for the speculative Cuba wholesale/importer idea. It is absent from public homepage marketing. The guide frames it as exploratory local market research/sales representation for an established, legally authorized supplier; the supplier owns inventory, importing, customs, invoicing, payment and warranty responsibility. No container purchases, personal handling of customer money or informal wholesale activity are suggested. Written lawful arrangements and cross-border compliance review are required.
+- Added regression tests for portrait selection, visible home goal, shared styling, removal of unsolicited prompts and the new Companion intent.
+- Physical Android and desktop visual acceptance still requires a live browser check at narrow and wide viewports.

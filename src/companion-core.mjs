@@ -1,4 +1,4 @@
-const PRIORITY = ["crypto", "shipping", "access", "opportunity", "needs", "ways", "story", "contact"];
+const PRIORITY = ["crypto", "shipping", "access", "business_collaboration", "opportunity", "needs", "ways", "story", "contact"];
 
 export function normalizeCompanionText(value) {
   return String(value || "")
