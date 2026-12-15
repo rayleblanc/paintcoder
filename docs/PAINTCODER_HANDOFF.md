@@ -61,7 +61,7 @@ Explore problem-led search content, relevant communities (only where participati
 
 ## Important owner constraints
 - Owner lives in Isla de la Juventud, Cuba; VPN/geolocation may be misleading. Do not infer location from IP.
-- About three hours of electricity per day, phone-first, no computer currently available for software development, and very slow internet. Keep workflows light, resumable and mobile-friendly.
+- About three hours of electricity per day, phone-first, an HP laptop available only during electricity windows, with an Android phone as the primary device, and very slow internet. Keep workflows light, resumable and mobile-friendly.
 - Solo developer, zero budget, free tiers only; avoid card-required services and paid AI/ads/connectors.
 - Owner values direct progress, no endless audits, no orphan PRs, deployment/log verification and documentation that lets another AI continue without asking for repeated context.
 
