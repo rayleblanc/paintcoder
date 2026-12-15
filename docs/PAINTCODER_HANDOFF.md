@@ -162,3 +162,58 @@ Explore problem-led search content, relevant communities (only where participati
 - Google Search Console: /sitemap.xml is submitted and read successfully (status Correcto, 9 discovered pages, no errors/warnings). The page-indexing report is still processing; discovered pages are not confirmed indexed pages. IndexNow submission is a discovery notification, not proof of indexing.
 - Contact flow: public EN/ES Forminit form is present; the only inbox item is the cancelled QA submission. Notification delivery succeeded; no real visitor enquiry has been confirmed.
 - Next: recheck GSC indexing once processing completes; create an itemized, owner-confirmed budget before publishing any progress bar or changing the $2,000 planning reference. Inter6 remains unresolved until the owner supplies the exact app/site URL. Exact dental details remain private unless explicitly approved.
+
+
+## Strategic direction adopted — 2026-12-15
+
+The owner has delegated strategic judgment and asked for an ambitious, creative, multi-channel approach rather than a conservative single-channel campaign. Treat this as authorization to research, design and test legitimate growth strategies; it is not authorization to publish personal disclosures, spend money, contact people, make purchases, or send outreach without owner approval.
+
+### North-star concept: 20,000 contributors / one shared opportunity
+- Use “20,000 people, one shared opportunity” as a long-term campaign concept and aspirational community vision, not a forecast, achieved count, guaranteed outcome or current financial target.
+- Explain the arithmetic honestly: 10,000 one-dollar contributions = $10,000; 20,000 = $20,000 before any fees, refunds, conversion costs or delivery expenses.
+- Contributions need not be equal. A healthy support network can include small contributions, larger voluntary gifts, direct purchases of goods, services, expertise, introductions and opportunities.
+- Do not publish a $10k/$20k progress bar until there is an owner-approved, itemized budget, clear period/scope, and a reliable way to count confirmed support. Do not make $1m a current fundraising target merely for attention.
+- Separate immediate living/work needs from the longer-term home aspiration. Never imply $20k guarantees a finished house or a complete life transformation.
+
+### Growth system: multiple engines, measured independently
+1. **Search discovery (SEO/GEO):** publish genuinely useful, evidence-led pages around practical needs and questions that relevant people already search for (refurbished laptop suitability, portable power for low-power work, connectivity, equipment compatibility, delivery verification, and the owner's documented learning/build journey). Avoid doorway pages, keyword stuffing, copied content and claims that Paintcoder is a retailer or expert service.
+2. **Community participation:** identify a small number of relevant maker, developer, Cuba/diaspora, refurbished-computing, solar/power and mutual-aid communities. Read rules first; contribute useful answers; disclose the personal project; share a link only when allowed and contextually relevant. No mass posting, unsolicited DMs or repeated promotional drops.
+3. **Human distribution:** prepare a concise shareable project brief and media kit for voluntary sharing by friends, creators, newsletters, community moderators and aligned organizations. Ask permission before using names, logos, quotes or endorsements. No fabricated press coverage or implied partnerships.
+4. **Professional allies and in-kind support:** approach refurbishers, repair technicians, IT professionals, connectivity providers, dentists/clinics, local suppliers and logistics providers with specific, respectful requests for a quote, donated item/service, discount or advice. No claim of partnership until accepted and documented.
+5. **Direct local fulfilment:** where possible, let a supporter pay a verified Cuba-based seller directly for a specific item or food purchase already on the island. Confirm seller identity, stock, exact recipient, final price, payment method, delivery and receipt before payment. Paintcoder must not imply endorsement.
+6. **Crypto and direct support:** keep supported assets/networks exact, explain irreversibility and custody risk, provide a manual fallback, and never treat a displayed wallet or copied address as proof of payment. Check legal/platform restrictions and practical conversion before promoting a route.
+7. **Story and return visits:** publish authentic, owner-approved progress updates when something meaningful changes. Use a short, consistent format: what happened, evidence/state, why it matters, what remains, next step. Do not manufacture a posting schedule or emotional cliff-hangers.
+8. **Referral and sharing loops:** make sharing easy with a concise canonical URL, accurate preview metadata and a downloadable/shareable summary. Measure share clicks only as intent; do not count them as people reached or contributions.
+9. **Earned media and creator outreach:** prioritize relevant small creators, niche newsletters, podcasts and community publications over celebrity fantasies. Offer a factual story angle, transparent boundaries and easy verification. All outreach drafts require owner approval before sending.
+10. **Opportunity conversion:** make it possible for a visitor to offer a job lead, freelance project, mentorship, used equipment, repair, dental service, food, clothes, shoes, data top-up or introduction—not just money.
+
+### Audience approach
+- Prioritize relevance and affinity, not inferred wealth or vulnerability: people already interested in practical mutual aid, independent builders, Cuba-related communities, technology access, refurbished equipment, power resilience, and personal maker journeys.
+- English-first discovery with complete Spanish parity. Do not assume all English speakers are wealthy, all diaspora members can help, or retirees are easy targets.
+- Do not target people based on sensitive traits, inferred financial status, loneliness, age-related vulnerability, health or personal hardship.
+- Make one truthful page available to everyone; let visitors self-select what they can offer.
+
+### Experiment protocol
+- Run at most 1–2 meaningful acquisition experiments at a time so results can be interpreted and the owner is not overloaded.
+- For every experiment record: hypothesis, audience/context, asset/page, distribution method, zero-cost requirement, owner approval needed, success measure, stop condition and evidence.
+- Primary outcome metrics: qualified offers, useful introductions, completed services, goods actually received, confirmed financial support, and repeat voluntary supporters. Secondary metrics: qualified visits, contact starts and shares. Vanity metrics never substitute for outcomes.
+- Use privacy-conscious aggregate measurement; no fingerprinting, invasive tracking, purchased traffic, fake engagement or scraping personal contact lists.
+- If traffic is too low, report insufficient evidence rather than declaring a winner.
+
+### Non-negotiable operating boundaries
+- Ambitious means broad experimentation, strong execution and disciplined iteration—not “any means necessary.”
+- Never use deception, fake testimonials, invented donor counts, false urgency/scarcity, guilt, manipulative emotional targeting, spam, impersonation, undisclosed affiliate links, platform-rule evasion, bought followers or fake press.
+- Never contact a donor, creator, company, supplier, clinic, community moderator or media outlet; publish new personal information; change a fundraising target; or make a purchase without explicit owner approval.
+- Preserve donor and visitor privacy. Paintcoder is a personal support initiative, not a registered charity; do not imply tax deductibility or NGO status.
+- Confirm Cuba-specific sanctions, payment-provider terms, customs, shipping and battery restrictions before promoting a transaction route. Never promise delivery based only on a public catalogue.
+- The exact dental condition remains private. A neutral mention of postponed dental care also requires owner approval before publication.
+
+### Immediate execution order
+1. Finish owner admin onboarding and test the publishing workflow privately; no public posts without approval.
+2. Create an owner-approved, itemized priority budget with local/direct purchase options and confirmed vs unknown costs. Include food, clothing, shoes, mobile data, computer, router, energy, dental care (only at approved public-detail level), and housing as a separately costed long-term objective.
+3. Build the shareable one-page project brief and media kit in EN/ES, using only verified facts and approved photos.
+4. Select the first two zero-cost tests: one search-led useful page and one carefully chosen community/ally outreach pilot. Draft first; owner approves before distribution.
+5. Verify analytics and Search Console data collection before judging acquisition performance.
+6. Review results, stop ineffective channels, and scale only what produces qualified, respectful, completed support.
+
+This strategy is a direction and experiment backlog, not evidence that any audience, donor, partner, conversion rate or outcome already exists.
