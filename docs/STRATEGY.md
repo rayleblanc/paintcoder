@@ -1,10 +1,13 @@
-# Paintcoder — operating and distribution strategy
+# Paintcoder — historical operating and distribution strategy
+
+> **Superseded:** the canonical current strategy is `AGENTS.md` plus `docs/PAINTCODER_EXPERIENCE_PLAN.md`. This file is retained for historical context only; do not use it as the current public ask or implementation checklist.
+
 
 ## North-star objective
 Help Rainer improve his real living and working conditions in Nueva Gerona, Isla de la Juventud, Cuba, through practical in-kind support, verified financial help when a workable route exists, and wider reach. Support should be a bridge toward greater self-reliance, not a promise that a gift guarantees income or success.
 
 ## Current public ask
-- First-stage target: $2,000, carried forward from the previous public page as an initial goal, not a supplier quote or complete verified budget.
+- No fixed public dollar target is currently published. The historical $2,000 figure was removed until a current itemized budget and delivery costs can be verified.
 - First priorities: a capable laptop and portable power station.
 - Additional needs: compatible solar panel, internet/mobile data, electric bicycle, dependable phone/headphones, food, clothing, shoes and other essentials.
 - Item-first is a preference, not a requirement. Practical advice, introductions and sharing are also useful.
