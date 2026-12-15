@@ -81,3 +81,13 @@ The order is a policy, not a hard-coded assumption: providers can be reordered b
 - A controlled browser test reached `POST /api/companion` twice, but Cloudflare telemetry recorded HTTP 403 for both requests. The browser sent a same-origin `Referer` and `Sec-Fetch-Site: same-origin` but omitted the `Origin` header. The existing `sameOrigin()` check rejected the request before rate limiting or provider selection; no provider counters were incremented. This test does **not** establish that Groq/Gemini keys are invalid.
 - Fix: allow a missing `Origin` only when the `Referer` origin matches the request origin, or as a last fallback when `Sec-Fetch-Site` is exactly `same-origin`; continue rejecting mismatched Origin/Referer and cross-site requests. Regression coverage is added in `scripts/companion-smoke.mjs`.
 - Next: deploy the origin-validation fix, repeat one simple Groq-path and one complex Gemini-path request on the public production origin, then inspect only provider counters/cooldowns (never raw visitor messages or IPs).
+
+
+## Production provider-attempt diagnosis — 2026-12-15
+
+- After the same-origin fix, two browser-origin Companion POSTs returned HTTP 200. Aggregate D1 counters recorded Groq=2 and Gemini=1 with 90-second cooldown entries.
+- This proves attempted calls only. The generic cooldown is not proof of invalid keys or an HTTP authentication/quota response.
+- PR #48's first diagnostic patch was closed without merge; do not describe it as deployed.
+- The active diagnostic patch is in `fix/companion-safe-provider-diagnostics`. It records only provider, HTTP status, text-presence boolean, elapsed milliseconds and exception class. It excludes prompts, IPs, response bodies, headers, secrets and stack traces.
+- Keep the configured provider/model names, order, timeout and quotas unchanged until the diagnostics identify the failure class.
+- After merge and production deployment, run only one simple and one complex question from the public UI. Inspect safe logs and aggregate counters only. Never use a Preview URL or inspect raw D1 visitor data.
