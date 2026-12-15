@@ -359,13 +359,17 @@ test('home and family goal is explicit, bilingual and not a house-funding campai
   assert.match(llms, /not a fixed fundraising target/i);
 });
 
-test('Paintcoder 2026 design system removes the orange identity and uses vivid high-contrast colors', () => {
+test('Paintcoder 2026 design system removes orange across legacy, Companion and new styles', () => {
   const css = readFileSync('design-2026.css', 'utf8');
+  const legacy = readFileSync('style.css', 'utf8');
+  const companion = readFileSync('assets/companion.css', 'utf8');
   const en = readFileSync('index.html', 'utf8');
   const es = readFileSync('es/index.html', 'utf8');
+  for (const sheet of [css, legacy, companion]) {
+    assert.doesNotMatch(sheet, /#e56b4f|#b94f35|#995239|#c84f36|#a9422c|#b96a19|#fff0df|#fff1e8/i);
+  }
   assert.match(css, /--terra:#245bff/);
   assert.match(css, /--gold:#d9ff59/);
-  assert.doesNotMatch(css, /#e56b4f|#b94f35|#995239|#c84f36|#a9422c/i);
   assert.match(css, /prefers-reduced-motion:reduce/);
   assert.match(en, /design-2026\.css/);
   assert.match(es, /design-2026\.css/);
