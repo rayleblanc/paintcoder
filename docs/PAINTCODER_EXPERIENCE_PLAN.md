@@ -673,3 +673,73 @@ Reviewed public provider pages/search results on 2026-12-14. Public content extr
 - The separate Bvelt property returned 14 rows for brand variants (`bvelt`, `velt`, `v e l t`, `bvel`): one click and 14 impressions. This is unrelated to Paintcoder and must not be used as Paintcoder acquisition evidence.
 - The live Paintcoder sitemap and robots.txt were previously fetched successfully; the public sitemap contains 10 URLs and robots.txt references it. That proves availability, not Google submission or indexing.
 - Next action: inspect the exact Paintcoder property in Google Search Console, confirm the sitemap submission record and URL inspection/index coverage. Keep this distinct from IndexNow runs #23–25, which succeeded but do not prove search indexing. Do not publish SEO ranking claims until Search Analytics supplies Paintcoder rows.
+
+
+## 23. Expanded needs, direct-local support and mobile data — 2026-12-14
+
+### Strategic direction
+Paintcoder must describe a real person seeking a better, more stable life—not manufacture an image of extreme poverty. The goal is everyday stability, health, work capacity, independence, the possibility of owning a home and eventually building a family. Do not promise that support guarantees those outcomes.
+
+### Expanded support categories
+- Food and household basics: food combos, groceries, pantry staples, hygiene and essential household items.
+- Clothing and footwear: everyday clothes, work clothes, shoes and durable footwear.
+- Connectivity: international Cubacel balance/data top-ups, data packages, Nauta where applicable, router, Wi-Fi access point and accessories.
+- Computing: desktop PC or laptop, monitor, RAM, SSD/HDD, router, keyboard, mouse, power supply, cables, webcam, headphones and individual compatible components. A single useful part is welcome.
+- Power: portable power station, solar panel, compatible cables, batteries and charging accessories.
+- Health and personal wellbeing are legitimate parts of living better. Keep private medical details out of public pages unless the owner explicitly approves the exact disclosure and wording.
+- Mobility, home and future stability: transport, household needs, skills, work opportunities, savings and eventual housing goals.
+- Non-material support: questions, constructive criticism, corrections, expertise, sourcing help, introductions, sharing and opportunities.
+
+### Direct-local purchase is a first-class route
+Do not assume every contribution must be shipped internationally. A supporter may pay a local Cuban seller directly (for example by Zelle if the seller confirms acceptance) while goods already in Cuba are delivered or collected in Nueva Gerona. This can reduce customs, battery restrictions, transit time and last-mile uncertainty.
+- El Padrino Combos in Nueva Gerona publicly lists food combos, appliances and other products; its listing says Zelle/USD/MLC and free delivery in Gerona and nearby areas. Independent vendor; not endorsed or verified by Paintcoder. Confirm seller identity, stock, payment recipient, current terms, delivery and receipt.
+- Universal Boutique has a public catalogue with food combos and household/electrical goods, but payment methods and exact stock/delivery were not confirmed. Research lead only.
+- Public local directories show groceries, markets, computer-oriented shops and electronics repair in Nueva Gerona. These entries do not prove current stock, accepted payment or service availability.
+- Revolico's Isla de la Juventud listing includes computer listings; classifieds are unverified peer-to-peer leads. Require current photos, specs, working test, seller identity and safe local handoff.
+
+### Mobile top-up research
+- Mobile data is an essential work input: the owner relies on an Android phone and unstable connectivity to learn and work.
+- Providers reviewed: Fonoma, Ogbesa and Ding.
+- Third-party promotion trackers report 500–1,250 CUP international top-ups with 10 days of unlimited data during Dec 1–31; and a 5x balance plus overnight unlimited data (12 a.m.–7 a.m.) for 30 days on qualifying 600–1,250 CUP top-ups during Dec 15–21. The latter starts Dec 15, not Dec 14. Offers overlap; stacking is not established. Confirm selected seller checkout terms.
+- Dec 11 comparison for 600 CUP: Fonoma $24.88, Boss Revolution $25.00, Cuballama/Cubatel/DimeCuba $26.99, Recargas a Cuba $31.49 and Ding $31.66. Prices vary by country/payment method and can change. Ogbesa surfaced a 600 CUP offer with 30 GB plus overnight data and minutes/SMS at $25.82; it says card payments add 5%, while Zelle/Cash App/in-office do not. These are time-sensitive public listings, not guaranteed checkout totals.
+- Fonoma advertises a $5 first-order discount and says it can combine with eligible promotions; confirm at checkout.
+- **Inter6:** exact-name searches did not identify a reliable official Cuba recharge site. Do not guess or invent its URL. Ask owner for the exact website/app link and compare its live offers, fees, payment methods and terms.
+- Do not hard-code time-limited promotions in evergreen content. Check destination number, amount received, validity, bonus restrictions and final price.
+
+### Fundraising psychology and goal design
+- A 2026 CESifo working paper reports two preregistered natural field experiments with regular donors (N=109,945 and N=47,864): stating a fundraising goal increased giving by 26%; failure to reach announced goals was associated with 28% lower subsequent giving. Working paper; not a universal guarantee.
+- A meta-analysis of 42 studies and 81,604 people found a positive association between trust and charitable giving (r=.22); organizational/sector trust was more strongly associated than generalized trust.
+- A 2022 study found donor-count/social-norm effects can reverse near the finish line; there is no universal progress-bar trick.
+- Use a truthful progress display only with a defined, costed purpose and clear accounting. Separate cash received, in-kind items actually received and unfulfilled offers. Never count visits, clicks, messages, wallet copies, promises or incomplete checkouts as contributions.
+- Keep the $2,000 first-stage goal only if its budget remains valid and itemized. Do not arbitrarily jump to $5,000/$10,000/$20,000 without a transparent cost plan. A home goal can be a separate long-term aspiration only after realistic cost, legal feasibility and savings plan are researched; do not present $1 million as an immediate campaign target or imply donors are buying membership in a millionaire identity.
+- Strong ethical persuasion: clear story, specific needs, easy direct routes, optional small actions, receipts, honest uncertainty and genuine updates. Do not exploit impulsive buyers, retirees, loneliness, guilt, social pressure, false scarcity, fabricated matching donors or urgency.
+
+### Public copy changes
+- English and Spanish ways-to-help pages now explicitly welcome any sincere help and list food, clothing, shoes, mobile data, Nauta, routers, desktop PCs, laptops, monitors, RAM, SSD/HDD, accessories, advice, introductions, questions, criticism and sharing.
+- Added direct-local purchase explanation and an independent El Padrino Combos lead.
+- Added links to Fonoma, Ogbesa and Ding; page says to confirm current terms before paying.
+- Exact dental condition is not disclosed in public copy; do not publish it without explicit approval.
+
+### Sources reviewed
+- El Padrino Combos: https://dprimera.com/c/el-padrino-combos
+- Universal Boutique catalogue: https://www.tiendly.link/universalboutique
+- Revolico Isla de la Juventud: https://www.revolico.com/isla-de-la-juventud
+- Fonoma: https://www.fonoma.com/es/home_landing
+- Ogbesa: https://ogbesamultiservices.com/recargas/
+- Ding: https://www.ding.com/es/paises/caribe/cuba/recarga-cubacel
+- Cuba mobile-data guide: https://guiacubana.com/guias/recargas-internet-cuba.html
+- Promotion comparison: https://guiacubana.com/recargas-cuba.html
+- Human Rights Watch Cuba 2026: https://www.hrw.org/world-report/2026/country-chapters/cuba
+- ACAPS Cuba: https://www.acaps.org/en/countries/cuba
+- WFP Cuba Country Brief, July 2026: https://docs.wfp.org/api/documents/WFP-0000176178/download/
+- EFE on power outages and mobile connectivity: https://efe.com/economia/2026-04-02/cuba-internet-telefono-apago-energetico-crisis/
+- Fundraising goals field experiments (CESifo 2026): https://www.ifo.de/en/cesifo/publications/2026/working-paper/fundraising-goals-and-charitable-giving
+- Trust and giving meta-analysis: https://journals.sagepub.com/doi/full/10.1177/08997640211003250
+- Social information near campaign completion: https://pubmed.ncbi.nlm.nih.gov/36454746/
+
+### Boundaries and next actions
+- No payment was made to a local seller and no provider was contacted on the owner's behalf.
+- Before using any local Zelle seller, confirm identity, stock, price, recipient, delivery, proof of purchase and refund/replacement terms.
+- Ask owner for exact Inter6 URL/app name; do not guess.
+- Confirm the target phone number and suitable data plan privately before any recharge.
+- Before showing a new campaign progress bar or increasing the target, prepare an itemized and owner-approved budget. Keep in-kind and cash totals separate.

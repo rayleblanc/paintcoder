@@ -102,3 +102,14 @@ Explore problem-led search content, relevant communities (only where participati
 - Paintcoder's property returned zero Search Analytics rows for the last 28 days and zero Sitemaps rows for the last 30 days. The connector trial allows only 30 days of history; older-range requests were rejected. Therefore sitemap submission/history and indexing are still unverified, not proven absent.
 - The separate `bvelt.app` property returned 14 brand-query rows (one click, 14 impressions) during the same window. These are Bvelt-domain signals, not Paintcoder traffic.
 - Next SEO action: verify sitemap submission and URL indexing directly in the Paintcoder Search Console property. Do not claim indexing or rankings from IndexNow workflow success; IndexNow sends notifications, not proof of indexing.
+
+
+## Expanded practical support model — 2026-12-14
+
+- Public invitation now welcomes all sincere help: food/groceries, clothing, work clothes, shoes, mobile-data top-ups, Nauta, router/Wi-Fi equipment, desktop PC, laptop, monitor, RAM, SSD/HDD, cables, peripherals, tools, advice, introductions, questions, corrections, criticism and sharing.
+- Direct-local purchase is a first-class route: a supporter may pay a Cuba-based seller directly (including Zelle only when that seller confirms acceptance) while goods already in Cuba are delivered or collected locally. Verify stock, seller identity, recipient, final price, delivery and proof of purchase before payment.
+- El Padrino Combos in Nueva Gerona publicly lists food combos, appliances, Zelle/USD/MLC and free delivery in Gerona/nearby areas. Independent lead, not a Paintcoder partner or endorsement. Confirm current terms and exact delivery.
+- Mobile data is work-enabling. Public top-up options reviewed include Fonoma, Ogbesa and Ding. Promotions change frequently; compare final price, amount received, data allowance, validity and restrictions. Do not hard-code expiring offers.
+- Exact brand/name “Inter6” could not be matched to a reliable official Cuba recharge page. Do not guess its URL or substitute another brand. Ask owner for exact URL/app before reviewing.
+- Health-related details are sensitive. Do not publish medical/dental specifics without explicit approval of exact wording.
+- Public copy must welcome any help without minimums or pressure; messages, visits, clicks and promises are not received contributions.
