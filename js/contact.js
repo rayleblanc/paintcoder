@@ -51,7 +51,7 @@
         return;
       }
 
-      box.textContent=isSpanish?'Mensaje enviado. Gracias por escribirme. Te responderé personalmente.':'Message sent. Thanks for writing. I will reply personally.';
+      box.textContent=isSpanish?'Mensaje enviado. Gracias por escribirme. Te responderé personalmente en cuanto las condiciones lo permitan.':'Message sent. Thanks for writing. I will reply personally as soon as conditions allow.';
       box.className='card success';
       box.hidden=false;
       form.reset();
