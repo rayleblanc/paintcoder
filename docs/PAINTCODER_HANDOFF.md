@@ -1,0 +1,66 @@
+# Paintcoder — canonical handoff for future chats and agents
+
+## Mission
+Paintcoder exists to help its owner improve real living and working conditions through genuine financial support, compatible goods/equipment, practical expertise, introductions and opportunities. It must make it easy for visitors to understand the story, assess needs and evidence, ask questions, and choose a meaningful way to help.
+
+The primary outcome is real support and practical improvement, not page views, chat engagement, wallet clicks or a polished story alone.
+
+## Product principles
+- The site is a human, credible experience—not a wallet landing page, store, affiliate site, public social network or conversion bot.
+- Keep direct financial support visible. Also accept relevant equipment, sourcing help, supplier introductions, expertise, opportunities, questions and criticism.
+- A visit, share, wallet copy, chat or form submission is not a donation. Only confirmed receipts and outcomes count as support.
+- No guilt, fake urgency/scarcity, emotional profiling, simulated intimacy, donor rankings, gamification or manipulative persuasion.
+- Be explicit about verified facts, owner-declared facts and unknowns. Never invent prices, quotes, budgets, shipping routes, customs rules, milestones, progress or outcomes.
+- English-first acquisition with Spanish parity. Low-bandwidth and mobile-first. No paid dependencies, card-required services or unnecessary third-party tracking.
+
+## Audience and discovery
+Reach people who are already interested in helping, but also people researching products and problems that overlap with real needs: laptops, phones, portable power, solar accessories, refurbished equipment, connectivity, mobility and crypto contribution methods. The bridge must be natural and voluntary; Paintcoder is not selling products and must never tell people to buy duplicates.
+
+Explore problem-led search content, relevant communities (only where participation rules allow), professional allies, suppliers/refurbishers/repair specialists, a shareable project brief and evidence-linked progress. Select only one or two small tests at a time and measure qualified offers, usable introductions and confirmed outcomes—not just traffic.
+
+## Operating instructions for the assistant / any future AI
+1. Read this file, AGENTS.md, docs/PAINTCODER_EXPERIENCE_PLAN.md and docs/PAINTCODER_COMPANION_SPEC.md before meaningful changes.
+2. Be proactive: scan audience/search intent, acquisition, trust/evidence, visitor journey, practical sourcing, inbox/publishing operations, mobile/low-bandwidth usability and reliability. The owner should not have to invent every idea.
+3. Present only the strongest few opportunities, with evidence, uncertainty, cost, smallest test and success measure. Do not produce endless brainstorms or audits.
+4. Use connected GitHub, Cloudflare, Forminit, Resend, Search Console/GA4, Canva and other authorized integrations when materially useful. Respect zero-budget/no-card constraints.
+5. Preserve owner approval for personal disclosures, purchases, public content, outreach, replies and material production actions.
+6. Work directly in main where safe; avoid opening PRs that will be left hanging. Do not leave unfinished branches/PRs without a clear reason.
+7. Run relevant tests, inspect production telemetry/logs, verify the active Cloudflare deployment at 100%, and smoke-test the visitor journey. Build success alone is not proof of production correctness.
+8. Update canonical docs after meaningful decisions, completed work, regressions or handoffs. Record commit IDs, QA outcomes, deployment IDs/versions and what remains unverified.
+9. Never report events as visitors, messages as leads, wallet clicks as contributions, or a deployment as a user outcome.
+10. Close completed items. Do not reopen E3/C3 or create new phases for cosmetic reasons. Once bounded launch blockers are resolved, move to maintenance and measured acquisition.
+
+## Current repository and canonical documents
+- Repository: rayleblanc/paintcoder
+- Main branch: main
+- Strategic/experience plan: docs/PAINTCODER_EXPERIENCE_PLAN.md
+- Agent instructions: AGENTS.md
+- Companion behavior and technical boundaries: docs/PAINTCODER_COMPANION_SPEC.md
+- Current evidence and next execution order: section 19 of the experience plan.
+
+## Completed work that should stay closed
+- E3 bilingual practical explainers: software-work setup (laptop, power, compatible solar, connectivity) and everyday stability/mobility. Do not redesign or duplicate.
+- Companion C3 routing/fallback, caps, cooldowns, kill switch, PII handling and tests. External provider secret slots exist but are empty; Workers AI is the no-key fallback. Do not claim external providers are configured.
+- Product-intent SEO/GEO strategy and proactive opportunity discovery backlog are documented. They are strategy/hypotheses, not proof that pages have been published or demand exists.
+
+## Latest verified state — 2026-12-15
+- Commits a788ad1a88a7238658b8ad5c840a841d05d99af2 (experience opportunity backlog) and 70818ea5d6bc937ab4359d4ab43b8366a1db8462 (Companion discovery boundaries) are in main.
+- GitHub QA runs #169 and #170 passed all steps, including syntax, deterministic Companion tests, isolated local-D1 HTTP smoke tests and non-deploy build.
+- Cloudflare Builds for both commits succeeded. Latest observed deployment version befdfdfc-62d7-4c53-b9c3-1fab5074b26c was active at 100%.
+- Cloudflare Observability: 744 paintcoder events in the returned rolling 24-hour daily bins; these are not unique visitors. Zero active Worker issues. A 24-hour HTTP query returned 60 404s (no 5xx in that result), mostly crawler/probe-looking or stale paths; latest observed 404 was 2026-12-14 15:01 UTC. See plan section 19 for breakdown and caveats.
+- Forminit: one Paintcoder Contact form; one known QA submission already cancelled; no real inquiry evidenced in the inbox read; zero form-health warnings/errors in the last 7 days.
+- Search Console connector is connected to https://paintcoder.raybg.workers.dev/; last-28-day Search Analytics read returned zero rows. This is not proof of non-indexing. Property/sitemap/indexing coverage needs verification.
+- No claim of confirmed real visitors, supporters or contributions is supported by these reads.
+
+## Immediate next work
+1. Verify the production public journey and current routes/assets in a browser/HTTP method that can reach the Worker; distinguish broken links from bot probes.
+2. Verify canonical host, Search Console property, sitemap submission/download and indexing; check free Bing Webmaster setup if appropriate.
+3. Ensure the existing single private contact path accepts questions, criticism, equipment offers, supplier introductions and practical expertise, then test end-to-end without leaving fake submissions.
+4. Confirm owner-approved needs/specifications, acceptable used/refurbished alternatives and realistic sourcing/delivery constraints.
+5. Run one small, evidence-based problem-led SEO/GEO content test; measure qualified offers and confirmed outcomes.
+
+## Important owner constraints
+- Owner lives in Isla de la Juventud, Cuba; VPN/geolocation may be misleading. Do not infer location from IP.
+- About three hours of electricity per day, mostly mobile, limited laptop access and very slow internet. Keep workflows light, resumable and mobile-friendly.
+- Solo developer, zero budget, free tiers only; avoid card-required services and paid AI/ads/connectors.
+- Owner values direct progress, no endless audits, no orphan PRs, deployment/log verification and documentation that lets another AI continue without asking for repeated context.
