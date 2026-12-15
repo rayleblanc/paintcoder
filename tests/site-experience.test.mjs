@@ -167,7 +167,7 @@ test('bilingual practical explainers are interactive without JavaScript and avoi
     assert.match(html, /contact me before|Escríbeme antes/i);
   }
   assert.match(en, /Build a workable computer setup/);
-  assert.match(es, /Crear un entorno más práctico para desarrollar software/);
+  assert.match(es, /Crear un entorno viable para desarrollar software/);
   assert.match(en, /Compatible solar/);
   assert.match(es, /Panel solar compatible/);
 });
