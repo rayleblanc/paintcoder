@@ -172,15 +172,19 @@ test('bilingual practical explainers are interactive without JavaScript and avoi
   assert.match(es, /Panel solar compatible/);
 });
 
-test('bilingual homepage hero communicates universal goals and voluntary participation', () => {
+test('bilingual homepage hero communicates independent work, small-business intent and voluntary participation', () => {
   const en = readFileSync('index.html', 'utf8');
   const es = readFileSync('es/index.html', 'utf8');
-  assert.match(en, /home, a family and a more stable life/i);
-  assert.match(en, /stability and dignity/i);
+  assert.match(en, /I'm building software and working toward a more independent life/i);
+  assert.match(en, /small business/i);
+  assert.match(en, /possibility of building a family/i);
   assert.match(en, /only if you choose/i);
-  assert.match(es, /una casa, una familia y una vida más estable/i);
-  assert.match(es, /estabilidad y dignidad/i);
+  assert.match(en, /No one is expected to fix my life/i);
+  assert.match(es, /Desarrollo software y trabajo por una vida más independiente/i);
+  assert.match(es, /pequeño negocio/i);
+  assert.match(es, /posibilidad de formar una familia/i);
   assert.match(es, /siempre de forma voluntaria/i);
+  assert.match(es, /Nadie tiene la obligación de resolverme la vida/i);
   assert.doesNotMatch(en, /A PERSONAL APPEAL/);
   assert.doesNotMatch(es, /UNA PETICIÓN PERSONAL/);
 });
