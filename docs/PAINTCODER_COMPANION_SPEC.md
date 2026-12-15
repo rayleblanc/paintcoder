@@ -551,3 +551,12 @@ Production release verification — 2026-12-15: migration 0004 was applied succe
 - C1/C2 are not reopened by the remaining physical Android visual acceptance. Track that in C4 with measurement and low-bandwidth review.
 - C3 implementation is complete, but one controlled successful production free-text inference with provider label/counters is still an operational verification item. Do not change model names or cascade order to force a pass.
 - C4 remains open for aggregate counters, real Android/keyboard/slow-network acceptance, and a bounded soft-launch observation. C5 remains optional and should not start without evidence.
+
+
+### C3/C4 operational truth and first C6–C10 release boundary — 2026-12-15
+
+- C3 implementation is merged and enabled, but a successful controlled production-origin inference with a complete response and provider/counter evidence is still not verified. A local HTTP smoke test is not a substitute for that production inference.
+- C4 remains open. The connected Windsor GA4 account exposes a Paintcoder property, but a last-30-day query returned zero rows and the website has no Measurement ID configured. Do not claim GA4 analytics are active. A real Android visual/keyboard/slow-network review and bounded soft-launch observation are also outstanding.
+- Forminit Paintcoder Contact remains active/public/V1 with no delivery/workflow errors reported in the last seven days. The one recent submission was referred by chatgpt.com and is treated as the existing QA/self-test, not an independent visitor. Do not create synthetic submissions to close this gate.
+- The C6–C10 first implementation slice is deployed. Opportunity triage and owner review exist; autonomous external opportunity research/digest and independent visitor submission testing are not part of the shipped slice and remain future/operational work.
+- C5 remains optional and should not be started without evidence that C4 measurement or a concrete user problem requires it.
