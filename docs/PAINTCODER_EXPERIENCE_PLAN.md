@@ -780,3 +780,26 @@ Do not assume every contribution must be shipped internationally. A supporter ma
 - [Older adults, purpose and charitable giving (2026)](https://pubmed.ncbi.nlm.nih.gov/42386694/)
 - [Impulse buying in the digital age — systematic review (2024)](https://onlinelibrary.wiley.com/doi/full/10.1002/cb.2360)
 - [Trust and relationships in philanthropists' giving decisions (2024)](https://onlinelibrary.wiley.com/doi/full/10.1002/nvsm.1854)
+
+
+## 25. Production route repair and acquisition evidence — 2026-12-15
+
+### Journal archive repair
+- Live browser smoke testing found that `/wall` and `/es/novedades` failed with `ERR_TOO_MANY_REDIRECTS`. The Worker intercepted both paths, then explicitly fetched their `.html` files through Static Assets; the platform's HTML canonicalization redirected back to the extensionless path and re-entered the Worker.
+- Commit `b0b3b09936fe9d0421a4a62cf3c790c9888b8bcf` removes both archive paths from `assets.run_worker_first` and removes the explicit Worker rewrites. Cloudflare Static Assets now resolves the extensionless paths natively.
+- Regression coverage was added to `tests/site-experience.test.mjs`; `scripts/companion-smoke.mjs` now performs local HTTP checks requiring both routes to return HTTP 200, HTML content and the expected page title without redirects.
+- GitHub Paintcoder QA run #188 (`49452030708`) passed all steps, including the new local HTTP archive checks, Companion HTTP contract, syntax, Wrangler validation and no-deploy build. IndexNow run #28 (`49452030736`) succeeded.
+- Cloudflare Workers Build `130ef0da-87e2-4be7-b22f-c7b826d4956f` completed successfully. Production deployment `0dca4043-e4f5-42db-b1a6-c79a459d615a` serves Worker version 132 (`fef6fe8f-96a6-4e71-a0c0-56d7b3ce798c`) at 100%.
+- Version 132 metadata and live Worker settings both confirm the production D1 binding `f65c5f13-5bf7-411f-9521-53489b583d71`. Wrangler's build-log binding summary printed the preview database ID, but the deployed version/settings identify production D1; no production binding change was made.
+- Post-deploy live fetches now return the English archive title/content at `/wall` and the Spanish archive title/content at `/es/novedades`, with canonical metadata and no fetch errors. The English/Spanish help pages and `/log` also respond. A browser smoke run before the fix confirmed the ledger JavaScript displays honest empty states and both homepage contact forms are visible; no form was submitted during the route repair.
+
+### Search visibility and contact intake evidence
+- Windsor Search Console remains connected to the exact Paintcoder URL-prefix property `https://paintcoder.raybg.workers.dev/`; do not mix it with the separate `sc-domain:bvelt.app` property.
+- Search Analytics returned 0 rows for the last 28 days; Sitemaps returned 0 rows for the last 30 days. The public `/sitemap.xml` (10 URLs) and `/robots.txt` are reachable. A public web search surfaced the Paintcoder homepage, but did not establish indexing of the help or journal URLs. Treat sitemap submission and page-level indexing as **unverified**, not as proven absent or complete.
+- The Windsor Search Console connector exposes Search Analytics and Sitemaps reads but no URL Inspection or sitemap-submission action. Next verification requires the actual Google Search Console property UI or a separately authorized compatible workflow; do not claim indexing from sitemap accessibility or IndexNow success.
+- Forminit form `ujh1gi1e8xa` (Paintcoder Contact) is active and public. The inbox contains one known QA submission, already marked `cancelled`; it is not a lead. Its email notification was recorded as successfully sent. The 7-day form health check returned zero forms with warnings/errors. No genuine visitor inquiry is evidenced by this read.
+
+### Next bounded work
+1. Verify sitemap submission status and URL Inspection for the canonical homepage, help pages and journal URLs in the actual Search Console property; record the result without inferring indexing from sitemap fetches.
+2. Keep Forminit as the single private intake. Do not create fake submissions; continue to accept questions, criticism, practical offers, item offers and introductions.
+3. Once indexing evidence is clarified, run one small, measured discovery test and count qualified messages/offers separately from impressions, clicks and visits.
