@@ -40,12 +40,60 @@ async function loadComments(){
  if(!(data.comments||[]).length)box.appendChild(document.createTextNode('No hay comentarios en este filtro.'));
 }
 async function loadSettings(){var data=await api('/admin/api/settings');$('whatsapp').value=data.whatsapp||'';$('telegram').value=data.telegram||'';$('email').value=data.email||'';}
-async function openStudio(){ $('login-panel').hidden=true;$('studio').hidden=false;await Promise.all([loadPosts(),loadComments(),loadSettings()]);}
+async function loadEvidence(){
+ var data=await api('/admin/api/evidence'),box=$('owner-evidence-list');box.textContent='';
+ (data.evidence||[]).forEach(function(item){
+  var row=document.createElement('div');row.className='admin-list-item';
+  var info=document.createElement('div'),title=document.createElement('strong'),meta=document.createElement('small'),value=document.createElement('p');
+  title.textContent=item.fact_key+' · '+item.evidence_status;
+  meta.textContent=item.source_type+' · '+item.consent_scope+' · '+String(item.observed_at||item.created_at||'').slice(0,10);
+  value.textContent=item.value_text;
+  info.appendChild(title);info.appendChild(meta);info.appendChild(value);row.appendChild(info);box.appendChild(row);
+ });
+ if(!(data.evidence||[]).length)box.appendChild(document.createTextNode('Todavía no hay hechos en la memoria privada.'));
+}
+async function loadOutcomes(){
+ var data=await api('/admin/api/outcomes'),box=$('outcome-list');box.textContent='';
+ var total=(data.counts||[]).reduce(function(sum,item){return sum+Number(item.count||0);},0);
+ var counts=document.createElement('p');counts.className='muted small';counts.textContent='Eventos registrados: '+total+' · El registro es acumulativo y no permite borrar o modificar eventos.';box.appendChild(counts);
+ (data.outcomes||[]).forEach(function(item){
+  var row=document.createElement('div');row.className='admin-list-item';
+  var info=document.createElement('div'),title=document.createElement('strong'),meta=document.createElement('small'),summary=document.createElement('p');
+  title.textContent=item.outcome_type+' · '+item.evidence_status;
+  meta.textContent=String(item.occurred_at||'').slice(0,10)+' · registrado '+String(item.created_at||'').slice(0,10);
+  summary.textContent=item.summary+(item.evidence_ref?' · Evidencia: '+item.evidence_ref:'');
+  info.appendChild(title);info.appendChild(meta);info.appendChild(summary);row.appendChild(info);box.appendChild(row);
+ });
+ if(!(data.outcomes||[]).length)box.appendChild(document.createTextNode('No se han registrado resultados todavía.'));
+}
+
+async function openStudio(){ $('login-panel').hidden=true;$('studio').hidden=false;await Promise.all([loadPosts(),loadComments(),loadSettings(),loadEvidence(),loadOutcomes()]);}
 $('login-form').addEventListener('submit',async function(event){event.preventDefault();var button=this.querySelector('button');button.disabled=true;try{await api('/admin/api/login',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({password:$('admin-password').value,code:$('admin-code').value})});$('admin-password').value='';$('admin-code').value='';await openStudio();say('Sesión iniciada.');}catch(e){say(e.message,true);}finally{button.disabled=false;}});
 $('logout-button').onclick=async function(){try{await api('/admin/api/logout',{method:'POST'});}catch(_){}$('studio').hidden=true;$('login-panel').hidden=false;say('Sesión cerrada.');};
 $('photos').addEventListener('change',function(){var incoming=Array.prototype.slice.call(this.files||[]),room=Math.max(0,4-selected.length);incoming.slice(0,room).forEach(function(file){selected.push({existing:false,file:file,alt_en:'',alt_es:''});});if(incoming.length>room)say('Cada historia admite cuatro fotos. Quita una existente si quieres añadir otra.',true);this.value='';renderPhotos();});
 $('post-form').addEventListener('submit',async function(event){event.preventDefault();var button=this.querySelector('button[type="submit"]');button.disabled=true;try{var form=new FormData(this),manifest=[],newIndex=0;form.delete('photos');form.delete('alt_en');form.delete('alt_es');for(var i=0;i<selected.length;i++){var entry=selected[i];if(entry.existing){manifest.push({kind:'existing',id:entry.id,alt_en:entry.alt_en||'',alt_es:entry.alt_es||''});}else{var blob=await compress(entry.file),index=newIndex++;form.append('photos',blob,'photo-'+(index+1)+'.jpg');manifest.push({kind:'new',index:index,alt_en:entry.alt_en||'',alt_es:entry.alt_es||''});}}form.append('image_manifest',JSON.stringify(manifest));var data=await api('/admin/api/posts',{method:'POST',body:form});say(data.status==='published'?'Historia publicada.':'Borrador guardado.');resetPost();await loadPosts();}catch(e){say(e.message,true);}finally{button.disabled=false;}});
 $('clear-post').onclick=resetPost;
+$('evidence-form').addEventListener('submit',async function(event){
+ event.preventDefault();var button=this.querySelector('button[type="submit"]');button.disabled=true;
+ try{
+  await api('/admin/api/evidence',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({
+   fact_key:$('evidence-key').value,value_text:$('evidence-value').value,evidence_status:$('evidence-status').value,
+   source_type:$('evidence-source').value,source_ref:$('evidence-reference').value,consent_scope:$('evidence-scope').value
+  })});
+  $('evidence-value').value='';$('evidence-reference').value='';say('Nueva versión del hecho guardada. El historial anterior se conserva.');await loadEvidence();
+ }catch(e){say(e.message,true);}finally{button.disabled=false;}
+});
+$('outcome-form').addEventListener('submit',async function(event){
+ event.preventDefault();var button=this.querySelector('button[type="submit"]');button.disabled=true;
+ try{
+  await api('/admin/api/outcomes',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({
+   outcome_type:$('outcome-type').value,evidence_status:$('outcome-status').value,summary:$('outcome-description').value,
+   evidence_ref:$('outcome-reference').value,occurred_at:$('outcome-date').value
+  })});
+  $('outcome-description').value='';$('outcome-reference').value='';$('outcome-date').value='';
+  say('Resultado añadido al registro acumulativo.');await loadOutcomes();
+ }catch(e){say(e.message,true);}finally{button.disabled=false;}
+});
 $('settings-form').addEventListener('submit',async function(event){event.preventDefault();var button=this.querySelector('button');button.disabled=true;try{await api('/admin/api/settings',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({whatsapp:$('whatsapp').value,telegram:$('telegram').value,email:$('email').value})});say('Vías de contacto guardadas.');}catch(e){say(e.message,true);}finally{button.disabled=false;}});
 $('setup-form').addEventListener('submit',async function(event){event.preventDefault();var button=$('setup-submit');button.disabled=true;try{if($('totp-enrollment').hidden){setupToken=$('setup-token').value;var data=await api('/admin/api/setup',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({setup_token:setupToken,password:$('new-admin-password').value})});$('totp-secret').value=data.totp_secret;$('totp-enrollment').hidden=false;$('setup-token').readOnly=true;$('new-admin-password').readOnly=true;$('totp-code').required=true;$('totp-code').focus();button.textContent='Confirmar autenticación →';say('Añade la clave a tu app y escribe el código actual.');}else{var result=await api('/admin/api/setup/confirm',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({setup_token:setupToken,code:$('totp-code').value})});$('setup-form').hidden=true;$('recovery-codes').textContent=result.recovery_codes.join('\\n');$('recovery-panel').hidden=false;say('Autenticación activada. Guarda ahora los códigos de recuperación.');}}catch(e){say(e.message,true);}finally{button.disabled=false;}});
 $('copy-totp-secret').onclick=async function(){try{await navigator.clipboard.writeText($('totp-secret').value);say('Clave copiada.');}catch(_){$('totp-secret').focus();$('totp-secret').select();say('Selecciona y copia la clave manualmente.');}};
