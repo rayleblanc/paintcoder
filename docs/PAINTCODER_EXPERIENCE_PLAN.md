@@ -212,7 +212,8 @@ Implement in small, coherent slices. Keep the current site working and preserve 
 ### E4 — Participation and conversion
 - [ ] Make all support paths discoverable from relevant story and journey contexts.
 - [x] Explain BTC and USDT networks immediately beside their addresses; add a direct bilingual homepage route to the exact wallet section and remove the unsupported USDC wording. Regression tests cover the published networks and anchors.
-- [ ] Improve contact / question / offer-an-item flow and owner response handling.
+- [x] Add a distinct Bvelt business-inquiry category to the existing private contact form in EN/ES, keeping it separate from personal-support topics and preserving the same Forminit backend.
+- [ ] Improve owner response handling and review workflow for private messages.
 - [ ] Preserve private contact data and moderation.
 - [ ] Track aggregate intent events only if technically and legally appropriate.
 
@@ -262,3 +263,6 @@ The owner can update the journey and respond to people from Android with low ban
 
 
 - 2026-12-15 — E4 payment clarity: corrected the homepage wording so it names only the two published routes (native BTC on Bitcoin; USDT on BNB Smart Chain / BEP-20), removed the unsupported USDC reference, and linked directly to the bilingual wallet section. The wallets remain on the dedicated help page with network warnings; no balances, payment receipt claims or on-chain verification were added. Regression tests cover both languages and the exact anchor.
+
+
+- 2026-12-15 — E4 contact routing: added explicit Bvelt business-inquiry categories to the existing English and Spanish contact forms. The same private Forminit backend remains in place; no second form, new database, or cross-product data integration was introduced. Forminit health check for the preceding 14 days showed no delivery/workflow issues. Regression tests verify bilingual category separation and preserve the existing endpoint. Owner response handling remains a separate follow-up.
