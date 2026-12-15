@@ -103,7 +103,7 @@
   margin: 0 0 13px;
   font-size: 0.9rem;
   line-height: 1.55;
-  color: #514b45;
+  color: #35445f;
 }
 
 .pc-comp-chips {
@@ -146,7 +146,7 @@
   margin: 0 0 12px;
   font-size: 0.9rem;
   line-height: 1.62;
-  color: #3a3530;
+  color: #101d3a;
 }
 .pc-comp-actions {
   display: flex;
@@ -226,7 +226,7 @@ button.pc-comp-action:hover {
   padding: 0 14px;
   cursor: pointer;
 }
-.pc-comp-send:hover { background: #1a1917; }
+.pc-comp-send:hover { background: #101d3a; }
 .pc-comp-send:disabled {
   opacity: 0.55;
   cursor: not-allowed;
@@ -248,7 +248,7 @@ button.pc-comp-action:hover {
   margin: 0 0 11px;
   font-size: 0.87rem;
   line-height: 1.5;
-  color: #3a3530;
+  color: #101d3a;
 }
 .pc-comp-proactive-actions {
   display: flex;
