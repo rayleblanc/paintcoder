@@ -789,3 +789,10 @@ The public holiday note remains live through 2026-12-31 and automatically disapp
 - Production checks fetched EN/ES homepages and help pages without errors. Spanish navigation, Android-first panels and the bilingual response-delay explanation are present in the deployed HTML.
 - No new image/video generation was used for the page changes. Existing Canva H3 Max video is approved by the owner, but it is not embedded/published yet because the actual render cannot be visually inspected without Canva sign-in and no public media export URL has been confirmed.
 - Remaining external acceptance: real Android visual/keyboard/slow-network review and an independent visitor form submission.
+
+
+## 60. Bilingual vibecoder identity
+
+- English and Spanish homepages now introduce Rainer as a vibecoder and briefly explain that he builds software with AI-assisted tools, mostly from Android, learning as he goes.
+- Story chapter 1 and the Companion's bilingual story answer are aligned with that identity.
+- Paintcoder remains a personal visual diary/support page, with voluntary/no-pressure wording intact. No new visual generation was used.

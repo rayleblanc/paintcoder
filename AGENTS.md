@@ -726,3 +726,11 @@ C0–C2 are closed. C3 is implementation-complete but operationally unverified. 
 - Do not use laptop/desktop/tablet imagery to represent the owner's present setup. Computer remains a future need. No new AI media credits were used for this release.
 - The existing Canva H3 Max video is owner-approved but remains unreviewed/unpublished until a reviewable render and public media URL/export are available. Do not generate a replacement without separate approval.
 - Physical Android visual/keyboard/slow-network acceptance and an independent visitor contact-form test remain open.
+
+
+## 69. Vibecoder identity in public copy
+
+- Identify the owner as a vibecoder when introducing his software work. Explain it plainly as building software with AI-assisted tools, learning as he goes and working mainly from his Android phone.
+- Keep the distinction clear: Paintcoder is a personal visual diary/support page, not an agency, course, art shop or generic design portfolio.
+- Keep voluntary/no-pressure language intact. Do not imply that support guarantees clients, income, a home or any other outcome.
+- Keep the bilingual homepage, first story chapter and Companion story answer aligned.
