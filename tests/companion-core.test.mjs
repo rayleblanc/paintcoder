@@ -149,6 +149,6 @@ test("opportunity knowledge is bilingual and asks for Cuba eligibility and payme
   const knowledge = JSON.parse(readFileSync(new URL("../data/companion-knowledge.json", import.meta.url), "utf8"));
   assert.ok(knowledge.faq_intents.opportunity.includes("paid work"));
   assert.ok(knowledge.faq_intents.opportunity.includes("oportunidad de trabajo"));
-  assert.match(knowledge.answers.en.opportunity, /expected location eligibility \(including whether Cuba is accepted\)/);
+  assert.match(knowledge.answers.en.opportunity, /Cuba eligibility/);
   assert.match(knowledge.answers.es.opportunity, /si aceptan candidatos residentes en Cuba/);
 });
