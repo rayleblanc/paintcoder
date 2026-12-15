@@ -400,8 +400,8 @@ test('homepage visuals are illustrative, Android-first and never depict an unown
   const es = readFileSync('es/index.html', 'utf8');
   const css = readFileSync('design-2026.css', 'utf8');
   for (const html of [en, es]) {
-    assert.equal((html.match(/class="need-visual(?:\\s[^"]*)?"/g) || []).length, 8);
-    assert.equal((html.match(/class="story-chapter-visual(?:\\s[^"]*)?"/g) || []).length, 6);
+    assert.equal((html.match(/class="need-visual(?:\s[^"]*)?"/g) || []).length, 8);
+    assert.equal((html.match(/class="story-chapter-visual(?:\s[^"]*)?"/g) || []).length, 6);
     assert.equal((html.match(/class="phone-reality-visual"/g) || []).length, 2);
     assert.equal(html.split('class="life-card').length - 1, 4);
     const generated = html.split('<img').slice(1).map(tag => tag.slice(0, tag.indexOf('>'))).filter(tag => tag.includes('cdn.leonardo.ai'));
@@ -409,7 +409,7 @@ test('homepage visuals are illustrative, Android-first and never depict an unown
     for (const image of generated) assert.ok(image.toLowerCase().includes('illustrative') || image.toLowerCase().includes('ilustrativa') || image.toLowerCase().includes('ilustrativo'));
     assert.ok(html.includes('1f1f8d18-914e-6fa0-b0d8-063ad350824a'));
     assert.ok(!html.includes('1f1f8cb8-e5ec-60e0-b23a-d858af1c0729'));
-    const imageTags = [...html.matchAll(/<img\\b[^>]*>/gi)].map((match) => match[0]);
+    const imageTags = [...html.matchAll(/<img\b[^>]*>/gi)].map((match) => match[0]);
     assert.ok(!imageTags.some((image) => /laptop workspace|espacio de trabajo.*laptop/i.test(image)));
     assert.match(html, /Android phone|Móvil Android/);
   }
@@ -482,11 +482,11 @@ test('Spanish homepage and help navigation stays on Spanish routes', () => {
   const home = readFileSync('es/index.html', 'utf8');
   const help = readFileSync('es/como-ayudar.html', 'utf8');
   for (const href of ['/es/como-ayudar', '/es/como-ayudar#money-options', '/es/novedades', '/es/transparencia']) assert.ok(home.includes('href="' + href + '"'));
-  assert.doesNotMatch(home, /href="\\/(?:ways-to-help|wall|log)(?:#|\")/);
-  assert.match(help, /href="\\/es\\/#contacto"/);
-  assert.match(help, /href="\\/es\\/transparencia"/);
-  assert.match(help, /href="\\/ways-to-help"/);
-  assert.doesNotMatch(help, /href="\\/es\\/#contact"/);
+  for (const wrong of ['href="/ways-to-help"', 'href="/wall"', 'href="/log"']) assert.ok(!home.includes(wrong));
+  assert.ok(help.includes('href="/es/#contacto"'));
+  assert.ok(help.includes('href="/es/transparencia"'));
+  assert.ok(help.includes('href="/ways-to-help"'));
+  assert.ok(!help.includes('href="/es/#contact"'));
 });
 
 
