@@ -197,7 +197,7 @@ Keep Bvelt business inquiries logically separate from personal-support conversat
 
 ## 9C. Current owner inbox reality — 2026-12-14
 
-The Forminit form `Paintcoder Contact` (`ujh1gi1e8xa`) is active/public/V1. The live inbox check found one record, already read and `cancelled`. Its submitted field names are `topic`, `message`, `tracking`, and `sender`; this record contains no usable reply email. Do not expose its content or personal data, do not change its status for testing, and do not attempt to reply. One record is not proof of a human visitor, donor, customer or Bvelt lead.
+The Forminit form `Paintcoder Contact` (`ujh1gi1e8xa`) is active/public/V1. The live inbox check found one record: a ChatGPT-referrer QA test, already read and `cancelled`, with a private note recording its test origin. Its `sender.email` matched the connected owner's own address, so it is not a third-party reply address or independent visitor inquiry. Do not expose its content or personal data, revive it for testing, or count it as human engagement, a donor, customer or Bvelt lead.
 
 Important correction: a form may support a sender/email field in general, but that does not mean a particular submission contains a usable email address. Inspect each submission's actual fields before creating any reply. If a valid address exists, Gmail may prepare a draft for owner review; never infer a recipient or auto-send. If there is no address, leave the conversation in Forminit and do not fabricate a response channel.
 

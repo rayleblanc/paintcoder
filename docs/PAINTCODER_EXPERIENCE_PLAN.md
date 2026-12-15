@@ -308,7 +308,7 @@ Acceptance: private inbox can be triaged without exposing messages publicly; all
 
 ## 9B. Inbox reality check — 2026-12-14
 
-A live check of the existing Forminit inbox confirms the form is active, public and V1, with one visible submission. That record is already marked read and `cancelled`; its submitted fields are `topic`, `message`, `tracking` and `sender`, with no usable email address field/value. Its status and the available metadata do not establish that it came from a real supporter or qualified business lead. Do not change or revive that record just to test the workflow, and do not attempt a reply.
+A live check of the existing Forminit inbox confirms the form is active, public and V1, with one visible submission. That record is a ChatGPT-referrer QA test, already marked read and `cancelled`, with a private note documenting its test origin. Its `sender.email` matched the connected owner's own address, so it is not a third-party reply address or independent visitor inquiry. Do not count it as a real supporter or qualified business lead.
 
 The earlier general note that the sender email is part of the submission schema must not be interpreted as proof that every submission contains a reply address. For each new message, check the actual submitted fields. If a valid email is present and a reply is appropriate, prepare a Gmail draft addressed only to that verified value; the owner reviews and sends it. If no reply address is supplied, keep the item in Forminit for review and use no inferred recipient.
 

@@ -107,3 +107,13 @@ test('admin settings form includes the hidden field expected by the settings loa
   assert.match(html, /id="telegram"/);
   assert.match(html, /id="email"/);
 });
+
+
+test('private admin inbox guidance requires verified replies and keeps Bvelt separate', () => {
+  const html = readFileSync('admin/index.html', 'utf8');
+  assert.match(html, /bandeja privada de Forminit/);
+  assert.match(html, /dirección de correo válida/);
+  assert.match(html, /notas privadas/);
+  assert.match(html, /No se publica nada automáticamente/);
+  assert.match(html, /No se transfieren automáticamente a Bvelt/);
+});
