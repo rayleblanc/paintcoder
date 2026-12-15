@@ -10,7 +10,7 @@ const intents = {
   shipping: ["shipping", "battery", "envío", "aduana"],
   crypto: ["btc", "bitcoin", "usdt", "bep-20"],
   ways: ["help", "donate", "contribute", "ayudar", "donar", "compartir"],
-  contact: ["contact", "mensaje", "formulario", "escribir", "escribirte"]
+  contact: ["contact", "mensaje", "formulario", "escribir", "escribirte", "reply", "replied", "respond", "not answering", "respuesta", "no responde", "tarda en responder"]
 };
 
 test("normalizes accents and punctuation", () => {
@@ -27,6 +27,8 @@ test("matches English and Spanish intents", () => {
   assert.equal(matchCompanionIntent("Can I order from online stores in Cuba?", intents), "access");
   assert.equal(matchCompanionIntent("quiero leer tu historia", intents), "story");
   assert.equal(matchCompanionIntent("quiero escribirte", intents), "contact");
+  assert.equal(matchCompanionIntent("Why has he not replied yet?", intents), "contact");
+  assert.equal(matchCompanionIntent("¿Por qué no responde todavía?", intents), "contact");
   assert.equal(matchCompanionIntent("How can I help?", intents), "ways");
   assert.equal(matchCompanionIntent("¿Cómo puedo ayudar?", intents), "ways");
 });
@@ -68,6 +70,9 @@ test("public knowledge has bilingual answers and exact wallet networks", () => {
   assert.equal(knowledge.wallets.btc.network, "Bitcoin (native only)");
   assert.equal(knowledge.wallets.usdt.network, "BNB Smart Chain BEP-20 only");
   assert.ok(knowledge.faq_intents.shipping.includes("aduana"));
+  assert.ok(knowledge.faq_intents.contact.includes("no responde"));
+  assert.match(knowledge.answers.en.contact, /power cuts.*internet.*mobile data/i);
+  assert.match(knowledge.answers.es.contact, /cortes eléctricos.*conexión.*datos móviles/i);
   assert.ok(knowledge.faq_intents.access.includes("cloudflare"));
   assert.ok(knowledge.faq_intents.access.includes("online stores"));
   assert.match(knowledge.answers.en.access, /online stores may also restrict checkout/i);
@@ -113,8 +118,10 @@ test("ways intent provides direct participation and personal-contact routes", ()
 
 test("Companion copy distinguishes its automated guide from Rainer's personal replies", () => {
   const source = readFileSync(new URL("../js/companion.js", import.meta.url), "utf8");
-  assert.match(source, /Rainer reads messages personally/);
-  assert.match(source, /He may not be able to reply immediately/);
+  assert.match(source, /power cuts, intermittent internet and limited mobile data/i);
+  assert.match(source, /reply as soon as conditions allow/);
+  assert.match(source, /cortes eléctricos, la conexión intermitente y la disponibilidad limitada de datos móviles/i);
+  assert.match(source, /en cuanto las condiciones se lo permitan/);
   assert.match(source, /There is no single right way to participate/);
   assert.match(source, /No hay una sola forma correcta de participar/);
 });

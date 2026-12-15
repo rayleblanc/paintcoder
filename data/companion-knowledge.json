@@ -12,7 +12,7 @@
     "devices": [
       "Android phone"
     ],
-    "conditions_note": "Rainer currently has no computer available for software development and works mainly from an Android phone. A laptop or desktop computer is a current work-enabling need. Approximately three hours of electricity on a typical day and about 200 kb/s internet; estimates, not guarantees.",
+    "conditions_note": "Rainer currently has no computer available for software development and works mainly from an Android phone. A laptop or desktop computer is a current work-enabling need. Electricity is intermittent, with approximately three hours on a typical day; internet access is slow and unreliable (around 200 kb/s when available), and mobile data is limited. These are estimates, not guarantees.",
     "not_claiming": [
       "Extreme poverty",
       "Starvation",
@@ -82,7 +82,25 @@
       "formulario",
       "escribir",
       "escribirte",
-      "hablar"
+      "hablar",
+      "reply",
+      "replied",
+      "respond",
+      "response",
+      "not answering",
+      "why no reply",
+      "delayed reply",
+      "response time",
+      "answering",
+      "respuesta",
+      "responder",
+      "no responde",
+      "no contesta",
+      "tarda en responder",
+      "demora",
+      "no ha respondido",
+      "no ha contestado",
+      "cuando responde"
     ],
     "shipping": [
       "shipping",
@@ -185,7 +203,7 @@
       "needs": "Practical needs include food, groceries, clothing, shoes, mobile data, a router, reliable regular access to a capable laptop or desktop PC, monitor, RAM, SSD/HDD, compatible parts, portable power and solar charging, local mobility and everyday essentials. Rainer currently has no computer available for software development and works mainly from an Android phone. Financial help, a direct local purchase, a useful item, repair, advice, expertise, an introduction, an opportunity or sharing can all be useful. Confirm the exact need and delivery before buying or shipping.",
       "shipping": "Please contact Rainer before buying or sending anything. Confirm the exact item, carrier, battery rules, customs, total cost and final delivery to the Isle of Youth. Recipient details are shared privately; no home address is published.",
       "crypto": "Bitcoin is accepted on the native Bitcoin network only. USDT is accepted on BNB Smart Chain (BEP-20) only. BTC address: bc1q39rtf7w2jm5c2ttag28rykxvgt6p6l4q86etqj. USDT address: 0x533Fb6fb014421852184DB97e6b6E5Ae2f08D207. Verify the asset, network and full address before sending; transfers are generally irreversible.",
-      "contact": "Rainer reads messages personally and replies when his connection and time allow. Use the private contact form for a specific question, offer, personal coordination or anything that needs his own answer. He may not be able to reply immediately.",
+      "contact": "You can write to Rainer through the private contact form. He cannot monitor messages continuously: power cuts, intermittent internet and limited mobile data in Cuba can interrupt his access. He will reply as soon as conditions allow. Please do not expect an immediate response.",
       "ways": "There is no single right way to participate. You can help financially through the exact public routes, arrange a verified local purchase in Cuba, offer food, clothes, shoes, data, equipment, a repair or service, share expertise, make an introduction, suggest an opportunity, ask a question or share the story. There is no minimum and no pressure. Only confirmed receipts and delivered goods or services count as support. A direct grocery option is Supermarket23: its official help pages list delivery to Isla de la Juventud, a published $7.52 delivery fee paid at checkout, and $50, $100 or $150 gift cards that can be shared with family or friends in Cuba for independent purchases. Confirm the Nueva Gerona address, stock and final fee before paying; Paintcoder has not placed a test order.",
       "access": "Some platforms restrict Cuba: Upwork excludes people located there; Stripe lists Cuba among prohibited/high-risk jurisdictions; Google's region list excludes Cuba for AI Studio/Gemini API. Online stores may also restrict checkout, cards or delivery by country. Cloudflare/Firebase vary by product and billing flow. A VPN cannot change eligibility, legal rules, verification or payouts. A cousin helped fund Bvelt's domain and Stripe setup, but Rainer has no account dashboard or payment visibility. He seeks compliant routes he can control."
     },
@@ -194,7 +212,7 @@
       "needs": "Las necesidades prácticas incluyen comida, compras básicas, ropa, zapatos, datos móviles, router, acceso regular a una laptop o PC de escritorio capaz, monitor, RAM, SSD/disco duro, piezas compatibles, energía portátil y carga solar, movilidad local y artículos cotidianos. Rainer actualmente no tiene una computadora disponible para desarrollar software y trabaja principalmente desde un móvil Android. También puede ayudar una aportación económica, una compra local directa, un artículo útil, una reparación, un consejo, conocimientos, un contacto, una oportunidad o compartir la página. Confirma la necesidad y la entrega antes de comprar o enviar.",
       "shipping": "Contacta con Rainer antes de comprar o enviar algo. Hay que confirmar el artículo exacto, la agencia, las reglas para baterías, aduana, coste total y entrega final en la Isla de la Juventud. Los datos del destinatario se comparten en privado; no se publica una dirección particular.",
       "crypto": "Bitcoin se acepta únicamente en la red Bitcoin nativa. USDT se acepta únicamente en BNB Smart Chain (BEP-20). Dirección BTC: bc1q39rtf7w2jm5c2ttag28rykxvgt6p6l4q86etqj. Dirección USDT: 0x533Fb6fb014421852184DB97e6b6E5Ae2f08D207. Verifica el activo, la red y la dirección completa antes de enviar; las transferencias suelen ser irreversibles.",
-      "contact": "Rainer lee personalmente los mensajes y responde cuando su conexión y su tiempo se lo permiten. Usa el formulario privado para una pregunta concreta, una oferta, una coordinación personal o algo que necesite su propia respuesta. Puede que no responda de inmediato.",
+      "contact": "Puedes escribirle a Rainer mediante el formulario privado. No siempre puede revisar los mensajes de forma continua: los cortes eléctricos, la conexión intermitente y la disponibilidad limitada de datos móviles en Cuba pueden impedirlo. Te responderá en cuanto las condiciones se lo permitan. No se puede garantizar una respuesta inmediata.",
       "ways": "No hay una sola forma correcta de participar. Puedes ayudar económicamente mediante las opciones públicas exactas, organizar una compra local verificada en Cuba, ofrecer comida, ropa, zapatos, datos, equipos, una reparación o servicio, compartir conocimientos, hacer un contacto, proponer una oportunidad, preguntar o difundir la historia. No hay mínimo ni presión. Solo cuentan como apoyo los aportes confirmados y los bienes o servicios realmente recibidos. Una opción para comprar alimentos directamente es Supermarket23: su ayuda oficial incluye entregas en la Isla de la Juventud, una tarifa publicada de $7.52 que se paga al finalizar la compra y tarjetas regalo de $50, $100 o $150 que pueden compartirse con familiares o amigos en Cuba para que realicen sus propias compras. Confirma la dirección en Nueva Gerona, las existencias y el coste final antes de pagar; Paintcoder no ha realizado un pedido de prueba.",
       "access": "Algunas plataformas restringen Cuba: Upwork excluye a personas ubicadas allí; Stripe incluye a Cuba entre jurisdicciones prohibidas o de alto riesgo; Google no incluye Cuba en la lista de AI Studio/API Gemini. Algunas tiendas también limitan el pago o la entrega según el país. Cloudflare/Firebase varían según producto y facturación. Una VPN no cambia elegibilidad, ley, verificación ni retiros. Un primo ayudó a pagar el dominio de Bvelt y configurar Stripe, pero Rainer no tiene acceso al panel ni visibilidad de pagos. Busca vías legales que pueda controlar."
     }
