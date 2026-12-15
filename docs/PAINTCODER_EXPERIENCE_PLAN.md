@@ -180,6 +180,7 @@ Implement in small, coherent slices. Keep the current site working and preserve 
 
 ### E1 — Story discovery
 - [ ] Improve the first screen so the visitor understands the person, the ambition, and the invitation to explore.
+- [x] Add a bilingual three-path discovery block (Story / Journey / Make It Happen) immediately after the hero, with matching navigation anchors.
 - [ ] Organize the story into short, navigable chapters.
 - [ ] Add clear transitions from story to journey and practical needs.
 - [ ] Preserve fast loading, no autoplay, no blocking modal, and accessible navigation.
@@ -236,5 +237,6 @@ The owner can update the journey and respond to people from Android with low ban
 ## Change log
 
 - 2026-12-14 — Baseline mapping confirmed existing bilingual story, updates archive, admin photo publishing, D1 image storage, help routes, transparency log and Companion. Identified and documented duplicate homepage `latest-list` IDs that could hide published updates from the visible section.
+- 2026-12-14 — E1 discovery slice: added bilingual Story / Journey / Make It Happen entry cards and navigation anchors, removed the redundant hidden `latest-list` placeholder so the visible recent-updates list can be populated by `site.js`, and added responsive/reduced-motion styling. Awaiting CI before marking this slice validated.
 
 - 2026-12-14 — Initial strategy established: evolving personal journey, Story / Journey / Make It Happen, ethical behavioral design, evidence-based progress, participation, privacy-conscious measurement, and staged delivery roadmap.
