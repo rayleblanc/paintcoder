@@ -9,12 +9,12 @@ The editorial approach is **A + B: visual diary + documentary editorial**. Photo
 Public site: https://paintcoder.raybg.workers.dev
 
 ## What the site must communicate
-- Rainer paints houses to earn a living and is self-teaching software development using an Android phone.
+- Rainer paints houses to earn a living and teaches himself software development, mainly from an Android phone, with limited access to an HP laptop.
 - Current owner-stated constraints: around three hours of electricity on a typical day and internet around 200 kb/s. Treat these as approximate, changeable conditions.
 - Support is intended to improve the chance of stable work and everyday life, not to sell lessons or promise investment returns.
 - Needs: laptop; EcoFlow-type portable power station; compatible solar panel; internet/mobile data; electric bicycle for local errands/deliveries/work; dependable phone and headphones; food, clothing, shoes and other essentials; flexible financial help.
 - Laptop and portable power are the primary work-enabling needs. Confirm specifications, shipping feasibility and costs directly before anyone buys or ships equipment.
-- The $2,000 first-stage target is carried forward from the previous page as an initial goal, not a supplier quote or complete verified budget. Never invent raised totals, percentages, donations, expenses, receipts, photos or outcomes.
+- No fixed public dollar target is currently published. The historical $2,000 figure was removed until a current itemized budget and delivery costs can be verified. Never invent raised totals, percentages, donations, expenses, receipts, photos or outcomes.
 
 ## Plan and measurable objectives
 
@@ -28,7 +28,7 @@ Improve Rainer's real living and working conditions in Nueva Gerona through prac
 4. Transport (electric bicycle), phone/headphones and everyday essentials: food, clothing and shoes.
 5. Flexible support only through a verified payment route.
 
-See `AGENTS.md` and `docs/STRATEGY.md` for full plan and evidence.
+See `AGENTS.md`, `docs/PAINTCODER_EXPERIENCE_PLAN.md` and `docs/PAINTCODER_HANDOFF.md` for the canonical plan, current evidence and continuation state. `docs/STRATEGY.md` is retained as historical background only.
 
 ## Experience direction
 
