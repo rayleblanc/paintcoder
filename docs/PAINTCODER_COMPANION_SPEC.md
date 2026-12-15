@@ -192,7 +192,7 @@ Ship value with **zero** AI cost.
 - [x] Kill switch `COMPANION_ENABLED=false` forces static-only behavior.
 - [x] Create Cloudflare secret bindings for `COMPANION_GROQ_API_KEY`, `COMPANION_GEMINI_API_KEY`, and `COMPANION_OPENROUTER_API_KEY`. The owner confirms Groq and Gemini values are entered; values are not read or printed. OpenRouter binding exists, but its value/validity is unverified. Workers AI remains the no-key fallback.
 - [x] Offline tests cover provider order, PII redaction, response extraction, Cloudflare fallback, feature flag, provider failures and exhausted daily budget. GitHub Actions run #97 passed on the branch and #109 passed on `main` after merge.
-- [ ] Production check: after fixing the same-origin validation issue, perform controlled free-text requests on the production origin and verify Groq/Gemini provider counters. Do not send POST tests to a Preview URL while its D1 binding points to production.
+- [ ] Production check: after the privacy-safe provider diagnostics deploy, repeat one simple Groq-path and one complex Gemini-path request on the production origin; verify response text, provider labels, safe error metadata and D1 counters. Do not send POST tests to a Preview URL while its D1 binding points to production.
 
 **Exit:** implementation and automated tests are complete. External provider bindings exist and the owner confirms Groq/Gemini values are entered; a successful production inference is still required to confirm validity. Do not reopen C3 for cosmetic refactors.
 
@@ -388,3 +388,10 @@ Keep answers concise and visitor-led: understand the actual question, give the m
 - The previous 403 browser test occurred before provider selection. Do not use it as evidence that provider keys are invalid.
 - Do not POST to Worker Preview URLs because Preview may bind to production D1. Any production test must be intentional and limited; it writes normal rate-limit and provider-counter state. Prefer an isolated local D1 test in CI or a clearly labeled controlled production test. Under the zero-budget rule, do not invoke metered browser automation merely to manufacture a smoke test.
 - No Companion reimplementation is required: the remaining work is operational verification only. Keep the static deterministic FAQ fallback and kill switch intact.
+
+
+### Post-origin-fix production provider evidence — 2026-12-15
+- The same-origin fix is deployed; two browser-origin POSTs returned HTTP 200.
+- The live production D1 recorded Groq=2 and Gemini=1 with 90-second cooldowns. Both providers were attempted, but no complete successful answer is confirmed.
+- The 90-second cooldown is the current exception path; it does not establish invalid credentials or a specific HTTP status. A privacy-safe diagnostics patch records provider, status, elapsed time, text-present flag and exception class only.
+- Keep model names and cascade order unchanged until safe diagnostics distinguish timeout/network errors from provider HTTP errors or empty responses.
