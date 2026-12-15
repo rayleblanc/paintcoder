@@ -288,3 +288,59 @@ test('bilingual help pages contain one authoritative Open Graph type, title and 
     }
   }
 });
+
+
+test('Companion handoff, consent and opportunity intake are explicit and bilingual', () => {
+  const en = readFileSync('index.html', 'utf8');
+  const es = readFileSync('es/index.html', 'utf8');
+  const knowledge = JSON.parse(readFileSync('data/companion-knowledge.json', 'utf8'));
+  const companion = readFileSync('js/companion.js', 'utf8');
+  assert.match(en, /fi-checkbox-progress_updates/);
+  assert.match(es, /fi-checkbox-progress_updates/);
+  assert.match(en, /occasional email updates/);
+  assert.match(es, /novedades ocasionales/);
+  assert.match(en, /Job, collaboration or professional opportunity/);
+  assert.match(es, /Trabajo, colaboración u oportunidad profesional/);
+  assert.ok(knowledge.answers.en.opportunity);
+  assert.ok(knowledge.answers.es.opportunity);
+  assert.match(companion, /Offer work or an opportunity/);
+  assert.match(companion, /Ofrecer trabajo u oportunidad/);
+  assert.match(companion, /do not own a laptop or desktop computer/);
+});
+
+test('Cuba geography visual uses bilingual local map assets and explains the transport connection accurately', () => {
+  const en = readFileSync('index.html', 'utf8');
+  const es = readFileSync('es/index.html', 'utf8');
+  const mapEn = readFileSync('assets/pinterest/06-cuba-island-map.svg', 'utf8');
+  const mapEs = readFileSync('assets/pinterest/06-cuba-island-map-es.svg', 'utf8');
+  assert.match(en, /assets\/pinterest\/06-cuba-island-map\.svg/);
+  assert.match(es, /assets\/pinterest\/06-cuba-island-map-es\.svg/);
+  assert.match(en, /Gulf of Batabanó/);
+  assert.match(es, /golfo de Batabanó/);
+  assert.match(en, /additional transport connection/);
+  assert.match(es, /conexión de transporte adicional/);
+  assert.match(mapEn, /NUEVA GERONA/);
+  assert.match(mapEs, /NUEVA GERONA/);
+  assert.match(mapEn, /not to scale/);
+  assert.match(mapEs, /no está a escala/);
+});
+
+test('C6 and C10 private append-only records are tested and owner-only controls exist', () => {
+  const migration = readFileSync('migrations/0004_companion_evidence_outcomes.sql', 'utf8');
+  const evidence = readFileSync('src/companion-evidence.mjs', 'utf8');
+  const worker = readFileSync('src/index.js', 'utf8');
+  const admin = readFileSync('admin/index.html', 'utf8');
+  const adminJs = readFileSync('js/admin.js', 'utf8');
+  assert.match(migration, /CREATE TABLE IF NOT EXISTS pc_owner_evidence/);
+  assert.match(migration, /CREATE TABLE IF NOT EXISTS pc_outcome_events/);
+  assert.match(migration, /append-only/);
+  assert.match(evidence, /validateEvidenceInput/);
+  assert.match(evidence, /validateOutcomeInput/);
+  assert.match(worker, /\/admin\/api\/evidence/);
+  assert.match(worker, /\/admin\/api\/outcomes/);
+  assert.match(worker, /consent_scope='companion_public'/);
+  assert.match(admin, /owner-memory-panel/);
+  assert.match(admin, /outcome-learning-panel/);
+  assert.match(adminJs, /loadEvidence/);
+  assert.match(adminJs, /loadOutcomes/);
+});
