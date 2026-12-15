@@ -152,13 +152,28 @@ Rules:
 - Run small headline/layout experiments only when there is enough traffic to interpret them; otherwise use qualitative feedback.
 - Keep analytics within free/no-card limits and document actual data retention.
 
+## 9A. Existing product baseline (verified before implementation)
+
+The first implementation should reuse the current system rather than duplicate it:
+
+| Experience capability | Existing implementation | Gap to address |
+|---|---|---|
+| Story | EN `/` and ES `/es/` homepages, story sections and real owner-supplied photographs | Clearer visitor orientation and chapter-like navigation |
+| Journey | `/wall` and `/es/novedades`, D1-backed posts, `/api/posts`, `/media/:id`, and the private admin publisher | Present the archive as an evolving journey; improve discovery from the homepage |
+| Make It Happen | Homepage needs, `/ways-to-help`, `/es/como-ayudar`, wallet instructions and private contact form | Connect each stage to the most relevant practical next step |
+| Transparency | `/log`, `/es/transparencia`, D1-backed ledger JSON | Keep evidence states and outcomes distinct |
+| Conversation | Companion and Forminit private contact flow | Route visitors from questions to the right section without exposing messages |
+| Owner publishing | `/admin/`, existing D1 image BLOBs and browser-side image compression | Preserve the Android-friendly workflow; no new storage vendor by default |
+
+A baseline code review found the homepages had a duplicate `id="latest-list"` in each language. The public script uses `getElementById`, so the hidden placeholder appeared before the visible list and could prevent recent posts from rendering in the intended homepage section. E1 removes the redundant placeholder and gives the actual updates section a stable journey anchor. Existing publishing and D1 image storage are reused.
+
 ## 10. Delivery roadmap
 
 Implement in small, coherent slices. Keep the current site working and preserve bilingual parity.
 
 ### E0 — Strategy and content foundation
 - [ ] Adopt this experience model as the canonical direction in AGENTS.md and README.
-- [ ] Map current pages/components to Story, Journey, Make It Happen; identify what already exists before creating new routes.
+- [x] Map current pages/components to Story, Journey, Make It Happen; reuse existing home, wall, help, transparency, Companion, contact, admin and D1 publishing paths.
 - [ ] Write the EN/ES story outline and select the opening-positioning hypothesis.
 - [ ] Define a small content schema for journey updates: title, date (only when known), language, summary, body, approved images, evidence state, milestone relation, and next step.
 - [ ] Ensure every claim has an evidence state and owner approval.
@@ -170,7 +185,7 @@ Implement in small, coherent slices. Keep the current site working and preserve 
 - [ ] Preserve fast loading, no autoplay, no blocking modal, and accessible navigation.
 
 ### E2 — Journey and proof of progress
-- [ ] Create a chronological journey view using existing publishing/admin capabilities where possible.
+- [ ] Create a chronological journey view using existing publishing/admin capabilities where possible. (Existing `/wall` archive and D1 post publishing are the foundation; E1 improves homepage discovery.)
 - [ ] Support meaningful milestone states: planned, in progress, completed, blocked; never imply a completed result prematurely.
 - [ ] Add real photos and concise updates through the admin.
 - [ ] Connect received support and actual uses to the transparency ledger only when confirmed.
@@ -219,5 +234,7 @@ The owner can update the journey and respond to people from Android with low ban
 ---
 
 ## Change log
+
+- 2026-12-14 — Baseline mapping confirmed existing bilingual story, updates archive, admin photo publishing, D1 image storage, help routes, transparency log and Companion. Identified and documented duplicate homepage `latest-list` IDs that could hide published updates from the visible section.
 
 - 2026-12-14 — Initial strategy established: evolving personal journey, Story / Journey / Make It Happen, ethical behavioral design, evidence-based progress, participation, privacy-conscious measurement, and staged delivery roadmap.
