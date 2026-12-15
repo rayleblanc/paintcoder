@@ -165,3 +165,20 @@ C3 is merged to `main` via PR #11 (squash commit `cd5e8fc42c81c6c66858b901b5951c
 
 
 E4 payment clarity is merged to `main` as `6096346e5cc4d9eba049a858594d23cbb25aba37`; GitHub QA #127 passed 27 tests and Cloudflare Worker version 98 is active at 100%. The existing Forminit form `Paintcoder Contact` (`ujh1gi1e8xa`) is active, public, V1, and had no reported delivery/workflow issues in the 14-day health check. Its current inbox count is one; do not expose submission contents or contact details in public pages. The contact-routing slice adds a distinct Bvelt business-inquiry category in EN/ES while retaining the same private form endpoint. Keep Paintcoder support and Bvelt business inquiries logically distinct; do not merge their customer data or accounts. Owner response workflow remains pending.
+
+
+## 9A. Owner contact inbox — verified handoff (2026-12-15)
+
+The existing Forminit form `Paintcoder Contact` (`ujh1gi1e8xa`) remains the only private intake point. It is active/public/V1. Its email notification workflow has a successful delivery entry; the current inbox count is one. Do not expose submission content or sender identity in public content, and do not treat that single record as proof of a human supporter, qualified lead, or outcome.
+
+Forminit provides inbox read/unread and star flags, private team notes, and statuses `open`, `in_progress`, `done`, `cancelled`. The sender email is part of the submission schema. Owner replies are sent personally from the owner's email app; the Forminit notification is not itself a reply. No auto-reply or outbound message was enabled.
+
+Operating sequence:
+1. Review the category and message in the private Forminit inbox.
+2. Mark read after review; star only if follow-up is needed.
+3. Set `in_progress` while preparing or awaiting a response.
+4. Reply personally by email when appropriate; record only a minimal private note such as "replied; awaiting response".
+5. Set `done` after handling; use `cancelled` for spam/duplicates or genuinely non-actionable items.
+6. Treat negative feedback as valid input unless it is spam, abuse, threats, illegal content, privacy violations, or operational safety risk.
+
+Keep Bvelt business inquiries logically separate from personal-support conversations. Do not auto-forward, sync, or transfer records between products. Do not send messages on the owner's behalf without explicit approval.
