@@ -538,3 +538,29 @@ Research objective: make it possible for a supporter to purchase food/essentials
 - Do not publish the prior HP/limited-access wording, do not imply current access, and do not claim ownership. Keep the laptop/computer as a current need only.
 - Current copy updated in English and Spanish homepages and bilingual Companion knowledge. This correction is authoritative over older project notes, media drafts, generated content and scheduled posts.
 - Scheduled publishing must avoid language that suggests current laptop access. Any new mention should be phrased as a need, not an existing asset.
+
+
+## 40. Cuba digital-access and payment-control barriers — 2026-12-15
+
+### Owner-confirmed facts
+- Rainer's barriers include more than limited electricity, slow internet and no computer: many international work platforms, payment gateways, online stores, developer/AI tools, account verification flows and card/billing features are unavailable from Cuba, require VPN for basic network reachability, or do not support Cuban residence/location/payment credentials. Availability varies by provider and product; do not claim every service is blocked.
+- Bvelt's domain was purchased by a cousin. The cousin also made an initial Stripe setup possible, but the Stripe account belongs to the cousin/third party. Rainer does not control it, has no dashboard or settings access, and cannot independently see or verify whether customers have paid. Do not present it as Rainer's own Stripe account or as an independently operable checkout.
+- Rainer is actively learning and building software; the barriers are about access to the infrastructure needed to find work, use tools and receive payment, not a lack of effort or willingness.
+
+### Verified public examples (check before reuse)
+- Upwork's eligibility page explicitly says people located in Cuba and Cuban nationals cannot register or use its platform: https://support.upwork.com/hc/en-us/articles/211067778-Who-s-eligible-to-join-and-use-Upwork
+- Stripe's restricted-jurisdiction page lists Cuba among prohibited/high-risk jurisdictions: https://stripe.com/legal/restricted-businesses
+- Google's official Google AI Studio/Gemini API regional availability page does not list Cuba: https://ai.google.dev/gemini-api/docs/available-regions
+- Google says some of its business services are restricted in Cuba, while some personal services may differ: https://knowledge.workspace.google.com/admin/support/troubleshooting/countries-or-regions-where-google-workspace-is-available
+- These are specific examples, not a blanket claim that every Cloudflare, Firebase, Google or AI product is unavailable. Confirm each product and use case separately.
+
+### Public-story rules
+- Explain the practical chain: access to a job platform → account eligibility/verification → tools and connectivity → ability to receive payment. Any one can fail independently.
+- VPN may help reach a website but does not override provider terms, legal restrictions, residency, KYC, card, billing or withdrawal requirements. Never advise false location, borrowed identity or another person's payment credentials.
+- Mention the cousin's support factually and respectfully: domain purchase and initial Stripe setup help; account not controlled by Rainer and no dashboard/payment visibility. Do not expose account numbers, login details or family private data.
+- Do not claim Bvelt is unable to accept any payment in all contexts; only say the current Stripe setup is not under Rainer's control and cannot be independently administered or verified by him.
+- The story must communicate agency: Rainer keeps learning and building with available resources and seeks lawful, sustainable routes to turn that work into income.
+
+### Updated surfaces
+- Bilingual homepage story, Companion knowledge, `llms.txt`, media-kit draft and editorial mission updated in this branch.
+- Next: add deterministic Companion tests for VPN/Stripe/Upwork access questions; verify current public pages and AI Companion response in production after merge/deploy.
