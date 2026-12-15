@@ -190,11 +190,11 @@ Ship value with **zero** AI cost.
 - [x] Add bilingual system instructions, authorized fact grounding, refusal boundaries and concise next-step answers.
 - [x] Enforce input/output caps, per-provider D1 daily counters/caps, cooldown/circuit behavior, deadlines and at most two provider attempts per visitor turn.
 - [x] Kill switch `COMPANION_ENABLED=false` forces static-only behavior.
-- [x] Create Cloudflare secret slots for `COMPANION_GROQ_API_KEY`, `COMPANION_GEMINI_API_KEY`, and `COMPANION_OPENROUTER_API_KEY`; slots are empty until the owner supplies real keys. Workers AI is the no-key fallback.
+- [x] Create Cloudflare secret bindings for `COMPANION_GROQ_API_KEY`, `COMPANION_GEMINI_API_KEY`, and `COMPANION_OPENROUTER_API_KEY`. The owner confirms Groq and Gemini values are entered; values are not read or printed. OpenRouter binding exists, but its value/validity is unverified. Workers AI remains the no-key fallback.
 - [x] Offline tests cover provider order, PII redaction, response extraction, Cloudflare fallback, feature flag, provider failures and exhausted daily budget. GitHub Actions run #97 passed on the branch and #109 passed on `main` after merge.
-- [ ] Optional final production check: perform one controlled free-text request on the production origin and verify provider counters after the owner has chosen whether to add external keys. Do not send POST tests to a Preview URL while its D1 binding points to production.
+- [ ] Production check: after fixing the same-origin validation issue, perform controlled free-text requests on the production origin and verify Groq/Gemini provider counters. Do not send POST tests to a Preview URL while its D1 binding points to production.
 
-**Exit:** implementation and automated tests are complete. External provider activation is optional and requires the owner's keys; do not reopen C3 for cosmetic refactors.
+**Exit:** implementation and automated tests are complete. External provider bindings exist and the owner confirms Groq/Gemini values are entered; a successful production inference is still required to confirm validity. Do not reopen C3 for cosmetic refactors.
 
 ### Phase C4 — Measure, harden, soft launch `[ ]`
 
@@ -328,7 +328,7 @@ The Companion supports Paintcoder's primary objective—real financial and pract
 
 ## 12. API configuration handoff — exact names
 
-The Worker code in `src/companion-ai.mjs` reads these bindings. Cloudflare Production currently has `AI` (Workers AI) and `COMPANION_ENABLED`; the external provider key bindings below were created as **empty secret slots** in Production. They are not active credentials until real key values are pasted. Never create dummy/placeholder API keys or print values.
+The Worker code in `src/companion-ai.mjs` reads these bindings. Cloudflare Production has `AI` (Workers AI), `COMPANION_ENABLED=true`, and secret bindings for Groq, Gemini and OpenRouter. The owner confirms Groq and Gemini key values are entered. Cloudflare's API reveals binding names, not secret values; none were read or printed. A live request is required to confirm that each key is valid. Never create dummy/placeholder API keys or print values.
 
 | Cloudflare binding | Type | Required? | Purpose / safe default |
 |---|---|---:|---|
@@ -346,18 +346,18 @@ The Worker code in `src/companion-ai.mjs` reads these bindings. Cloudflare Produ
 | `COMPANION_OPENROUTER_MODEL` | Plain text | Optional | Code default `openrouter/free` |
 | `COMPANION_CLOUDFLARE_MODEL` | Plain text | Optional | Code default `@cf/zai-org/glm-4.7-flash` |
 
-Do not add `COMPANION_DAILY_AI_BUDGET` as a substitute for the per-provider caps: the current router reads the four `COMPANION_*_DAILY_CAP` bindings and its D1 counters. Do not add secrets for providers that are not being used. The three secret slots now exist with empty values; the owner only needs to paste actual key values into the corresponding Cloudflare secret fields. Values stay in Cloudflare and never enter chat, Git or logs. Never use fake placeholder credentials. Plain-text model/cap settings may be added with safe defaults only after confirming the deployed Worker accepts them.
+Do not add `COMPANION_DAILY_AI_BUDGET` as a substitute for the per-provider caps: the current router reads the four `COMPANION_*_DAILY_CAP` bindings and its D1 counters. Do not add more secrets. The three secret bindings exist; the owner confirms Groq and Gemini values are entered. Values stay in Cloudflare and never enter chat, Git or logs. Never use fake placeholder credentials. Plain-text model/cap settings may be added with safe defaults only after confirming the deployed Worker accepts them.
 
 
 
 ### Cloudflare secret-slot handoff — 2026-12-15
 
-Production Worker `paintcoder` now has the three empty secret bindings `COMPANION_GROQ_API_KEY`, `COMPANION_GEMINI_API_KEY`, and `COMPANION_OPENROUTER_API_KEY`. The secret mutation created Worker version `2c7e1803-9bd8-4a00-a232-507bdebca21a` and 100% deployment `f990aa25-8ddd-4e3f-b4be-de996a7f568d`. No external provider is active until its real key is entered. Workers AI remains the no-key fallback. Do not treat the empty slots as configured providers.
+Production Worker `paintcoder` has secret bindings `COMPANION_GROQ_API_KEY`, `COMPANION_GEMINI_API_KEY`, and `COMPANION_OPENROUTER_API_KEY`. The owner confirms Groq/Gemini values are entered; values were not inspected or printed. OpenRouter value/validity is unverified. Workers AI remains the no-key fallback. A controlled live inference has not yet succeeded.
 
 
 ### C3 closeout — 2026-12-15
 
-C3 is now marked DONE because the router, limits, fallback, kill switch and automated tests are implemented and merged. Cloudflare Production contains the three empty optional provider secret slots. No external provider key has been supplied; Workers AI remains available as the no-key fallback. A controlled live free-text check is an operational verification item, not a reason to reimplement C3.
+C3 implementation is DONE because the router, limits, fallback, kill switch and automated tests are implemented and merged. Cloudflare Production has the Groq, Gemini and OpenRouter secret bindings; the owner confirms Groq/Gemini values are entered, but live validity remains unverified. A controlled live free-text check is an operational verification item, not a reason to reimplement C3.
 
 
 ## 13. Product-intent discovery behavior
