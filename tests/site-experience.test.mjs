@@ -168,3 +168,38 @@ test('bilingual practical explainers are interactive without JavaScript and avoi
   assert.match(en, /Compatible solar/);
   assert.match(es, /Panel solar compatible/);
 });
+
+test('bilingual homepage hero communicates universal goals and voluntary participation', () => {
+  const en = readFileSync('index.html', 'utf8');
+  const es = readFileSync('es/index.html', 'utf8');
+  assert.match(en, /home, a family and a more stable life/i);
+  assert.match(en, /stability and dignity/i);
+  assert.match(en, /only if you choose/i);
+  assert.match(es, /una casa, una familia y una vida más estable/i);
+  assert.match(es, /estabilidad y dignidad/i);
+  assert.match(es, /siempre de forma voluntaria/i);
+  assert.doesNotMatch(en, /A PERSONAL APPEAL/);
+  assert.doesNotMatch(es, /UNA PETICIÓN PERSONAL/);
+});
+
+
+test('machine-readable public facts use only the current approved payment routes', () => {
+  const llms = readFileSync('llms.txt', 'utf8');
+  assert.match(llms, /home, a family, health, stability, meaningful work and dignity/i);
+  assert.match(llms, /Bitcoin \(BTC\): native Bitcoin network only/);
+  assert.match(llms, /USDT\): BNB Smart Chain \(BEP-20\) only/);
+  assert.doesNotMatch(llms, /USDC/);
+  assert.match(llms, /not a registered charity/);
+});
+
+test('Companion offers a deterministic ways-to-participate path in both languages', () => {
+  const core = readFileSync('src/companion-core.mjs', 'utf8');
+  const ui = readFileSync('js/companion.js', 'utf8');
+  const knowledge = JSON.parse(readFileSync('data/companion-knowledge.json', 'utf8'));
+  assert.match(core, /ways: \[\["help", "\/ways-to-help"/);
+  assert.match(ui, /kind === 'ways'/);
+  assert.match(ui, /Ways to take part/);
+  assert.match(ui, /Formas de participar/);
+  assert.ok(knowledge.answers.en.ways);
+  assert.ok(knowledge.answers.es.ways);
+});

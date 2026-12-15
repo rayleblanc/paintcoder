@@ -8,6 +8,7 @@ const intents = {
   needs: ["laptop", "power", "necesidades"],
   shipping: ["shipping", "battery", "envío", "aduana"],
   crypto: ["btc", "bitcoin", "usdt", "bep-20"],
+  ways: ["help", "donate", "contribute", "ayudar", "donar", "compartir"],
   contact: ["contact", "mensaje", "formulario", "escribir", "escribirte"]
 };
 
@@ -21,6 +22,8 @@ test("matches English and Spanish intents", () => {
   assert.equal(matchCompanionIntent("USDT BEP-20", intents), "crypto");
   assert.equal(matchCompanionIntent("quiero leer tu historia", intents), "story");
   assert.equal(matchCompanionIntent("quiero escribirte", intents), "contact");
+  assert.equal(matchCompanionIntent("How can I help?", intents), "ways");
+  assert.equal(matchCompanionIntent("¿Cómo puedo ayudar?", intents), "ways");
 });
 
 test("does not guess unknown questions", () => {
@@ -53,7 +56,7 @@ test("unknown intent returns a contact route, not an invented answer", () => {
 test("public knowledge has bilingual answers and exact wallet networks", () => {
   const knowledge = JSON.parse(readFileSync(new URL("../data/companion-knowledge.json", import.meta.url), "utf8"));
   for (const locale of ["en", "es"]) {
-    for (const intent of ["story", "needs", "shipping", "crypto", "contact"]) {
+    for (const intent of ["story", "needs", "ways", "shipping", "crypto", "contact"]) {
       assert.ok(knowledge.answers[locale][intent], locale + " answer missing: " + intent);
     }
   }
@@ -75,4 +78,22 @@ test("Companion restores keyboard focus when opened and closed", () => {
   assert.match(source, /panel\.setAttribute\('tabindex', '-1'\)/);
   assert.match(source, /panel\.focus\(/);
   assert.match(source, /launcher\.focus\(\)/);
+});
+
+test("ways intent provides direct participation and personal-contact routes", () => {
+  const knowledge = {
+    answers: { en: { ways: "There are several voluntary ways to participate." } },
+    action_labels: { en: { help: "Ways to help", contact: "Contact Rainer" } }
+  };
+  const result = buildCompanionResponse("ways", "en", knowledge);
+  assert.match(result.reply, /voluntary ways/i);
+  assert.deepEqual(result.actions.map(action => action.href), ["/ways-to-help", "/#contact"]);
+});
+
+test("Companion copy distinguishes its automated guide from Rainer's personal replies", () => {
+  const source = readFileSync(new URL("../js/companion.js", import.meta.url), "utf8");
+  assert.match(source, /Rainer reads messages personally/);
+  assert.match(source, /He may not be able to reply immediately/);
+  assert.match(source, /There is no single right way to participate/);
+  assert.match(source, /No hay una sola forma correcta de participar/);
 });

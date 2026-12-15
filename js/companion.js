@@ -45,20 +45,22 @@
       launcherAria: 'Open Paintcoder guide',
       title: 'Paintcoder guide',
       close: 'Close',
-      intro: 'I can walk you through the story, the real priorities, or the safest ways to help — at your pace.',
+      intro: 'I can explain the story, show practical needs and point to ways to take part. For a personal answer, I can connect you with Rainer through the private form.',
       chips: {
         story: 'The short story',
+        ways: 'Ways to take part',
         needs: 'What helps most',
         shipping: 'Shipping to the island',
         crypto: 'Crypto (BTC / USDT)',
         contact: 'Contact Rainer'
       },
       answers: {
-        story: 'I\'m Rainer, 36, in Nueva Gerona, Isla de la Juventud, Cuba. I paint houses to support myself and teach myself software — often from an Android phone — with limited electricity and a slow connection. This site is a personal request for practical help (equipment, power, connectivity, everyday essentials). It is not a charity campaign.',
-        needs: 'Highest-impact items right now: a capable laptop and a reliable portable power station. After that: solar charging, better internet/data, local transport, a dependable phone, and everyday essentials. Exact models and shipping routes should be confirmed before anyone buys.',
+        story: "I'm Rainer, 36, in Nueva Gerona, Isla de la Juventud, Cuba. I paint houses to support myself and teach myself software, often from an Android phone. Like many people, I hope to have a home of my own, build a family and live with greater stability and dignity. Paintcoder shares that real journey and welcomes voluntary participation; it is not a registered charity.",
+        needs: "Practical needs include food, groceries, clothing, shoes, mobile data, a router, a capable laptop or desktop PC, monitor, RAM, SSD/HDD, compatible parts, portable power, solar charging, local mobility and everyday essentials. Confirm the exact need and delivery before buying or shipping.",
         shipping: 'Before buying or sending anything to Nueva Gerona, please contact me so we can confirm the exact item, carrier, battery rules, customs, total cost and final delivery to the Isle of Youth. I will share recipient details privately; I do not publish my home address.',
         crypto: 'Bitcoin on the native Bitcoin network only, and USDT on BNB Smart Chain (BEP-20 only). Always double-check the asset and network before sending — most transfers cannot be reversed. A small test transfer is a good idea.',
-        contact: 'A short private message is the best next step: a question, an offer of a specific item, or simply what you can do. There is a contact form on the homepage.'
+        ways: "There is no single right way to participate: financial help, a verified local purchase, food, clothes, shoes, data, equipment, a repair, a service, expertise, an introduction, an opportunity, a question or sharing. There is no minimum and no pressure. Only confirmed receipts and delivered goods or services count as support.",
+        contact: "Rainer reads messages personally and replies when his connection and time allow. Use the private form for a specific question, offer or anything that needs his own answer. He may not be able to reply immediately.",
       },
       actions: {
         needs: 'See needs',
@@ -69,7 +71,7 @@
         story: 'Read the story'
       },
       proactive: {
-        home: 'There is a short, real story here — and a clear list of what would actually help.',
+        home: 'A real person, an ordinary goal and several ways to take part — only if you choose.',
         help: 'Not sure where to start? I can point you to the highest-impact options or the crypto details.',
         exit: 'If you want it later: the practical help guide is one click away.'
       },
@@ -94,17 +96,19 @@
       intro: 'Puedo guiarte por la historia, las prioridades reales o las formas más seguras de ayudar — a tu ritmo.',
       chips: {
         story: 'La historia breve',
+        ways: 'Formas de participar',
         needs: 'Qué ayuda más',
         shipping: 'Envíos a la Isla',
         crypto: 'Crypto (BTC / USDT)',
         contact: 'Contactar a Rainer'
       },
       answers: {
-        story: 'Soy Rainer, 36 años, en Nueva Gerona, Isla de la Juventud, Cuba. Pinto casas para mantenerme y aprendo desarrollo de software — a menudo desde un teléfono Android — con pocas horas de electricidad y una conexión lenta. Este sitio es una solicitud personal de ayuda práctica (equipo, energía, conectividad, lo esencial del día a día). No es una campaña de caridad.',
-        needs: 'Lo de mayor impacto ahora: una laptop capaz y una estación de energía portátil fiable. Después: carga solar, mejor internet/datos, transporte local, un teléfono fiable y lo esencial del día a día. Hay que confirmar modelo y envío antes de comprar.',
+        story: "Soy Rainer, tengo 36 años y vivo en Nueva Gerona, Isla de la Juventud, Cuba. Pinto casas para mantenerme y aprendo desarrollo de software por mi cuenta, a menudo desde un móvil Android. Como tantas personas, espero tener una casa propia, formar una familia y vivir con más estabilidad y dignidad. Paintcoder comparte ese camino real e invita a participar voluntariamente; no es una organización benéfica registrada.",
+        needs: "Las necesidades prácticas incluyen comida, compras básicas, ropa, zapatos, datos móviles, router, laptop o PC de escritorio, monitor, RAM, SSD/disco duro, piezas compatibles, energía portátil, carga solar, movilidad local y artículos cotidianos. Confirma la necesidad y la entrega antes de comprar o enviar.",
         shipping: 'Antes de comprar o enviar algo a Nueva Gerona, escríbeme para confirmar el artículo exacto, la agencia, las reglas para baterías, aduana, coste total y entrega final en la Isla de la Juventud. Los datos del destinatario se coordinan en privado; no publico mi dirección particular.',
         crypto: 'Bitcoin solo en la red Bitcoin nativa, y USDT en BNB Smart Chain (solo BEP-20). Verifica siempre el activo y la red antes de enviar: casi ninguna transferencia se puede revertir. Una prueba pequeña tiene sentido.',
-        contact: 'Un mensaje privado breve es el mejor siguiente paso: una pregunta, una oferta concreta o simplemente lo que puedas hacer. En la portada hay un formulario de contacto.'
+        ways: "No hay una sola forma correcta de participar: ayuda económica, compra local verificada, comida, ropa, zapatos, datos, equipos, reparación, servicios, conocimientos, contactos, oportunidades, preguntas o compartir. No hay mínimo ni presión. Solo cuentan los aportes confirmados y los bienes o servicios realmente recibidos.",
+        contact: "Rainer lee personalmente los mensajes y responde cuando su conexión y su tiempo se lo permiten. Usa el formulario privado para una pregunta, oferta o asunto que necesite su propia respuesta. Puede que no responda de inmediato.",
       },
       actions: {
         needs: 'Ver necesidades',
@@ -115,7 +119,7 @@
         story: 'Leer la historia'
       },
       proactive: {
-        home: 'Hay una historia real y corta aquí — y una lista clara de lo que realmente ayudaría.',
+        home: 'Una persona real, un objetivo cotidiano y varias formas de participar, solo si lo deseas.',
         help: '¿No sabes por dónde empezar? Puedo señalarte las opciones de mayor impacto o los datos de crypto.',
         exit: 'Si quieres volver más tarde: la guía práctica está a un clic.'
       },
@@ -182,6 +186,9 @@
     } else if (kind === 'needs') {
       linkBtn(isEs() ? '/es/#necesidades' : '/#needs', labels.actions.needs);
       linkBtn(isEs() ? '/es/como-ayudar' : '/ways-to-help', labels.actions.help);
+    } else if (kind === 'ways') {
+      linkBtn(isEs() ? '/es/como-ayudar' : '/ways-to-help', labels.actions.help);
+      linkBtn(isEs() ? '/es/#contacto' : '/#contact', labels.actions.contact);
     } else if (kind === 'shipping') {
       linkBtn(isEs() ? '/es/como-ayudar' : '/ways-to-help', labels.actions.help);
       linkBtn(isEs() ? '/es/#contacto' : '/#contact', labels.actions.contact);
@@ -350,8 +357,8 @@
     body.appendChild(el('p', 'pc-comp-intro', { text: labels.intro }));
 
     var chips = el('div', 'pc-comp-chips');
-    var chipKeys = kind === 'help' ? ['needs', 'shipping', 'crypto', 'contact'] :
-      kind === 'home' ? ['story', 'needs', 'shipping', 'contact'] :
+    var chipKeys = kind === 'help' ? ['needs', 'shipping', 'crypto', 'ways'] :
+      kind === 'home' ? ['story', 'needs', 'ways', 'contact'] :
       ['story', 'needs', 'shipping', 'crypto', 'contact'];
     chipKeys.forEach(function (key) {
       var chip = el('button', 'pc-comp-chip', {

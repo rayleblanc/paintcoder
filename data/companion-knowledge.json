@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "profile": {
     "name": "Rainer",
     "age": 36,
@@ -18,17 +18,18 @@
       "Starvation",
       "Registered charity status",
       "Tax-deductible donations"
-    ]
+    ],
+    "aspiration": "A home of his own, a family, stability, health, meaningful work and dignity; aspirations, not guaranteed outcomes."
   },
   "priorities": [
-    "Capable laptop for software and practical work",
-    "Portable power station",
-    "Compatible solar charging",
-    "Internet / mobile data",
-    "Local transport (e.g. electric bicycle)",
-    "Phone / headphones",
-    "Everyday essentials",
-    "Flexible financial help via verified routes"
+    "Food, groceries and everyday household essentials",
+    "Clothing, work clothes and shoes",
+    "Mobile data / Cubacel top-ups, Nauta where applicable, router and Wi-Fi",
+    "Capable laptop or desktop PC, monitor, RAM, SSD/HDD and compatible parts",
+    "Portable power station and compatible solar charging",
+    "Local mobility, phone and headphones",
+    "Flexible financial help through verified routes",
+    "Advice, expertise, introductions, opportunities and sharing"
   ],
   "wallets": {
     "btc": {
@@ -95,6 +96,29 @@
       "aduana",
       "aduanas",
       "entrega"
+    ],
+    "ways": [
+      "how can i help",
+      "ways to help",
+      "help",
+      "donate",
+      "donation",
+      "contribute",
+      "offer",
+      "share",
+      "how to support",
+      "ayudar",
+      "cómo ayudar",
+      "como ayudar",
+      "formas de ayudar",
+      "donar",
+      "aporte",
+      "aportar",
+      "ofrecer",
+      "compartir",
+      "comida",
+      "ropa",
+      "zapatos"
     ]
   },
   "rules": [
@@ -106,18 +130,20 @@
   ],
   "answers": {
     "en": {
-      "story": "Rainer is 36 and lives in Nueva Gerona, Isla de la Juventud, Cuba. He paints houses to support himself and teaches himself software development, often from an Android phone. Paintcoder is his personal support page and visual diary, not a registered charity.",
-      "needs": "The two highest-impact priorities are a capable laptop and a reliable portable power station. Other needs include compatible solar charging, connectivity, local transport, a dependable phone and everyday essentials. No specific model or total budget is confirmed here.",
+      "story": "Rainer is 36 and lives in Nueva Gerona, Isla de la Juventud, Cuba. He paints houses to support himself and teaches himself software development, often from an Android phone. Like many people, he hopes to have a home of his own, build a family and live with greater stability and dignity. Paintcoder shares that real journey and invites voluntary participation; it is not a registered charity.",
+      "needs": "Practical needs include food, groceries, clothing, shoes, mobile data, a router, a capable laptop or desktop PC, monitor, RAM, SSD/HDD, compatible parts, portable power and solar charging, local mobility and everyday essentials. Financial help, a direct local purchase, a useful item, repair, advice, expertise, an introduction, an opportunity or sharing can all be useful. Confirm the exact need and delivery before buying or shipping.",
       "shipping": "Please contact Rainer before buying or sending anything. Confirm the exact item, carrier, battery rules, customs, total cost and final delivery to the Isle of Youth. Recipient details are shared privately; no home address is published.",
       "crypto": "Bitcoin is accepted on the native Bitcoin network only. USDT is accepted on BNB Smart Chain (BEP-20) only. BTC address: bc1q39rtf7w2jm5c2ttag28rykxvgt6p6l4q86etqj. USDT address: 0x533Fb6fb014421852184DB97e6b6E5Ae2f08D207. Verify the asset, network and full address before sending; transfers are generally irreversible.",
-      "contact": "A short private message is the best next step for questions, a specific offer or shipping coordination. Use the contact form on the homepage."
+      "contact": "Rainer reads messages personally and replies when his connection and time allow. Use the private contact form for a specific question, offer, personal coordination or anything that needs his own answer. He may not be able to reply immediately.",
+      "ways": "There is no single right way to participate. You can help financially through the exact public routes, arrange a verified local purchase in Cuba, offer food, clothes, shoes, data, equipment, a repair or service, share expertise, make an introduction, suggest an opportunity, ask a question or share the story. There is no minimum and no pressure. Only confirmed receipts and delivered goods or services count as support."
     },
     "es": {
-      "story": "Rainer tiene 36 años y vive en Nueva Gerona, Isla de la Juventud, Cuba. Pinta casas para mantenerse y aprende desarrollo de software por su cuenta, a menudo desde un teléfono Android. Paintcoder es su página personal de apoyo y diario visual; no es una organización benéfica registrada.",
-      "needs": "Las dos prioridades de mayor impacto son una laptop capaz y una estación de energía portátil fiable. También hacen falta carga solar compatible, conectividad, transporte local, un teléfono fiable y artículos esenciales. Aquí no hay un modelo ni un presupuesto total confirmado.",
+      "story": "Rainer tiene 36 años y vive en Nueva Gerona, Isla de la Juventud, Cuba. Pinta casas para mantenerse y aprende desarrollo de software por su cuenta, a menudo desde un teléfono Android. Como tantas personas, espera tener una casa propia, formar una familia y vivir con más estabilidad y dignidad. Paintcoder comparte ese camino real e invita a participar voluntariamente; no es una organización benéfica registrada.",
+      "needs": "Las necesidades prácticas incluyen comida, compras básicas, ropa, zapatos, datos móviles, router, laptop o PC de escritorio, monitor, RAM, SSD/disco duro, piezas compatibles, energía portátil y carga solar, movilidad local y artículos cotidianos. También puede ayudar una aportación económica, una compra local directa, un artículo útil, una reparación, un consejo, conocimientos, un contacto, una oportunidad o compartir la página. Confirma la necesidad y la entrega antes de comprar o enviar.",
       "shipping": "Contacta con Rainer antes de comprar o enviar algo. Hay que confirmar el artículo exacto, la agencia, las reglas para baterías, aduana, coste total y entrega final en la Isla de la Juventud. Los datos del destinatario se comparten en privado; no se publica una dirección particular.",
       "crypto": "Bitcoin se acepta únicamente en la red Bitcoin nativa. USDT se acepta únicamente en BNB Smart Chain (BEP-20). Dirección BTC: bc1q39rtf7w2jm5c2ttag28rykxvgt6p6l4q86etqj. Dirección USDT: 0x533Fb6fb014421852184DB97e6b6E5Ae2f08D207. Verifica el activo, la red y la dirección completa antes de enviar; las transferencias suelen ser irreversibles.",
-      "contact": "Un mensaje privado breve es el mejor siguiente paso para preguntas, ofertas concretas o coordinar un envío. Usa el formulario de contacto de la portada."
+      "contact": "Rainer lee personalmente los mensajes y responde cuando su conexión y su tiempo se lo permiten. Usa el formulario privado para una pregunta concreta, una oferta, una coordinación personal o algo que necesite su propia respuesta. Puede que no responda de inmediato.",
+      "ways": "No hay una sola forma correcta de participar. Puedes ayudar económicamente mediante las opciones públicas exactas, organizar una compra local verificada en Cuba, ofrecer comida, ropa, zapatos, datos, equipos, una reparación o servicio, compartir conocimientos, hacer un contacto, proponer una oportunidad, preguntar o difundir la historia. No hay mínimo ni presión. Solo cuentan como apoyo los aportes confirmados y los bienes o servicios realmente recibidos."
     }
   },
   "action_labels": {
@@ -125,13 +151,15 @@
       "story": "Read the story",
       "needs": "See the needs",
       "help": "Ways to help",
-      "contact": "Contact Rainer"
+      "contact": "Contact Rainer",
+      "ways": "Ways to participate"
     },
     "es": {
       "story": "Leer la historia",
       "needs": "Ver necesidades",
       "help": "Cómo ayudar",
-      "contact": "Contactar a Rainer"
+      "contact": "Contactar a Rainer",
+      "ways": "Formas de participar"
     }
   }
 }
