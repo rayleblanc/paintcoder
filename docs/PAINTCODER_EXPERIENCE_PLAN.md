@@ -1596,3 +1596,13 @@ This is a permissions/connectivity inventory, not a review of private content. N
 - Pinterest Pin scheduled in Metricool (post ID `470283003`) for 20:00 Atlantic/Bermuda, 2026-12-15, to the approved `Paintcoder — Practical Help in Cuba` board. At the last read it remained `PENDING`; publication is not yet confirmed.
 - The Journey blue card and adjacent teal card text contrast fix is merged in PR #77 and deployed to production. Blue card text is white; teal card text is deep navy; opacity is reset and keyboard focus is visible. Production Worker version `9fc84475-f55f-42b4-a09f-ff09f5d11afd` is at 100%. Physical Android confirmation remains outstanding.
 - Distribution remains opportunistic and organic. Do not use Bvelt Google Business locations for Paintcoder. Threads/LinkedIn have no connected accounts in the current Windsor connector. TikTok/YouTube video distribution needs a finished compliant video asset; do not count a scheduled item or a rendering job as published.
+
+
+## 76. Bilingual navigation and Android-first visual accuracy — 2026-12-15
+
+- A focused production-page audit found Spanish homepage links incorrectly routing visitors to English help, updates and transparency pages. The Spanish help page also linked to the wrong contact anchor and English transparency page.
+- Corrected those links to /es/como-ayudar, /es/novedades, /es/transparencia and the actual #contacto anchor. The explicit English-language switch remains available.
+- Removed the two photorealistic AI laptop-workspace images from the English and Spanish homepages. They contradicted the owner's actual present-day setup and his explicit direction not to depict equipment he does not own. Replaced them with a clear, typography-led Android reality panel: Android phone, code/projects/learning, and no laptop or desktop yet. No new image credits were used.
+- Added regression coverage for Spanish route parity, all static same-page anchors, unique IDs, the two Android reality panels and the absence of laptop-workspace images.
+- The already-generated Canva H3 Max video is owner-approved for this current video task. Its Canva preview currently requires account sign-in in the inspection environment; do not embed or publish it until the actual render can be reviewed and a usable media URL/export is available. Do not generate a replacement without a separate approval.
+- This work is on fix/es-navigation-and-journey-links; merge and deployment remain contingent on CI. Real Android visual/keyboard/slow-network acceptance remains an owner-side validation item, not something to claim as completed.
