@@ -1416,3 +1416,13 @@ This section records public leads, not endorsements, confirmed inventory, partne
 - Casas Oasis expired US$7,500 three-bedroom listing: https://casasoasis.com/es/venta/casas-independientes/isla-de-la-juventud/isla-de-la-juventud/nueva-gerona-isla-de-la-juventud/casa-independiente-3-habitaciones-7911
 
 Do not ask the owner to repeat general needs. Ask only for the missing exact clothing/shoe sizing when a concrete item shortlist or purchase coordination is requested.
+
+
+## 61. 2026 vibrant documentary editorial redesign — in progress
+- The owner delegated the visual direction and explicitly rejected the previous pale/orange palette. The active homepage and Companion styling now use deep navy, electric cobalt, saturated teal and acid lime; orange is removed from the new design system.
+- Direction combines editorial documentary storytelling, asymmetric bento navigation and tactile expressive color, based on 2026 trend research. Avoid scroll-jacking, infinite scroll, autoplay video, heavy 3D and external fonts; preserve normal vertical scrolling with direct chapter anchors.
+- Preserve all five real photo assets in one dedicated gallery: four physical-work photos and one Android/software photo. Never replace, AI-recreate or reuse these photos elsewhere. Display natural proportions with object-fit:contain and crop-safe framing.
+- Remove the inaccurate schematic Cuba/Isla de la Juventud map from the homepage narrative. Keep geography in factual text. Map assets remain available for future social pins/posts only.
+- Current implementation branch: feat/2026-vibrant-editorial-redesign. This pass updates both language homepages, story chapter structure, the real-photo gallery, Companion colors and CSS. Do not merge/deploy until CI and mobile review pass.
+- Connected Canva image generation was attempted for laptop workspace, backup power/solar, independent home and Cuban year-end meal. The fifth clothing/footwear visual was blocked when the generator quota was exhausted. The generated preview jobs are not yet available as self-hosted website assets through the connected library. Do not claim those images are integrated into the site; concept-image integration remains an asset gate. No paid Leonardo credits were used.
+- Clothing sizing supplied by owner: slim build; shoe size EU 42 / US 8.5; polo size L or M; shorts/trousers waist 32 or 34. Use as fit guidance only, not as a verified vendor size conversion or purchase authorization.
