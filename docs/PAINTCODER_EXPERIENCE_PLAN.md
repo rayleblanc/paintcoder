@@ -1580,3 +1580,10 @@ This is a permissions/connectivity inventory, not a review of private content. N
 - The importer/wholesale idea remains a secondary, optional bilingual Companion topic, absent from the homepage pitch. It is described as exploratory, not an active import business, with no inventory purchase, container financing, customs handling or delivery promises. The current Companion launcher remains visitor-initiated; unsolicited timed/scroll/exit invitation prompts were removed in the follow-up main commit.
 - Remote viewport automation returned inconsistent scrollWidth readings during viewport resizing (some reflected the previous 1920 px viewport; a final 386 px reading showed no overflow). Browser checks covered mobile and desktop sizes, but this is not a claim of physical Android-device acceptance. Keep stable fixed-viewport device QA as an explicit remaining validation item.
 - No new Leonardo generation was needed; the existing user portrait was reused, so no additional Leonardo credits were consumed.
+
+
+## 71. Compact responsive homepage hero — 2026-12-15
+- Tightened the bilingual hero copy while preserving the essential story: painting work, Android-based software development, unreliable power/connectivity, independence and voluntary participation.
+- On wide screens, the solo portrait and current-reality card now sit side by side rather than stacking, with a tighter image crop and smaller caption. On narrow phones, the portrait is capped at 330 px and the three key reality metrics form a compact row; the secondary explanatory note remains in the story.
+- Goal: reduce the first-screen vertical footprint and shorten the path to the story/needs without removing chapters, documentary photos or the long-term home goal.
+- Added responsive regression assertions. Live browser acceptance at 390 px and 1440 px remains required before production deployment.
