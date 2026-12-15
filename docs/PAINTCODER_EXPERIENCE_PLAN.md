@@ -1498,3 +1498,10 @@ This is a permissions/connectivity inventory, not a review of private content. N
 - Mobile and desktop page scrapes confirmed route availability and image-source presence. Firecrawl generated screenshots, but the screenshot pixels were not independently inspected in this environment. Do not claim full visual inspection, keyboard/focus acceptance or physical Android acceptance. Structural CSS checks confirm desktop alternating image/text layout, mobile stacked chapter layout, native disclosures and horizontal snap gallery.
 - Five real documentary photographs remain unchanged. The portrait is not in the hero. The six narrative chapters and eight practical-needs cards each have contextual imagery. Five local photos and eight concept assets are represented in the page; the chapter 3 replacement brings documented Leonardo usage to 97 credits.
 - See `docs/CUBA_TRADE_INTERMEDIATION_RESEARCH_2026-12-15.md` for the separate Cuban wholesale/import opportunity research and recommended no-capital employment/service model.
+
+
+## 68. Final mobile QA hardening — 2026-12-15
+- Browser audit found mobile nav overflow and one previously deployed Leonardo home image returning HTTP 403. The new replacement Leonardo asset was independently checked from the browser and returned HTTP 200.
+- The follow-up patch is based on the current main tree and retains the six illustrated chapters, eight illustrated needs cards, and all five original documentary photographs.
+- Added mobile nav flex-wrap/min-width constraints and updated the image regression test to the replacement asset.
+- QA and live browser acceptance are required before merging/deploying this patch.
