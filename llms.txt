@@ -20,7 +20,7 @@
 - Food, groceries, household basics and hygiene items.
 - Everyday clothing, work clothes and shoes.
 - Mobile data / Cubacel top-ups, Nauta where applicable, router and Wi-Fi equipment.
-- A capable laptop or desktop PC, monitor, RAM, SSD/HDD, cables, peripherals and compatible components.
+- A capable laptop or desktop PC, monitor, RAM, SSD/HDD, cables, peripherals and compatible components. Rainer currently has limited access to an HP laptop; electricity and availability prevent regular use, so the need is for reliable, consistent computer access rather than a claim that he has never had access to a laptop.
 - Portable power station, compatible solar charging and accessories.
 - Local mobility, phone/headphones and other everyday needs.
 - Health and personal wellbeing are legitimate needs; no private dental or medical details are public unless explicitly approved.
@@ -30,6 +30,11 @@
 ## Ways to participate
 - Financial support through the exact public routes below.
 - Direct local purchase of food, clothing, shoes or equipment already available in Cuba, after verifying seller, stock, recipient, payment and delivery.
+- Supermarket23 is one independent grocery option: its official help pages list delivery to Isla de la Juventud within one day after order approval, a published $7.52 delivery fee paid with the order, and $50/$100/$150 gift cards that can be shared with family or friends in Cuba for independent purchases. Verify the exact Nueva Gerona address, stock and final fee before paying. Paintcoder has not placed a test order and has no partnership or endorsement relationship with the store.
+  - Store: https://www.supermarket23.com/
+  - Delivery zones/times: https://help.supermarket23.com/hc/en-us/articles/27257655367195-Delivery-Zones-and-Times
+  - Shipping hours/costs: https://help.supermarket23.com/hc/en-us/articles/27257710954139-Shipping-Hours-and-Costs
+  - Payment methods/gift cards: https://help.supermarket23.com/hc/en-us/articles/27341942630299-What-Are-the-Accepted-Payment-Methods
 - Offer an item, repair, professional service, expertise, a useful introduction, job lead, opportunity, advice, question, correction or constructive criticism.
 - Share the story with a relevant person or community when its rules permit.
 - No minimum contribution and no pressure to participate.

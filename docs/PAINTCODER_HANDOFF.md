@@ -491,7 +491,8 @@ Research objective: make it possible for a supporter to purchase food/essentials
 - Added Supermarket23 as a concrete direct grocery route in both help pages and the Companion's bilingual `ways` answer. Official help pages list delivery to Isla de la Juventud (up to one day after order approval), a published $7.52 delivery fee paid at checkout, and $50/$100/$150 gift cards shareable with family/friends in Cuba for independent purchases. The exact Nueva Gerona address, stock and final fee must still be checked at checkout. No test order has been placed; the store is independent and not a Paintcoder partner or endorsement.
   - Store: https://www.supermarket23.com/
   - Delivery zones: https://help.supermarket23.com/hc/en-us/articles/27257655367195-Delivery-Zones-and-Times
-  - Payment methods/gift cards: https://help.supermarket23.com/hc/en-us/articles/27256721082395-Payment-Options
+  - Shipping hours and costs: https://help.supermarket23.com/hc/en-us/articles/27257710954139-Shipping-Hours-and-Costs
+  - Payment methods/gift cards: https://help.supermarket23.com/hc/en-us/articles/27341942630299-What-Are-the-Accepted-Payment-Methods
 
 ### Companion and owner administration
 - Production Worker `paintcoder` has `COMPANION_ENABLED=true`; secret bindings exist for Groq, Gemini and OpenRouter. The code's current Groq model ID `openai/gpt-oss-20b` and Gemini IDs `gemini-3.8-flash` / `gemini-3.5-flash-lite` are listed by current provider documentation. This validates model identifiers and secret-binding presence, not successful live inference; a controlled production-origin Companion response test remains pending.
@@ -513,3 +514,19 @@ Research objective: make it possible for a supporter to purchase food/essentials
 3. Confirm laptop status and the public contact address with the owner before changing factual copy.
 4. Verify this PR's CI, merge only after QA, then confirm the active 100% Cloudflare deployment. No production deployment is claimed before that verification.
 5. Verify the first scheduled nightly publishing run by actual platform IDs/URLs; the schedule is active but no recorded run exists yet.
+
+
+## 37. Corrected laptop-access wording — 2026-12-15
+
+- Recent user context confirms limited access to an HP laptop; regular use is constrained by electricity and availability. Ownership and the laptop's condition are not established, so public copy must not say that Rainer owns it, and must not claim he has no laptop at all.
+- Updated English and Spanish homepages to say “limited access to an HP laptop” and explain that a reliable computer available consistently remains a practical work need. The main device used for development is still the Android phone.
+- Updated bilingual Companion knowledge and `llms.txt` to preserve the same distinction. No claims about ownership, model, condition or replacement purchase were added.
+
+
+## 38. Static HTML cache freshness — 2026-12-15
+
+- After the direct-grocery update deployed successfully, production's canonical `/ways-to-help` route continued returning an older cached HTML body, while a cache-busted query URL returned the new Supermarket23 content. The Worker deployment was at 100%, so this was a static HTML cache-freshness issue rather than a missing GitHub merge.
+- Added the canonical public HTML routes to `assets.run_worker_first` and changed the final static-asset response path to apply `Cache-Control: no-store, no-cache, must-revalidate, max-age=0` plus `Cloudflare-CDN-Cache-Control: no-store` to HTML responses only. Non-HTML assets keep their existing caching behavior.
+- CI must validate Wrangler configuration and the local Worker/asset path. After deployment, verify canonical English/Spanish pages without query parameters. Do not claim the cache issue is fixed until those live checks show the new copy.
+
+- Link QA: corrected the English payment-method URL to the current official article and added official shipping-hours/cost links in both languages. The $7.52 fee is paid on the platform with the order before checkout is completed; the recipient does not pay on delivery.

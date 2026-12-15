@@ -439,7 +439,15 @@ export default {
       if (mediaMatch && request.method === 'GET') return await media(env, mediaMatch[1]);
       var postMatch = url.pathname.match(/^\/(?:es\/)?posts\/([a-z0-9-]+)\/?$/);
       if (postMatch && request.method === 'GET') return await renderPost(env, postMatch[1], url.pathname.startsWith('/es/') ? 'es' : 'en');
-      return env.ASSETS.fetch(request);
+      var assetResponse = await env.ASSETS.fetch(request);
+      var assetContentType = assetResponse.headers.get('content-type') || '';
+      if (assetContentType.includes('text/html')) {
+        var assetHeaders = new Headers(assetResponse.headers);
+        assetHeaders.set('Cache-Control', 'no-store, no-cache, must-revalidate, max-age=0');
+        assetHeaders.set('Cloudflare-CDN-Cache-Control', 'no-store');
+        return new Response(assetResponse.body, { status: assetResponse.status, statusText: assetResponse.statusText, headers: assetHeaders });
+      }
+      return assetResponse;
     } catch (error) {
       console.error('Paintcoder request failed:', error && error.stack ? error.stack : error);
       if (url.pathname.startsWith('/api/') || url.pathname.startsWith('/admin/api/')) return json({ error: 'The request could not be completed. Please try again.' }, 500);
