@@ -923,3 +923,14 @@ Run no more than two meaningful distribution experiments at once. Use aggregate,
 - Do not assume the highest-reach tactic is best if it creates unsafe, misleading or unmaintainable obligations.
 
 This section records strategic hypotheses and owner-approved direction. It is not evidence of traffic, audience interest, donors, partnerships or results.
+
+
+### Implementation update — PR #36, awaiting final QA
+- The bilingual homepage hero has been rewritten around a home, family, stability and dignity, while retaining the owner's real work and voluntary participation. English and Spanish descriptions and Open Graph summaries now match.
+- Companion static answers and public knowledge now explain the same story, broaden practical support categories, and provide a deterministic ways-to-participate intent.
+- Companion copy makes the boundary explicit: it is an automated guide, while Rainer reads messages personally and replies when connection and time allow. It does not impersonate him or promise immediate replies. Personal coordination is routed to the existing private form.
+- AI system instructions now explicitly prohibit pretending to be Rainer, inventing his opinions, or using pity/rescue framing; sensitive or high-risk matters go to the private contact route.
+- Corrected llms.txt: the previous file mentioned USDC despite the live public routes being BTC native and USDT BEP-20 only. The replacement describes current needs, universal aspirations, voluntary participation and verified-receipt rules.
+- Added regression tests for bilingual hero framing, the deterministic ways intent, human-vs-automation boundary, and machine-readable payment accuracy.
+- Files: index.html, es/index.html, js/companion.js, src/companion-core.mjs, src/companion-ai.mjs, data/companion-knowledge.json, llms.txt, tests/companion-core.test.mjs, tests/site-experience.test.mjs.
+- PR: https://github.com/rayleblanc/paintcoder/pull/36. Do not call this deployed until PR QA passes, it is merged, Cloudflare confirms the active 100% version, and live EN/ES fetches confirm the content.
