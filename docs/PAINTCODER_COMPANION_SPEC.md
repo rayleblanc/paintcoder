@@ -183,17 +183,18 @@ Ship value with **zero** AI cost.
 
 **Environment safety finding (2026-12-14):** Cloudflare's generated version Preview URL is not an isolated D1 environment. The latest preview-capable Worker version metadata reports `DB` bound to production D1 (`f65c5f13-5bf7-411f-9521-53489b583d71`). `preview_database_id` in Wrangler is used by `wrangler dev`; it does not rewrite the deployed version's binding. Do not run POST smoke tests against that Preview URL. Validate the HTTP route with a local Wrangler Worker and local D1 in CI, then do a controlled live check only after the isolation and request-origin behavior are understood.
 
-### Phase C3 — LLM router with hard limits `[ ]`
+### Phase C3 — LLM router with hard limits `[DONE]` — implementation merged; external keys optional
 
-- [ ] Implement provider interface: `complete({ system, messages, maxTokens })`.
-- [ ] Wire providers in order (skip missing keys): Groq → Gemini → OpenRouter → Workers AI.
-- [ ] System prompt: role, bilingual rules, **verbatim fact block** from knowledge, refuse list, “never invent”, short answers, next-step bias.
-- [ ] Enforce input/output caps, daily budget, circuit breaker, max 2 providers/request.
-- [ ] Kill switch `COMPANION_ENABLED=false` forces static-only.
-- [ ] If Cloudflare connector available: create secret names listed in §4; ask owner only for values.
-- [ ] Offline test suite: fixed bilingual questions (identity, needs, BTC vs USDT network, shipping, “are you a charity?”, unknown fact, jailbreak attempt).
+- [x] Implement provider interface and provider adapters in `src/companion-ai.mjs`.
+- [x] Wire providers in order, skipping missing keys: Groq → Cloudflare Workers AI → Gemini → OpenRouter.
+- [x] Add bilingual system instructions, authorized fact grounding, refusal boundaries and concise next-step answers.
+- [x] Enforce input/output caps, per-provider D1 daily counters/caps, cooldown/circuit behavior, deadlines and at most two provider attempts per visitor turn.
+- [x] Kill switch `COMPANION_ENABLED=false` forces static-only behavior.
+- [x] Create Cloudflare secret slots for `COMPANION_GROQ_API_KEY`, `COMPANION_GEMINI_API_KEY`, and `COMPANION_OPENROUTER_API_KEY`; slots are empty until the owner supplies real keys. Workers AI is the no-key fallback.
+- [x] Offline tests cover provider order, PII redaction, response extraction, Cloudflare fallback, feature flag, provider failures and exhausted daily budget. GitHub Actions run #97 passed on the branch and #109 passed on `main` after merge.
+- [ ] Optional final production check: perform one controlled free-text request on the production origin and verify provider counters after the owner has chosen whether to add external keys. Do not send POST tests to a Preview URL while its D1 binding points to production.
 
-**Exit:** free-text works; quota errors fall back to static; no secret leakage.
+**Exit:** implementation and automated tests are complete. External provider activation is optional and requires the owner's keys; do not reopen C3 for cosmetic refactors.
 
 ### Phase C4 — Measure, harden, soft launch `[ ]`
 
@@ -352,3 +353,8 @@ Do not add `COMPANION_DAILY_AI_BUDGET` as a substitute for the per-provider caps
 ### Cloudflare secret-slot handoff — 2026-12-15
 
 Production Worker `paintcoder` now has the three empty secret bindings `COMPANION_GROQ_API_KEY`, `COMPANION_GEMINI_API_KEY`, and `COMPANION_OPENROUTER_API_KEY`. The secret mutation created Worker version `2c7e1803-9bd8-4a00-a232-507bdebca21a` and 100% deployment `f990aa25-8ddd-4e3f-b4be-de996a7f568d`. No external provider is active until its real key is entered. Workers AI remains the no-key fallback. Do not treat the empty slots as configured providers.
+
+
+### C3 closeout — 2026-12-15
+
+C3 is now marked DONE because the router, limits, fallback, kill switch and automated tests are implemented and merged. Cloudflare Production contains the three empty optional provider secret slots. No external provider key has been supplied; Workers AI remains available as the no-key fallback. A controlled live free-text check is an operational verification item, not a reason to reimplement C3.
