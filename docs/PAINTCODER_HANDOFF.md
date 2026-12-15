@@ -61,7 +61,7 @@ Explore problem-led search content, relevant communities (only where participati
 
 ## Important owner constraints
 - Owner lives in Isla de la Juventud, Cuba; VPN/geolocation may be misleading. Do not infer location from IP.
-- About three hours of electricity per day, phone-first, no computer currently available for software development, and very slow internet. Keep workflows light, resumable and mobile-friendly.
+- About three hours of electricity per day, phone-first, an HP laptop usable only during electricity windows, and very slow internet. Android remains the primary device. Keep workflows light, resumable and mobile-friendly.
 - Solo developer, zero budget, free tiers only; avoid card-required services and paid AI/ads/connectors.
 - Owner values direct progress, no endless audits, no orphan PRs, deployment/log verification and documentation that lets another AI continue without asking for repeated context.
 
@@ -505,7 +505,7 @@ Research objective: make it possible for a supporter to purchase food/essentials
 - Continue to measure qualified conversations, confirmed offers, delivered goods/services and verified financial support separately from impressions, followers and clicks.
 
 ### Owner confirmation required before further public copy changes
-- The owner has confirmed that he currently has no computer available for software development. Do not describe him as having laptop access; the computer need is current. Public copy should stay phone-first and should not expose private details about the previously borrowed device.
+- Historical statement superseded by the owner's 2026-12-15 correction: he has an HP laptop but can use it only during electricity windows. Android remains primary. Public copy should explain the power constraint without claiming continuous laptop access or unverified hardware specifications.
 - Public contact details should also be confirmed by the owner before changing structured data or publishing a different email address.
 
 ### Next close-out order
@@ -519,7 +519,7 @@ Research objective: make it possible for a supporter to purchase food/essentials
 ## 37. Previous computer-availability wording — corrected
 
 - An earlier revision incorrectly suggested that a computer remained available to Rainer. That statement is withdrawn and must not be used as a current fact.
-- The public English and Spanish homepages and the bilingual Companion knowledge were updated to say that no computer is currently available for software development and that Rainer works mainly from an Android phone.
+- At that earlier checkpoint, the public English/Spanish homepages and Companion knowledge stated that no computer was available. This was later superseded by the owner's 2026-12-15 correction; update the current public facts in sync.
 - A computer remains a practical work-enabling need; do not imply that one is already available or owned.
 
 
@@ -534,16 +534,16 @@ Research objective: make it possible for a supporter to purchase food/essentials
 
 ## 39. Owner correction: borrowed laptop returned — 2026-12-15
 
-- Owner clarification: the laptop used temporarily was borrowed, not owned; its owner has collected it. Rainer currently has no laptop/computer available for development and works mainly from his Android phone.
-- Do not publish the prior HP/limited-access wording, do not imply current access, and do not claim ownership. Keep the laptop/computer as a current need only.
+- Historical owner clarification at that time: a previously used laptop had been borrowed and returned. This was superseded by the later 2026-12-15 owner correction that an HP laptop is now available during electricity windows.
+- Superseded by the later owner correction: accurately state that an HP laptop is available during electricity windows; do not imply unrestricted use or unverified specifications.
 - Current copy updated in English and Spanish homepages and bilingual Companion knowledge. This correction is authoritative over older project notes, media drafts, generated content and scheduled posts.
-- Scheduled publishing must avoid language that suggests current laptop access. Any new mention should be phrased as a need, not an existing asset.
+- Scheduled publishing must describe the HP laptop as usable only during electricity windows; do not imply unrestricted access.
 
 
 ## 40. Cuba digital-access and payment-control barriers — 2026-12-15
 
 ### Owner-confirmed facts
-- Rainer's barriers include more than limited electricity, slow internet and no computer: many international work platforms, payment gateways, online stores, developer/AI tools, account verification flows and card/billing features are unavailable from Cuba, require VPN for basic network reachability, or do not support Cuban residence/location/payment credentials. Availability varies by provider and product; do not claim every service is blocked.
+- Rainer's barriers include limited electricity, slow internet and restricted hours of usable computer access, as well as country-based restrictions on work platforms, payment gateways, online stores, developer/AI tools, account verification flows and card/billing features. Availability varies by provider and product; do not claim every service is blocked.
 - Bvelt's domain was purchased by a cousin. The cousin also made an initial Stripe setup possible, but the Stripe account belongs to the cousin/third party. Rainer does not control it, has no dashboard or settings access, and cannot independently see or verify whether customers have paid. Do not present it as Rainer's own Stripe account or as an independently operable checkout.
 - Rainer is actively learning and building software; the barriers are about access to the infrastructure needed to find work, use tools and receive payment, not a lack of effort or willingness.
 
@@ -699,3 +699,10 @@ The owner clarified that ordinary publishing must not be restricted to a fixed h
 - English/Spanish deterministic answers, offline browser fallback and AI system guidance now tell visitors that the public contact section lists Telegram, email and the private Forminit form.
 - The existing contact action still navigates to the contact section; it does not expose private contact values inside the chat.
 - QA passed. Cloudflare Workers Build `361bae19-bedf-451f-8054-d63913a30219` succeeded. Worker version 194 is deployed to 100% traffic and retains the production D1 binding.
+
+
+## 54. Owner correction: HP laptop access and media state — 2026-12-15
+
+- Current device reality: Rainer has an HP laptop but can use it only during electricity windows. The Android phone remains the primary device for most work. This supersedes the earlier December 15 note that the borrowed laptop had been returned and no computer was available; that earlier note was accurate at the time but is no longer current.
+- Public copy must not say he has no computer. Explain that power cuts limit laptop use and that reliable power/connectivity are the practical work-enabling needs. Do not claim the HP laptop is new, powerful or fully adequate; confirm its specifications before recommending upgrades or replacement.
+- HeyGen Video 2 (`b092fb9f986a4b0899ab619ef4fc791a`) is completed: 15 seconds, 9:16, 768p, no narration or on-screen text. It is not published. Remaining Free allowance is unknown; do not buy credits or upgrade. Do not publish directly from the HeyGen animated-short workflow.
