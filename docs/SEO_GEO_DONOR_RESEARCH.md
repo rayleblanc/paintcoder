@@ -587,3 +587,14 @@ The Windsor connector confirmed all five publications. The Pinterest URLs are re
 - Threads remains unconnected pending the owner's app download and authorization.
 - HeyGen account authentication works on the Free plan; the workspace currently has no saved projects. A faceless, narrated story video is planned, with no likeness of the owner and generated visuals clearly treated as illustrative. The spoken script must be approved before narration/video generation.
 - No new donor outreach has been sent. Only the previously authorized Island Impact Fund eligibility email is sent. Do not contact other organizations without specific approval.
+
+
+## Current owner-approved strategy addendum — human motivation and AI-led creative — 2026-12-15
+
+The strategic north star is broader than donations: improve the owner's real life and expand independence through practical support, essentials, equipment, energy, connectivity, contacts, mentorship, work, clients, collaborations, eligible programmes and a future business. Keep long-term ambition open-ended; a million-dollar future is an aspiration, not a forecast or current target.
+
+Supporters may help for mixed reasons: empathy, values, moral identity, purpose, personal satisfaction, karma/reciprocity, pride, ego, status, recognition, belonging, curiosity or the pleasure of being useful. Do not require pure altruism. Make helping feel good through truthful impact, positive identity, agency, memorable creative and optional recognition. Do not deceive, shame, coerce, fabricate social proof or exploit individual vulnerabilities. No guilt, false urgency/scarcity, fake matching, invented outcomes or pressure.
+
+Routine creative production is AI-led. Rainer's real photo is not required in every publication. Use ChatGPT ImageGen, Canva, HeyGen, licensed stock and original illustration for conceptual visuals; generated scenes must not masquerade as documentary evidence. Ordinary organic content may be created and published on already authorized connected channels without one-by-one approval. Current authorized destinations: Instagram @paint_coder, Facebook Page “Things I Think”, Pinterest board “Paintcoder — Practical Help in Cuba”. Threads remains pending verification. No paid spend or unsolicited personal/organizational outreach without specific approval.
+
+For donor prospecting, keep verified, promising, conditional and rejected routes distinct. Diversify donors, practical support, professional contacts, work, clients, grants, business opportunities and networks. The owner should not have to generate every idea or manually create every asset; AI agents should research, produce, publish where authorized and verify outcomes.
