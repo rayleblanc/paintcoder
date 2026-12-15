@@ -53,9 +53,11 @@ assert(opportunityBody.intent === "opportunity", "Job or collaboration offer sho
 assert(opportunityBody.actions.some(action => action.href === "/#contact"), "Opportunity should expose the verified human contact route");
 
 const privateEvidence = await fetch(BASE + "/admin/api/evidence");
-assert(privateEvidence.status === 401 || privateEvidence.status === 403, "Owner evidence must remain private without an admin session; got " + privateEvidence.status);
+const privateEvidenceBody = await privateEvidence.text();
+assert(privateEvidence.status === 401 || privateEvidence.status === 403, "Owner evidence must remain private without an admin session; got " + privateEvidence.status + ": " + privateEvidenceBody);
 const privateOutcomes = await fetch(BASE + "/admin/api/outcomes");
-assert(privateOutcomes.status === 401 || privateOutcomes.status === 403, "Outcome learning must remain private without an admin session; got " + privateOutcomes.status);
+const privateOutcomesBody = await privateOutcomes.text();
+assert(privateOutcomes.status === 401 || privateOutcomes.status === 403, "Outcome learning must remain private without an admin session; got " + privateOutcomes.status + ": " + privateOutcomesBody);
 
 const unknown = await request("What will the weather be tomorrow?", { ip: "198.51.100.22" });
 assert(unknown.status === 200, "Unknown question should degrade gracefully with HTTP 200");
