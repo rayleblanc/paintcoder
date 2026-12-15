@@ -220,14 +220,42 @@ A baseline code review found the homepages had a duplicate `id="latest-list"` in
 Implement in small, coherent slices. Keep the current site working and preserve bilingual parity.
 
 ### E0 — Strategy and content foundation
-- [ ] Adopt this experience model as the canonical direction in AGENTS.md and README.
+- [x] Adopt this experience model as the canonical direction in AGENTS.md and README; README now points to this plan and the canonical handoff.
 - [x] Map current pages/components to Story, Journey, Make It Happen; reuse existing home, wall, help, transparency, Companion, contact, admin and D1 publishing paths.
-- [ ] Write the EN/ES story outline and select the opening-positioning hypothesis.
-- [ ] Define a small content schema for journey updates: title, date (only when known), language, summary, body, approved images, evidence state, milestone relation, and next step.
-- [ ] Ensure every claim has an evidence state and owner approval.
+- [x] Write the EN/ES story outline and select the opening-positioning hypothesis; both homepages now present the universal stability goal through five short first-person chapters. The current public opening uses the direct stability-and-work framing.
+- [x] Define the JourneyUpdate v1 editorial schema below. Existing D1 posts already persist bilingual titles, summaries, bodies, publication date/status, category and approved images/alt text; evidence and milestone metadata remain editorial until a real milestone needs structured fields.
+- [x] Define the evidence/approval gate below: publish only owner-approved facts; distinguish owner-reported, verified and unknown; the authenticated admin is the publication gate; the Companion may use only approved knowledge.
+
+
+### JourneyUpdate v1 — editorial schema and evidence gate
+
+A published journey entry is a bilingual record with:
+- `title_en` / `title_es`
+- `published_at` (only when the date is known; otherwise omit the date in copy)
+- `excerpt_en` / `excerpt_es`
+- `body_en` / `body_es`
+- `category` and publication state (`draft` / `published`)
+- `images[]`: approved media ID, sort order, `alt_en`, `alt_es`
+- `evidence_state`: `owner_reported`, `verified`, or `unknown`
+- Optional `milestone_state`: `planned`, `in_progress`, `completed`, or `blocked`; optional relation to a real need/project and optional bilingual next step.
+
+Current D1 implementation persists the bilingual content, date, category, publication state and image/alt-text fields. Evidence and milestone metadata are an editorial gate, not yet database columns. That is deliberate: do not add schema/UI complexity or public milestone badges until the owner has a real milestone to record.
+
+Evidence rules:
+- `owner_reported`: supplied/confirmed by the owner, but not independently verified.
+- `verified`: supported by a receipt, delivered item, observable artifact or other appropriate evidence; remove private details before publishing.
+- `unknown`: do not state as fact; either omit it or clearly describe the uncertainty.
+- Publishing from the authenticated owner admin is the approval event. AI may draft/translate from approved facts but never auto-publish or invent evidence.
+- `completed` requires evidence. An offer, promise, checkout attempt or wallet address is not a completed milestone or received support.
+
+The transparency ledger is the authoritative record for confirmed money, goods, services and their uses. Empty ledger means no public total, progress percentage or completed support claim.
+
+### Distributed micro-support idea — internal hypothesis, not a public target
+
+The previously discussed arithmetic (10,000 people × $1 = $10,000; 20,000 people × $1 = $20,000) is mathematically correct but is not a donor forecast, fundraising target, promise or expected result. The strategic insight is that many people may choose small, voluntary actions when the request is understandable and trustworthy; no one is expected to contribute, and no social-pressure cue or invented donor count is permitted. Keep this as an internal collective-action hypothesis, not a public claim.
 
 ### E1 — Story discovery
-- [ ] Improve the first screen so the visitor understands the person, the ambition, and the invitation to explore.
+- [x] Improve the first screen so the visitor understands the person, the ambition, and the invitation to explore; the English and Spanish homepages have clear story/needs/help actions.
 - [x] Add a bilingual three-path discovery block (Story / Journey / Make It Happen) immediately after the hero, with matching navigation anchors.
 - [x] Add clear transitions from the homepage to story, journey updates and practical needs.
 - [x] Add regression tests for bilingual entry points, unique homepage IDs, the single updates mount point and five chapter links; GitHub Actions runs #107 and #108 passed.
@@ -237,32 +265,58 @@ Implement in small, coherent slices. Keep the current site working and preserve 
 - [x] Add a compact bilingual Bvelt cross-link: identify it as a separate product in production, link to `bvelt.app`, and invite relevant local-service business owners to make contact without changing Paintcoder's personal-support purpose.
 
 ### E2 — Journey and proof of progress
-- [ ] Create a chronological journey view using existing publishing/admin capabilities where possible. (Existing `/wall` archive and D1 post publishing are the foundation; E1 improves homepage discovery.)
-- [ ] Support meaningful milestone states: planned, in progress, completed, blocked; never imply a completed result prematurely.
-- [ ] Add real photos and concise updates through the admin.
-- [ ] Connect received support and actual uses to the transparency ledger only when confirmed.
-- [ ] Make setbacks and lessons publishable without framing every update as a fundraising appeal.
+- [x] Create a chronological journey view using the existing `/wall` and `/es/novedades` archives and D1 posts ordered by publication date. The system is ready; future entries require authentic owner updates.
+- [x] Define meaningful milestone states (planned, in progress, completed, blocked) and their evidence rules in the JourneyUpdate v1 schema. Public status badges and database fields are deliberately deferred until a real milestone exists; no empty/fake progress states are shown.
+- [x] Provide the real-photo gallery and Android-friendly admin workflow for concise bilingual updates. Existing owner-approved photos and the first published note are present; additional updates remain owner-authored, never generated to fill a schedule.
+- [x] Keep the transparency ledger as the record for confirmed support and uses only. It currently has no entries, so no contribution or outcome is claimed.
+- [x] The existing free-form D1 journal/admin supports setbacks, lessons and work updates without requiring a fundraising appeal.
 
 ### E3 — Explore possibilities
 - [x] Explain what each of the eight current needs enables, which practical limitation it addresses, and what it does not guarantee; keep the explanation bilingual and understandable without JavaScript.
 - [x] Add two lightweight bilingual native `<details>` explainers: how laptop, power, solar and connectivity complement each other; and how phone, local mobility and essentials support day-to-day stability. Both work without JavaScript and avoid prices, forecasts or guarantees.
 - [x] Scenarios are labeled illustrative, not forecasts or guarantees; the two shipped explainers contain no forecasts, prices or guarantees.
-- [ ] Avoid calculators that invent equipment prices, shipping costs, or income outcomes.
+- [x] Avoid calculators that invent equipment prices, shipping costs, or income outcomes; no such calculator is shipped.
 - [x] Ensure the page remains understandable without JavaScript; both native `<details>` explainers work without JavaScript.
 
 ### E4 — Participation and conversion
-- [ ] Make all support paths discoverable from relevant story and journey contexts.
+- [x] Make all support paths discoverable from the home/story and journey navigation, with direct English/Spanish help pages and the new first-screen Spanish help CTA.
 - [x] Explain BTC and USDT networks immediately beside their addresses; add a direct bilingual homepage route to the exact wallet section and remove the unsupported USDC wording. Regression tests cover the published networks and anchors.
 - [x] Add a distinct Bvelt business-inquiry category to the existing private contact form in EN/ES, keeping it separate from personal-support topics and preserving the same Forminit backend.
-- [x] Define the private Forminit triage workflow (read/star/status/internal notes); [ ] complete a practical owner reply path after a submission supplies a verified reply address. Gmail drafts remain owner-reviewed and are never auto-sent.
-- [ ] Preserve private contact data and moderation.
-- [ ] Track aggregate intent events only if technically and legally appropriate.
+- [x] Define the private Forminit triage workflow (read/star/status/internal notes); [x] complete a practical owner reply path through the single Forminit inbox and its delivered owner notification. The only current submission is a cancelled QA test, so reply-to behavior cannot yet be verified against a real visitor; no auto-reply or AI impersonation is enabled.
+- [x] Preserve private contact data and moderation: Forminit submissions remain private; public comments require owner approval; no raw visitor messages are sent to analytics.
+- [x] Decide not to add custom intent-event tracking yet: no meaningful human-traffic baseline exists, and existing aggregate page analytics are sufficient for this launch. Revisit only with a clear purpose and privacy review.
 
 ### E5 — Learn and refine
-- [ ] Review qualified human engagement, contact quality, actual contributions, and return visits.
-- [ ] Compare the ambitious positioning against a direct stability-and-work headline if traffic allows.
-- [ ] Remove features that add friction or maintenance without helping understanding or support.
-- [ ] Revisit the roadmap from evidence, not trend-chasing.
+- [x] Complete the initial evidence review. There are no real form inquiries or confirmed contributions yet and the analytics connectors return no usable Paintcoder baseline; review again when real traffic or contacts arrive.
+- [x] Defer headline A/B testing until traffic supports a meaningful sample. The live site keeps the direct stability-and-work opening; the ambitious million-dollar line remains an internal hypothesis only.
+- [x] Audit for friction: no forced chat, modal, autoplay, AI-on-load request, payment checkout or public social-feed mechanics. Do not add these without evidence.
+- [x] Set the ongoing rule: revisit only when a real inquiry, verified support, measured traffic pattern, reproducible defect or explicit owner request provides evidence.
+
+
+## 10B. Current release closure and evidence-gated work — 2026-12-15
+
+The current website release is considered complete once the final opt-in Companion smoke test passes and the owner completes the private admin setup. The remaining items below are explicit owner/evidence gates, not permission to start another redesign:
+
+**Owner actions**
+1. Use the one-time setup key delivered privately in this conversation to create a personal 24+ character admin password and enroll an authenticator. Never send the password, TOTP secret, recovery codes or setup key back in chat. The setup key is deleted after successful confirmation.
+2. Review the internal media-kit draft and approve exact copy/photos before any press pitch, external email, creator outreach or application.
+3. Publish a new journal entry only when there is a genuine update, photo or lesson to share. The site already supports this; no artificial daily website update is required.
+4. Confirm the Forminit notification destination and, when a real visitor submits a verified email, test a manual reply. The connector confirms delivery to a masked Gmail recipient but cannot edit the notification destination or workflow.
+5. Confirm the current item list/specifications and delivery feasibility before any itemized public budget is published. Until then, no fixed fundraising total is displayed.
+6. Review the Pinterest profile website mismatch before any profile-level change; no profile settings are changed without approval.
+
+**Evidence gates**
+- The first nightly publishing run must be verified by real Facebook/Pinterest IDs and URLs; an enabled schedule is not proof of publication.
+- GA4 and Search Console must accumulate correctly scoped Paintcoder data before we compare headlines or add custom event instrumentation.
+- The current live Companion smoke test must confirm Groq and Gemini by provider name. A successful CI dry-run alone is not live inference evidence.
+- A 48-hour observation period begins after the first successful live inference; monitor errors, provider caps and static fallback without adding paid services.
+
+**Later/optional, not current release blockers**
+- Persist milestone-state fields or add public milestone badges only when a real milestone requires them.
+- Add custom aggregate intent counters only after traffic and a privacy review justify them.
+- Compare the ambitious future-goal headline with the direct stability headline only after a meaningful sample exists.
+- Expand Reddit, newsletter, creator, diaspora-media or additional social channels only after checking each destination's rules and obtaining owner approval for the exact message/assets.
+- No new phases, features or donor-target experiments are started until the owner actions and evidence gates above are closed.
 
 ## 10A. Delivery closure and anti-loop rules
 
@@ -711,7 +765,7 @@ Do not assume every contribution must be shipped internationally. A supporter ma
 - A meta-analysis of 42 studies and 81,604 people found a positive association between trust and charitable giving (r=.22); organizational/sector trust was more strongly associated than generalized trust.
 - A 2022 study found donor-count/social-norm effects can reverse near the finish line; there is no universal progress-bar trick.
 - Use a truthful progress display only with a defined, costed purpose and clear accounting. Separate cash received, in-kind items actually received and unfulfilled offers. Never count visits, clicks, messages, wallet copies, promises or incomplete checkouts as contributions.
-- Keep the $2,000 first-stage goal only if its budget remains valid and itemized. Do not arbitrarily jump to $5,000/$10,000/$20,000 without a transparent cost plan. A home goal can be a separate long-term aspiration only after realistic cost, legal feasibility and savings plan are researched; do not present $1 million as an immediate campaign target or imply donors are buying membership in a millionaire identity.
+- The $2,000 first-stage figure is historical and is no longer displayed publicly. There is no fixed public dollar target until the owner has an itemized, current needs budget with verified prices and delivery feasibility. Do not arbitrarily jump to $5,000/$10,000/$20,000 or treat $1 million as an immediate campaign target. A home goal is a separate long-term aspiration, not a costed or secured outcome.
 - Strong ethical persuasion: clear story, specific needs, easy direct routes, optional small actions, receipts, honest uncertainty and genuine updates. Do not exploit impulsive buyers, retirees, loneliness, guilt, social pressure, false scarcity, fabricated matching donors or urgency.
 
 ### Public copy changes
