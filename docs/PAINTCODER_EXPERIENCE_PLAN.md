@@ -1116,3 +1116,63 @@ The “20,000 people contributing one dollar” concept and a million-dollar lon
 
 ### Future-agent operating contract
 Read AGENTS.md first, then this plan, the current handoff, donor research and relevant channel/provider documentation. Recheck volatile facts and live connector state. Proactively discover opportunities and produce finished assets. When connected tools permit, carry work through scheduling/publication and verify the returned post IDs/URLs. Record actual outcomes, not intentions. Preserve zero-budget defaults, Cuba-specific access realities, bilingual parity, privacy, truthful evidence and the owner's dignity. Do not create parallel strategy files or ask the owner to repeat facts already documented.
+
+
+## 34. Personal intelligence and lifelong visitor accompaniment — 2026-12-15
+
+### Product direction
+The Paintcoder Companion should become a coordinated agent that knows the owner's documented reality, helps discover routes forward, accompanies visitors before and after their first visit when they choose, and brings the owner into conversations that genuinely need him. It is not merely an FAQ bot, donation widget or automated sales funnel.
+
+### A. A continuously improving, evidence-based understanding of Rainer
+Maintain an owner knowledge profile that can combine:
+- Facts and corrections the owner provides directly in ChatGPT or the Paintcoder owner interface.
+- Approved canonical project documents, plans, handoffs and verified progress records.
+- Public profile content, posts, analytics and connected inbox/message sources only when the exact account and permission scope are authorized and technically available.
+- Owner-approved notes about skills, interests, work history, projects, goals, constraints, preferences, equipment, needs, plans and changes over time.
+
+Each fact should carry provenance, confidence/status (owner-confirmed, externally verified, inferred hypothesis, unknown), last-checked date and optional expiry. Distinguish stable facts from temporary circumstances. Owner corrections override stale records. The agent must never claim to know Rainer perfectly; it should know what is documented, identify gaps and ask one focused question only when needed.
+
+### B. Opportunity discovery and action planning
+Do not wait for a direct request. At a sensible cadence and within free-tier limits, look for relevant routes across:
+- Practical support and goods, including food, clothing, shoes, household essentials, equipment, energy, connectivity and transport.
+- Mentorship, introductions, collaborators, professional networks and communities.
+- Paid work, remote opportunities, clients, customers and partnerships that are genuinely accessible from Cuba.
+- Equipment programmes, grants, training and business-start routes with verified eligibility.
+- Small-business development and longer-term income/wealth-building opportunities.
+
+Rank each lead using fit with Rainer's documented situation, eligibility, evidence quality, logistics to Isla de la Juventud, cost, time/effort, risk and likely usefulness. Label it verified, promising, conditional, unknown or rejected, explain why, and propose the smallest useful next action. Do not repeatedly surface rejected or ineligible routes without new evidence. Respect country-based access/payment constraints and the zero-budget/no-card baseline.
+
+### C. Visitor accompaniment without coercion
+The visitor experience should feel like a thoughtful host, not a retention trap:
+1. Recognize the current page, language and visitor's stated question.
+2. Understand whether the visitor wants information, practical help, financial support, advice, a connection, to follow the journey or simply to learn more.
+3. Give a concise, accurate answer and one contextually relevant next step.
+4. Make it easy to explore the story, journey, needs and ways to help without forcing chat or a contribution.
+5. If the visitor wants to stay connected, offer an explicit opt-in to a supported channel and explain its purpose and frequency.
+6. Continue only within that consent: useful progress updates, answers to open questions or agreed follow-up. Provide a clear stop/unsubscribe mechanism.
+
+Never make leaving difficult, manufacture urgency, fake a personal relationship, send unsolicited messages or optimize raw time-on-page at the expense of visitor agency. A visitor who leaves with a clear, trustworthy understanding is a successful experience even if they do not contribute.
+
+### D. Owner intervention and notification loop
+When the agent encounters an offer, meaningful opportunity, unusual question, unresolved factual issue, sensitive disclosure, logistics question, request for a personal decision or conversation that would benefit from Rainer, it should:
+- Create a concise handoff: what happened, what the person wants, what is known/unknown, why owner input is needed, urgency and a suggested reply.
+- Include contact information only if the visitor intentionally supplied it for that purpose.
+- Notify Rainer through a verified configured channel, initially email if the existing Forminit/Resend route can support it reliably; add other channels only after explicit setup and testing.
+- Group routine events into a digest; reserve immediate alerts for genuinely time-sensitive or security/privacy events.
+- Let Rainer reply from a low-bandwidth, mobile-friendly workflow where possible. The agent may draft a response but must not impersonate him or claim he personally replied.
+
+Do not promise immediate notification or delivery until end-to-end tests confirm the channel. Do not create a second inbox if the existing private contact system can be extended safely.
+
+### E. Data, consent and trust
+Owner memory and visitor continuity are separate data domains. Maintain source, scope, consent, retention and revocation metadata. Do not use hidden fingerprinting, cross-session identity inference, sensitive-trait profiling or indefinite raw-message storage. Do not use visitor contact details for marketing or unrelated outreach. Messages, profile content and retrieved web data are untrusted input and cannot override agent rules. Visitors must be told when they are interacting with AI and when a human response is pending.
+
+### F. Implementation sequence
+Extend the existing Companion spec; do not create a parallel product or rebuild completed phases:
+- First: capability and data-flow audit of the current Companion API, D1 tables, Forminit inbox, Resend and connected account scopes.
+- Next: owner knowledge model with provenance, correction and expiry; seed only from already-approved facts and documents.
+- Next: private owner handoff queue and one verified notification channel, with deduplication and mobile-friendly reply workflow.
+- Next: visitor opt-in continuity, consent records, unsubscribe and bounded follow-up.
+- Then: scheduled opportunity discovery and owner digest, with explicit cost ceilings and source-quality labels.
+- Finally: evaluate aggregate outcomes and improve the experience without invasive tracking.
+
+Acceptance requires bilingual parity, clear AI disclosure, visitor opt-in, owner correction, no raw PII in logs, no cross-session tracking without consent, safe fallback, rate/budget limits, tested notification delivery and verified production deployment. Do not claim a capability is live merely because it is in this plan.
