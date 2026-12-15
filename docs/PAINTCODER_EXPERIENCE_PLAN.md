@@ -1056,3 +1056,14 @@ Paintcoder's story must explain that the owner's difficulty is not simply a lack
 - Companion same-origin fix is deployed. It accepts matching Origin, or same-origin Referer when Origin is absent, or Sec-Fetch-Site=same-origin when both are absent; cross-origin requests remain rejected.
 - Do not equate deployment/CI with provider validity. A post-fix live free-text inference and provider counters are still unverified. Do not test a Preview URL because its D1 binding may be production. Under zero-budget constraints, do not use metered automation simply to create a test.
 - Next task remains a bounded operational Companion smoke test using a safe no-cost route; if that cannot be done without risking production data or metered spend, leave it pending and move to owner-only administration and remaining operational checks. Do not reimplement already-merged Companion code.
+
+
+## 33. Companion provider diagnosis checkpoint — 2026-12-15
+
+- The same-origin fix is deployed and two production browser-origin requests returned HTTP 200.
+- Aggregate production D1 counters show Groq=2 and Gemini=1 with 90-second cooldown entries. Provider attempts are proven; successful AI text is not.
+- PR #48's diagnostic patch was closed without merge.
+- A safer follow-up branch, `fix/companion-safe-provider-diagnostics`, adds provider/status/elapsed/hasText/exception-class diagnostics without logging prompts, IPs, response bodies, headers, secrets or stack traces.
+- The next sequence is QA → merge → confirm Cloudflare deployment → one simple and one complex public-UI request → inspect safe diagnostics and aggregate counters.
+- Do not change provider names, model names, cascade order, timeout or quotas until the failure class is known. Never POST to Worker Preview URLs.
+- Keep this as an operational diagnosis task; do not reopen completed Companion implementation work.
