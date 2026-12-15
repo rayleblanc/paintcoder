@@ -749,3 +749,10 @@ C0–C2 are closed. C3 is implementation-complete but operationally unverified. 
 - The website's primary positioning is building software and applications while working toward a more independent life. Do not use “vibecoder” as the homepage headline, SEO identity, Companion identity or general site positioning. That term is reserved for occasional social-media wording when it fits the post.
 - Keep the previously approved Leonardo concept illustrations on the English and Spanish homepages, including the computer/workstation, backup power station and solar-panel imagery. These are explicitly illustrative concepts, not claims of owned equipment.
 - The rejected tablet/designer visuals were a social-post and pin problem only. Do not generalize that rejection to approved website illustrations.
+
+
+## Social visual accuracy — correction (2026-12-15)
+
+- Never depict the owner as a graphic designer, digital artist, tablet user or tablet owner. His current software-development device is an Android phone. Do not use tablet/mockup imagery in social posts, Reels, Pins, thumbnails or promotional artwork.
+- Laptop/workstation, backup-power-station and solar-panel visuals remain approved as clearly illustrative future-needs concepts on the website. They must not be presented as equipment he currently owns. This website approval does not authorize unrelated tablet/design imagery in social media.
+- Keep the main story centered on building software and applications. “Vibecoder” is optional informal social wording only, not the website or project identity.
