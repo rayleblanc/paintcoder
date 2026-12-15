@@ -14,6 +14,10 @@
 - Rainer is 36 and lives in Nueva Gerona, Isla de la Juventud, Cuba.
 - He paints houses to support himself and teaches himself software development, often from an Android phone.
 - He has described limited electricity and slow internet; estimates can change and should not be dramatized.
+- He currently has no computer available for development and works mainly from an Android phone.
+- He faces additional country-specific barriers: some job platforms explicitly exclude Cuba, Stripe lists Cuba as a prohibited/high-risk jurisdiction, and Google's published availability lists exclude Cuba from some AI/developer services. Some websites may require a VPN to reach, but a VPN does not change provider eligibility, legal restrictions, payment verification or withdrawal rules.
+- Bvelt's domain was paid for by a cousin who also helped make an initial Stripe setup possible. That Stripe account is not Rainer's; he has no dashboard or settings access and cannot independently verify payments. Do not describe Stripe as a payment system he controls or can operate.
+- He is seeking compliant, independently accessible work and payment routes; do not recommend false location, borrowed identity or circumvention of provider rules.
 - The journey includes real work, learning, software projects, practical needs, meaningful updates and verified records of support.
 
 ## Practical needs
