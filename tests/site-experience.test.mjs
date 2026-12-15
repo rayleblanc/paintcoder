@@ -8,7 +8,7 @@ const pages = [
 ];
 
 function ids(html) {
-  return [...html.matchAll(/\\bid=["']([^"']+)["']/g)].map((match) => match[1]);
+  return [...html.matchAll(/id=["']([^"']+)["']/g)].map((match) => match[1]);
 }
 
 for (const page of pages) {
