@@ -75,3 +75,8 @@ html{scroll-behavior:smooth;scroll-padding-top:20px}body{background:var(--paper)
 .support-first .need-group>summary:focus-visible{outline:3px solid #245bff;outline-offset:-4px}
 .support-first .need-group .needs-grid{padding:0 14px 14px}
 @media(max-width:680px){.support-first .need-group>summary{min-height:58px;padding:14px 15px}.support-first .need-group-title{font-size:.92rem}.support-first .need-group-count{font-size:.7rem}.support-first .need-group .needs-grid{grid-template-columns:minmax(0,1fr);padding:0 10px 10px}}
+
+
+/* Shared story goal note, visible before the expandable story chapters. */
+.support-first .story-goal-note{max-width:76ch;margin:18px 0 22px;padding:15px 18px;border-left:4px solid #d9ff59;border-radius:0 14px 14px 0;background:#eaf0ff;color:#172747;font-size:.94rem;line-height:1.65}
+@media(max-width:680px){.support-first .story-goal-note{margin:14px 0 18px;padding:13px 14px;font-size:.88rem}}
