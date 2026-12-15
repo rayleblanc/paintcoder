@@ -425,3 +425,13 @@ This is the newest verified state at this checkpoint and supersedes section 12's
 8. **Discovery pilots:** at most two zero-cost experiments at once, with platform rules, audience fit, privacy risks, success criteria and stop criteria recorded.
 
 All other mission, audience, ethical psychology, Cuba access, zero-budget, bilingual parity, privacy and reopen rules in section 12 remain authoritative. Do not reopen completed work absent reproducible defects, changed facts, new evidence or explicit owner request.
+
+
+## 45. Organic donor acquisition research and first campaign — 2026-12-15
+
+- The first five-piece organic campaign was published after explicit owner approval: two photo posts on Facebook Page Things I Think and three image Pins on Pinterest account rainerblanco, board Paintcoder — Practical Help in Cuba. Exact platform IDs/URLs and the research-derived strategy are recorded in docs/SEO_GEO_DONOR_RESEARCH.md. The connector confirmed publication; do not claim impressions, clicks, saves, donors or conversions without analytics.
+- Pinterest Organic is now connected and has successfully published to board 677721512615894651. This supersedes the 2026-12-14 note that Pinterest was only an OAuth possibility. Facebook account 847820485088678 remains connected.
+- GoFundMe explicitly says it does not find donors for individual fundraisers; its tools support story creation, updates and sharing. Its Pro nonprofit acquisition report (July 2025–June 2026) found organic social was a leading source of first-time donors in its measured sample. This is directional nonprofit evidence, not a Paintcoder forecast. The practical lesson is to build useful organic distribution and supporter-led sharing before considering paid promotion.
+- FundRazr's one-click sharing and dated progress updates are transferable patterns; donation feeds, progress bars, donor counts and milestones are not to be copied unless supported by verified received contributions. GlobalGiving is not an individual application route: it vets nonprofit partners and explicitly does not fund individuals or for-profit businesses.
+- Daily publishing automation Publicar Paintcoder cada noche is active, configured for two Facebook posts and three Pinterest Pins per run; its run history had no recorded execution at the last check. Verify future runs and avoid duplicate posts. Recheck actual account and automation state before claiming results.
+- Keep organic-only distribution, authentic owner photographs, natural search language, no scraped contacts, no unsolicited mass outreach, no paid boosts and no invented social proof. Diaspora is one possible audience among many; do not assume family support or financial capacity based on nationality.
