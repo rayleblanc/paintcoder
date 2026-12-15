@@ -187,8 +187,8 @@ test('bilingual homepage hero communicates independent work, small-business inte
   assert.match(es, /Nadie tiene la obligación de resolverme la vida/i);
   assert.doesNotMatch(en, /A PERSONAL APPEAL/);
   assert.doesNotMatch(es, /UNA PETICIÓN PERSONAL/);
-  assert.match(en, /https:\/\/www\\.instagram\\.com\\/paint_coder\\//);
-  assert.match(es, /https:\/\/www\\.instagram\\.com\\/paint_coder\\//);
+  assert.ok(en.includes('https://www.instagram.com/paint_coder/'));
+  assert.ok(es.includes('https://www.instagram.com/paint_coder/'));
 });
 
 
