@@ -169,7 +169,7 @@ test('bilingual practical explainers are interactive without JavaScript and avoi
   assert.match(en, /Build a workable computer setup/);
   assert.match(es, /Crear un entorno viable para desarrollar software/);
   assert.match(en, /Compatible solar/);
-  assert.match(es, /Panel solar compatible/);
+  assert.match(es, /carga solar compatible/);
 });
 
 test('bilingual homepage hero communicates independent work, small-business intent and voluntary participation', () => {
