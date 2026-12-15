@@ -975,3 +975,25 @@ This is an internal opportunity screen, not an endorsement list or public partne
 6. Research one additional category next: independent newsletters, diaspora media and creator publications that accept first-person stories without requiring a charity registration. No paid placement.
 
 This research changes the opportunity ranking but does not create any partnership, eligibility, donor, referral or shipment. All contact and applications require owner approval.
+
+
+## 28. Media kit draft and contact autonomy checkpoint — 2026-12-15
+
+### Media kit
+- Created docs/PAINTCODER_MEDIA_KIT_DRAFT.md on main (e05504a68bae28458b2ab68ad4ca3898696bbfca).
+- Internal draft includes EN/ES short share copy, longer editorial introductions, practical support options, suggested story angles, facts/limitations, photo permissions and owner review checklist.
+- It is not a public page and has not been approved for external distribution. Do not send pitches, DMs, posts or applications until the owner approves the exact wording, context and assets.
+- The draft avoids dental/medical specifics, charity status claims, fabricated results, donor counts, and promises of a house, employment or income.
+
+### Contact and autonomy evidence
+- Forminit currently has one active V1 public form, Paintcoder Contact (ujh1gi1e8xa), with no file uploads and no allowed-domain restriction.
+- In the last 7 days, Forminit reports zero form-health errors/warnings. The only submission is a QA test ("Hola"), marked cancelled; it is not a real inquiry.
+- The email notification for that test was successfully delivered to the owner's Gmail address. No visitor-facing auto-acknowledgement or automatic personal reply is evidenced in the available activity logs; the form reports a workflow but no workflow runs.
+- The Companion now handles grounded bilingual FAQs and ways-to-participate routing. The contact form remains the path for personal questions and specific offers; Rainer reads messages personally and replies when connection and time permit.
+- Do not promise an immediate reply or create a second inbox. Do not auto-send an AI reply as if it came from Rainer.
+- Follow-up hypothesis: if real inquiries begin arriving, test a simple factual receipt acknowledgement and one compact owner digest using the existing no-cost workflow if supported. First inspect current workflow configuration and free-tier limits. Keep sensitive, personal, financial, health and high-value matters for owner review.
+- The form's allowed_domains list is currently empty. Consider restricting it to the canonical Paintcoder host only after verifying all legitimate submission origins and obtaining owner approval; do not change this live setting without approval.
+
+### Next practical step
+- Owner reviews the media kit draft and chooses approved photos/wording. Until then, keep distribution internal.
+- Continue to measure qualified offers and completed support rather than page views or inbox volume.
