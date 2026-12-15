@@ -39,5 +39,11 @@
       "preview_database_id": "7cb82445-9cb8-40e0-989a-b53ff21c08cd",
       "migrations_dir": "migrations"
     }
-  ]
+  ],
+  "ai": {
+    "binding": "AI"
+  },
+  "vars": {
+    "COMPANION_ENABLED": "true"
+  }
 }

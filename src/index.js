@@ -1,4 +1,5 @@
 import { matchCompanionIntent, buildCompanionResponse } from './companion-core.mjs';
+import { generateCompanionAnswer } from './companion-ai.mjs';
 const JSON_HEADERS = { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' };
 const MAX_IMAGE_BYTES = 1800000;
 const SESSION_SECONDS = 12 * 60 * 60;
@@ -331,6 +332,10 @@ async function companionApi(request, env) {
     var knowledge = await knowledgeResponse.json();
     if (!knowledge || !knowledge.faq_intents || !knowledge.answers) throw new Error('Knowledge asset invalid');
     var intent = matchCompanionIntent(message, knowledge.faq_intents);
+    if (!intent) {
+      var aiResult = await generateCompanionAnswer(env, message, locale, knowledge);
+      if (aiResult) return json({ ok: true, reply: aiResult.reply, intent: 'ai', actions: [], degraded: false, provider: aiResult.provider });
+    }
     var result = buildCompanionResponse(intent, locale, knowledge);
     return json({ ok: true, reply: result.reply, intent: result.intent, actions: result.actions, degraded: !intent });
   } catch (_) {
