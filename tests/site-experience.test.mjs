@@ -149,3 +149,20 @@ test('editing a story preserves, reorders and removes existing photos without re
   assert.match(worker, /DELETE FROM post_images WHERE id = \? AND post_id = \?/);
   assert.match(worker, /imageManifest\.length > 4/);
 });
+
+
+test('bilingual practical explainers are interactive without JavaScript and avoid outcome promises', () => {
+  const en = readFileSync('index.html', 'utf8');
+  const es = readFileSync('es/index.html', 'utf8');
+  for (const html of [en, es]) {
+    assert.equal((html.match(/class="need-explainer"/g) || []).length, 2);
+    assert.equal((html.match(/<details class="need-explainer">/g) || []).length, 2);
+    assert.match(html, /illustrative|ejemplos explicativos/i);
+    assert.match(html, /do not guarantee|No garantizan/i);
+    assert.match(html, /contact me before|Escríbeme antes/i);
+  }
+  assert.match(en, /Build a more practical software-work setup/);
+  assert.match(es, /Crear un entorno más práctico para desarrollar software/);
+  assert.match(en, /Compatible solar/);
+  assert.match(es, /Panel solar compatible/);
+});
