@@ -72,7 +72,7 @@ test("public knowledge has bilingual answers and exact wallet networks", () => {
   assert.ok(knowledge.faq_intents.access.includes("online stores"));
   assert.match(knowledge.answers.en.access, /online stores may also restrict checkout/i);
   assert.match(knowledge.answers.en.access, /cannot change eligibility/i);
-  assert.match(knowledge.answers.en.access, /no dashboard or payment visibility/i);
+  assert.match(knowledge.answers.en.access, /no account dashboard or payment visibility/i);
   assert.match(knowledge.answers.es.access, /no cambia elegibilidad/i);
 });
 
