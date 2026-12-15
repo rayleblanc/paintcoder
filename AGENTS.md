@@ -202,3 +202,12 @@ The Forminit form `Paintcoder Contact` (`ujh1gi1e8xa`) is active/public/V1. The 
 Important correction: a form may support a sender/email field in general, but that does not mean a particular submission contains a usable email address. Inspect each submission's actual fields before creating any reply. If a valid address exists, Gmail may prepare a draft for owner review; never infer a recipient or auto-send. If there is no address, leave the conversation in Forminit and do not fabricate a response channel.
 
 Forminit currently supplies private inbox listing/detail, read/star flags, statuses (`open`, `in_progress`, `done`, `cancelled`) and internal notes. It does not provide a direct reply action. There is no Paintcoder owner-facing inbox UI or automatic reply flow implemented. Keep the private inbox workflow separate from Bvelt customer systems. The detailed operating boundary is in `docs/PAINTCODER_EXPERIENCE_PLAN.md` §9B.
+
+
+## 9D. Paintcoder production logs and route fix — 2026-12-15
+
+Latest Cloudflare Observability review used the exact production host `paintcoder.raybg.workers.dev` and a 24-hour UTC window. Production: 147 events (104 HTTP 200, 43 HTTP 404), with no production-host 401/500 or CPU-exceeded/canceled outcomes. Most 404s were missing favicon requests (17), automated challenge/Bing verification probes (17 combined), and four Spanish journal alias requests; five other one-off probes were not published routes. The existing `es/novedades.html` page and `wall.html` page are the intended targets.
+
+Account-wide telemetry also contained preview traffic: 32 CPU-exceeded and 2 canceled media requests on preview hosts. Keep those separate from production; do not report them as production failures. The 147 production requests are not 147 people. Country and user-agent signals are not enough to prove unique humans, owner traffic, or ChatGPT attribution.
+
+PR fix: serve `/favicon.ico` from `/assets/favicon.svg`, explicitly serve `/wall` from `/wall.html` and `/es/novedades` from `/es/novedades.html`, and include the aliases in `assets.run_worker_first`. Tests cover the route mapping. Verify CI, merge to main, and confirm the Cloudflare deployment and active version before declaring complete.
