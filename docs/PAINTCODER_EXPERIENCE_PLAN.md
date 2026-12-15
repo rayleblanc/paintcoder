@@ -743,3 +743,14 @@ Do not assume every contribution must be shipped internationally. A supporter ma
 - Ask owner for exact Inter6 URL/app name; do not guess.
 - Confirm the target phone number and suitable data plan privately before any recharge.
 - Before showing a new campaign progress bar or increasing the target, prepare an itemized and owner-approved budget. Keep in-kind and cash totals separate.
+
+
+## Public support expansion release — 2026-12-15 UTC
+
+- Commit `076a33eb22aaba85b1d01143313ea75b36ec3188` updated English and Spanish ways-to-help pages with a prominent any-help-welcome section: food, groceries, clothing, shoes, mobile data/Nauta, router, desktop PC, laptop, monitor, RAM, SSD/HDD, peripherals, tools, advice, introductions, criticism, questions and sharing.
+- Added a local direct-purchase model and an independent El Padrino Combos listing for Nueva Gerona, clearly labelled as unendorsed and requiring confirmation of seller identity, stock, payment, delivery and receipt.
+- Added live links to Fonoma, Ogbesa and Ding for top-ups; evergreen page copy avoids hard-coding expiring promotions. Inter6 could not be reliably identified; owner must provide the exact app/site link before it is added.
+- QA #182 passed all steps: Worker/browser syntax, deterministic Companion tests, Wrangler validation, isolated local-D1 HTTP smoke tests and non-deploy Worker/static-asset build. IndexNow #26 succeeded. No open PRs.
+- Cloudflare Build `ed681c2a-c570-46ff-b868-b66c39f5573d` succeeded; deployment `a0a3971b-20a0-4803-8c1f-adb66ba4fb2d` serves Worker version `5f27b029-52c9-4687-a33e-73012c4e0724` at 100%.
+- Live production fetches confirmed the new expanded support section in both language pages. The top hero sentence still needed matching copy at the time of this record; the follow-up commit will align it.
+- No local seller or top-up provider was contacted and no payment was made. Health/dental specifics remain unpublished pending approval of exact wording.
