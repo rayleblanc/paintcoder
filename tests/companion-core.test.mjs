@@ -4,7 +4,7 @@ import { readFileSync } from "node:fs";
 import { matchCompanionIntent, normalizeCompanionText, buildCompanionResponse } from "../src/companion-core.mjs";
 
 const intents = {
-  access: ["vpn", "stripe", "upwork", "restricciones", "bloqueado"],
+  access: ["vpn", "stripe", "upwork", "firebase", "restricciones", "bloqueado"],
   story: ["who", "story", "historia", "quién"],
   needs: ["laptop", "power", "necesidades"],
   shipping: ["shipping", "battery", "envío", "aduana"],
