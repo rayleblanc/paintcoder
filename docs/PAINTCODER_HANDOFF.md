@@ -562,5 +562,5 @@ Research objective: make it possible for a supporter to purchase food/essentials
 - The story must communicate agency: Rainer keeps learning and building with available resources and seeks lawful, sustainable routes to turn that work into income.
 
 ### Updated surfaces
-- Bilingual homepage story, Companion knowledge, `llms.txt`, media-kit draft and editorial mission updated in this branch.
+- Bilingual homepage story, Companion knowledge, `llms.txt`, media-kit draft and editorial mission updated in this branch. Online-store checkout/card/delivery restrictions are explicitly included; Cloudflare/Firebase are described as product-specific rather than universally blocked.
 - Next: add deterministic Companion tests for VPN/Stripe/Upwork access questions; verify current public pages and AI Companion response in production after merge/deploy.
