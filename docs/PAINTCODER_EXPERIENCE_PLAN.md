@@ -1301,3 +1301,30 @@ A short-lived homepage message may surface a genuinely time-bound personal need 
 - Cloudflare build `35faecc8-b197-44b0-8e97-b0aa8e4c4c7f` succeeded. Deployment `dd064008-c380-4ddd-9269-06564b6d90aa` assigns Worker version `8c1d981e-b48d-4d05-b250-50f169acde39` 100% traffic.
 - Live English and Spanish homepages and the help page return HTTP 200. Both homepages contain the corrected no-computer fact, Cuba locator map and responsive story visuals; static live checks found no stale HP ownership claim. The owner-evidence API returns 401 without authentication.
 - Remaining non-blockers: real Android visual acceptance and an independent visitor contact-form submission. Do not claim either is complete. C9's automated external opportunity research/digest is also a future enhancement; current shipped scope is bilingual opportunity triage and owner review.
+
+
+## 61. Home ownership and family independence — 2026-12-15
+
+The home goal is a core part of the personal story: Rainer wants to own a modest, independent home where he can build a family. He is 36 and currently lives with his mother. He respects her home, but does not want to start a life with a partner and children in someone else's house. He wants privacy, independence and a stable foundation before beginning that stage.
+
+The economic context should be explained without exaggeration:
+- US median existing-home price (November 2026): about US$409,400.
+- Canadian national average home price (November 2026): about C$662,124.
+- Rainer's owner-reported local working estimate for a good independent three-bedroom home on Isla de la Juventud: about US$7,000–$10,000; a particularly good property could be near US$20,000.
+- The US and Canadian figures are different national measures and currencies, not minimum prices or directly comparable statistics. They illustrate the broad cost difference, not a universal rule that every home elsewhere costs more than US$100,000.
+- Public listing evidence for Isla de la Juventud is too sparse to claim an official local median. The owner's estimate must be labelled as such; condition, location, legal title/documentation and utilities materially affect a home's value.
+
+This is a long-term independence goal, not a separate fundraising campaign or a request for one person to buy the entire home. The intended path is through Rainer's own work, more stable income and opportunities. Any support is voluntary and incremental. Do not claim that current donations are earmarked for housing, invent a target or add a progress bar without a separate transparent budget and explicit owner approval.
+
+Public experience acceptance criteria:
+- English and Spanish explain the personal reason for wanting an independent home before starting a family.
+- The story distinguishes the owner's local price estimate from national statistics and clearly labels its uncertainty.
+- The copy explicitly says that no single supporter is expected to fund the whole house.
+- The home remains a long-term goal, separate from today's practical support priorities and verified contributions.
+- The Companion can answer questions about the goal without promising a house, income or family outcome.
+
+Sources checked 2026-12-15:
+- US median existing-home price: https://fred.stlouisfed.org/series/HOSMEDUSM052N
+- Canadian average home price: https://www.crea.ca/media-hub/news/canadian-home-sales-and-prices-soften-in-november/
+- Cuba asking-price dataset and Isla de la Juventud sample limitation: https://cubahabitat.com/en/market-data
+- Isla de la Juventud public listings: https://www.cubisima.com/casas/anuncios/isla-de-la-juventud

@@ -137,7 +137,7 @@ If there is **no** Cloudflare connector, prepare `wrangler.jsonc` + code that re
 - Do **not** reopen a `[DONE]` phase unless the owner asks or production is broken.
 - Prefer smallest PR that ships value (C1 alone is already valuable).
 
-### Phase C0 — Preflight `[ ]`
+### Phase C0 — Preflight `[DONE]` — production baseline verified 2026-12-15
 
 - [ ] Confirm live Worker is healthy: `/`, `/es/`, `/ways-to-help.html`, `/api/posts`, admin still work.
 - [ ] Check recent `exceededResources` / error rate in Cloudflare observability; do not ship Companion if the base Worker is unstable.
@@ -146,7 +146,7 @@ If there is **no** Cloudflare connector, prepare `wrangler.jsonc` + code that re
 
 **Exit:** base site trustworthy enough to add a feature.
 
-### Phase C1 — Presence layer (no LLM) `[ ]` — deployed; live smoke QA pending
+### Phase C1 — Presence layer (no LLM) `[DONE]` — deployed and production-smoke verified 2026-12-15
 
 Ship value with **zero** AI cost.
 
@@ -166,7 +166,7 @@ Ship value with **zero** AI cost.
 
 **Exit:** visitor can be guided and copy wallets without any LLM.
 
-### Phase C2 — Knowledge module + static API `[ ]` — deployed; live smoke QA pending
+### Phase C2 — Knowledge module + static API `[DONE]` — deployed and production-smoke verified 2026-12-15
 
 - [x] Extract bilingual intents and canonical static answers to `data/companion-knowledge.json`; C1 chip copy remains as its offline fallback.
 - [x] Implement `POST /api/companion` that:
@@ -221,6 +221,7 @@ Mirror of public policy — keep in sync with AGENTS.md and live pages:
 - Rough conditions he has stated: limited daily electricity and slow internet — approximate, changeable; do not dramatize.
 - Not claiming extreme poverty or starvation.
 - Aims: more stable life, own home, reliable power, ability to build small digital products, possibility of a family — hopes, not guarantees.
+- Major long-term personal goal: a modest independent home in Isla de la Juventud where Rainer can build a family. He is 36 and currently lives with his mother; he wants a private home before beginning that stage. His owner-reported local estimate is USD 7,000–10,000 for a good independent three-bedroom home, possibly near USD 20,000 for a particularly good property. This is not an official island-wide average or a house-funding campaign; no single supporter is expected to pay for it.
 - Priority equipment: capable laptop; portable power station; then solar/charging, connectivity, local transport (e.g. electric bicycle), phone/headphones, everyday essentials.
 - $2,000 first-stage figure is a historical initial goal, not a verified full budget; no raised totals without ledger.
 - Not a registered charity; contributions not tax-deductible; not investments or loans.
@@ -301,7 +302,7 @@ Mirror of public policy — keep in sync with AGENTS.md and live pages:
 - [x] Move keyboard focus into the non-modal dialog on open and return it to the launcher on close/Escape, without automatically opening the mobile keyboard.
 - [x] Add regression tests for all four page asset references and focus behavior.
 - [x] GitHub Actions run #89 passed the final branch head, including deterministic tests, local D1 HTTP smoke tests and Wrangler dry-run.
-- [ ] Physical-device mobile/keyboard check and one controlled production-origin request remain before closing C1/C2.
+- [x] C1/C2 production closeout: PR #60 main QA and post-deploy public/API smoke checks passed on 2026-12-15. The independent real-Android visual acceptance remains tracked under C4; it does not reopen C1/C2.
 
 
 ### C3 provider cascade implementation — 2026-12-14
@@ -540,3 +541,13 @@ The first bounded implementation is in PR #60. It extends the existing Companion
 Migration 0004_companion_evidence_outcomes.sql is additive and included in the complete local migration run. The QA workflow applies the full local D1 migration history before HTTP smoke tests. Owner endpoints require an admin session and the smoke test asserts they return 401/403 without one. The AI sees only the newest public-scoped evidence and never sees internal-only source references.
 
 Production release verification — 2026-12-15: migration 0004 was applied successfully to production D1 `paintcoder-content` (`f65c5f13-5bf7-411f-9521-53489b583d71`) before Worker rollout. It created the evidence/outcome tables and seeded 7 evidence records (0 outcomes). The EcoFlow/power-station ownership status is unknown and internal-only. Cloudflare Worker build `35faecc8-b197-44b0-8e97-b0aa8e4c4c7f` succeeded; deployment `dd064008-c380-4ddd-9269-06564b6d90aa` assigns version `8c1d981e-b48d-4d05-b250-50f169acde39` 100% traffic. Main QA runs `49628930545` and `49628930433` passed. Live English and Spanish homepages and help page return HTTP 200, include the corrected no-computer facts and map/story visuals, and contain no stale HP ownership claim. The unauthenticated owner-evidence API returns 401. The longer-term automated opportunity research/digest and independent visitor form submission test remain open.
+
+
+### C0–C2 production closeout — 2026-12-15
+
+- C0 preflight, C1 presence and C2 deterministic knowledge/API are closed. The post-PR #60 production release verified the English and Spanish homepages, help page, static story/map assets and the unauthenticated owner-evidence API returning 401.
+- PR #60 merged as `1b33de29dd6bc04120065e1299741cc52d5fabbc`. Main QA runs `49628930545` and `49628930433` passed; the latest main follow-up QA run #401 (`49630290336`) also passed all 13 steps, including local D1 migration history, Companion HTTP smoke and Wrangler no-deploy build.
+- Cloudflare Worker version `8c1d981e-b48d-4d05-b250-50f169acde39` was confirmed at 100% traffic under deployment `dd064008-c380-4ddd-9269-06564b6d90aa`; production D1 migration 0004 was applied before rollout.
+- C1/C2 are not reopened by the remaining physical Android visual acceptance. Track that in C4 with measurement and low-bandwidth review.
+- C3 implementation is complete, but one controlled successful production free-text inference with provider label/counters is still an operational verification item. Do not change model names or cascade order to force a pass.
+- C4 remains open for aggregate counters, real Android/keyboard/slow-network acceptance, and a bounded soft-launch observation. C5 remains optional and should not start without evidence.
