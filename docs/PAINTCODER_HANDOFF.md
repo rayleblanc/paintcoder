@@ -443,3 +443,41 @@ Research-only shortlist; no pitch, email, form or outreach has been sent.
 3. Re-run Search Console with exact date coverage and page/query dimensions; compare social links/referrals only where measured.
 4. Continue the itemized needs inventory and budget without fabricated prices: food, clothing, shoes, connectivity, electricity, equipment, local transport and housing/stability. For every item, mark compatibility, local availability, price source/date, delivery route and unknowns.
 5. Inspect Companion/admin production behavior and Forminit workflow configuration only through available read-only evidence; current Forminit connector exposes activity/inbox but no workflow editor, and there are no workflow runs. Do not create another inbox or auto-reply as the owner.
+
+## 35. Direct-purchase routes for everyday needs in Isla de la Juventud — 2026-12-15
+
+Research objective: make it possible for a supporter to purchase food/essentials or local goods directly, rather than requiring every form of help to be a cash transfer. These are leads, not partnerships or endorsements; stock, prices, payment acceptance and last-mile delivery must be reconfirmed before any public recommendation or purchase.
+
+### Strongest international direct-purchase route: Supermarket23
+- Official help center says it delivers to Isla de la Juventud within a maximum of 1 day after order approval.
+- Published delivery fee for Isla de la Juventud: USD 7.52, paid at checkout with the order; recipient should not pay on delivery. Delivery window is 08:00–20:00, Monday–Sunday.
+- Published payment methods: Visa and Mastercard (USD/EUR/CAD card currencies) and gift cards of USD 50, 100 or 150. Its help page says gift cards can be shared with family/friends in Cuba so they can make their own purchases.
+- This is currently the clearest route found for a supporter outside Cuba to buy goods directly for delivery to the owner, subject to live checkout confirming the Nueva Gerona address and current stock. No order or gift card has been purchased.
+- Official delivery zones: https://help.supermarket23.com/hc/en-us/articles/27257655367195-Delivery-Zones-and-Times
+- Official fees: https://help.supermarket23.com/hc/en-us/articles/27257710954139-Shipping-Hours-and-Costs
+- Official payment methods: https://help.supermarket23.com/hc/en-us/articles/27256721082395-Payment-Options
+- Store: https://www.supermarket23.com/
+
+### Local direct-purchase leads
+- ISLA EXPRESS (Tiendly): local Isla de la Juventud shop with 47 products; its catalog currently shows food, hygiene and household essentials, e.g. a basic combo listed at USD 65 with pantry goods, eggs, chicken, oil, detergent and soap. Public profile lists payment as cash USD only, phone/WhatsApp +53 5 9498662 and 59544359, and no reviews yet. It advertises delivery to the recipient's door, but the delivery fee and exact coverage/checkout method are not stated clearly. Good candidate for a local trusted-person purchase; not a confirmed remote payment route.
+  - Store: https://www.tiendly.link/islaexpress
+  - Example combo: https://islaexpress.tiendly.link/p/combo-basico
+- Universal Boutique (Tiendly): Nueva Gerona shop listing 50 products in 7 categories, including 3 clothing/footwear listings, plus food, appliances, bicycles and furniture. Contact +53 5 5799908; WhatsApp ordering is advertised. No reviews are present and payment/delivery terms for a specific item are not confirmed. Possible route for clothing/shoes after confirming exact sizes, item, stock, delivery and payment with the seller.
+  - Store: https://www.tiendly.link/universalboutique
+- Imperio S.A: online menu at Vía sin nombre, Nueva Gerona, says it delivers across Isla de la Juventud, with delivery potentially up to 24 hours. Menu shows prices for food, grains, cleaning and other goods. Payment terms are not stated in the inspected pages, and some product descriptions are inconsistent with product names; require direct confirmation of item, stock, final total and payment method before any purchase.
+  - Store: https://imperio-shop.ola.click/
+- El Mercadillo: local grocery/bodegón at Calle 49 entre 32 y 34, #3219, Nueva Gerona. Its listing says home delivery and pickup are available, and shows seven reviews averaging 5.0. Phone/WhatsApp +53 5 5814583. Useful local fallback; international payment is not documented.
+  - Listing: https://elyerromenu.com/b/el-mercadillo/info
+- Supermarket23 is currently the better-supported international route for food/essentials. For clothing/footwear, Universal Boutique is a local lead but not yet a verified purchasing route.
+
+### Exclusions and cautions
+- YALA's official FAQ explicitly excludes Isla de la Juventud from its clothing delivery area; do not recommend it for this user.
+  - https://yala-tienda.com/faqs/
+- Do not recommend EnviosCuba as active; it stopped taking new orders in June 2026, as reported by AP.
+  - https://apnews.com/article/eeeefe6e886f9d113de06507425fbfee
+- Do not publish a direct-buy link on Paintcoder as an official partner, affiliate or guaranteed delivery route. A supporter should confirm checkout eligibility and contact the owner before purchasing.
+- Do not expose the owner's private address in public. Provide delivery address only privately to a verified seller after owner approval.
+- Do not collect or store supporter card details, identity documents, or sensitive payment information.
+
+### Next step
+- Build a private itemized essentials shortlist: food/household first (possible direct order through Supermarket23), then clothing/shoes through a local seller after confirming sizes and stock, followed by internet/data and power/equipment. Record current product link, price/date, delivery fee, payment method, stock status and owner-confirmed compatibility. No public price target until this list is verified.
