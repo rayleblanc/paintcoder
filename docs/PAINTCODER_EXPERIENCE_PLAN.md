@@ -801,3 +801,125 @@ Do not assume every contribution must be shipped internationally. A supporter ma
 ### Next bounded action
 
 Recheck the GSC page-indexing report after its processing window. In parallel, prepare an owner-confirmed, itemized equipment and delivery budget before retaining or changing the public $2,000 planning figure or adding any fundraising progress indicator. Keep cash, goods received, services delivered and pending offers separate. Do not publish exact dental details without approval.
+
+
+## 26. Universal-life story, autonomous hospitality and unconventional reach — 2026-12-15
+
+### Owner's clarified direction
+Paintcoder should communicate an ordinary, universal human aspiration: a stable home, family, food, clothing, health, useful work, dignity and the ability to live decently. The campaign should not frame this as exceptional, portray the owner as an object of pity, or imply that donors are rescuing him. The owner chose a collaborative route toward goals many people share. Paintcoder should invite people to participate in that effort in whatever form is useful and voluntary.
+
+The owner explicitly asks for broad, creative experimentation and non-standard uses of technology, APIs, AI and platforms. Do not assume a tool's only useful role is its conventional marketing category. Evaluate each opportunity by audience relevance, zero-cost feasibility, reliability, privacy, maintenance burden and measurable outcomes. This is permission to explore and design; it is not permission to publish personal disclosures, send outreach, spend money, make purchases or speak as the owner without approval.
+
+### Core narrative architecture
+Use a three-layer message, consistently in EN/ES:
+1. **Universal aspiration:** a home, family, stability, health, meaningful work and dignity are ordinary human goals.
+2. **Personal reality:** one real person in Nueva Gerona is trying to build those conditions while painting houses, teaching himself software and developing practical projects. Include only owner-approved, current facts; no dramatization.
+3. **Invitation:** people can help accelerate the journey through money, food, clothing, shoes, connectivity, equipment, power, health services, expertise, introductions, opportunities, questions or sharing. No contribution is too small, and no visitor is expected to help.
+
+The story should communicate both agency and openness: the owner is actively working toward the goal; other people may choose to participate. Do not promise that any contribution will guarantee a house, family, employment, income or a complete life transformation.
+
+### Visitor experience: make the story discoverable without trapping anyone
+Design the page as a short, self-directed journey:
+- **First screen:** immediately establish the person, the universal goal and the invitation. A visitor should understand the purpose within roughly 10–20 seconds without scrolling through a wall of text.
+- **Story preview:** a concise first-person narrative and one authentic, owner-approved visual; avoid stock imagery that could be mistaken for the owner's life.
+- **Why this matters:** connect each need to a capability or ordinary-life outcome (e.g. reliable laptop + power enables sustained learning/work; food and shoes support daily life; dental care supports health and confidence, only at the approved disclosure level).
+- **Explore by interest:** let visitors choose a natural path—understand the story, see practical needs, offer an item/service, contribute financially, share, or ask a question. This should be a lightweight navigation aid, not a long intake form.
+- **Proof and progress:** show dated, meaningful updates and clearly label planned, owner-reported, verified, received and unknown. Use authentic photos only with approval.
+- **Clear next step:** one contextually relevant action at a time, while keeping other routes discoverable.
+- **Respectful exit:** no forced chat, exit-intent traps, modal obstruction, guilt copy, fake urgency or artificial scarcity. Visitors should leave with an accurate understanding even if they do nothing.
+
+A useful design hypothesis is a 30-second story: the hero and first visible section should answer who, what, why, and how to participate; deeper chapters provide detail for interested visitors. Test comprehension and meaningful actions, not scroll depth alone.
+
+### Autonomous hospitality with a human owner
+The owner wants personal replies because they build trust, but his electricity, bandwidth, device and time constraints make continuous availability unrealistic. Build a human-led, automation-supported model:
+- Deterministic bilingual answers for stable FAQs, needs, payment networks, logistics caveats and contact routes; these should work without AI.
+- AI may classify topic/urgency, retrieve only approved facts, translate, summarize, draft a concise reply, identify missing information, detect spam and prepare a daily/periodic digest.
+- AI may answer low-risk factual questions only when grounded in current approved knowledge and with a clear route to contact the owner.
+- Personal, financial, medical, shipping, high-value purchase, unusual or emotionally sensitive conversations should be queued for the owner. Never invent the owner's personal opinion or send a message pretending to be him.
+- Preserve the existing single private contact inbox (Forminit) unless a measured need justifies a change. Avoid creating multiple inboxes or requiring the owner to monitor many platforms.
+- Batch notifications and provide compact summaries that can be read on Android during short connectivity/power windows. Avoid repeated real-time notifications.
+- Give visitors honest expectations: the owner may reply personally when connection and time permit; do not promise instant replies or 24/7 availability.
+- No raw message logging, visitor profiling, persistent persuasion profiles or exposing private contact details. Keep rate limits, spend caps, static fallback and owner kill-switch.
+- Human reply remains a high-value option, not a bottleneck for routine navigation and basic questions.
+
+### Unconventional technology and platform roles to investigate
+These are hypotheses, not approved implementations or proven growth channels. Validate one or two at a time.
+
+**A. Make the site legible to machines so humans can discover it**
+- Strengthen Open Graph/social preview metadata, canonical/hreflang, JSON-LD Person/BlogPosting/Article where accurate, sitemap, robots, RSS/Atom feed and IndexNow.
+- Offer a small, public, cacheable, machine-readable summary of approved story facts and current support categories for search engines, accessibility tools and AI assistants. Never expose private messages, donor data, home address, admin endpoints or unverified facts.
+- Use a public changelog/progress feed that other sites or newsletters can cite. Only verified updates are promoted as completed outcomes.
+- Explore web mentions and link citations from relevant communities/resources; no paid link schemes or reciprocal spam.
+
+**B. Turn one useful artifact into many native formats**
+- One approved factual update can become: a short web story, EN/ES version, RSS item, plain-text email/share excerpt, social caption, image card, creator/media brief and a compact AI-readable summary.
+- AI should transform and translate an approved source, not invent new claims. Owner reviews sensitive/personal wording and all external posts.
+- Canva can create editable, low-weight social/share assets; use text-first variants for slow connections.
+
+**C. Use platforms as discovery infrastructure, not just social feeds**
+- Search engines and AI answer surfaces: publish useful original answers tied to real questions and cite primary sources.
+- Reddit/forums: contribute useful answers where rules permit; disclose the personal project; no link dropping or mass promotion.
+- GitHub/build-in-public: share relevant technical learning and open-source-safe artifacts as evidence of work, while keeping Paintcoder separate from Bvelt customer data and private systems.
+- YouTube/short-form platforms are optional distribution channels, not required production commitments. Consider text, still-image, subtitle-first and low-data formats before video.
+- Pinterest/visual discovery, newsletters, community directories, diaspora publications, maker directories and local/independent media are hypotheses worth researching if audience fit and rules are clear.
+- QR code and printable one-page brief may support offline-to-online sharing through consenting contacts or venues. Do not post materials on private property or in communities without permission.
+- A small partner/ally page can help professionals share the exact need/specification without composing their own explanation. No implied endorsement or partnership.
+
+**D. Re-purpose APIs and automation beyond their obvious use**
+- Use public search/website APIs and browser automation to discover relevant public communities, directories, editorial submission rules, supplier catalogues and current delivery constraints; do not harvest private contact data or auto-message people.
+- Use AI for multilingual search-intent clustering, question discovery, duplicate detection, fact-check checklists, accessibility review, link validation, image alt text drafts, content compression and reply triage.
+- Use structured data, RSS, IndexNow and cacheable endpoints as distribution interfaces—not merely SEO checkboxes.
+- Use Forminit webhooks/Resend only if the current no-cost account limits and consent model support a single owner digest or visitor-requested updates. No unsolicited campaigns.
+- Use Cloudflare caching/compression and static fallbacks to make the site robust on slow connections; do not add paid services, card requirements or unnecessary runtime dependencies.
+- Use GitHub Actions for repeatable checks, link tests, bilingual parity and content freshness. CI must not publish personal content or contact anyone.
+- Use Canva/Figma for editable assets if available through connected accounts; avoid a heavy design pipeline that the owner cannot maintain from Android.
+
+**E. Unusual but ethical participation formats**
+- One useful thing invitation: ask visitors to offer one specific useful item, skill, answer, introduction or share, not just money.
+- Need-to-capability cards: explain what a laptop, data top-up, food purchase, router, battery, shoes or service changes in practical terms.
+- Open questions section: publish selected non-sensitive questions the owner wants help solving (e.g. verified shipping options, compatible used equipment, low-cost connectivity). Never expose private visitor submissions.
+- Progress receipts: short factual records showing what changed after support, with donor identity hidden unless explicit permission is granted.
+- Help without sending money: direct local purchase, vendor quote, repair, sourcing, remote professional service or job introduction.
+- Optional recurring support may be explored only if payment rails are reliable, legal and low-friction; do not make recurring gifts the default or imply a subscription is required.
+
+### Broad reach without targeting individuals
+The owner's direction is probability-based discovery, not selecting or pursuing named people. Use broad contextual relevance:
+- publish content where people already seek answers about practical needs;
+- participate in communities by topic and stated rules;
+- make the story shareable by anyone who finds it meaningful;
+- make the same transparent information available to all visitors;
+- allow visitors to self-select the form and level of help;
+- do not infer wealth, vulnerability, age, health, political beliefs or other sensitive attributes, and do not build person-level donor profiles.
+
+A wealthy donor may appear; so may a worker with modest means, a retired person, a student, a technician, a small business or someone who can only share a link. The system should be open to all of them without stereotyping or assuming anyone will contribute.
+
+### Measurement and experiment discipline
+For every unusual idea, record:
+- hypothesis and why the audience might care;
+- exact user journey and asset needed;
+- whether it is zero-cost and mobile-maintainable;
+- evidence required before publication;
+- privacy, platform-rule and operational risks;
+- smallest reversible test;
+- primary success signal (qualified offer, useful introduction, confirmed goods/service/cash, or voluntary share that brings a qualified contact);
+- stop/scale condition.
+
+Run no more than two meaningful distribution experiments at once. Use aggregate, privacy-conscious measurement. Distinguish impressions, clicks, visits, contact starts, qualified offers and completed support. If data is insufficient, say so. Do not equate reach with impact.
+
+### Prioritized next implementation slices
+1. Narrative and visitor-journey audit: compare EN/ES first screens and first 30 seconds against the universal-goal story; identify exact copy/layout changes without publishing sensitive facts.
+2. Human-autonomy contract: audit Companion knowledge and contact flow; define which answers can be automatic, which must be drafted for owner review, and how owner digests work under free-tier limits.
+3. Share/discovery infrastructure: verify OG preview, canonical/hreflang, JSON-LD, RSS/Atom possibility, sitemap and IndexNow; add only missing, tested pieces.
+4. Owner-approved media kit: prepare EN/ES one-page brief, text-only low-bandwidth version, editable share card and optional QR/print version. Drafts only until approved.
+5. Two discovery pilots: one search-led useful resource and one relevant community/ally test; owner approves external distribution.
+6. Budget and proof: cost the first practical priorities, distinguish confirmed costs from estimates/unknowns, and only then set a measurable public financial target.
+
+### Explicit non-goals
+- Do not turn the site into a social network, endless feed, public chatroom, donation game or generic NGO template.
+- Do not require the owner to produce frequent videos, attend calls, use a desktop daily or maintain multiple social accounts.
+- Do not auto-send personal replies, mass-DM, scrape private profiles, buy traffic/followers, manufacture virality or create fake testimonials.
+- Do not make the visitor stay on the site, open the Companion or donate to understand the story.
+- Do not publish unapproved health/dental detail, private location, payment credentials or personal correspondence.
+- Do not assume the highest-reach tactic is best if it creates unsafe, misleading or unmaintainable obligations.
+
+This section records strategic hypotheses and owner-approved direction. It is not evidence of traffic, audience interest, donors, partnerships or results.
