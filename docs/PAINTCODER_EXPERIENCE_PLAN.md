@@ -1192,3 +1192,7 @@ Extend the existing Companion spec; do not create a parallel product or rebuild 
 - Finally: evaluate aggregate outcomes and improve the experience without invasive tracking.
 
 Acceptance requires bilingual parity, clear AI disclosure, visitor opt-in, owner correction, no raw PII in logs, no cross-session tracking without consent, safe fallback, rate/budget limits, tested notification delivery and verified production deployment. Do not claim a capability is live merely because it is in this plan.
+
+## Visitor communication: realistic human response availability — 2026-12-15
+
+The visitor experience must set honest expectations: Rainer cannot always monitor messages because electricity, internet access and mobile data in Cuba are intermittent or limited. When relevant, the Companion should direct visitors to a verified contact channel and explain that he will reply as soon as conditions allow. Keep this concise and non-repetitive; never promise instant/live response or imply a message was read/notified without evidence. Always preserve immediate access to the real person.
