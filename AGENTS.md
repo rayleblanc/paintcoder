@@ -640,3 +640,20 @@ This is the newest operational checkpoint and supersedes older distribution note
 5. **Threads/LinkedIn:** remain unavailable until the accounts are connected and verified.
 
 C0–C2 are closed. C3 is implementation-complete but operationally unverified. C4 remains open. C5 is optional and should not start without evidence. The first C6–C10 slice is shipped; the items above remain outside that release. Keep the project in bounded maintenance rather than opening another redesign loop.
+
+
+## 59. Current verified Paintcoder release and owner-needs checkpoint — 2026-12-15 20:14 UTC
+
+- Main commit: `e4c03e913988c5add3a67189cf897494b0873290`; PR #61/#62 merged; zero open PRs.
+- Main QA #410 / run `49634353970`: 56 tests passed, 0 failed. Syntax, D1 migration history, Companion HTTP smoke tests, Wrangler validation and no-deploy build passed. Only non-blocking deprecation warnings appeared (punycode, node-domexception, and Node 20 action-runtime warnings).
+- Cloudflare's latest post-PR #62 deployment is `0ceeacad-49ec-433d-85d9-5c13eb958f08`; Worker version `5369f04b-a04c-4cf5-a15f-388a3bff03dc`, 100% traffic, created 20:02:33 UTC. The PR bot's 20:01 "Building" comment was stale.
+- Last 24h Paintcoder Observability: 1,740 events, 0 active issues, 0 HTTP 5xx. The 10 sampled 404s are external unsupported OpenAI-compatible endpoint probes on old/current previews; 401s protect owner-only APIs; sampled 403s reject Companion requests without allowed Origin. Treat these as expected security/compatibility rejections unless a real visitor reports otherwise.
+- Forminit Contact is active/public/V1 with zero delivery/workflow issues in 7 days. The only submission remains the ChatGPT-referred QA self-test; do not call it an independent visitor.
+- Seasonal EN/ES homepage note is live through Dec 31, 2026 and automatically removed at 2027-01-01 00:00 Cuba time. It covers clothing, shoes and modest Christmas Eve/New Year's Eve meals. No garment or shoe sizes are documented; do not invent or purchase until confirmed.
+- Home/family independence story is in both languages and Companion knowledge. Local home cost is owner-reported, not a market statistic or fundraising target; no single supporter is expected to fund it.
+- No laptop/desktop is owned; Android is the primary work device. Computer is primary equipment need; backup power/solar/connectivity complementary; EcoFlow ownership unknown.
+- PR #60 visual refresh is merged: warm light palette, compact story chapters, genuine local photos, 980px responsive story collapse, 760px holiday collapse, local images/no external fonts. Automated checks pass; real Android keyboard/visual/slow-network acceptance remains open.
+- Remaining operational gates: controlled no-cost live Companion inference; privacy-safe measurement (no GA4 Measurement ID; Search Console data currently empty); real Android acceptance/soft-launch observation; genuine independent Forminit visitor submission; automated C9 external opportunity digest; Threads/LinkedIn connection.
+- Metricool post 469947948 published to Facebook, Pinterest and TikTok but failed on Instagram. Instagram-only retry post 470095141 was queued for 16:20 Atlantic/Bermuda; verify its final state before claiming success.
+- Flexible distribution automation `6b20be78898c81919a4cbfa701bfc4cf` is enabled as a weekly safety net; no run history yet; next check 2026-12-16 19:00 America/Havana. Ad-hoc publishing is allowed when a useful verified asset is ready; no daily quota.
+- No paid credits, paid ads, new subscriptions, purchases or shipping commitments. Do not use metered browser automation for routine verification.
