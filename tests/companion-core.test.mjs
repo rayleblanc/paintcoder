@@ -10,7 +10,7 @@ const intents = {
   shipping: ["shipping", "battery", "envío", "aduana"],
   crypto: ["btc", "bitcoin", "usdt", "bep-20"],
   ways: ["help", "donate", "contribute", "ayudar", "donar", "compartir"],
-  contact: ["contact", "mensaje", "formulario", "escribir", "escribirte", "reply", "respond", "not answering", "respuesta", "no responde", "tarda en responder"]
+  contact: ["contact", "mensaje", "formulario", "escribir", "escribirte", "reply", "replied", "respond", "not answering", "respuesta", "no responde", "tarda en responder"]
 };
 
 test("normalizes accents and punctuation", () => {
