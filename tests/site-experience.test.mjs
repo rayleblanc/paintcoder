@@ -281,7 +281,7 @@ test('bilingual story chapters are scannable, illustrated and preserve the five 
   for (const [html, prefix] of [[en, 'story'], [es, 'historia']]) {
     assert.equal(html.split('class="life-card').length - 1, 4);
     assert.equal(html.split('class="story-chapter story-chapter-fold').length - 1, 6);
-    assert.equal(html.split('class="story-chapter-visual"').length - 1, 6);
+    assert.equal((html.match(/class="story-chapter-visual(?:\s[^"]*)?"/g) || []).length, 6);
     assert.ok(html.includes('<details class="story-chapter story-chapter-fold" id="' + prefix + '-chapter-1" open>'));
     for (let chapter = 1; chapter <= 6; chapter += 1) {
       assert.ok(html.includes('id="' + prefix + '-chapter-' + chapter + '"'));
@@ -395,22 +395,27 @@ test('Paintcoder 2026 design system removes orange across legacy, Companion and 
 
 
 
-test('Leonardo concept imagery illustrates all eight needs and all six story chapters', () => {
+test('homepage visuals are illustrative, Android-first and never depict an unowned laptop', () => {
   const en = readFileSync('index.html', 'utf8');
   const es = readFileSync('es/index.html', 'utf8');
   const css = readFileSync('design-2026.css', 'utf8');
   for (const html of [en, es]) {
-    assert.equal(html.split('class="need-visual"').length - 1, 8);
-    assert.equal(html.split('class="story-chapter-visual"').length - 1, 6);
+    assert.equal((html.match(/class="need-visual(?:\s[^"]*)?"/g) || []).length, 8);
+    assert.equal((html.match(/class="story-chapter-visual(?:\s[^"]*)?"/g) || []).length, 6);
+    assert.equal((html.match(/phone-reality-visual/g) || []).length, 2);
     assert.equal(html.split('class="life-card').length - 1, 4);
     const generated = html.split('<img').slice(1).map(tag => tag.slice(0, tag.indexOf('>'))).filter(tag => tag.includes('cdn.leonardo.ai'));
-    assert.equal(generated.length, 13);
+    assert.equal(generated.length, 11);
     for (const image of generated) assert.ok(image.toLowerCase().includes('illustrative') || image.toLowerCase().includes('ilustrativa') || image.toLowerCase().includes('ilustrativo'));
     assert.ok(html.includes('1f1f8d18-914e-6fa0-b0d8-063ad350824a'));
     assert.ok(!html.includes('1f1f8cb8-e5ec-60e0-b23a-d858af1c0729'));
+    const imageTags = [...html.matchAll(/<img\b[^>]*>/gi)].map((match) => match[0]);
+    assert.ok(!imageTags.some((image) => /laptop workspace|espacio de trabajo.*laptop/i.test(image)));
+    assert.match(html, /Android phone|Móvil Android/);
   }
   assert.ok(css.includes('.need-visual'));
   assert.ok(css.includes('.story-chapter-visual'));
+  assert.ok(css.includes('.phone-reality-visual'));
 });
 
 
@@ -470,4 +475,37 @@ test('bilingual homepage hero is concise and the portrait/reality cards have com
   assert.match(css, /\.support-first \.hero-visual\{grid-template-columns:minmax\(0,1fr\) minmax\(0,1fr\)/);
   assert.match(css, /\.support-first \.reality-card\{grid-template-columns:repeat\(3,minmax\(0,1fr\)\)/);
   assert.match(css, /\.support-first \.reality-card>\.small\{display:none\}/);
+});
+
+
+test('Spanish homepage and help navigation stays on Spanish routes', () => {
+  const home = readFileSync('es/index.html', 'utf8');
+  const help = readFileSync('es/como-ayudar.html', 'utf8');
+  for (const href of ['/es/como-ayudar', '/es/como-ayudar#money-options', '/es/novedades', '/es/transparencia']) assert.ok(home.includes('href="' + href + '"'));
+  for (const wrong of ['href="/ways-to-help"', 'href="/wall"', 'href="/log"']) assert.ok(!home.includes(wrong));
+  assert.ok(help.includes('href="/es/#contacto"'));
+  assert.ok(help.includes('href="/es/transparencia"'));
+  assert.ok(help.includes('href="/ways-to-help"'));
+  assert.ok(!help.includes('href="/es/#contact"'));
+});
+
+
+test('contact copy explains response delays caused by power and connectivity in both languages', () => {
+  const en = readFileSync('index.html', 'utf8');
+  const es = readFileSync('es/index.html', 'utf8');
+  assert.match(en, /Power cuts, intermittent internet and limited mobile data/);
+  assert.match(en, /reply as soon as conditions allow/);
+  assert.match(es, /apagones, la conexión intermitente y los datos móviles limitados/);
+  assert.match(es, /Te responderé en cuanto las condiciones lo permitan/);
+});
+
+
+test('all static public pages have unique IDs and every same-page anchor resolves', () => {
+  for (const path of ['index.html', 'es/index.html', 'ways-to-help.html', 'es/como-ayudar.html', 'wall.html', 'es/novedades.html', 'log.html', 'es/transparencia.html']) {
+    const html = readFileSync(path, 'utf8');
+    const allIds = ids(html);
+    assert.equal(new Set(allIds).size, allIds.length, path + ' contains duplicate IDs');
+    const anchors = [...html.matchAll(/href="#([^\"]+)"/g)].map((match) => match[1]);
+    for (const anchor of anchors) assert.ok(allIds.includes(anchor), path + ' has a broken #' + anchor + ' link');
+  }
 });

@@ -705,3 +705,13 @@ C0–C2 are closed. C3 is implementation-complete but operationally unverified. 
 - PR #77 merged to `main` as commit `dddd8b01b1374d3d5dd35671dd768733ea736faa` (merge commit `5633a01873246fe6999bca302f26962b72c6f101`).
 - `design-2026.css` now forces white high-contrast text on the blue Journey card and deep navy text on the adjacent teal card, removes inherited opacity from copy, and adds a visible keyboard focus outline. The shared stylesheet is used by English and Spanish homepages.
 - Cloudflare Build `c2b12dbd-bff1-4cbb-80e6-e9e4fea14230` completed successfully. Production deployment `3a5fbc99-89bd-4d49-928f-9290e9acc0fc` assigns Worker version `9fc84475-f55f-42b4-a09f-ff09f5d11afd` at 100% traffic. This confirms deployment, not a physical Android visual acceptance test; owner-side reload/visual confirmation remains open.
+
+
+## 67. Android-first visual truth and bilingual route integrity — 2026-12-15
+
+- Paintcoder's current device truth is Android phone only; the owner has no laptop or desktop computer. Never use generated images/video that depict a laptop, desktop, tablet, fake personal workspace or unowned device as if it were the owner's real setup. Prefer real owner-approved Android/code imagery or typography-led panels. Any conceptual visual must be clearly identified as illustrative.
+- Keep Spanish visitor navigation on Spanish routes: /es/como-ayudar, /es/novedades, /es/transparencia, and the actual #contacto anchor. Preserve explicit EN language-switch links.
+- Regression-test route parity, same-page anchors, duplicate IDs and media depictions whenever public page structure changes.
+- Current bilingual route and visual corrections are on fix/es-navigation-and-journey-links; do not call them deployed until CI, merge and Cloudflare production confirmation succeed.
+- The owner approved the current Canva H3 Max video task and its use. Its preview has not yet been visually reviewed because the inspection environment requires Canva sign-in. Do not embed/publish until the rendered video is reviewable and a usable media URL/export is confirmed. No replacement video generation without separate approval.
+- The English and Spanish contact sections now explain that power cuts, intermittent internet and limited mobile data may delay message checks; Rainer will reply as soon as conditions allow. This matches the existing bilingual Companion answer without promising an immediate response.

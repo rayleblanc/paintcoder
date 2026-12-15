@@ -768,3 +768,14 @@ Nercado's Ropa y Moda catalog lists men's/women's clothing and footwear, with ad
 Bembete's current island feed shows a Nueva Gerona home advertised at US$26,000; a separate result page shows US$8,000 and US$12,000 listings dated 2026-08-12. Casas Oasis' three-bedroom US$7,500 listing is off-market/expired January 2026. These examples make the owner's US$7,000–10,000 estimate plausible but do not create a verified live listing or market average. Check legal title, condition, utility status and total price before any property lead is actionable.
 
 The public holiday note remains live through 2026-12-31 and automatically disappears on 2027-01-01 00:00 Cuba time. It covers clothes, shoes and modest Christmas Eve/New Year's Eve meals. Do not extend it without fresh approval. The owner must confirm garment type/size and shoe size/foot length before any specific item shortlist or purchase.
+
+
+## 58. Bilingual route repair and Android-first homepage imagery — 2026-12-15
+
+- Spanish homepage help, update and transparency links now remain on Spanish routes. The Spanish help page's contact CTA now targets #contacto, and its transparency links remain on /es/transparencia. The English language switch is preserved.
+- Replaced the two generated laptop-workspace images in both homepages with a text-led visual panel describing the actual current setup: Android phone, code/projects/learning, and no laptop or desktop computer. The computer remains a clearly stated future equipment need, not an owned device.
+- Added automated checks for route parity, local anchors, unique IDs and no laptop-workspace image tags. No new AI image credits were consumed.
+- Branch: fix/es-navigation-and-journey-links. Await CI and review before merging/deploying.
+- The owner approved the current Canva H3 Max video task and its use. The Canva preview still requires sign-in in the inspection environment, so do not claim visual QA, embed it, or publish it until a reviewable render and public media URL/export are available. No replacement generation without fresh approval.
+- Physical Android visual, keyboard and slow-connection acceptance remains unverified.
+- The English and Spanish contact sections now explain that power cuts, intermittent internet and limited mobile data may delay message checks; Rainer will reply as soon as conditions allow. This matches the existing bilingual Companion answer without promising an immediate response.
