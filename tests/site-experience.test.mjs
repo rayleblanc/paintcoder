@@ -398,6 +398,8 @@ test('Leonardo concept imagery illustrates all eight needs and all six story cha
     const generated = html.split('<img').slice(1).map(tag => tag.slice(0, tag.indexOf('>'))).filter(tag => tag.includes('cdn.leonardo.ai'));
     assert.equal(generated.length, 13);
     for (const image of generated) assert.ok(image.toLowerCase().includes('illustrative') || image.toLowerCase().includes('ilustrativa') || image.toLowerCase().includes('ilustrativo'));
+    assert.ok(html.includes('1f1f8d13-0de3-6bc0-866d-20e106734625'));
+    assert.ok(!html.includes('1f1f8cb8-e5ec-60e0-b23a-d858af1c0729'));
   }
   assert.ok(css.includes('.need-visual'));
   assert.ok(css.includes('.story-chapter-visual'));
