@@ -529,3 +529,61 @@ The Windsor connector confirmed all five publications. The Pinterest URLs are re
 - For **international mentors/clients**, QVA Hackers & Helpers is an unusual possible bridge, but only for non-payment networking until all compliance and platform questions are resolved. Do not let crypto branding obscure sanctions, KYC, custody or withdrawal risk.
 - For **a physical laptop**, Island Impact Fund remains a stronger direct fit than computer-recycling programs that only serve registered organizations. Proclaim Cuba and CMRC are church/ministry-specific, and CMRC currently states it is not accepting new support projects.
 - The user's diaspora is not the only bridge. Cuban developers, retired IT professionals, founders, local business owners, church networks, and international mentors can introduce resources or opportunities even if they cannot donate themselves.
+
+
+## Positioning refinement and donor prospect screen — 2026-12-15
+
+### Public positioning
+- Paintcoder is a personal, voluntary support opportunity, not a registered charity, emergency claim, investment, loan, or request that anyone take responsibility for the owner's life.
+- The owner is a working house painter and self-taught software developer in Nueva Gerona, building software projects and exploring a small business of his own.
+- Support may address practical needs (food, clothes, shoes, connectivity, transport, equipment and power) and, when a clear plan and circumstances allow, contribute toward starting a small business.
+- State intended use honestly. Contributions do not guarantee business success, employment, income or any other outcome. Do not imply repayment or ownership/equity.
+- English and Spanish homepage copy was updated in GitHub to reflect this. Production deployment is pending QA; do not describe the new copy as live until production is fetched and verified.
+
+### Donor and program prospects — current screening
+
+1. **Island Impact Fund — highest-fit equipment and capability route.**
+   - Accepts individuals, businesses and initiatives across Cuba, including technology/innovation projects.
+   - May coordinate laptops, renewable-energy systems, tools, training, mentorship and professional connections.
+   - Does not provide direct cash, salaries, recurring operating costs, premises or reimbursement. Specialized software/platform requests are reviewed individually for feasibility.
+   - An eligibility email was already sent to info@islandimpactfund.org; wait for its reply before duplicating contact.
+   - Source: https://islandimpactfund.org/apply
+
+2. **Support the Cuban People — promising small-business grant inquiry, eligibility unconfirmed.**
+   - Its Peter E. Hildebrand Grant Fund for Urban Entrepreneurs advertises small grants for startup costs, equipment and training for private businesses in urban centers such as Havana.
+   - Public information does not confirm whether Nueva Gerona is included, whether a not-yet-registered individual can apply, or whether a software business qualifies. The rural fund is specifically for farmers and is not a fit unless the proposed business is agricultural.
+   - Next step: prepare a short written eligibility inquiry only after owner approval; do not submit an application or contact them without permission.
+   - Contact shown on the program page: hola@supportthecubanpeople.org.
+   - Source: https://www.supportthecubanpeople.org/programs/grants-for-entrepreneurs
+
+3. **The Overseas Initiative — conditional, faith-based microfinance pathway.**
+   - Public materials describe an eight-week Spanish-language training program costing $100 per participant; graduates may submit a business plan for seed funding up to $10,000, with Cuban trustees making the decision and a U.S. business mentor assigned.
+   - The program is explicitly oriented toward Cuban church members/Christian entrepreneurs and includes video-call mentoring. Do not assume the owner qualifies or shares this religious context. The fee and video-call requirement may be practical barriers.
+   - Consider only if the owner explicitly wants to explore a faith-based program and confirms eligibility; no contact or application authorized.
+   - Sources: https://es.theoverseasinitiative.org/entrepreneur-program and https://es.theoverseasinitiative.org/for-foundations
+
+4. **Cuba Emprende Foundation — training/advisory only, not funding.**
+   - Supports the Catholic Church's Proyecto Cuba Emprende, which provides business training and advisory services through centers in Havana, Camagüey and Cienfuegos.
+   - Its public page says the project does not provide funding or investment to students or graduates. No direct Nueva Gerona route was verified.
+   - Source: https://www.cubaemprendefoundation.org/
+
+5. **NAE / UNDP Cuba — future institutional opportunity, not an individual application now.**
+   - The 2026 creative-industries call had a past deadline and was limited to MiPymes, CNA and PDL in that sector; the public portal's generic “open” label conflicts with the specific call's expired dates.
+   - Earlier ICT calls were also for formal economic actors, not individual applicants. Monitor future calls only if a lawful, eligible business structure is established and the sector fits.
+   - Sources: https://informacionnae.cu/convocatoria-industrias-culturales-y-creativas/ and https://www.undp.org/es/Cuba/convocatorias-de-apoyo-nuevos-actores-economicos
+
+6. **Laptops Without Borders — not a direct route at present.**
+   - Current public country list includes Ghana, Kenya, Uganda, Liberia, Antigua and Barbuda, Jamaica, Peru and Brazil, but not Cuba. It funds social enterprises, nonprofits and learning spaces rather than individual requests.
+   - Source: https://laptopswithoutborders.org/about
+
+7. **ERA and other refurbished-computer programs — do not spend effort on direct individual requests.**
+   - ERA explicitly says individual requests are not shipped outside Canada; international grants are for eligible organizations/schools. Recheck only if a legitimate eligible partner independently agrees to apply and can lawfully receive/re-distribute the equipment.
+   - Source: https://www.era.ca/laptop-request/
+
+### Social and media status
+- Instagram @paint_coder is publicly visible with the owner-supplied profile photo, the English biography and the Paintcoder website link. Windsor's profile read is cached/stale and must not override direct public verification.
+- First Instagram feed photo published; media ID 17959725174322793. Public profile subsequently showed 1 post, 0 followers and 0 following. Do not claim reach or conversion.
+- Facebook and Pinterest have the previously approved first five pieces. Keep weekly organic automation; verify actual run IDs before claiming later publications.
+- Threads remains unconnected pending the owner's app download and authorization.
+- HeyGen account authentication works on the Free plan; the workspace currently has no saved projects. A faceless, narrated story video is planned, with no likeness of the owner and generated visuals clearly treated as illustrative. The spoken script must be approved before narration/video generation.
+- No new donor outreach has been sent. Only the previously authorized Island Impact Fund eligibility email is sent. Do not contact other organizations without specific approval.
