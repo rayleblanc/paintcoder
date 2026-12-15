@@ -937,3 +937,41 @@ This section records strategic hypotheses and owner-approved direction. It is no
 - Cloudflare Workers Build for the documentation follow-up commit `84f828fa55d96940ecd3066a39e16caa59a865d5` completed successfully (Build ID `35dbb4d8-2630-4567-b848-5f29a5f9b5dc`). The merged code was deployed in Worker version 140 (`e1c4ea01-437b-42f7-9acb-66f5e7448b71`) at 100%; the subsequent documentation build deployed version 141 (`bbc7df3c-c6f0-4ba2-9e28-0318b1a41a2f`) at 100%, deployment `ffbb6723-2809-41e9-b19b-30c5749ff45c`.
 - Version 141 retains the production D1 binding `f65c5f13-5bf7-411f-9521-53489b583d71` and ASSETS binding. Live production fetches verified the English and Spanish hero, descriptions/Open Graph metadata, three-step visitor path, updated Companion assets/knowledge and corrected llms.txt. The live Companion content includes the ways-to-participate path and personal-reply boundary; no stale USDC reference remains.
 - IndexNow #29 succeeded. No open PRs.
+
+
+## 27. Distribution and equipment-channel eligibility research — 2026-12-15
+
+This is an internal opportunity screen, not an endorsement list or public partner claim. No organization has been contacted, no application submitted and no eligibility granted.
+
+### Potentially relevant Cuba networks
+- **Give2Cuba** is the most interesting exploratory contact found so far. Its public programme page says it supports food, medicine and cash transfers to needy persons/families, supports independent journalists, bloggers, filmmakers, photographers and musicians in Cuba, and accepts donor-directed grants for a specific cause or project in Cuba. This is not proof that it accepts a personal software-work/life-stability project or can deliver support in Nueva Gerona. Hypothesis: ask, only after owner approval, whether a donor-directed project or practical equipment/food purchase could be eligible, and what documentation, screening, geography, restrictions and payout route would apply. Do not describe it as a partner or imply approval.
+  - Sources: https://www.give2cuba.com/impact-areas and https://www.give2cuba.com/about-us
+- **Cuba Compassion Project** publicly says it prioritizes extreme-poverty cases, families without overseas family support, serious medical emergencies, elderly people living alone and families with nowhere else to turn. That mission is not a fit for positioning Paintcoder as an ordinary-life, self-directed personal project; do not apply or frame the owner as an extreme-poverty case merely to qualify. It may remain a source of general knowledge about documented direct aid and compliance, not a campaign channel.
+  - Sources: https://cubacompassionproject.org/programs and https://cubacompassionproject.org/legal
+- **Support The Cuban People / Pan de Vida** and similar humanitarian programmes focus on direct relief to families and community beneficiaries. They are not automatically a fit for a personal software-work or home/family campaign. Only explore if a clearly relevant programme and transparent eligibility are confirmed.
+  - Source: https://www.supportthecubanpeople.org/programs/humanitarian-aid
+
+### Refurbished computer programmes screened
+- **JustUsedTech Breakthrough Series** is a real refurbished-laptop plus mentorship programme, but its public page describes recipients as underserved youth aged 18–35; its current programme information says its active programmes run across the US and Nigeria. Its FAQ says individuals should use a needs survey and wait for an application window; this is not a confirmed Cuba route and the stated age band does not fit the owner. Do not submit a misleading application. Possible indirect value: learn from its device preparation/mentorship model or identify a general refurbisher, not claim eligibility.
+  - Sources: https://www.justusedtech.org/programs/breakthrough-series and https://www.justusedtech.org/faq
+- **Electronic Recycling Association (ERA)** says individuals cannot apply directly for donated computers and that individual requests are not shipped outside Canada; international requests are for eligible organizations such as charities, nonprofits and schools. Therefore it is not a direct individual route from Cuba. Do not waste time submitting an ineligible application.
+  - Sources: https://www.era.ca/laptop-request/ and https://www.era.ca/global-technology-grant/
+- **Proclaim Cuba Tech for Cuba** and **Christian Missions Resource Centre** publish laptop programmes focused on their Cuban staff, pastors, church leaders, seminaries and schools. No public individual application path for this owner was found. Do not imply eligibility or affiliation.
+  - Sources: https://www.proclaimcuba.org/donate-tech and https://www.cmrc.ca/video-by-the-numbers/refurbished-laptops/
+
+### Platform fit and constraints
+- **Reddit:** platform rules apply, but each subreddit has its own rules and moderation. Never cross-post the same appeal broadly. For each community, first verify whether personal-support requests, self-promotion, links, external payments and Cuba-related posts are allowed. Participate only when the post adds value in that specific context.
+  - Source: https://support.reddithelp.com/hc/en-us/articles/360043503951-What-are-Reddit-s-rules
+- **Hacker News / Show HN:** not a Paintcoder fundraising channel. Its guidelines exclude fundraisers/landing pages from Show HN and prohibit AI-written or AI-edited text; users are expected to be genuinely present to discuss their own work. Potential future use is a substantive Bvelt or open-source technical release, written by the owner in his own words and only when he can be available for discussion. Do not use it to solicit Paintcoder donations or upvotes.
+  - Source: https://news.ycombinator.com/newsguidelines.html and https://news.ycombinator.com/showhn.html
+- The broad lesson: a platform can be excellent for one part of the ecosystem and inappropriate for another. Bvelt product discovery, Paintcoder personal storytelling and direct material support need separate distribution plans, with cross-links only when contextually useful and transparent.
+
+### Current channel decision
+1. Keep direct local purchase and personal-to-person support as the most practical equipment/essentials path while verifying seller, stock, final price, payment and delivery.
+2. Keep Give2Cuba as one possible relationship/eligibility question, not an assumed donor or fiscal sponsor. Draft a short inquiry for owner approval only; do not send it automatically.
+3. Do not pursue ERA, JustUsedTech or church-focused laptop programmes as direct individual grant routes based on current published criteria.
+4. Keep Reddit as a context-specific, rules-first experiment; do not use mass cross-posting.
+5. Reserve Hacker News for substantive technical work (likely Bvelt), not the Paintcoder appeal; any submission must be authored by the owner, not generated or AI-edited.
+6. Research one additional category next: independent newsletters, diaspora media and creator publications that accept first-person stories without requiring a charity registration. No paid placement.
+
+This research changes the opportunity ranking but does not create any partnership, eligibility, donor, referral or shipment. All contact and applications require owner approval.
