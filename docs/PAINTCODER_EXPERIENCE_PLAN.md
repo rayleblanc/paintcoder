@@ -1,6 +1,6 @@
 # Paintcoder — Experience & Growth Plan
 
-> **Strategic product plan.** Read `AGENTS.md` first. This document defines the visitor experience and ethical growth direction; `docs/PAINTCODER_COMPANION_SPEC.md` remains the implementation plan for the Companion. Do not create parallel strategy documents. Update this file as decisions are made and mark shipped work complete.
+> **Strategic product and growth plan.** Read `AGENTS.md` first. This document defines the visitor experience, human-motivation strategy, creative autonomy and multi-route growth direction; `docs/PAINTCODER_COMPANION_SPEC.md` remains the implementation plan for the Companion. Do not create parallel strategy documents. Update this file as decisions are made and mark shipped work complete.
 >
 > Last updated: 2026-12-15.
 
@@ -92,21 +92,27 @@ Rules:
 - Test this against a more direct headline focused on building a more stable life and working future. Compare meaningful actions, not just clicks.
 - Do not use fake popularity, fake supporters, fake activity, fabricated testimonials, countdowns, false scarcity, guilt, or fear.
 
-## 5. Behavioral design: earn attention, do not manipulate
+## 5. Human motivation and persuasive design
 
-Use these mechanisms transparently:
+Paintcoder should be emotionally compelling, memorable and competitive. The goal is not merely to explain needs; it is to help a visitor feel that choosing to help is a positive, meaningful action they may genuinely feel good about. Supporters are people with varied and sometimes mixed motives, not just generic website users or anonymous wallets.
 
-| Mechanism | Product application | Guardrail |
+| Human motivation | Ethical creative application | Boundary |
 |---|---|---|
-| Curiosity | Chapters, meaningful details, optional scenario exploration | No clickbait or hidden material facts |
-| Visible progress | Timeline and verified milestones | No invented percentages or progress bars |
-| Personal relevance | Explain how each need changes practical capability | No guaranteed outcomes |
-| Identification | First-person voice, authentic photos, specific context | No staged hardship or borrowed identities |
-| Trust | Clear wallet networks, evidence, ledger, candid setbacks | No false verification or implied charity status |
-| Agency | Multiple ways to help and ask questions | No pressure or guilt |
-| Return motivation | Occasional meaningful updates and changed milestones | No engagement bait or notification spam |
+| Empathy and compassion | Make the person and practical situation understandable | No pity theatre or exaggerated hardship |
+| Moral identity and values | Invite people to act consistently with the kind of person they want to be | No shame or moral condemnation for declining |
+| Personal satisfaction / “good deed of the day” | Show how a voluntary action can make someone's day or improve a real situation | Never promise karma, reward or guaranteed emotional benefit |
+| Reciprocity and karma | Use language about passing kindness forward and making good things possible | No debt, obligation or promised return |
+| Pride, agency and efficacy | Show that a small action can have a concrete, understandable purpose | No inflated impact claims |
+| Ego, status and recognition | Offer optional acknowledgement or a truthful way to share that someone helped | No donor leaderboard, public pressure or invented prestige |
+| Belonging and shared purpose | Invite people to be part of an honest journey | No fake community size or false social proof |
+| Curiosity and aspiration | Use an ambitious, open-ended story and real progress | No bait-and-switch or false outcome |
+| Altruism and practical usefulness | Explain exact needs, compatibility and what help enables | No hidden costs or unverified logistics |
 
-The goal is not to maximize time-on-site. The goal is to help the right visitor understand the project, trust what is presented, and choose a meaningful next step.
+The owner does not require supporters to have pure motives. A person may help from empathy, pride, self-image, status, curiosity, generosity, karma, personal satisfaction or mixed reasons. If the action is informed, voluntary and genuinely useful, the private motive does not need to be judged. It is acceptable to make helping feel rewarding and affirming; it is not acceptable to exploit a person's vulnerability or deceive them.
+
+Use persuasive craft confidently: emotional narrative, positive identity, contrast, concrete examples, strong creative, clear optional calls to action, friction reduction, multiple contribution sizes/routes, consistent reminders through public content, and measured message/image experiments. Do not use guilt, fear, coercion, false urgency, fake scarcity, fabricated matching, invented testimonials, fake donor counts, false authority, deceptive images or concealed facts. Never infer or target an individual's private psychological weaknesses, financial capacity, loneliness, grief, health, age or vulnerability.
+
+The target outcome is a visitor who understands the truth, sees a meaningful opportunity, feels good about having the choice, and can contribute—or leave—freely.
 
 ## 6. Trust, evidence, and transparency rules
 
@@ -121,7 +127,7 @@ The goal is not to maximize time-on-site. The goal is to help the right visitor 
 
 ## 7. Photos, updates, and owner workflow
 
-- Use authentic photographs supplied or explicitly approved by the owner. Never generate or source stock imagery to depict the owner, home, work, living conditions, supporters, donations, or outcomes.
+- Use real owner-supplied/approved photographs when documenting Rainer, his actual home/work, real supporters, received donations or outcomes. Rainer's personal photo is not required in every social publication. Use AI-generated conceptual imagery, original illustrations, typography-led creative, licensed stock and generated B-roll for general themes such as kindness, opportunity, technology, independent work, everyday needs, power/connectivity and progress. Never pass illustrative imagery off as documentary evidence or depict fictional donations, supporters, purchases, home conditions or achievements as real.
 - Make photo upload and publishing easy from Android and resilient on slow connections.
 - Compress before upload, preserve readable quality, and provide visible upload progress / retry where feasible.
 - Every photo needs accurate alt text and a caption limited to what is known. Do not infer date, location, identity, purchase, recipient, or event from pixels alone.
@@ -166,7 +172,7 @@ Offer a small number of clear actions in the context where they make sense:
 4. **Conversation** — a private question or thoughtful message through the existing contact path / Companion. It is a human connection, not a public discussion product.
 5. **Sharing and returning** — share the story or revisit meaningful updates. Never imply this is equivalent to money received.
 
-The Companion should act as a calm bilingual host: understand the visitor's question, explain relevant facts, offer the most useful next step, and leave room for the visitor to decide. It may explain that non-financial help is welcome, but must not divert a financially ready visitor away from the clear contribution path. It must not flatter, guilt, emotionally profile, simulate friendship, or congratulate someone for a contribution. No persistent visitor profile or cross-session persuasion.
+The Companion should act as a calm bilingual host: understand the visitor's question, explain relevant facts, offer the most useful next step, and leave room for the visitor to decide. It may communicate the genuine positive meaning of helping and the satisfaction of making a difference. It must not fake intimacy, infer personal vulnerabilities, guilt, pressure, or use persistent profiles/cross-session persuasion. It may not claim a contribution occurred until verified.
 
 ### Conversion discipline
 - Keep a clear, visible primary financial-support CTA and exact wallet/help destination on key pages. Non-financial actions are additional paths, not a replacement for the project's objective.
@@ -711,8 +717,8 @@ Do not assume every contribution must be shipped internationally. A supporter ma
 - A meta-analysis of 42 studies and 81,604 people found a positive association between trust and charitable giving (r=.22); organizational/sector trust was more strongly associated than generalized trust.
 - A 2022 study found donor-count/social-norm effects can reverse near the finish line; there is no universal progress-bar trick.
 - Use a truthful progress display only with a defined, costed purpose and clear accounting. Separate cash received, in-kind items actually received and unfulfilled offers. Never count visits, clicks, messages, wallet copies, promises or incomplete checkouts as contributions.
-- Keep the $2,000 first-stage goal only if its budget remains valid and itemized. Do not arbitrarily jump to $5,000/$10,000/$20,000 without a transparent cost plan. A home goal can be a separate long-term aspiration only after realistic cost, legal feasibility and savings plan are researched; do not present $1 million as an immediate campaign target or imply donors are buying membership in a millionaire identity.
-- Strong ethical persuasion: clear story, specific needs, easy direct routes, optional small actions, receipts, honest uncertainty and genuine updates. Do not exploit impulsive buyers, retirees, loneliness, guilt, social pressure, false scarcity, fabricated matching donors or urgency.
+- Keep immediate support targets tied to an owner-approved, itemized and current budget. Do not arbitrarily publish $5,000/$10,000/$20,000 as a current target without a transparent cost plan. A million-dollar future may remain an uncapped long-term aspiration and narrative experiment, not a current campaign target, forecast, guarantee or claim of likely success. Separate long-term ambition from immediate practical needs.
+- Persuasive design should confidently use empathy, moral identity, purpose, personal satisfaction, reciprocity/karma language, pride, agency, optional recognition and the desire to make a visible difference. Do not stereotype or profile visitors, or exploit loneliness, grief, age, illness, financial insecurity or other vulnerabilities. No false scarcity, fabricated matching donors, guilt, pressure or urgency.
 
 ### Public copy changes
 - English and Spanish ways-to-help pages now explicitly welcome any sincere help and list food, clothing, shoes, mobile data, Nauta, routers, desktop PCs, laptops, monitors, RAM, SSD/HDD, accessories, advice, introductions, questions, criticism and sharing.
@@ -824,7 +830,7 @@ Design the page as a short, self-directed journey:
 - **Story preview:** a concise first-person narrative and one authentic, owner-approved visual; avoid stock imagery that could be mistaken for the owner's life.
 - **Why this matters:** connect each need to a capability or ordinary-life outcome (e.g. reliable laptop + power enables sustained learning/work; food and shoes support daily life; dental care supports health and confidence, only at the approved disclosure level).
 - **Explore by interest:** let visitors choose a natural path—understand the story, see practical needs, offer an item/service, contribute financially, share, or ask a question. This should be a lightweight navigation aid, not a long intake form.
-- **Proof and progress:** show dated, meaningful updates and clearly label planned, owner-reported, verified, received and unknown. Use authentic photos only with approval.
+- **Proof and progress:** show dated, meaningful updates and clearly label planned, owner-reported, verified, received and unknown. Use real owner photos for documentary claims only with approval; conceptual AI/stock/illustrative creative is permitted for general campaign content.
 - **Clear next step:** one contextually relevant action at a time, while keeping other routes discoverable.
 - **Respectful exit:** no forced chat, exit-intent traps, modal obstruction, guilt copy, fake urgency or artificial scarcity. Visitors should leave with an accurate understanding even if they do nothing.
 
@@ -999,10 +1005,11 @@ This research changes the opportunity ranking but does not create any partnershi
 - Continue to measure qualified offers and completed support rather than page views or inbox volume.
 
 
-## 30. Nightly distribution and publishing — 2026-12-15
-- The owner requires at least five social publications each night before sleep. Treat this as a daily distribution target, distinct from the evidence-led website Journey archive; do not fabricate a website milestone merely to meet social cadence.
-- An enabled daily automation targets approximately 19:00 America/Havana and attempts five total publications per run: 2 Facebook Page posts and 3 Pinterest Pins. Timing is flexible. Every run must report confirmed successful posts, IDs/URLs, failures and any shortfall. Never equate a scheduled run with completed publication.
-- Publish only on the authorized Facebook Page "Things I Think" and the dedicated Pinterest board "Paintcoder — Practical Help in Cuba". Do not post to Facebook groups or modify profile settings. No connected Instagram/LinkedIn/TikTok organic publishing account was confirmed in the latest connector inspection.
+## 30. Organic distribution and AI-led publishing — 2026-12-15
+- Routine editorial strategy, creative production, bilingual copy, image/video generation, repurposing, scheduling and ordinary organic publishing are delegated to AI/connected tools wherever accounts are connected and destinations authorized. The owner handles unavoidable manual tasks such as app installation, authorization, security checks and physical-world actions; he should not have to create every asset or approve every routine post.
+- Current Facebook/Pinterest automation is weekly (Wednesday, 19:00 America/Havana), not nightly. It may publish up to three distinct pieces per run (one Facebook post and two Pinterest Pins). Check actual run history and returned publication IDs/URLs; a scheduled automation is not proof of publication.
+- Ordinary content publishing is authorized on Instagram @paint_coder, Facebook Page "Things I Think", and Pinterest board "Paintcoder — Practical Help in Cuba". Threads remains pending account installation, connection and verification. Recheck connector permissions before publishing.
+- Do not change profile photo, bio, username, website, account ownership or security settings without explicit approval. Do not post in Facebook groups, send personal DMs, mass-contact people, submit applications, pitch editors or contact organizations without specific approval.
 - Initial five-publication batch is confirmed: Facebook IDs 847820485088678_122156781147160573 and 847820485088678_122156781165160573; Pinterest IDs 677721443979261298, 677721443979261300 and 677721443979261301. New Pins use three distinct existing public site images. Full content and URLs are recorded in docs/PAINTCODER_HANDOFF.md section 30.
 - Rotate distinct editorial angles across practical essentials (including food, clothing and shoes), house painting, software learning, remote-work opportunities, useful advice/introductions, connectivity, electricity, equipment, home and long-term stability. Use English-first copy with Spanish parity where useful.
 - Keep the site and every post factual: personal initiative, not a registered charity; no fabricated supporters, donations, prices, outcomes, urgency or professional seniority. Do not make every item a cash appeal. Respect group rules, platform policies, privacy and owner review boundaries.
@@ -1066,3 +1073,46 @@ Paintcoder's story must explain that the owner's difficulty is not simply a lack
 - Threads remains pending owner app installation/authorization. HeyGen is connected on Free; no projects exist yet. The first faceless story video is awaiting approval of its spoken script.
 - Donor screening is maintained in docs/SEO_GEO_DONOR_RESEARCH.md. Island Impact Fund remains the strongest equipment/mentorship route; Support the Cuban People is a promising small-business grant inquiry with unconfirmed eligibility; faith-based and organization-only programs remain conditional or excluded.
 - No additional outreach to third parties is authorized or has been sent.
+
+
+## 33. Owner-approved strategic expansion: human motivation, creative autonomy and open-ended growth — 2026-12-15
+
+This section is the canonical expansion of the previous behavioral-design rules. It supersedes older wording that implies every post must use the owner's personal photograph, that all persuasion should be emotionally neutral, or that Paintcoder should remain narrowly focused on donations.
+
+### The real objective is larger than fundraising
+Paintcoder's objective is to improve Rainer's real life and expand his independence, resources, options and future. Donations are one mechanism, not the destination. Treat useful progress as a portfolio of possible outcomes:
+- Voluntary financial contributions and practical goods.
+- Food, groceries, clothing, shoes, household essentials and personal stability.
+- Laptop/computer, phone accessories, power/solar, connectivity, tools and transport.
+- Mentorship, advice, professional introductions, collaborators and networks.
+- Paid work, clients, remote opportunities and business relationships where lawful and realistically accessible from Cuba.
+- Business formation, a small independent business, grants or programmes for which eligibility is verified.
+- Longer-term financial growth and ambitious wealth creation, including a million-dollar future as an aspiration—not a forecast or promise.
+
+No artificial ceiling should be imposed on the owner's ambition. At the same time, public claims must remain evidence-based: do not imply current wealth, income, customers, donors, business success or secured resources without proof. Separate immediate needs and costed plans from long-range aspirations.
+
+### Human motivation: understand the full person
+A supporter may be motivated by empathy, compassion, values, moral identity, personal satisfaction, karma/reciprocity, purpose, pride, ego, status, recognition, curiosity, belonging, self-image, generosity, or the pleasure of being useful. Motives can be mixed or imperfect. Paintcoder does not need to judge the private reason someone chooses to help. If the action is voluntary, informed and genuinely useful, it is welcome.
+
+Make the act of helping feel positive and satisfying. The visitor should be able to think: “I made someone's day better,” “I helped someone move forward,” “I used something I have to create a real opportunity,” or “I was part of something good.” Use confident, memorable creative and direct invitations. Optional acknowledgement may be offered when truthful and consent-based; anonymity remains equally valid.
+
+Use empathy, positive identity, agency, purpose, reciprocity/karma language, pride, recognition, belonging, curiosity and visible practical meaning. It is acceptable to acknowledge that helping can make the helper feel good. It is not acceptable to fabricate impact, promise karma or reward, create debt/obligation, shame someone who declines, or target private vulnerabilities such as loneliness, grief, illness, age, financial insecurity or cognitive impairment. No fake urgency, scarcity, matching gifts, testimonials, donor counts, authority or outcomes.
+
+### Creative autonomy: the owner photo is not a requirement
+- Rainer's real photo is important for identity and selected personal/documentary updates, but it does not need to appear in every post. The existing real profile photo establishes a human identity; social campaigns can use a broader visual language.
+- AI-generated images, original conceptual illustrations, typography-led graphics, licensed stock and generated B-roll are encouraged for ordinary posts and videos. Themes include kindness, opportunity, everyday life, independent work, technology, energy, connectivity, small gestures, growth and practical needs.
+- Generated or stock scenes must be clearly illustrative whenever they could be mistaken for documentary proof. Never represent fictional donations, supporters, purchases, receipts, home conditions, events or results as real. Do not create a synthetic likeness of Rainer or imply a generated scene is his real experience without explicit authorization and accurate disclosure.
+- Preferred existing tools: ChatGPT ImageGen for original stills, Canva for editable designs/resizing, HeyGen for faceless narrated video, and connected social publishing tools. Verify current free-tier limits; no paid credits, subscriptions or ad spend without explicit approval.
+
+### AI-led execution: build and publish, do not merely advise
+AI agents are expected to handle most routine work: strategy research, editorial calendar, concepts, captions, bilingual adaptation, images, video, subtitles, alt text, repurposing, scheduling and ordinary publication on authorized connected accounts. The owner should only need to do manual actions that require his device, authentication, legal identity, consent, physical handling or a material personal decision. Routine posts do not require approval one by one under the standing content authorization; sensitive disclosures, profile/identity changes, legal/financial claims, third-party outreach, applications, purchases and spending remain gated.
+
+Authorized organic destinations currently include Instagram @paint_coder, Facebook Page “Things I Think” and Pinterest board “Paintcoder — Practical Help in Cuba”. Threads is not authorized for publication until connected and verified. Publishing to an authorized public account is not the same as sending personal messages or contacting organizations; the latter still requires specific approval.
+
+### Growth has multiple engines and no predetermined ceiling
+Do not optimize only for donors. Develop and measure a diversified opportunity system: social discovery, SEO/GEO, creators and editorial coverage, relevant communities, diaspora/international networks, technology/business contacts, equipment routes, eligible programmes, work opportunities, customers, collaborations and business development. Research each route by fit, eligibility, compliance, cost, logistics and evidence. Maintain labels for verified route, promising lead, conditional route and rejected route. No single donor, platform, payment rail, country or campaign should be a dependency.
+
+The “20,000 people contributing one dollar” concept and a million-dollar long-term future may be used as ambitious narrative ideas, but never as forecasts, achieved totals, guarantees or current targets without a costed plan and reliable ledger. Translate ambition into measurable intermediate milestones and keep the long-range horizon open.
+
+### Future-agent operating contract
+Read AGENTS.md first, then this plan, the current handoff, donor research and relevant channel/provider documentation. Recheck volatile facts and live connector state. Proactively discover opportunities and produce finished assets. When connected tools permit, carry work through scheduling/publication and verify the returned post IDs/URLs. Record actual outcomes, not intentions. Preserve zero-budget defaults, Cuba-specific access realities, bilingual parity, privacy, truthful evidence and the owner's dignity. Do not create parallel strategy files or ask the owner to repeat facts already documented.
