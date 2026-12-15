@@ -285,3 +285,13 @@ A useful assistant is expected to anticipate opportunities and recommend the nex
 - Keep it synchronized with docs/PAINTCODER_EXPERIENCE_PLAN.md, docs/PAINTCODER_COMPANION_SPEC.md and this file after meaningful changes.
 - The experience plan remains the strategy source of truth; the handoff is a concise continuation index, not a competing roadmap.
 
+
+
+## 10D. Latest verified route and acquisition follow-up — 2026-12-15
+- Commit `b0b3b09936fe9d0421a4a62cf3c790c9888b8bcf` fixes the `/wall` and `/es/novedades` redirect loop by letting Static Assets resolve both extensionless archive URLs; Worker-first routing no longer intercepts them.
+- QA #188 (`49452030708`) passed, including new local HTTP checks for both archive routes; IndexNow #28 succeeded. Cloudflare Build `130ef0da-87e2-4be7-b22f-c7b826d4956f` succeeded and deployment `0dca4043-e4f5-42db-b1a6-c79a459d615a` serves version 132 (`fef6fe8f-96a6-4e71-a0c0-56d7b3ce798c`) at 100%.
+- Active version/settings confirm production D1 `f65c5f13-5bf7-411f-9521-53489b583d71`; ignore the preview ID shown in the Wrangler build-log summary when describing the active binding.
+- Live post-deploy fetches confirm both archive routes, both help pages and `/log` respond. Browser smoke testing had already confirmed the ledger's honest empty states and bilingual homepage contact forms; no visitor form submission was made during this repair.
+- Search Console property `https://paintcoder.raybg.workers.dev/` returned 0 Search Analytics rows (28 days) and 0 Sitemaps rows (30 days). The public sitemap and robots file are reachable; one public search result surfaced for the homepage. Sitemap submission and per-URL indexing remain unverified. The Windsor connector does not expose URL Inspection or sitemap submission.
+- Forminit Contact form `ujh1gi1e8xa` is active/public; its only inbox item is a cancelled QA submission, with a successful email notification and zero 7-day health warnings/errors. No real visitor inquiry is evidenced.
+- Next: verify sitemap submission and URL Inspection in the actual Search Console property, then run one bounded discovery test. Keep Forminit as the single private inbox and do not create fake leads.
