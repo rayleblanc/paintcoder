@@ -376,3 +376,10 @@ It must not invent a model/specification, price, quote, budget, shipping route, 
 
 Keep answers concise and visitor-led: understand the actual question, give the most useful verified information, then offer one relevant next step. Keep the financial-support route easy to reach without forcing every visitor into it. Use the existing private intake and bilingual knowledge source; do not create a second inbox, public comment feature, persistent visitor profile or unsolicited follow-up.
 
+
+
+### Production live-smoke update — 2026-12-15
+- The initial 403 was caused by strict Origin-only validation; PR #46 now accepts same-origin Referer or `Sec-Fetch-Site: same-origin` when Origin is absent, while rejecting cross-site requests.
+- After deployment, two browser-origin API calls returned HTTP 200. Production D1 counters recorded Groq=2 and Gemini=1, with 90-second cooldowns. This confirms provider attempts, not successful responses.
+- The next diagnostics patch records only provider, HTTP status, elapsed time, and exception class. No visitor content, IP, response body or secret value is logged.
+- Keep model names and cascade unchanged until diagnostics establish whether the failures are timeouts, network errors, HTTP errors or empty provider responses.
