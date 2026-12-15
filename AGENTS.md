@@ -657,3 +657,13 @@ C0–C2 are closed. C3 is implementation-complete but operationally unverified. 
 - Metricool post 469947948 published to Facebook, Pinterest and TikTok but failed on Instagram. Instagram-only retry post 470095141 was queued for 16:20 Atlantic/Bermuda; verify its final state before claiming success.
 - Flexible distribution automation `6b20be78898c81919a4cbfa701bfc4cf` is enabled as a weekly safety net; no run history yet; next check 2026-12-16 19:00 America/Havana. Ad-hoc publishing is allowed when a useful verified asset is ready; no daily quota.
 - No paid credits, paid ads, new subscriptions, purchases or shipping commitments. Do not use metered browser automation for routine verification.
+
+
+## 60. Conditional practical-goods and home leads — 2026-12-15
+
+- Nercado's Ropa y Moda catalog lists men's clothing, women's clothing and footwear; its delivery information includes Isla de la Juventud and Nueva Gerona. Catalog examples include men's shoes at US$31.86 in size 42 (26.3 cm) and women's shoes at US$31.86 in size 40 (25.5 cm). These are not recommendations for the owner because his sizes are not documented. Never infer size or buy without confirmation.
+- Nercado's Isla delivery page advertises coverage of Nueva Gerona and 27 island localities, with 24–48h usual delivery shown for listed localities. Checkout must confirm exact item availability, delivery cost, payment method and actual date. No order or seller contact has been made; Nercado is not a Paintcoder partner.
+- Bembete surfaces local clothing/footwear classifieds but seller, stock, size and delivery remain unverified.
+- Bembete's 2026-12-15 feed includes a US$26,000 Nueva Gerona house ad; another result page lists US$8,000 and US$12,000 ads dated 2026-08-12. Casas Oasis' US$7,500 three-bedroom listing is explicitly off-market/expired January 2026. These examples make the owner's US$7,000–10,000 estimate plausible but do not establish a live listing or market average. Verify title, legal status, condition and total price before any property is considered.
+- Keep the temporary Christmas/New Year's note active only through 2026-12-31; no automatic extension. Nercado may be a conditional food-delivery route for Nueva Gerona, but a cart, total, shipping fee and date must be verified.
+- Owner inputs still missing for specific clothing purchases: exact clothing size/type/fit and shoe size plus foot length in centimetres. Do not guess.
