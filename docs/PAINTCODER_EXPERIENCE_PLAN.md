@@ -319,3 +319,26 @@ Current capability boundary:
 - The one existing inbox record is not evidence of human traffic, a contribution, a Bvelt lead, or an unresolved support request.
 
 Operational statuses: `open` = awaiting review; `in_progress` = reviewed and awaiting owner action/reply; `done` = handled; `cancelled` = spam, duplicate, withdrawn or otherwise non-actionable. Do not mark a legitimate critical comment cancelled solely because it is negative.
+
+
+## 9D. Production log review and route cleanup — 2026-12-15
+
+Cloudflare Workers Observability was queried for the exact production host `paintcoder.raybg.workers.dev`, not just the account-wide Worker script (which also contains preview deployments). Window: 2026-12-14 01:45:44 UTC through 2026-12-15 01:45:44 UTC.
+
+Production host totals: 147 Worker events — 104 HTTP 200 and 43 HTTP 404. No production-host 401, 500, `exceededCpu`, or `canceled` outcomes appeared in this window. The 404s break down as:
+- 17 requests for `/favicon.ico` (the site had only an inline data-URI favicon).
+- 10 requests for a redacted `.txt` challenge path and 7 for `/BingSiteAuth.xml` (automated verification/probe paths, not broken first-party content).
+- 4 requests for the Spanish journal aliases `/es/novedades` and `/es/novedades.html` (2 each); the canonical content file exists as `es/novedades.html`, but the extensionless alias was not routed explicitly.
+- The remaining 5 were isolated probes for `/contact`, `/ledger.json`, `/media/og`, `/api/status`, and `/v1/models`; these do not correspond to published routes.
+
+A broader query initially included account preview deployments. Those preview-only logs contained 32 `exceededCpu` and 2 `canceled` image/media requests against preview hosts (including `fix-forminit-contact` and `fix-paintcoder-support-first`). They are not production-host failures. Do not combine account-wide and production-host totals or label all events as visitors.
+
+The 104 production 200 responses are not 104 people. Most repeated successful requests were `/api/posts` and `/api/settings`, consistent with page data loads. The observed country distribution was US 139, CA 4, FR 2, AU 1 and FI 1. User-agent data includes verified search/security tools and unverified browser-like agents; it cannot prove unique humans or identify the owner/ChatGPT reliably. Do not claim confirmed independent supporters from this telemetry.
+
+Fix included in the same release:
+- Add a small first-party SVG favicon and serve legacy `/favicon.ico` requests from it.
+- Route `/wall` and `/es/novedades` (including trailing slash) to their existing bilingual HTML files.
+- Add these paths to `run_worker_first` so the Worker can apply the aliases.
+- Add regression tests for the routes and asset.
+
+No user data, D1 records, contact submissions, or production secrets were changed.
