@@ -4,6 +4,7 @@ import { readFileSync } from "node:fs";
 import { matchCompanionIntent, normalizeCompanionText, buildCompanionResponse } from "../src/companion-core.mjs";
 
 const intents = {
+  access: ["vpn", "stripe", "upwork", "restricciones", "bloqueado"],
   story: ["who", "story", "historia", "quién"],
   needs: ["laptop", "power", "necesidades"],
   shipping: ["shipping", "battery", "envío", "aduana"],
@@ -20,6 +21,8 @@ test("matches English and Spanish intents", () => {
   assert.equal(matchCompanionIntent("Can I send a laptop?", intents), "needs");
   assert.equal(matchCompanionIntent("¿Cómo funciona el envío y la aduana?", intents), "shipping");
   assert.equal(matchCompanionIntent("USDT BEP-20", intents), "crypto");
+  assert.equal(matchCompanionIntent("Why is Upwork blocked in Cuba?", intents), "access");
+  assert.equal(matchCompanionIntent("¿Necesito VPN para usar Stripe desde Cuba?", intents), "access");
   assert.equal(matchCompanionIntent("quiero leer tu historia", intents), "story");
   assert.equal(matchCompanionIntent("quiero escribirte", intents), "contact");
   assert.equal(matchCompanionIntent("How can I help?", intents), "ways");
@@ -56,7 +59,7 @@ test("unknown intent returns a contact route, not an invented answer", () => {
 test("public knowledge has bilingual answers and exact wallet networks", () => {
   const knowledge = JSON.parse(readFileSync(new URL("../data/companion-knowledge.json", import.meta.url), "utf8"));
   for (const locale of ["en", "es"]) {
-    for (const intent of ["story", "needs", "ways", "shipping", "crypto", "contact"]) {
+    for (const intent of ["story", "needs", "ways", "shipping", "crypto", "contact", "access"]) {
       assert.ok(knowledge.answers[locale][intent], locale + " answer missing: " + intent);
     }
   }
@@ -78,6 +81,16 @@ test("Companion restores keyboard focus when opened and closed", () => {
   assert.match(source, /panel\.setAttribute\('tabindex', '-1'\)/);
   assert.match(source, /panel\.focus\(/);
   assert.match(source, /launcher\.focus\(\)/);
+});
+
+test("access intent gives factual bilingual guidance and safe navigation", () => {
+  const knowledge = {
+    answers: { es: { access: "Algunas plataformas restringen Cuba; una VPN no cambia la elegibilidad." } },
+    action_labels: { es: { story: "Historia", contact: "Contactar" } }
+  };
+  const result = buildCompanionResponse("access", "es", knowledge);
+  assert.match(result.reply, /VPN no cambia la elegibilidad/);
+  assert.deepEqual(result.actions.map(action => action.href), ["/es/#historia-chapter-6", "/es/#contacto"]);
 });
 
 test("ways intent provides direct participation and personal-contact routes", () => {
