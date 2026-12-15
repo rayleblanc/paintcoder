@@ -81,13 +81,19 @@ export async function generateCompanionAnswer(env, message, locale, knowledge) {
       if (await isCooling(env, provider)) continue;
       if (!await reserveDaily(env, provider)) continue;
       tried++;
+      var startedAt = Date.now();
       var result = await requestProvider(provider, env, messages);
-      if (!result) continue;
+      if (!result) {
+        console.warn('companion_provider_empty_result', { provider: provider, elapsedMs: Date.now() - startedAt });
+        continue;
+      }
       if (result.status >= 200 && result.status < 300 && result.text && result.text.length <= 900) {
         return { reply: result.text.slice(0, 600), provider: provider, degraded: false };
       }
+      console.warn('companion_provider_http_or_empty', { provider: provider, status: result.status, hasText: !!result.text, elapsedMs: Date.now() - startedAt });
       await markCooldown(env, provider, result.cooldown || 90);
-    } catch (_) {
+    } catch (error) {
+      console.warn('companion_provider_exception', { provider: provider, name: error && error.name ? String(error.name).slice(0, 40) : 'Error' });
       try { await markCooldown(env, provider, 90); } catch (__) {}
     }
   }
