@@ -1007,8 +1007,8 @@ This research changes the opportunity ranking but does not create any partnershi
 
 ## 30. Organic distribution and AI-led publishing — 2026-12-15
 - Routine editorial strategy, creative production, bilingual copy, image/video generation, repurposing, scheduling and ordinary organic publishing are delegated to AI/connected tools wherever accounts are connected and destinations authorized. The owner handles unavoidable manual tasks such as app installation, authorization, security checks and physical-world actions; he should not have to create every asset or approve every routine post.
-- Current Facebook/Pinterest automation is weekly (Wednesday, 19:00 America/Havana), not nightly. It may publish up to three distinct pieces per run (one Facebook post and two Pinterest Pins). Check actual run history and returned publication IDs/URLs; a scheduled automation is not proof of publication.
-- Ordinary content publishing is authorized on Instagram @paint_coder, Facebook Page "Things I Think", and Pinterest board "Paintcoder — Practical Help in Cuba". Threads remains pending account installation, connection and verification. Recheck connector permissions before publishing.
+- The distribution automation is a weekly review/safety net, not a fixed publishing timetable or quota. Publish any time a useful, original and verified piece is ready. Prioritize vertical Reels/Shorts; supporting Facebook/Instagram posts and Pinterest Pins should complement video rather than displace it. Check actual run history and returned publication IDs/URLs; a scheduled automation is not proof of publication.
+- Ordinary content publishing is authorized on connected Instagram @paint_coder, Facebook Page "Things I Think", Pinterest board "Paintcoder — Practical Help in Cuba", and YouTube channel rainerblanco405@gmail.com. Threads remains pending connection and verification. Recheck connector permissions before publishing.
 - Do not change profile photo, bio, username, website, account ownership or security settings without explicit approval. Do not post in Facebook groups, send personal DMs, mass-contact people, submit applications, pitch editors or contact organizations without specific approval.
 - Initial five-publication batch is confirmed: Facebook IDs 847820485088678_122156781147160573 and 847820485088678_122156781165160573; Pinterest IDs 677721443979261298, 677721443979261300 and 677721443979261301. New Pins use three distinct existing public site images. Full content and URLs are recorded in docs/PAINTCODER_HANDOFF.md section 30.
 - Rotate distinct editorial angles across practical essentials (including food, clothing and shoes), house painting, software learning, remote-work opportunities, useful advice/introductions, connectivity, electricity, equipment, home and long-term stability. Use English-first copy with Spanish parity where useful.
@@ -1196,3 +1196,15 @@ Acceptance requires bilingual parity, clear AI disclosure, visitor opt-in, owner
 ## Visitor communication: realistic human response availability — 2026-12-15
 
 The visitor experience must set honest expectations: Rainer cannot always monitor messages because electricity, internet access and mobile data in Cuba are intermittent or limited. When relevant, the Companion should direct visitors to a verified contact channel and explain that he will reply as soon as conditions allow. Keep this concise and non-repetitive; never promise instant/live response or imply a message was read/notified without evidence. Always preserve immediate access to the real person.
+
+
+## 35. Flexible distribution and short-form video — 2026-12-15
+
+The owner explicitly rejects a rigid posting timetable. The weekly automation is a review/safety net only; publish outside it whenever a genuinely useful, timely, original and verified piece is ready. Do not wait for the scheduled check and do not publish merely to satisfy a quota.
+
+- Make vertical short-form video the primary creative priority: Instagram Reels and Facebook Reels, then YouTube Shorts when appropriate. Build a strong master story with an immediate but truthful hook, concise narration, readable captions and one useful next step. Adapt copy and format per platform.
+- Static posts, carousels and Pinterest Pins remain supporting formats. Never present a still as a Reel or publish an unreviewed render.
+- Routine publication is authorized on the connected Instagram, Facebook Page, Pinterest board and YouTube channel. Threads remains unconnected.
+- HeyGen Free allowance checked 2026-12-15: 3/3 video generations remaining. The previously drafted faceless Paintcoder story still requires explicit script approval before generation; no paid credits or upgrade.
+- Confirmed new Facebook post: `847820485088678_122156853231160573`, explaining that electricity, internet and mobile-data constraints can delay replies. This confirms publication only, not reach or engagement.
+- Automation `6b20be78898c81919a4cbfa701bfc4cf` was updated to treat the weekly run as a safety net, prioritize reviewed short-form video, and allow ad-hoc publishing. Next check remains 2026-12-16 19:00 America/Havana.
