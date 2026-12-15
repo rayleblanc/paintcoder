@@ -1587,3 +1587,12 @@ This is a permissions/connectivity inventory, not a review of private content. N
 - On wide screens, the solo portrait and current-reality card now sit side by side rather than stacking, with a tighter image crop and smaller caption. On narrow phones, the portrait is capped at 330 px and the three key reality metrics form a compact row; the secondary explanatory note remains in the story.
 - Goal: reduce the first-screen vertical footprint and shorten the path to the story/needs without removing chapters, documentary photos or the long-term home goal.
 - Added responsive regression assertions. Live browser acceptance at 390 px and 1440 px remains required before production deployment.
+
+
+## 75. Social publishing and Journey-card contrast — 2026-12-15
+
+- Generated one Leonardo Auto Image conceptual creative (10 credits reported) for social distribution. It depicts a creative workspace and must remain clearly labeled illustrative; it is not evidence of Rainer's actual workspace, devices or support received.
+- Instagram `@paint_coder` image post published (media ID `17871274437678094`); Facebook `Things I Think` photo post published (post ID `847820485088678_122156880291160573`). Because the first caption framed Paintcoder inaccurately as a general creative project, a public clarification was added to the Instagram post (comment ID `17915450919309150`) and a separate clarifying Facebook post was published (post ID `847820485088678_122156880399160573`). Future creative must lead with Paintcoder's actual identity: a personal support page and visual diary about Rainer's life in Cuba, practical needs, work and independence.
+- Pinterest Pin scheduled in Metricool (post ID `470283003`) for 20:00 Atlantic/Bermuda, 2026-12-15, to the approved `Paintcoder — Practical Help in Cuba` board. At the last read it remained `PENDING`; publication is not yet confirmed.
+- The Journey blue card and adjacent teal card text contrast fix is merged in PR #77 and deployed to production. Blue card text is white; teal card text is deep navy; opacity is reset and keyboard focus is visible. Production Worker version `9fc84475-f55f-42b4-a09f-ff09f5d11afd` is at 100%. Physical Android confirmation remains outstanding.
+- Distribution remains opportunistic and organic. Do not use Bvelt Google Business locations for Paintcoder. Threads/LinkedIn have no connected accounts in the current Windsor connector. TikTok/YouTube video distribution needs a finished compliant video asset; do not count a scheduled item or a rendering job as published.
