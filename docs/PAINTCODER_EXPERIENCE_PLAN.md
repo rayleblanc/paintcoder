@@ -642,3 +642,24 @@ This review checks the public provider claims already present on `/ways-to-help`
 
 ### Source review boundary
 Reviewed public provider pages/search results on 2026-12-14. Public content extraction did not expose all interactive selectors/checkout rules, and no provider was contacted. Therefore, “listed”, “advertised” and “published” mean public claims only; none means a quote was received or a shipment accepted.
+
+
+## 21. Provider-copy release closure — 2026-12-14 Cuba local / 2026-12-15 UTC
+
+### Final code and release state
+- Provider fact-check and bilingual copy correction commits are on `main`:
+  - `33fcef9ccac00730f79f5d0511b35e55133c908e` — corrected delivery claims, added the provider evidence record in section 20, updated English/Spanish page copy and handoff.
+  - `952f8a727ee2db8a98927058511286a332a9bd75` — removed remaining unverified Cubamax direct-flight wording from link labels, directory copy and FAQs.
+  - `838c106dd3c06e949236b4efb1cd816f65d3d7f7` — changed the remaining route heading to say it is reported and still needs verification.
+- Cloudflare Builds for all three commits completed successfully. Latest Worker deployment: version `dacb8f9d-ac2d-4155-8c42-0de2b05dc22c`, at 100% traffic (deployment record `4bb0d6aa-e213-4c01-9dd7-e0c7f7abf081`, 2026-12-15 02:38:08 UTC).
+- GitHub Paintcoder QA runs #177 (run `49448072937`), #178 (`49448161317`) and #179 (`49448322168`) completed successfully. #179 passed Worker/browser syntax, deterministic Companion tests, Wrangler validation, isolated local-D1 HTTP smoke tests and non-deploy Worker/static-asset build.
+- IndexNow runs #23 (`49448072980`), #24 (`49448161353`) and #25 (`49448322256`) completed successfully.
+- Final live production fetch succeeded for both `/ways-to-help` and `/es/como-ayudar`. Both expose the corrected provider caveats, the reported-route heading, ITG/Ogbesa current listings, and no old DimeCuba “from $80” price. The English/Spanish pages remain separately rendered.
+- GitHub open PR query returned zero. All work is committed directly to `main`; no PR was opened.
+
+### Final decision and remaining uncertainty
+- Ogbesa and ITG remain the best current public leads to request written quotes from; neither has yet confirmed the exact battery/model or issued an owner-specific quote.
+- Cubamax's December offer is current public marketing, but exact item terms, total charges and a current next-flight schedule remain unverified. The weekly July route is third-party reporting, not an established live timetable.
+- Cuballama is not described as a reliable door-to-door Isle route; DimeCuba's old $80 price was removed; Crowley remains dated 2023 and requires reconfirmation.
+- No provider was contacted, no quote received, no purchase made and no shipment arranged. This research authorizes none of those actions.
+- Do not expand product pages or supplier directories yet. Next practical action is to obtain written, item-specific quotes from Ogbesa and ITG, then compare full landed cost, delivery to Nueva Gerona and battery acceptance. If quotes cannot be obtained, retain the uncertainty and do not guess.

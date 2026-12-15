@@ -86,3 +86,12 @@ Explore problem-led search content, relevant communities (only where participati
 - Follow-up copy pass removed remaining unverified descriptions of Cubamax as a confirmed direct-air route from English and Spanish link labels, directory bullets and FAQ text. The public December promotion remains described as a current promotion; the July 2026 weekly route remains attributed to third-party reporting, not a verified current timetable.
 
 - Final live-page spot-check showed the English/Spanish route headings still sounded more certain than the evidence. They were changed to identify the Miami–Isle service as a reported route that still needs verification; final production recheck is required after this commit deploys.
+
+
+### Latest provider-copy release — 2026-12-14 Cuba local / 2026-12-15 UTC
+- The provider fact-check and corrections are closed in `docs/PAINTCODER_EXPERIENCE_PLAN.md` sections 20–21.
+- Latest commits: `33fcef9ccac00730f79f5d0511b35e55133c908e` (provider corrections/evidence), `952f8a727ee2db8a98927058511286a332a9bd75` (Cubamax route wording qualification), and `838c106dd3c06e949236b4efb1cd816f65d3d7f7` (reported-route heading accuracy).
+- All three Cloudflare Builds succeeded. Latest deployed Worker version `dacb8f9d-ac2d-4155-8c42-0de2b05dc22c` is at 100% (deployment `4bb0d6aa-e213-4c01-9dd7-e0c7f7abf081`).
+- QA #177, #178 and #179 passed; IndexNow #23, #24 and #25 passed. Latest QA #179 included syntax, deterministic Companion, Wrangler, isolated local-D1 HTTP smoke and non-deploy build steps.
+- Final live production fetch succeeded for English `/ways-to-help` and Spanish `/es/como-ayudar`; both now distinguish advertised offers from confirmed delivery. Open PR count is zero.
+- No provider has been contacted and no quote, purchase or shipment exists. Prioritize written item-specific quotes from Ogbesa and ITG; keep battery eligibility, final landed cost and delivery to Nueva Gerona unconfirmed until the providers answer.
