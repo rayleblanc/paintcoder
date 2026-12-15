@@ -265,4 +265,5 @@ No outreach, purchases, personal disclosures, public media-kit release or owner-
 - Implements the universal-life hero in both languages, the deterministic Companion ways-to-participate route, human-vs-automation wording, grounded AI guardrails, and corrected machine-readable public facts.
 - Corrected a material llms.txt inconsistency: it previously mentioned USDC, while the public site supports only BTC native and USDT BEP-20.
 - Added regression coverage for EN/ES hero copy, ways intent/navigation, personal reply expectations and machine-readable wallet routes.
-- Status at handoff: PR open; final QA is running. Not merged or production-verified yet. Merge only after green QA, then verify Cloudflare deployment at 100% and live bilingual pages.
+- PR #36 merged as `53fe7d11bf364e1bd30408540df96e87b044da01`; GitHub QA #202 passed all steps, including isolated local-D1 HTTP smoke tests and non-deploy build; IndexNow #29 succeeded. No open PRs.
+- Production is not yet verified for this code. Latest observed Cloudflare deployment remains Worker version 139 (`2b4adf36-f237-42cd-86f6-558fec5154c7`) at 100%, predating the merge. Continue checking the active deployment and live EN/ES pages before declaring release complete.
