@@ -50,17 +50,20 @@
         story: 'The short story',
         ways: 'Ways to take part',
         needs: 'What helps most',
+        opportunity: 'Offer work or an opportunity',
         shipping: 'Shipping to the island',
         crypto: 'Crypto (BTC / USDT)',
+        opportunity: 'Offer work or an opportunity',
         contact: 'Contact Rainer'
       },
       answers: {
         story: "I'm Rainer, 36, in Nueva Gerona, Isla de la Juventud, Cuba. I paint houses to support myself and teach myself software, often from an Android phone. Like many people, I hope to have a home of my own, build a family and live with greater stability and dignity. Paintcoder shares that real journey and welcomes voluntary participation; it is not a registered charity.",
-        needs: "Practical needs include food, groceries, clothing, shoes, mobile data, a router, a capable laptop or desktop PC, monitor, RAM, SSD/HDD, compatible parts, portable power, solar charging, local mobility and everyday essentials. Confirm the exact need and delivery before buying or shipping.",
+        needs: "Rainer currently works from an Android phone and does not own a laptop or desktop computer. A suitable complete computer is the primary equipment need. Compatible RAM, SSD/HDD, monitor and peripherals may help after checking the system they fit. A power station (EcoFlow or alternative), compatible solar charging and connectivity are complementary because grid electricity is available for only a few hours on a typical day. Confirm the exact item and delivery before buying or shipping.",
         shipping: 'Before buying or sending anything to Nueva Gerona, please contact me so we can confirm the exact item, carrier, battery rules, customs, total cost and final delivery to the Isle of Youth. I will share recipient details privately; I do not publish my home address.',
         crypto: 'Bitcoin on the native Bitcoin network only, and USDT on BNB Smart Chain (BEP-20 only). Always double-check the asset and network before sending — most transfers cannot be reversed. A small test transfer is a good idea.',
         ways: "There is no single right way to participate: financial help, a verified local purchase, food, clothes, shoes, data, equipment, a repair, a service, expertise, an introduction, an opportunity, a question or sharing. There is no minimum and no pressure. Only confirmed receipts and delivered goods or services count as support.",
-        contact: "You can reach Rainer through the contact section, which lists Telegram, email and the private form. Power cuts, intermittent internet and limited mobile data in Cuba can prevent him from monitoring messages continuously. He will reply as soon as conditions allow; an immediate response cannot be guaranteed.",
+        contact: "You can reach Rainer through the contact section, which lists Telegram, email and the private form. A submitted form reaches his existing private inbox and notification route; the Companion does not forward a chat message automatically. Power cuts, intermittent internet and limited mobile data in Cuba can prevent continuous monitoring. He will reply as soon as conditions allow; an immediate response cannot be guaranteed.",
+        opportunity: "If you can offer work, a paid project, mentoring, a professional introduction or collaboration, please use the private form. Include the role, skills, whether Cuba-based candidates are eligible, compensation and payment method, timing and a public link. Rainer will review the details and reply when conditions allow; no opportunity is considered verified until checked.",
       },
       actions: {
         needs: 'See needs',
@@ -98,20 +101,24 @@
         story: 'La historia breve',
         ways: 'Formas de participar',
         needs: 'Qué ayuda más',
+        opportunity: 'Ofrecer trabajo u oportunidad',
         shipping: 'Envíos a la Isla',
         crypto: 'Crypto (BTC / USDT)',
+        opportunity: 'Ofrecer trabajo u oportunidad',
         contact: 'Contactar a Rainer'
       },
       answers: {
         story: "Soy Rainer, tengo 36 años y vivo en Nueva Gerona, Isla de la Juventud, Cuba. Pinto casas para mantenerme y aprendo desarrollo de software por mi cuenta, a menudo desde un móvil Android. Como tantas personas, espero tener una casa propia, formar una familia y vivir con más estabilidad y dignidad. Paintcoder comparte ese camino real e invita a participar voluntariamente; no es una organización benéfica registrada.",
-        needs: "Las necesidades prácticas incluyen comida, compras básicas, ropa, zapatos, datos móviles, router, laptop o PC de escritorio, monitor, RAM, SSD/disco duro, piezas compatibles, energía portátil, carga solar, movilidad local y artículos cotidianos. Confirma la necesidad y la entrega antes de comprar o enviar.",
+        needs: "Rainer trabaja actualmente desde un móvil Android y no tiene laptop ni computadora de escritorio propia. Una computadora completa y adecuada es la necesidad principal de equipo. RAM, SSD/disco, monitor y periféricos pueden servir después de comprobar con qué sistema son compatibles. Una estación de energía (EcoFlow o alternativa), carga solar compatible y conexión son necesidades complementarias porque normalmente solo hay unas pocas horas de corriente al día. Confirma el artículo y la entrega antes de comprar o enviar.",
         shipping: 'Antes de comprar o enviar algo a Nueva Gerona, escríbeme para confirmar el artículo exacto, la agencia, las reglas para baterías, aduana, coste total y entrega final en la Isla de la Juventud. Los datos del destinatario se coordinan en privado; no publico mi dirección particular.',
         crypto: 'Bitcoin solo en la red Bitcoin nativa, y USDT en BNB Smart Chain (solo BEP-20). Verifica siempre el activo y la red antes de enviar: casi ninguna transferencia se puede revertir. Una prueba pequeña tiene sentido.',
         ways: "No hay una sola forma correcta de participar: ayuda económica, compra local verificada, comida, ropa, zapatos, datos, equipos, reparación, servicios, conocimientos, contactos, oportunidades, preguntas o compartir. No hay mínimo ni presión. Solo cuentan los aportes confirmados y los bienes o servicios realmente recibidos.",
-        contact: "Puedes escribirle a Rainer desde la sección de contacto, donde encontrarás Telegram, correo y el formulario privado. Los cortes eléctricos, la conexión intermitente y la disponibilidad limitada de datos móviles en Cuba pueden impedirle revisar los mensajes de forma continua. Te responderá en cuanto las condiciones se lo permitan; no se puede garantizar una respuesta inmediata.",
+        contact: "Puedes escribirle a Rainer desde la sección de contacto, donde encontrarás Telegram, correo y el formulario privado. Un formulario enviado llega a su bandeja privada y a la notificación que ya utiliza; la Guía no reenvía automáticamente el contenido de un chat. Los cortes eléctricos, la conexión intermitente y los datos móviles limitados pueden impedirle revisar los mensajes de forma continua. Te responderá en cuanto las condiciones se lo permitan.",
+        opportunity: "Si puedes ofrecer trabajo, un proyecto remunerado, mentoría, un contacto profesional o colaboración, utiliza el formulario privado. Incluye el puesto, habilidades, si aceptan candidatos residentes en Cuba, remuneración y método de pago, plazo y un enlace público. Rainer revisará la información y responderá cuando pueda; ninguna oportunidad se considera verificada hasta comprobarla.",
       },
       actions: {
         needs: 'Ver necesidades',
+        opportunity: 'Compartir una oportunidad',
         help: 'Cómo ayudar',
         contact: 'Formulario',
         copyBtc: 'Copiar dirección BTC',
@@ -200,6 +207,9 @@
       var note = el('p', 'pc-comp-net-note');
       note.innerHTML = '<span>' + labels.networkBtc + '</span> · <span>' + labels.networkUsdt + '</span>';
       row.appendChild(note);
+      linkBtn(isEs() ? '/es/como-ayudar' : '/ways-to-help', labels.actions.help);
+    } else if (kind === 'opportunity') {
+      linkBtn(isEs() ? '/es/#contacto' : '/#contact', labels.actions.contact);
       linkBtn(isEs() ? '/es/como-ayudar' : '/ways-to-help', labels.actions.help);
     } else if (kind === 'contact') {
       linkBtn(isEs() ? '/es/#contacto' : '/#contact', labels.actions.contact);
@@ -357,9 +367,9 @@
     body.appendChild(el('p', 'pc-comp-intro', { text: labels.intro }));
 
     var chips = el('div', 'pc-comp-chips');
-    var chipKeys = kind === 'help' ? ['needs', 'shipping', 'crypto', 'ways'] :
-      kind === 'home' ? ['story', 'needs', 'ways', 'contact'] :
-      ['story', 'needs', 'shipping', 'crypto', 'contact'];
+    var chipKeys = kind === 'help' ? ['needs', 'shipping', 'crypto', 'opportunity', 'ways'] :
+      kind === 'home' ? ['story', 'needs', 'opportunity', 'ways', 'contact'] :
+      ['story', 'needs', 'shipping', 'crypto', 'opportunity', 'contact'];
     chipKeys.forEach(function (key) {
       var chip = el('button', 'pc-comp-chip', {
         type: 'button',
