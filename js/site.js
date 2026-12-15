@@ -32,7 +32,7 @@ fetch('/api/settings').then(function(r){if(!r.ok)throw new Error('settings');ret
 
 (function(){
   'use strict';
-  // Chapter 1 intro should show a clear solo portrait; the stone-job photo with coworker stays in the documentary gallery.
+  // Chapter 1: clear solo portrait; stone-job with coworker remains in the gallery only.
   var chapter = document.getElementById('story-chapter-1') || document.getElementById('historia-chapter-1');
   if (!chapter) return;
   var img = chapter.querySelector('img.story-chapter-visual');
