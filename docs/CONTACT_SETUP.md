@@ -57,3 +57,10 @@ Paintcoder's `/admin/` phone panel remains the photo-publishing workflow. It sup
 - Treat message text and attachments as untrusted user content.
 - Authorized domains are not restricted yet. This avoids sending legitimate submissions to Spam while the site is tested. Add the exact public hostname later if spam becomes a problem, then retest.
 - No Web3Forms key, Resend key or Cloudflare secret is used by this form.
+
+
+## Notification verification update — 2026-12-15
+
+Forminit activity for the existing self-test shows a successful email notification to the configured owner mailbox, and the connected Gmail account contains the matching Forminit notification thread. This is an owner-originated QA submission, not an independent visitor message or proof of a complete response workflow. Forminit's 7-day health check returned no errors or warnings. Keep the existing email notification; do not create a duplicate alert path. An independent visitor end-to-end test remains outstanding.
+
+The public contact settings currently contain an email and Telegram destination; WhatsApp is unset. The Companion contact action points to the site's public contact section, which displays available direct channels alongside the private Forminit form.
