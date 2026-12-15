@@ -21,7 +21,7 @@ It is **not** a charity, a painting-services storefront, a painting/coding cours
 - Primary acquisition hypothesis: people in the US and Canada who already help individuals; Europe (especially Spain) secondary. Cuban supporters remain welcome.
 - English primary; Spanish complete equivalent.
 - Direct, dignified, specific. No pity, guilt, sensationalism or false urgency.
-- Facts only: age 36, Cuba, paints houses, teaches himself software (often from Android). Electricity/internet limits only if still accurate. No invented hardship, charity status, tax deductibility, donor counts or testimonials.
+- Facts only: age 36, Cuba, paints houses, teaches himself software from an Android phone, and currently has no computer available for development. Electricity/internet limits only if still accurate. Country-based access barriers are real but must be described precisely. No invented hardship, charity status, tax deductibility, donor counts or testimonials.
 - Location is Nueva Gerona, Isla de la Juventud, Cuba — never invent another country.
 
 ## 2A. Cuba-specific digital access barriers — owner-confirmed
