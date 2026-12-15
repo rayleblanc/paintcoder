@@ -1040,11 +1040,11 @@ Paintcoder's story must explain that the owner's difficulty is not simply a lack
 - Google Workspace regional service restrictions: https://knowledge.workspace.google.com/admin/support/troubleshooting/countries-or-regions-where-google-workspace-is-available
 
 ### Closure criteria
-- [ ] Bilingual story includes country-based platform/payment barriers and the Bvelt/Stripe limitation accurately.
-- [ ] Companion recognizes VPN, Upwork, Stripe and access questions in both languages without recommending circumvention.
-- [ ] Media kit, `llms.txt`, editorial mission and handoff carry the same facts.
-- [ ] QA passes; production canonical English/Spanish pages and Companion are checked after deployment.
-- [ ] No stale copy implies Rainer controls Stripe or has a payment dashboard.
+- [x] Bilingual story includes country-based platform/payment barriers, online-store checkout/delivery restrictions, product-specific Cloudflare/Firebase caveats and the Bvelt/Stripe limitation accurately.
+- [x] Companion recognizes VPN, Upwork, Stripe and access questions in both languages without recommending circumvention.
+- [x] Media kit, `llms.txt`, editorial mission and handoff carry the same facts.
+- [x] QA passes; production canonical English/Spanish pages and the Companion were checked after deployment. The live check exposed a separate provider-response issue tracked in Sections 42–44.
+- [x] No stale copy implies Rainer controls Stripe or has a payment dashboard.
 
 
 ## 32. Production verification checkpoint — 2026-12-15
@@ -1054,5 +1054,5 @@ Paintcoder's story must explain that the owner's difficulty is not simply a lack
 - Cloudflare build `38b5ae17-516b-4a80-b125-ffc796d1b46b` succeeded; Worker version `beb5ae56-5eff-477b-b38c-a5a11b0245a2` receives 100% traffic.
 - Production `/`, `/es/` and `/llms.txt` were fetched. English and Spanish facts are aligned on phone-first work and no current computer; machine-readable public facts match the same constraints.
 - Companion same-origin fix is deployed. It accepts matching Origin, or same-origin Referer when Origin is absent, or Sec-Fetch-Site=same-origin when both are absent; cross-origin requests remain rejected.
-- Do not equate deployment/CI with provider validity. A post-fix live free-text inference and provider counters are still unverified. Do not test a Preview URL because its D1 binding may be production. Under zero-budget constraints, do not use metered automation simply to create a test.
+- Do not equate deployment/CI with provider success. Post-fix production requests returned HTTP 200 and D1 counters show Groq=2/Gemini=1 with 90-second cooldowns; providers were attempted but no complete answer is confirmed. PR #49 adds privacy-safe diagnostics before the next provider-specific test. Do not test a Preview URL because its D1 binding may be production.
 - Next task remains a bounded operational Companion smoke test using a safe no-cost route; if that cannot be done without risking production data or metered spend, leave it pending and move to owner-only administration and remaining operational checks. Do not reimplement already-merged Companion code.
