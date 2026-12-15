@@ -12,7 +12,7 @@
 
 Paintcoder is a **personal support page and visual diary** for Rainer, who lives in Nueva Gerona, Isla de la Juventud, Cuba. It explains his real circumstances, makes practical needs understandable, invites direct contact and records authentic updates and verified support.
 
-It is **not** a charity, a painting-services storefront, a painting/coding course, a vibecoder portfolio, a software-agency landing page or a generic maker blog.
+It is **not** a charity, a painting-services storefront, a painting/coding course, a software-agency landing page or a generic maker blog. It is not a Bvelt sales page or a generic portfolio; however, it may include a concise, factual cross-link to Bvelt as a separate product being built in parallel.
 
 **North-star objective:** help improve Rainer's real living and working conditions through useful equipment, practical goods, reliable connectivity, appropriate financial support and a wider network of people willing to help. The aim is a bridge toward greater self-reliance, not a promise of employment, income or success.
 
@@ -141,6 +141,7 @@ QA, Preview vs Production D1, explicit approval for material production releases
 6. Never invent facts, hardship, addresses, payment handles, or indexing success.
 7. Never print secrets, setup keys, or private admin material.
 8. Do not use Bvelt business accounts for Paintcoder content.
+9. Describe Bvelt as **in production and actively developing/evolving**. It is a separate product for contractors and local service businesses; Paintcoder may link to it as proof of active software work and a path for interested business owners, but never merge the two brands, datasets, customer leads, support records, or purposes. Never claim Bvelt is finished or invent customers, revenue, testimonials, case studies, or outcomes.
 9. Prefer smallest shippable slice; mark completed plan items done to avoid loops.
 
 ## 8. Release notes pointer
