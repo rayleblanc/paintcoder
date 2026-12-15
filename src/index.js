@@ -24,7 +24,16 @@ async function decryptSecret(env,value) { if(!value||value.indexOf('enc1$')!==0)
 async function totpCounter(secret, code, now) { if(!/^\d{6}$/.test(String(code||'')))return null; var key=await crypto.subtle.importKey('raw',base32Decode(secret),{name:'HMAC',hash:'SHA-1'},false,['sign']); var center=Math.floor((now||Date.now())/30000); for(var delta=-1;delta<=1;delta++){var counter=center+delta;if(counter<0)continue;var msg=new Uint8Array(8),high=Math.floor(counter/4294967296),low=counter>>>0;msg[0]=(high>>>24)&255;msg[1]=(high>>>16)&255;msg[2]=(high>>>8)&255;msg[3]=high&255;msg[4]=(low>>>24)&255;msg[5]=(low>>>16)&255;msg[6]=(low>>>8)&255;msg[7]=low&255;var mac=new Uint8Array(await crypto.subtle.sign('HMAC',key,msg)),offset=mac[mac.length-1]&15;var binary=((mac[offset]&127)<<24)|(mac[offset+1]<<16)|(mac[offset+2]<<8)|mac[offset+3];var expected=String(binary%1000000).padStart(6,'0');if(constantTimeEqual(expected,String(code)))return counter;}return null; }
 async function revokeSessions(env) { await env.DB.prepare("INSERT INTO pc_setup(key,value) VALUES ('session_version','1') ON CONFLICT(key) DO UPDATE SET value=CAST(value AS INTEGER)+1").run(); }
 function cookie(request, name) { var raw = request.headers.get('Cookie') || ''; var parts = raw.split(';'); for (var i = 0; i < parts.length; i++) { var p = parts[i].trim(); if (p.indexOf(name + '=') === 0) return p.slice(name.length + 1); } return ''; }
-function sameOrigin(request) { var origin = request.headers.get('Origin'); return !!origin && origin === new URL(request.url).origin; }
+function sameOrigin(request) {
+  var expected = new URL(request.url).origin;
+  var origin = request.headers.get('Origin');
+  if (origin) return origin === expected;
+  var referer = request.headers.get('Referer');
+  if (referer) {
+    try { return new URL(referer).origin === expected; } catch (_) { return false; }
+  }
+  return request.headers.get('Sec-Fetch-Site') === 'same-origin';
+}
 async function verifyAdmin(request, env) { var sessionSecret=env.SESSION_SIGNING_KEY||await secretValue(env,'sess_key'); if(!sessionSecret)return false; var token=cookie(request,'pc_admin'),split=token.split('.'); if(split.length!==2)return false; try { var payload=new TextDecoder().decode(fromBase64url(split[0])),data=JSON.parse(payload),version=Number(await secretValue(env,'session_version')||0); if(!data.exp||data.exp<Math.floor(Date.now()/1000)||data.v!==version)return false; var expected=base64url(await hmac(sessionSecret,split[0])); return constantTimeEqual(expected,split[1]); } catch(_){return false;} }
 function sessionCookie(token) { return 'pc_admin=' + token + '; Path=/admin; HttpOnly; Secure; SameSite=Strict; Max-Age=' + SESSION_SECONDS; }
 async function issueSession(env) { var sessionSecret=env.SESSION_SIGNING_KEY||await secretValue(env,'sess_key'); if(!sessionSecret)throw new Error('Admin session secret is not configured'); var version=Number(await secretValue(env,'session_version')||0),payload=base64url(new TextEncoder().encode(JSON.stringify({exp:Math.floor(Date.now()/1000)+SESSION_SECONDS,v:version}))); return payload+'.'+base64url(await hmac(sessionSecret,payload)); }

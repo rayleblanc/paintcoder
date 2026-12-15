@@ -564,3 +564,21 @@ Research objective: make it possible for a supporter to purchase food/essentials
 ### Updated surfaces
 - Bilingual homepage story, Companion knowledge, `llms.txt`, media-kit draft and editorial mission updated in this branch. Online-store checkout/card/delivery restrictions are explicitly included; Cloudflare/Firebase are described as product-specific rather than universally blocked.
 - Next: add deterministic Companion tests for VPN/Stripe/Upwork access questions; verify current public pages and AI Companion response in production after merge/deploy.
+
+
+## 42. Companion production 403 root cause and fix — 2026-12-15
+
+### Live test evidence
+- A controlled browser test opened the production Companion UI and submitted two generic, non-personal questions. The UI rendered its static fallback: `The question service is temporarily unavailable.`
+- Cloudflare Worker telemetry for both `POST /api/companion` requests recorded HTTP 403. The requests had a same-origin `Referer` and `Sec-Fetch-Site: same-origin`, but no `Origin` header.
+- `src/index.js` required a non-empty `Origin` header in `sameOrigin()`, so the request was rejected before rate limiting, knowledge matching or provider selection. D1 `comment_rate_limits` remained empty and no AI provider counters were incremented. The test did not reach Groq/Gemini; it does not establish that the keys are invalid.
+
+### Fix in progress
+- `sameOrigin()` now checks an explicit Origin first; if absent, it validates the Referer origin against the request origin; if Referer is also absent, it accepts only `Sec-Fetch-Site: same-origin`. Mismatched origins remain rejected.
+- `scripts/companion-smoke.mjs` adds tests for same-origin POST without Origin (must pass) and cross-origin POST without Origin (must reject).
+- Production has `COMPANION_ENABLED=true`, Workers AI binding, and secret bindings for Groq, Gemini and OpenRouter. Owner confirms Groq/Gemini values are entered; values were not inspected or printed. OpenRouter value/validity is not confirmed.
+
+### Required closeout
+- CI must pass, merge, and Cloudflare deployment must succeed.
+- Repeat one simple free-text request expected to use Groq and one complex request expected to use Gemini from the public production origin. Check the returned provider label and D1 daily counters; never inspect or store raw messages/IPs.
+- If the API then reaches a provider but returns static fallback, inspect only status/cooldown and safe provider error metadata. Do not expose secrets or run POST tests against Preview URLs bound to production D1.
