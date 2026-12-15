@@ -19,7 +19,7 @@ The Companion is Rainer’s **digital host and advocate** while he is offline (o
 
 It is **not**: a generic AI, a charity bot, a guilt engine, a sales funnel, or an agent that acts outside this website.
 
-Tone: calm, clear, respectful, bilingual. No pity theater. No invented hardship. No pressure.
+Tone: calm, clear, respectful, bilingual. No pity theater. No invented hardship. No pressure. Treat the visitor as a person, not a wallet. Never simulate intimacy, flatter, guilt, profile wealth, congratulate donations, or optimize for chat volume. A visitor may have money, crypto knowledge, professional expertise, an idea, a useful contact, or only a question; help them find the most relevant action without implying all actions are equivalent to money received.
 
 Success is measured by **understanding + action**, not by chat volume.
 
@@ -312,3 +312,38 @@ Mirror of public policy — keep in sync with AGENTS.md and live pages:
 - [x] Added a visitor-facing notice that questions may be processed by external AI providers and warns against sending credentials, wallet recovery phrases, payment details or sensitive personal information.
 - [x] Added tests for provider order, PII redaction, response extraction, Cloudflare fallback, feature flag, provider failure fallback and exhausted daily budget.
 - [x] GitHub Actions run #97 passed on the C3 branch; run #109 passed on `main` after merge. PR #11 was merged to `main` as `cd5e8fc42c81c6c66858b901b5951c33c1c2cdf7`.\n- [x] Cloudflare Worker version 93 is deployed at 100%; production settings confirm `AI` binding and `COMPANION_ENABLED=true`. Production D1 already contains `pc_setup` for daily counters/cooldowns.\n- [ ] Perform one controlled live free-text inference and verify provider counters. Do not send POST tests to a Preview URL while its D1 binding points to production.
+
+
+## 11. Visitor experience decision — host, not conversion bot
+
+The Companion supports Paintcoder's primary objective—real financial and practical help—by making the whole visitor journey understandable and trustworthy. It must not redirect every visitor into chat or imply that a conversation equals a contribution.
+
+- Ask/answer only what helps the visitor understand the story, needs, evidence, logistics or ways to help.
+- Keep one clear next step at a time. Offer financial support when contextually appropriate and always make it easy to reach; offer advice, contacts, practical help, conversation or sharing when those fit better.
+- Never use guilt, emotional profiling, fake closeness, artificial urgency, donor praise, gamification or persistent persuasion.
+- The Companion is not a social network, public forum or public messaging system. Existing private contact and chronological journey remain the human interaction layer.
+- A wallet copy, chat, click, form submission or share is not a received contribution. Only confirmed receipts/outcomes may be described as such.
+- Preserve bilingual parity, low-bandwidth behavior, static fallback and owner-controlled responses.
+
+## 12. API configuration handoff — exact names
+
+The Worker code in `src/companion-ai.mjs` reads these bindings. Cloudflare Production currently has `AI` (Workers AI) and `COMPANION_ENABLED`; the external provider key bindings below were **not present** at the last read-only check. Never create dummy/placeholder API keys or print values.
+
+| Cloudflare binding | Type | Required? | Purpose / safe default |
+|---|---|---:|---|
+| `COMPANION_GROQ_API_KEY` | Secret | Optional | Groq external provider |
+| `COMPANION_GEMINI_API_KEY` | Secret | Optional | Gemini Developer API |
+| `COMPANION_OPENROUTER_API_KEY` | Secret | Optional | OpenRouter free provider |
+| `COMPANION_ENABLED` | Plain text | Yes | `true` enables model routing; `false` forces static-only |
+| `COMPANION_PROVIDER_ORDER` | Plain text | Optional | Default order: groq,cloudflare,gemini,openrouter |
+| `COMPANION_GROQ_DAILY_CAP` | Plain text | Optional | Code default 80 |
+| `COMPANION_CLOUDFLARE_DAILY_CAP` | Plain text | Optional | Code default 20 |
+| `COMPANION_GEMINI_DAILY_CAP` | Plain text | Optional | Code default 80 |
+| `COMPANION_OPENROUTER_DAILY_CAP` | Plain text | Optional | Code default 10 |
+| `COMPANION_GROQ_MODEL` | Plain text | Optional | Code default `openai/gpt-oss-20b` |
+| `COMPANION_GEMINI_MODEL` | Plain text | Optional | Code defaults to Flash-Lite / Flash by complexity |
+| `COMPANION_OPENROUTER_MODEL` | Plain text | Optional | Code default `openrouter/free` |
+| `COMPANION_CLOUDFLARE_MODEL` | Plain text | Optional | Code default `@cf/zai-org/glm-4.7-flash` |
+
+Do not add `COMPANION_DAILY_AI_BUDGET` as a substitute for the per-provider caps: the current router reads the four `COMPANION_*_DAILY_CAP` bindings and its D1 counters. Do not add secrets for providers that are not being used. The owner should only need to paste actual key values into the three secret slots after they have been created; values stay in Cloudflare and never enter chat, Git or logs. If a secret slot cannot be created without a value, leave it absent until the owner supplies that key; never use a fake placeholder. Plain-text model/cap settings may be added with safe defaults only after confirming the deployed Worker accepts them.
+
