@@ -165,3 +165,12 @@ C3 is merged to `main` via PR #11 (squash commit `cd5e8fc42c81c6c66858b901b5951c
 
 
 E4 payment clarity is merged to `main` as `6096346e5cc4d9eba049a858594d23cbb25aba37`; GitHub QA #127 passed 27 tests and Cloudflare Worker version 98 is active at 100%. The existing Forminit form `Paintcoder Contact` (`ujh1gi1e8xa`) is active, public, V1, and had no reported delivery/workflow issues in the 14-day health check. Its current inbox count is one; do not expose submission contents or contact details in public pages. The contact-routing slice adds a distinct Bvelt business-inquiry category in EN/ES while retaining the same private form endpoint. Keep Paintcoder support and Bvelt business inquiries logically distinct; do not merge their customer data or accounts. Owner response workflow remains pending.
+
+
+## E4 owner inbox workflow — 2026-12-15
+
+- The existing private Forminit form (`ujh1gi1e8xa`) remains the single inbox for Paintcoder contact messages. The Bvelt business-inquiry option is a topic label only; do not sync submissions, sender details, or leads into Bvelt automatically.
+- `/admin/` links to Forminit for private message review. The owner workflow is manual: inspect the topic, use Forminit statuses (`open`, `in_progress`, `done`, `cancelled`) and private team notes, then reply by email only after reviewing the recipient and message. Do not auto-reply or publish private content.
+- Keep critical feedback available for review; negativity alone is not a moderation reason. Public comments and private form messages remain separate moderation surfaces.
+- A notification-delivery log means Forminit sent a notification; it does not prove the owner read/replied, nor that a submission is a qualified lead, real person, donation or resolved need.
+- Admin regression fix: `js/admin.js` reads `#whatsapp` while the settings form intentionally exposes only Telegram and email. Preserve the hidden `#whatsapp` value in `admin/index.html` so loading/saving the visible settings does not dereference a missing element or erase an existing stored value.
