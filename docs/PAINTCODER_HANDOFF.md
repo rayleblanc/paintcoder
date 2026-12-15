@@ -664,3 +664,7 @@ The owner has explicitly requested a much more capable Paintcoder agent: it shou
 The owner has approved adding this strategic direction to the canonical plan. Implement it through Companion phases C6–C10 in `docs/PAINTCODER_COMPANION_SPEC.md`: C6 owner knowledge/provenance; C7 owner handoff/notification; C8 consent-based visitor continuity; C9 proactive opportunity intelligence; C10 privacy-safe outcome learning. Do not rebuild C0–C5 or claim C6–C10 are implemented merely because they are documented.
 
 Maintain separate owner and visitor data, source/consent/retention records, no hidden fingerprinting, no sensitive-trait profiling, no unnecessary raw-message retention, no raw PII in logs, bilingual parity, static fallback, provider budgets and zero-cost defaults. No unsolicited follow-up, third-party outreach, applications, purchases, spending or consequential commitments without the relevant explicit authorization.
+
+## 50. Owner availability and delayed replies — 2026-12-15
+
+Rainer's response availability is affected by intermittent electricity, unreliable internet and limited mobile data in Cuba. The Companion should explain this only when relevant (contact requests, response-time questions or delayed replies), direct visitors to a verified contact route, and say he will respond as soon as conditions allow. Do not promise instant/live replies, claim read/delivery/notification without evidence, dramatize or repeat the caveat unnecessarily. Never let it become a barrier between visitors and Rainer.
