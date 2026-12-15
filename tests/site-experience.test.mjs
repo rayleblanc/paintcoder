@@ -281,7 +281,7 @@ test('bilingual story chapters are scannable, illustrated and preserve the five 
   for (const [html, prefix] of [[en, 'story'], [es, 'historia']]) {
     assert.equal(html.split('class="life-card').length - 1, 4);
     assert.equal(html.split('class="story-chapter story-chapter-fold').length - 1, 6);
-    assert.equal(html.split('class="story-chapter-visual"').length - 1, 6);
+    assert.equal((html.match(/class="story-chapter-visual(?:\s[^"]*)?"/g) || []).length, 6);
     assert.ok(html.includes('<details class="story-chapter story-chapter-fold" id="' + prefix + '-chapter-1" open>'));
     for (let chapter = 1; chapter <= 6; chapter += 1) {
       assert.ok(html.includes('id="' + prefix + '-chapter-' + chapter + '"'));
@@ -402,7 +402,7 @@ test('homepage visuals are illustrative, Android-first and never depict an unown
   for (const html of [en, es]) {
     assert.equal((html.match(/class="need-visual(?:\s[^"]*)?"/g) || []).length, 8);
     assert.equal((html.match(/class="story-chapter-visual(?:\s[^"]*)?"/g) || []).length, 6);
-    assert.equal((html.match(/class="phone-reality-visual"/g) || []).length, 2);
+    assert.equal((html.match(/phone-reality-visual/g) || []).length, 2);
     assert.equal(html.split('class="life-card').length - 1, 4);
     const generated = html.split('<img').slice(1).map(tag => tag.slice(0, tag.indexOf('>'))).filter(tag => tag.includes('cdn.leonardo.ai'));
     assert.equal(generated.length, 11);
