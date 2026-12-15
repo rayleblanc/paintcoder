@@ -29,9 +29,7 @@
       "/support.html",
       "/es/apoyar.html",
       "/sitemap.xml",
-      "/favicon.ico",
-      "/wall*",
-      "/es/novedades*"
+      "/favicon.ico"
     ]
   },
   "d1_databases": [

@@ -119,16 +119,18 @@ test('private admin inbox guidance requires verified replies and keeps Bvelt sep
 });
 
 
-test('legacy journal routes and favicon are served through the Worker asset binding', () => {
+test('journal archive routes use native static-asset HTML handling without Worker redirect loops', () => {
   const worker = readFileSync('src/index.js', 'utf8');
   const config = JSON.parse(readFileSync('wrangler.jsonc', 'utf8'));
   const first = config.assets.run_worker_first;
   assert.ok(first.includes('/favicon.ico'));
-  assert.ok(first.includes('/wall*'));
-  assert.ok(first.includes('/es/novedades*'));
-  assert.match(worker, /url\.pathname === '\/favicon\.ico'[\s\S]*?\/assets\/favicon\.svg/);
-  assert.match(worker, /url\.pathname === '\/wall'[\s\S]*?\/wall\.html/);
-  assert.match(worker, /url\.pathname === '\/es\/novedades'[\s\S]*?\/es\/novedades\.html/);
+  assert.ok(!first.includes('/wall*'));
+  assert.ok(!first.includes('/es/novedades*'));
+  assert.ok(!worker.includes("url.pathname === '/wall'"));
+  assert.ok(!worker.includes("url.pathname === '/es/novedades'"));
+  assert.ok(worker.includes('return env.ASSETS.fetch(request);'));
+  assert.match(readFileSync('wall.html', 'utf8'), /Updates from the journey/);
+  assert.match(readFileSync('es/novedades.html', 'utf8'), /Novedades de mi camino/);
   const icon = readFileSync('assets/favicon.svg', 'utf8');
   assert.match(icon, /<svg/);
   assert.match(icon, /viewBox="0 0 64 64"/);
