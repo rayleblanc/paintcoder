@@ -1488,3 +1488,13 @@ This is a permissions/connectivity inventory, not a review of private content. N
 - Generated a replacement modest Caribbean home concept with Leonardo Auto Image (8 credits). The new CDN URL was independently checked and returned HTTP 200/image/jpeg with a house image description.
 - Branch `fix-home-illustration-image-2026-12-15` replaces the broken URL in English and Spanish chapter 3 and adds a regression assertion. Total documented Leonardo usage is now 97 credits (65 original + 24 UX additions + 8 replacement).
 - Do not close the image QA item until the post-merge production image URL is checked again.
+
+
+## 67. Second UX deployment and image QA — 2026-12-15
+- PR #66 (`ux-story-chapters-photo-mobile-2026-12-15`) merged to main; QA run #432 completed successfully. Cloudflare deployment `e7335c15-95a5-4a5e-b3e3-b2a56e969ded` is active at 100% traffic (created 2026-12-15 21:41:29 UTC).
+- Firecrawl confirmed English and Spanish production routes return HTTP 200 and list 13 unique image assets: five local documentary photographs and eight Leonardo concepts. All five local photographs returned HTTP 200/image/jpeg. Eleven of twelve concept-image checks returned HTTP 200; the chapter 3 home concept returned HTTP 403.
+- PR #67 (`fix-home-illustration-image-2026-12-15`) merged to main; QA run #434 completed successfully. A replacement modest Caribbean home concept was generated with Leonardo (8 credits) and independently returned HTTP 200/image/jpeg.
+- **Deployment still pending:** at the last production check, both language routes still referenced the old 403 URL; latest Cloudflare deployment remained `e7335c15`. Do not mark the replacement live until a new Cloudflare deployment is recorded and both production routes reference the replacement URL.
+- Mobile and desktop page scrapes confirmed route availability and image-source presence. Firecrawl generated screenshots, but the screenshot pixels were not independently inspected in this environment. Do not claim full visual inspection, keyboard/focus acceptance or physical Android acceptance. Structural CSS checks confirm desktop alternating image/text layout, mobile stacked chapter layout, native disclosures and horizontal snap gallery.
+- Five real documentary photographs remain unchanged. The portrait is not in the hero. The six narrative chapters and eight practical-needs cards each have contextual imagery. Five local photos and eight concept assets are represented in the page; the chapter 3 replacement brings documented Leonardo usage to 97 credits.
+- See `docs/CUBA_TRADE_INTERMEDIATION_RESEARCH_2026-12-15.md` for the separate Cuban wholesale/import opportunity research and recommended no-capital employment/service model.
