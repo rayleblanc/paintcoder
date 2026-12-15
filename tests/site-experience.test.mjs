@@ -163,7 +163,7 @@ test('bilingual practical explainers are interactive without JavaScript and avoi
     assert.equal((html.match(/class="need-explainer"/g) || []).length, 2);
     assert.equal((html.match(/<details class="need-explainer">/g) || []).length, 2);
     assert.match(html, /illustrative|ejemplos explicativos/i);
-    assert.match(html, /do not guarantee|No garantizan/i);
+    assert.match(html, /Neither equipment nor connectivity guarantees clients or income|Neither equipment nor connectivity guarantees|Ni el equipo ni la conectividad garantizan/i);
     assert.match(html, /contact me before|Escríbeme antes/i);
   }
   assert.match(en, /Build a more practical software-work setup/);
@@ -273,8 +273,8 @@ test('story chapters pair the bilingual narrative with relevant genuine local ph
   const css = readFileSync('style.css', 'utf8');
   assert.match(en, /story-chapter-1[\s\S]*story-chapter-visual/);
   assert.match(es, /historia-chapter-1[\s\S]*story-chapter-visual/);
-  assert.match(en, /story-chapter-graphic/);
-  assert.match(es, /story-chapter-graphic/);
+  assert.match(en, /06-cuba-island-map\\.svg/);
+  assert.match(es, /06-cuba-island-map-es\\.svg/);
   assert.match(css, /@media\(max-width:980px\)/);
   assert.match(css, /holiday-note-inner\{grid-template-columns:1fr/);
   assert.match(css, /overflow-wrap:anywhere/);
