@@ -40,3 +40,11 @@ test('homepage updates target remains unique for the existing site script', () =
     assert.equal((html.match(/id="latest-list"/g) || []).length, 1);
   }
 });
+
+for (const page of pages) {
+  test(`${page.language} homepage explains the practical impact of all eight needs`, () => {
+    const html = readFileSync(page.path, 'utf8');
+    assert.equal((html.match(/class="need-impact"/g) || []).length, 8);
+    assert.equal((html.match(/class="need-impact"><strong>/g) || []).length, 8);
+  });
+}
