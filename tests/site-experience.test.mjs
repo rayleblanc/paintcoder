@@ -192,7 +192,7 @@ test('bilingual homepage hero communicates independent work, small-business inte
   assert.match(es, /posibilidad de formar una familia/i);
   assert.match(es, /siempre de forma voluntaria/i);
   assert.match(es, /Nadie tiene la obligación de resolverme la vida/i);
-  assert.match(en, /AI-assisted tools/);
+  assert.match(en, /self-taught software developer/i);
   assert.match(es, /herramientas de IA/);
   const knowledge = JSON.parse(readFileSync('data/companion-knowledge.json', 'utf8'));
   assert.doesNotMatch(knowledge.answers.en.story, /vibecoder/i);
