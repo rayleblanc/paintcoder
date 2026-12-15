@@ -691,3 +691,11 @@ The owner clarified that ordinary publishing must not be restricted to a fixed h
 - Forminit Paintcoder Contact (`ujh1gi1e8xa`) is active/public. One self-test submission from the owner's own address is marked cancelled; Forminit logs show its notification email was sent and Gmail contains the matching notification. This verifies the owner's notification path for a self-test only, not an independent visitor submission or a complete reply loop. Forminit health check found no issues in the last 7 days.
 - The site has public contact-email and Telegram settings configured; WhatsApp is empty. The Companion's contact action routes to the public contact section, where those channels and the private form are available. Do not reveal the underlying values in private notes or logs unnecessarily.
 - C6–C10 remain open: no owner-only structured memory/provenance ledger, no dedicated handoff queue/deduplication/owner reply workflow, no visitor follow-up opt-in, no opportunity digest and no privacy-safe outcome analytics. Do not duplicate the working Forminit email notification.
+
+
+## 53. Verified direct contact channels added to Companion — 2026-12-15
+
+- PR #52 merged: `4af2c4b9cd5b33944f5ad51701c92fdbe1514fff`.
+- English/Spanish deterministic answers, offline browser fallback and AI system guidance now tell visitors that the public contact section lists Telegram, email and the private Forminit form.
+- The existing contact action still navigates to the contact section; it does not expose private contact values inside the chat.
+- QA passed. Cloudflare Workers Build `361bae19-bedf-451f-8054-d63913a30219` succeeded. Worker version 194 is deployed to 100% traffic and retains the production D1 binding.
