@@ -582,3 +582,25 @@ Research objective: make it possible for a supporter to purchase food/essentials
 - CI must pass, merge, and Cloudflare deployment must succeed.
 - Repeat one simple free-text request expected to use Groq and one complex request expected to use Gemini from the public production origin. Check the returned provider label and D1 daily counters; never inspect or store raw messages/IPs.
 - If the API then reaches a provider but returns static fallback, inspect only status/cooldown and safe provider error metadata. Do not expose secrets or run POST tests against Preview URLs bound to production D1.
+
+
+## 43. Latest production and Companion checkpoint — 2026-12-15
+
+### Confirmed
+- PR #45 merged into main as `9c7edb3f4d8e84653a172dc3b300294565fb157d`; Spanish copy no longer implies occasional laptop access.
+- Latest main commit inspected: `21bfb08699fe4b317d4a149a48e8d4f6615f6d5f`.
+- GitHub QA #253 and IndexNow #37 both completed successfully.
+- Cloudflare Workers Build `38b5ae17-516b-4a80-b125-ffc796d1b46b` succeeded; deployment `0b99956a-9acb-4f7e-8581-bb8f8fa6ac6e` assigns Worker version `beb5ae56-5eff-477b-b38c-a5a11b0245a2` 100% traffic.
+- Production fetches of English homepage, Spanish homepage and `/llms.txt` confirm the public facts and current laptop need.
+- Companion same-origin fix is deployed. The prior 403 occurred before provider selection; it is not evidence of bad keys.
+
+### Still open — do not claim complete
+- Controlled post-fix free-text production inference, returned provider label and D1 provider counter verification.
+- Physical Android/keyboard interaction test.
+- Owner-only admin setup and the operational checks listed in AGENTS.md section 13.
+
+### Safety and cost
+- Never POST to Worker Preview URLs: Preview may bind to production D1.
+- A production-origin smoke writes rate-limit and provider-counter rows. Keep it to an intentional, labeled minimal test; inspect counters/status only, never messages, IPs or secrets.
+- Prefer local isolated-D1 tests where possible. Do not invoke metered browser automation by default under the zero-budget constraint.
+- The Companion implementation is not waiting for a rewrite. The remaining task is verification only.
