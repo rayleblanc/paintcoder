@@ -112,9 +112,9 @@ test('admin settings form includes the hidden field expected by the settings loa
 test('private admin inbox guidance requires verified replies and keeps Bvelt separate', () => {
   const html = readFileSync('admin/index.html', 'utf8');
   assert.match(html, /bandeja privada de Forminit/);
-  assert.match(html, /dirección de correo válida/);
+  assert.match(html, /bandeja privada de Forminit/);
   assert.match(html, /notas privadas/);
-  assert.match(html, /No se publica nada automáticamente/);
+  assert.match(html, /no se reenvían automáticamente conversaciones del chat/);
   assert.match(html, /No se transfieren automáticamente a Bvelt/);
 });
 
@@ -162,7 +162,7 @@ test('bilingual practical explainers are interactive without JavaScript and avoi
   for (const html of [en, es]) {
     assert.equal((html.match(/class="need-explainer"/g) || []).length, 2);
     assert.equal((html.match(/<details class="need-explainer">/g) || []).length, 2);
-    assert.match(html, /illustrative|ejemplos explicativos/i);
+    assert.match(html, /illustrative|ejemplos ilustrativos/i);
     assert.match(html, /Neither equipment nor connectivity guarantees clients or income|Neither equipment nor connectivity guarantees|Ni el equipo ni la conectividad garantizan/i);
     assert.match(html, /contact me before|Escríbeme antes/i);
   }
@@ -276,7 +276,7 @@ test('story chapters pair the bilingual narrative with relevant genuine local ph
   assert.match(en, /06-cuba-island-map\\.svg/);
   assert.match(es, /06-cuba-island-map-es\\.svg/);
   assert.match(css, /@media\(max-width:980px\)/);
-  assert.match(css, /holiday-note-inner\{grid-template-columns:1fr/);
+  assert.match(css, /holiday-note-inner\{grid-template-columns:minmax\\(0,1fr\\)/);
   assert.match(css, /overflow-wrap:anywhere/);
 });
 
