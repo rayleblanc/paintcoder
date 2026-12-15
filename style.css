@@ -344,3 +344,15 @@ body{background:var(--paper);color:var(--ink);font-family:var(--sans);line-heigh
 .support-first .holiday-note-copy p,.support-first .holiday-note h2{overflow-wrap:anywhere;word-break:normal}
 .support-first .holiday-note-actions>*{min-width:0;max-width:100%;white-space:normal}
 @media(max-width:980px){.support-first .holiday-note-inner{grid-template-columns:minmax(0,1fr)}}
+
+/* Companion C6-C10 admin forms and voluntary update consent. */
+.contact-form .contact-consent{display:flex;align-items:flex-start;gap:10px;max-width:720px;margin:8px 0;color:var(--muted);font-size:.8rem;line-height:1.55;font-weight:500}
+.contact-form .contact-consent input[type="checkbox"]{flex:0 0 18px;width:18px;min-height:18px;margin:3px 0 0;padding:0;accent-color:var(--blue)}
+#owner-memory-panel form,#outcome-learning-panel form{display:grid;gap:8px}
+#owner-memory-panel input,#owner-memory-panel textarea,#owner-memory-panel select,#outcome-learning-panel input,#outcome-learning-panel textarea,#outcome-learning-panel select{width:100%;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);padding:11px 12px;min-height:44px}
+#owner-memory-panel textarea,#outcome-learning-panel textarea{resize:vertical;min-height:84px}
+#owner-memory-panel label,#outcome-learning-panel label{font-size:.78rem;font-weight:750;margin-top:8px}
+#owner-evidence-list .admin-list-item,#outcome-list .admin-list-item{display:block;padding:14px 0;border-top:1px solid var(--line)}
+#owner-evidence-list .admin-list-item strong,#outcome-list .admin-list-item strong{display:block;overflow-wrap:anywhere}
+#owner-evidence-list .admin-list-item small,#outcome-list .admin-list-item small{display:block;color:var(--muted);font-size:.72rem;margin:4px 0 8px}
+#owner-evidence-list .admin-list-item p,#outcome-list .admin-list-item p{margin:0;color:#4b586b;font-size:.85rem;line-height:1.55;overflow-wrap:anywhere}
