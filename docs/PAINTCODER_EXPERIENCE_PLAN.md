@@ -539,3 +539,35 @@ A simple score may help compare ideas (impact, evidence, feasibility, owner effo
 - The owner retains control over personal disclosures, public content, purchases, outreach, replies and material production actions. Never publish or contact people on the owner's behalf without the required approval.
 
 The standard is not "wait for the owner to ask what else". The standard is to bring forward well-founded opportunities and execute the best ones responsibly.
+
+## 18. Initial proactive opportunity backlog — hypotheses to validate
+
+These are candidate opportunities the assistant should surface and test proactively. They are not promises, approved purchases, or a commitment to build every item. Validate against owner constraints, real search demand, current product facts and logistics before publishing or implementing.
+
+### Priority A — practical support pathways
+1. **Capability-based needs, not just shopping lists.** Present a small number of outcomes such as “reliable software-work setup” and “more dependable everyday power/connectivity”, then show the verified equipment dependencies and what each contribution enables. This helps visitors understand why a laptop alone may not solve the problem. Reuse the existing E3 explainers; do not duplicate them.
+2. **Refurbished, used and repair-first routes.** Investigate whether a compatible refurbished laptop, a repaired existing device, replacement battery/charger, or locally sourced accessory is more attainable than a new premium product. Publish only after the owner confirms acceptable condition/specifications and a realistic acquisition route.
+3. **Sponsor a specific capability or component.** Test whether visitors understand a concrete, bounded need better than a broad “help me” request—for example, contributing toward a compatible laptop or a power setup. Keep amounts optional until verified quotes exist; never invent a target, progress bar or funding total.
+4. **Supplier / sourcing introduction path.** Let a visitor privately offer a trusted supplier, refurbisher, repair technician, shipping contact or regional sourcing lead. Ask for model, condition, location, total cost and delivery details before treating it as actionable.
+5. **Practical feasibility checker before shipping.** Provide a concise checklist (model/spec, battery type, seller location, carrier, customs, destination and last-mile handoff) and a contact-before-purchase step. This reduces unusable gifts and avoids implying that direct shipping to Cuba is available.
+
+### Priority B — discovery and relationships
+6. **Problem-led search content.** In addition to product pages, test a few useful answers to searches such as low-power software development setup, keeping a laptop working through outages, affordable refurbished developer laptops, and portable power for connectivity. Each article must connect honestly to a verified Paintcoder need and add original first-hand context; no generic SEO filler.
+7. **Relevant community participation.** Identify a small number of communities for Cuba, independent developers, digital nomads, refurbished technology, portable power and Bitcoin education. First learn their rules; contribute useful answers or resources before sharing Paintcoder where allowed. No mass posting, scraping member lists or unsolicited blasts.
+8. **Shareable one-page project brief.** Test a lightweight, bilingual, low-bandwidth page/PDF that explains the person, current verified needs, practical impact, support routes and contact details. It should be easy for a visitor to forward to a friend, professional group or supplier. Keep facts synchronized with the canonical site.
+9. **Professional ally route.** Make it easy for a software developer, IT professional, repair specialist, remote-work community or equipment supplier to offer a concrete introduction or small amount of expertise. Keep this separate from Bvelt customer acquisition and do not imply employment or business outcomes.
+
+### Priority C — trust and return value
+10. **Evidence-linked progress updates.** For each meaningful milestone, show the prior state, what was received or completed, and an owner-approved photo/receipt or other suitable evidence where safe. Distinguish received, purchased, installed and working; never expose donor identity or sensitive documents.
+11. **A concise “what is still unknown” section.** State shipping, compatibility, budget or timing unknowns openly. This can prevent misunderstandings and make the project more credible than pretending every detail is settled.
+12. **Visitor question-to-answer loop.** Turn recurring non-private questions into bilingual FAQ answers after removing personal details and confirming the answer. Negative feedback can identify unclear copy or missing proof; do not publish private messages or treat one opinion as universal.
+13. **Return path without notification pressure.** Offer a simple way to revisit the latest meaningful update (RSS or a lightweight updates page if the existing stack supports it). No forced account, push notifications, email marketing sequence or tracking profile.
+
+### Validation and sequencing
+- First validate the owner-approved needs, specs, priorities and feasible sourcing/shipping constraints.
+- Next use existing Search Console / Bing / analytics evidence and small public query research to select one problem-led content test.
+- In parallel, make the existing contact path explicitly capable of receiving item offers, supplier introductions and practical expertise; do not add another inbox or public comments.
+- Test one shareable brief only if the owner can maintain it without duplicating facts.
+- Use qualified offers, usable introductions, completed support and confirmed outcomes as success measures. Search impressions, page views, shares and messages are leading signals only.
+- Do not start all 13 ideas. Select at most one or two small tests at a time, document why they were chosen, and close or reject each test based on evidence.
+
