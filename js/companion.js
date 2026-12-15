@@ -53,7 +53,6 @@
         opportunity: 'Offer work or an opportunity',
         shipping: 'Shipping to the island',
         crypto: 'Crypto (BTC / USDT)',
-        opportunity: 'Offer work or an opportunity',
         contact: 'Contact Rainer'
       },
       answers: {
@@ -62,7 +61,7 @@
         shipping: 'Before buying or sending anything to Nueva Gerona, please contact me so we can confirm the exact item, carrier, battery rules, customs, total cost and final delivery to the Isle of Youth. I will share recipient details privately; I do not publish my home address.',
         crypto: 'Bitcoin on the native Bitcoin network only, and USDT on BNB Smart Chain (BEP-20 only). Always double-check the asset and network before sending — most transfers cannot be reversed. A small test transfer is a good idea.',
         ways: "There is no single right way to participate: financial help, a verified local purchase, food, clothes, shoes, data, equipment, a repair, a service, expertise, an introduction, an opportunity, a question or sharing. There is no minimum and no pressure. Only confirmed receipts and delivered goods or services count as support.",
-        contact: "You can reach Rainer through the contact section, which lists Telegram, email and the private form. A submitted form reaches his existing private inbox and notification route; the Companion does not forward a chat message automatically. Power cuts, intermittent internet and limited mobile data in Cuba can prevent continuous monitoring. He will reply as soon as conditions allow; an immediate response cannot be guaranteed.",
+        contact: "You can reach Rainer through the contact section, which lists Telegram, email and the private form. A submitted form reaches his existing private inbox and notification route; the Companion does not forward a chat message automatically. Power cuts, intermittent internet and limited mobile data availability in Cuba can prevent continuous monitoring. He will reply as soon as conditions allow; an immediate response cannot be guaranteed.",
         opportunity: "If you can offer work, a paid project, mentoring, a professional introduction or collaboration, please use the private form. Include the role, skills, whether Cuba-based candidates are eligible, compensation and payment method, timing and a public link. Rainer will review the details and reply when conditions allow; no opportunity is considered verified until checked.",
       },
       actions: {
@@ -104,7 +103,6 @@
         opportunity: 'Ofrecer trabajo u oportunidad',
         shipping: 'Envíos a la Isla',
         crypto: 'Crypto (BTC / USDT)',
-        opportunity: 'Ofrecer trabajo u oportunidad',
         contact: 'Contactar a Rainer'
       },
       answers: {
@@ -113,7 +111,7 @@
         shipping: 'Antes de comprar o enviar algo a Nueva Gerona, escríbeme para confirmar el artículo exacto, la agencia, las reglas para baterías, aduana, coste total y entrega final en la Isla de la Juventud. Los datos del destinatario se coordinan en privado; no publico mi dirección particular.',
         crypto: 'Bitcoin solo en la red Bitcoin nativa, y USDT en BNB Smart Chain (solo BEP-20). Verifica siempre el activo y la red antes de enviar: casi ninguna transferencia se puede revertir. Una prueba pequeña tiene sentido.',
         ways: "No hay una sola forma correcta de participar: ayuda económica, compra local verificada, comida, ropa, zapatos, datos, equipos, reparación, servicios, conocimientos, contactos, oportunidades, preguntas o compartir. No hay mínimo ni presión. Solo cuentan los aportes confirmados y los bienes o servicios realmente recibidos.",
-        contact: "Puedes escribirle a Rainer desde la sección de contacto, donde encontrarás Telegram, correo y el formulario privado. Un formulario enviado llega a su bandeja privada y a la notificación que ya utiliza; la Guía no reenvía automáticamente el contenido de un chat. Los cortes eléctricos, la conexión intermitente y los datos móviles limitados pueden impedirle revisar los mensajes de forma continua. Te responderá en cuanto las condiciones se lo permitan.",
+        contact: "Puedes escribirle a Rainer desde la sección de contacto, donde encontrarás Telegram, correo y el formulario privado. Un formulario enviado llega a su bandeja privada y a la notificación que ya utiliza; la Guía no reenvía automáticamente el contenido de un chat. Los cortes eléctricos, la conexión intermitente y la disponibilidad limitada de datos móviles pueden impedirle revisar los mensajes de forma continua. Te responderá en cuanto las condiciones se lo permitan.",
         opportunity: "Si puedes ofrecer trabajo, un proyecto remunerado, mentoría, un contacto profesional o colaboración, utiliza el formulario privado. Incluye el puesto, habilidades, si aceptan candidatos residentes en Cuba, remuneración y método de pago, plazo y un enlace público. Rainer revisará la información y responderá cuando pueda; ninguna oportunidad se considera verificada hasta comprobarla.",
       },
       actions: {
