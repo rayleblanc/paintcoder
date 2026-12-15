@@ -246,3 +246,22 @@ test('temporary holiday support note is bilingual and Worker removes it after th
   assert.match(worker, /data-seasonal-campaign=/);
   assert.ok(worker.includes("assetBody = assetBody.replace(/<section\\b"));
 });
+
+
+test('bilingual homepage reality cards match the current HP laptop and Android situation', () => {
+  const en = readFileSync('index.html', 'utf8');
+  const es = readFileSync('es/index.html', 'utf8');
+  assert.match(en, /HP laptop \+ Android/);
+  assert.match(en, /laptop when electricity allows; phone most of the time/);
+  assert.match(es, /Laptop HP \+ móvil Android/);
+  assert.match(es, /uso la laptop cuando hay electricidad; el móvil la mayor parte del tiempo/);
+});
+
+test('bilingual help pages contain one authoritative Open Graph type, title and description', () => {
+  for (const path of ['ways-to-help.html', 'es/como-ayudar.html']) {
+    const html = readFileSync(path, 'utf8');
+    for (const field of ['type', 'title', 'description']) {
+      assert.equal((html.match(new RegExp('property="og:' + field + '"', 'g')) || []).length, 1, path + ' og:' + field);
+    }
+  }
+});

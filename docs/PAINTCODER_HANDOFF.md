@@ -724,3 +724,13 @@ The owner clarified that ordinary publishing must not be restricted to a fixed h
 - Published Instagram image post, media ID `18133339036850815`, account `17841440840677897` (`@paint_coder`).
 - Published Facebook photo post `847820485088678_122156859045160573`, Page `847820485088678` (“Things I Think”).
 - Copy emphasizes builder mindset and real constraints without making the power cuts the entire identity. No paid promotion or fabricated outcomes.
+
+
+## 56. First-visitor readiness audit — 2026-12-15
+
+- A fresh production review covered both homepages, both help guides, both transparency pages, both journey archives, robots.txt and sitemap.xml. All primary routes returned readable content; the sitemap and robots file were accessible. Internal fragment links and duplicate element IDs were checked across the eight principal HTML pages; no broken local anchors or duplicate IDs were found.
+- The review found one bilingual parity defect: the Spanish homepage's reality card described only an Android phone and omitted the existing HP laptop, although the English homepage and canonical owner facts correctly state that the laptop is usable during electricity windows. The Spanish card is corrected to match the approved facts without claiming that the laptop is always available.
+- The English and Spanish help guides each repeated their Open Graph type, title and description metadata. The duplicate trio is removed so each page emits one authoritative value for each field.
+- Automated regression tests now protect the device facts in both languages and enforce unique Open Graph core tags on both help guides. The existing QA workflow runs these with the full test suite, Worker syntax checks, Wrangler validation, isolated D1 Companion smoke tests and a no-deploy build.
+- The latest pre-fix main QA run (#337) passed. No pull requests were open before this bounded fix. The Worker architecture/deployment check at 18:38 UTC confirmed the current production version at 100% traffic with the production D1 binding. Re-check after this PR is merged; do not call this patch live before that confirmation.
+- The audit does not close Companion C6–C10. Owner provenance/memory, a private handoff queue, visitor opt-in continuity, opportunity digest and privacy-safe outcome learning remain explicitly open. Do not imply these are available to first visitors.
