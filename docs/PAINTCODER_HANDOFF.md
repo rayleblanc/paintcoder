@@ -84,3 +84,5 @@ Explore problem-led search content, relevant communities (only where participati
 
 ### Copy correction after source review — 2026-12-14
 - Follow-up copy pass removed remaining unverified descriptions of Cubamax as a confirmed direct-air route from English and Spanish link labels, directory bullets and FAQ text. The public December promotion remains described as a current promotion; the July 2026 weekly route remains attributed to third-party reporting, not a verified current timetable.
+
+- Final live-page spot-check showed the English/Spanish route headings still sounded more certain than the evidence. They were changed to identify the Miami–Isle service as a reported route that still needs verification; final production recheck is required after this commit deploys.
