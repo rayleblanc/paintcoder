@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1500" viewBox="0 0 1000 1500">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101d2c"/><stop offset="1" stop-color="#172d39"/></linearGradient>
+ <linearGradient id="light" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f2bd72"/><stop offset="1" stop-color="#e88d5d"/></linearGradient>
+ <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="24"/></filter>
+</defs>
+<rect width="1000" height="1500" fill="url(#bg)"/>
+<circle cx="760" cy="1060" r="240" fill="#e99c63" opacity=".13" filter="url(#shadow)"/>
+<path d="M0 1160 Q240 1050 500 1160 T1000 1130 V1500 H0Z" fill="#0b1722"/>
+<g transform="translate(125 560)">
+ <rect x="90" y="130" width="560" height="350" rx="26" fill="#243e4b" stroke="#58727a" stroke-width="8"/>
+ <rect x="120" y="160" width="500" height="280" rx="12" fill="#0c1722"/>
+ <path d="M155 220h150m-150 52h270m-270 52h195m-195 52h320" stroke="#64b6a9" stroke-width="12" stroke-linecap="round" opacity=".85"/>
+ <path d="M70 490h600l-50 55H120Z" fill="#c0c8bd"/>
+ <rect x="340" y="505" width="70" height="18" rx="8" fill="#6d7d7d"/>
+ <rect x="720" y="260" width="90" height="155" rx="18" fill="#e8e2d2"/>
+ <rect x="735" y="280" width="60" height="110" rx="8" fill="#1a2932"/>
+ <circle cx="765" cy="400" r="5" fill="#f3bd73"/>
+ <path d="M0 565h850" stroke="#e6a46c" stroke-width="8" opacity=".6"/>
+ <rect x="40" y="580" width="780" height="24" rx="12" fill="#314b53"/>
+ <path d="M740 580l55-170" stroke="#e6a46c" stroke-width="14" stroke-linecap="round"/>
+ <path d="M785 410l32-55" stroke="#f0c38b" stroke-width="18" stroke-linecap="round"/>
+</g>
+<g font-family="Arial, Helvetica, sans-serif" fill="#f5f1e8">
+ <text x="88" y="190" font-size="34" letter-spacing="8" fill="#78c6b5" font-weight="700">PAINTCODER / FIELD NOTES</text>
+ <text x="88" y="340" font-size="94" font-weight="700">Perfect</text>
+ <text x="88" y="445" font-size="94" font-weight="700">conditions?</text>
+ <text x="88" y="540" font-size="40" fill="#e8b47b">Still waiting for those.</text>
+ <text x="88" y="1280" font-size="48" font-weight="700">So I work with</text>
+ <text x="88" y="1345" font-size="48" font-weight="700">the next workable step.</text>
+ <text x="88" y="1420" font-size="25" letter-spacing="3" fill="#9fb6b6">REAL WORK. REAL CONSTRAINTS. KEEP BUILDING.</text>
+</g>
+</svg>
