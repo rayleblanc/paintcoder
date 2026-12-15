@@ -1205,7 +1205,7 @@ The owner explicitly rejects a rigid posting timetable. The weekly automation is
 - Make vertical short-form video the primary creative priority: Instagram Reels and Facebook Reels, then YouTube Shorts when appropriate. Build a strong master story with an immediate but truthful hook, concise narration, readable captions and one useful next step. Adapt copy and format per platform.
 - Static posts, carousels and Pinterest Pins remain supporting formats. Never present a still as a Reel or publish an unreviewed render.
 - Routine publication is authorized on the connected Instagram, Facebook Page, Pinterest board and YouTube channel. Threads remains unconnected.
-- HeyGen Free allowance checked 2026-12-15: 3/3 video generations remaining. The previously drafted faceless Paintcoder story still requires explicit script approval before generation; no paid credits or upgrade.
+- HeyGen Free allowance was last observed as 3/3 before Video 2. After it completed, the connector did not expose the remaining balance; do not infer an exact count, buy credits or upgrade. Video 2 remains unpublished.
 - Confirmed new Facebook post: `847820485088678_122156853231160573`, explaining that electricity, internet and mobile-data constraints can delay replies. This confirms publication only, not reach or engagement.
 - Automation `6b20be78898c81919a4cbfa701bfc4cf` was updated to treat the weekly run as a safety net, prioritize reviewed short-form video, and allow ad-hoc publishing. Next check remains 2026-12-16 19:00 America/Havana.
 
@@ -1220,3 +1220,11 @@ The next Companion work is C6–C10, which remain open. The current public knowl
 ## Temporary seasonal campaigns — owner-approved guardrails
 
 A short-lived homepage message may surface a genuinely time-bound personal need (for example, holiday food, clothing or shoes) when the owner explicitly approves it. Keep the request specific, voluntary, calm and bilingual. Explain the real context without dramatizing it; preserve dignity and agency. Reuse only existing verified payment/contact/shipping routes. Do not invent a fundraising target, urgency, donor count, matching offer, charity status, tax deductibility or outcome. Set a fixed local expiry and remove the message from rendered HTML after that date; do not leave expired seasonal appeals visible or extend them automatically. The 2026 Christmas/New Year's note is approved through December 31, 2026 and is removed from homepage output starting January 1, 2027 at 00:00 Cuba time.
+
+
+## 37. Current device access and completed media — 2026-12-15
+
+- Owner correction: an HP laptop is available, but only during electricity windows. Android remains the primary device. Replace older phone-only/no-computer statements on active surfaces; preserve historical notes only when clearly dated and superseded.
+- The practical constraint is not absence of a computer but limited usable hours due to power availability and connectivity. Prioritize reliable power, compatible charging/solar and internet. Confirm HP model/specifications before proposing a replacement or upgrade.
+- HeyGen Video 2 (`b092fb9f986a4b0899ab619ef4fc791a`) completed: 15 seconds, vertical 9:16, 768p, no narration or on-screen text. It remains unpublished. The connector did not expose the remaining Free allowance after generation; no exact balance is known and no paid credits or upgrade are permitted.
+- Do not publish this asset directly from the HeyGen animated-short workflow. Do not claim publication without verified post IDs/URLs from a permitted distribution path.
