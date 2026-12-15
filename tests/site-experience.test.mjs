@@ -248,13 +248,36 @@ test('temporary holiday support note is bilingual and Worker removes it after th
 });
 
 
-test('bilingual homepage reality cards match the current HP laptop and Android situation', () => {
+test('bilingual public pages accurately state that no computer is currently owned', () => {
   const en = readFileSync('index.html', 'utf8');
   const es = readFileSync('es/index.html', 'utf8');
-  assert.match(en, /HP laptop \+ Android/);
-  assert.match(en, /laptop when electricity allows; phone most of the time/);
-  assert.match(es, /Laptop HP \+ móvil Android/);
-  assert.match(es, /uso la laptop cuando hay electricidad; el móvil la mayor parte del tiempo/);
+  const enHelp = readFileSync('ways-to-help.html', 'utf8');
+  const esHelp = readFileSync('es/como-ayudar.html', 'utf8');
+  const knowledge = JSON.parse(readFileSync('data/companion-knowledge.json', 'utf8'));
+  const llms = readFileSync('llms.txt', 'utf8');
+  assert.match(en, /Android phone/);
+  assert.match(en, /I do not own a laptop or desktop/);
+  assert.match(es, /Móvil Android/);
+  assert.match(es, /no tengo laptop ni computadora de escritorio/);
+  assert.match(en, /I do not currently own a computer/);
+  assert.match(es, /Actualmente no tengo computadora propia/);
+  assert.doesNotMatch([en, es, enHelp, esHelp, llms, JSON.stringify(knowledge)].join('\n'), /HP laptop|existing HP laptop|has an HP laptop|ya tengo una laptop/i);
+  assert.match(knowledge.profile.conditions_note, /currently owns no laptop or desktop computer/);
+  assert.match(knowledge.answers.es.story, /no tiene laptop ni computadora de escritorio propia/);
+  assert.match(llms, /does not currently own a laptop or desktop computer/);
+});
+
+test('story chapters pair the bilingual narrative with relevant genuine local photographs and responsive styles', () => {
+  const en = readFileSync('index.html', 'utf8');
+  const es = readFileSync('es/index.html', 'utf8');
+  const css = readFileSync('style.css', 'utf8');
+  assert.match(en, /story-chapter-1[\s\S]*story-chapter-visual/);
+  assert.match(es, /historia-chapter-1[\s\S]*story-chapter-visual/);
+  assert.match(en, /story-chapter-graphic/);
+  assert.match(es, /story-chapter-graphic/);
+  assert.match(css, /@media\(max-width:980px\)/);
+  assert.match(css, /holiday-note-inner\{grid-template-columns:1fr/);
+  assert.match(css, /overflow-wrap:anywhere/);
 });
 
 test('bilingual help pages contain one authoritative Open Graph type, title and description', () => {
