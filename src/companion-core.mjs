@@ -25,7 +25,8 @@ export function matchCompanionIntent(message, faqIntents) {
 
 const ACTIONS = {
   story: [["story", "/#story", "/es/#historia"], ["needs", "/#needs", "/es/#necesidades"]],
-  needs: [["needs", "/#needs", "/es/#necesidades"], ["help", "/ways-to-help", "/es/como-ayudar"]],\n  ways: [["help", "/ways-to-help", "/es/como-ayudar"], ["contact", "/#contact", "/es/#contacto"]],
+  needs: [["needs", "/#needs", "/es/#necesidades"], ["help", "/ways-to-help", "/es/como-ayudar"]],
+  ways: [["help", "/ways-to-help", "/es/como-ayudar"], ["contact", "/#contact", "/es/#contacto"]],
   shipping: [["contact", "/#contact", "/es/#contacto"], ["help", "/ways-to-help", "/es/como-ayudar"]],
   crypto: [["help", "/ways-to-help", "/es/como-ayudar"]],
   contact: [["contact", "/#contact", "/es/#contacto"]]
