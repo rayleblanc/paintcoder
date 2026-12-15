@@ -63,7 +63,7 @@ test("unknown intent returns a contact route, not an invented answer", () => {
 test("public knowledge has bilingual answers and exact wallet networks", () => {
   const knowledge = JSON.parse(readFileSync(new URL("../data/companion-knowledge.json", import.meta.url), "utf8"));
   for (const locale of ["en", "es"]) {
-    for (const intent of ["story", "needs", "ways", "shipping", "crypto", "contact", "access"]) {
+    for (const intent of ["story", "needs", "ways", "shipping", "crypto", "contact", "access", "opportunity"]) {
       assert.ok(knowledge.answers[locale][intent], locale + " answer missing: " + intent);
     }
   }
@@ -128,4 +128,27 @@ test("Companion copy distinguishes its automated guide from Rainer's personal re
   assert.match(source, /en cuanto las condiciones se lo permitan/);
   assert.match(source, /There is no single right way to participate/);
   assert.match(source, /No hay una sola forma correcta de participar/);
+});
+
+
+test("opportunity intent detects job and collaboration offers and provides a human handoff", () => {
+  const knowledge = {
+    answers: { en: { opportunity: "Share the role, Cuba eligibility, compensation and payment details." } },
+    action_labels: { en: { contact: "Share an opportunity", help: "Ways to help" } }
+  };
+  const intent = matchCompanionIntent("I have a paid work opportunity for you", {
+    opportunity: ["paid work opportunity", "collaboration"]
+  });
+  assert.equal(intent, "opportunity");
+  const response = buildCompanionResponse(intent, "en", knowledge);
+  assert.match(response.reply, /Cuba eligibility/);
+  assert.deepEqual(response.actions.map(action => action.href), ["/#contact", "/ways-to-help"]);
+});
+
+test("opportunity knowledge is bilingual and asks for Cuba eligibility and payment details", () => {
+  const knowledge = JSON.parse(readFileSync(new URL("../data/companion-knowledge.json", import.meta.url), "utf8"));
+  assert.ok(knowledge.faq_intents.opportunity.includes("paid work"));
+  assert.ok(knowledge.faq_intents.opportunity.includes("oportunidad de trabajo"));
+  assert.match(knowledge.answers.en.opportunity, /whether Cuba-based candidates are eligible/);
+  assert.match(knowledge.answers.es.opportunity, /si aceptan candidatos residentes en Cuba/);
 });
