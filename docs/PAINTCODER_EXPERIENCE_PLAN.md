@@ -2,7 +2,7 @@
 
 > **Strategic product plan.** Read `AGENTS.md` first. This document defines the visitor experience and ethical growth direction; `docs/PAINTCODER_COMPANION_SPEC.md` remains the implementation plan for the Companion. Do not create parallel strategy documents. Update this file as decisions are made and mark shipped work complete.
 >
-> Last updated: 2026-12-14.
+> Last updated: 2026-12-15.
 
 ## 1. Product direction
 
@@ -182,10 +182,10 @@ Implement in small, coherent slices. Keep the current site working and preserve 
 - [ ] Improve the first screen so the visitor understands the person, the ambition, and the invitation to explore.
 - [x] Add a bilingual three-path discovery block (Story / Journey / Make It Happen) immediately after the hero, with matching navigation anchors.
 - [x] Add clear transitions from the homepage to story, journey updates and practical needs.
-- [x] Add regression tests for bilingual entry points, unique homepage IDs and the single updates mount point; GitHub Actions run #101 passed.
+- [x] Add regression tests for bilingual entry points, unique homepage IDs, the single updates mount point and five chapter links; GitHub Actions runs #107 and #108 passed.
 - [x] Organize the story into five short, navigable chapters in both languages, with in-page links and responsive styling.
 - [x] Add clear transitions from story to journey and practical needs through the chapter index and existing three-path navigation.
-- [ ] Preserve fast loading, no autoplay, no blocking modal, and accessible navigation.
+- [x] Preserve fast loading, no autoplay, no blocking modal, and accessible navigation; the implementation adds no page-load AI request or blocking interaction.
 
 ### E2 — Journey and proof of progress
 - [ ] Create a chronological journey view using existing publishing/admin capabilities where possible. (Existing `/wall` archive and D1 post publishing are the foundation; E1 improves homepage discovery.)
@@ -243,4 +243,5 @@ The owner can update the journey and respond to people from Android with low ban
 
 - 2026-12-14 — Initial strategy established: evolving personal journey, Story / Journey / Make It Happen, ethical behavioral design, evidence-based progress, participation, privacy-conscious measurement, and staged delivery roadmap.
 
-- 2026-12-15 — E1 story chapter extension: the EN/ES story is now divided into five short chapters with accessible in-page navigation. Added CSS and automated assertions for all chapter links/targets. Awaiting CI run #104.
+- 2026-12-15 — E1 story chapter extension: the EN/ES story is now divided into five short chapters with accessible in-page navigation. Added CSS and automated assertions for all chapter links/targets. Runs #107 (PR) and #108 (post-merge main) passed; PR #12 was merged and the changes were deployed through the main auto-deploy pipeline.
+\n- 2026-12-15 — Release consolidation: PR #12 (E1 discovery) and PR #11 (C3 bounded AI cascade) were merged to `main`; main has zero open PRs. Cloudflare Worker version 93 is active at 100%, with the AI binding and `COMPANION_ENABLED=true`. No live AI inference has been sent yet; that remains a controlled verification step.\n
