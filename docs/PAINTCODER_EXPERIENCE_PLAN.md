@@ -603,3 +603,9 @@ This snapshot separates implementation/release evidence from audience outcomes. 
 
 Do not restart completed E3 or C3 implementation. Do not build all backlog ideas at once. Finish the five bounded steps above, update this snapshot, and then move into light maintenance and evidence-based acquisition.
 
+### Follow-up verification — 2026-12-15
+- A Search Console Sitemaps-table read for the connected Paintcoder property also returned zero rows. This is inconclusive: sitemap submission/download status must be checked in the actual property, and canonical host ownership/selection still needs verification.
+- New documentation commits: experience-plan evidence snapshot 5ffef3419620c6ea8e98735afdf92e0eb5ae83aa; AGENTS handoff instruction 08e0a7c61a81c9fe587ebaf3dc894dbc2822dacb; canonical handoff file c5ff6898f2b8e5decdc75ab29b7a91a9fe7bae24.
+- GitHub QA run #171 (49447091331) for the plan update was still in progress at last check; syntax checks, browser JS syntax, deterministic Companion tests and Wrangler config validation had passed, while isolated D1/HTTP smoke and build steps were still running.
+- Cloudflare Builds for these three documentation commits were not yet complete at last check: plan build running, AGENTS and handoff builds queued. The latest observed active deployment therefore remained version befdfdfc-62d7-4c53-b9c3-1fab5074b26c at 100%, before these three commits. Do not claim the handoff/evidence commits deployed until all queued builds complete and the newest deployment is verified.
+
