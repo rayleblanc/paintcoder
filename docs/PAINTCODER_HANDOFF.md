@@ -604,3 +604,27 @@ Research objective: make it possible for a supporter to purchase food/essentials
 - A production-origin smoke writes rate-limit and provider-counter rows. Keep it to an intentional, labeled minimal test; inspect counters/status only, never messages, IPs or secrets.
 - Prefer local isolated-D1 tests where possible. Do not invoke metered browser automation by default under the zero-budget constraint.
 - The Companion implementation is not waiting for a rewrite. The remaining task is verification only.
+
+
+## 44. Companion provider diagnostics — current handoff
+
+### Evidence
+- The same-origin browser fix is deployed. Two production browser-origin Companion POSTs returned HTTP 200.
+- Production aggregate D1 counters recorded Groq=2 and Gemini=1; both had 90-second cooldown entries.
+- Provider attempts are confirmed; successful AI text is not. A generic 90-second cooldown does not prove invalid credentials or an HTTP 401/403/429.
+- PR #48 was closed without merge. Its diagnostic code was not deployed.
+
+### Active change
+- Branch: `fix/companion-safe-provider-diagnostics`.
+- Adds safe logs for provider, HTTP status, hasText, elapsedMs and exception class only.
+- No visitor question, IP, response body, headers, secrets or stack traces are logged.
+- No provider/model name, cascade, timeout, quota, key binding or fallback changes.
+
+### Next
+1. Review diff and pass QA.
+2. Merge, then verify Cloudflare production deployment.
+3. Run one simple and one complex request through the public page only.
+4. Inspect safe logs and aggregate counters only. Never POST to a Preview URL; it may share production D1.
+5. Adjust only the proven failure cause. Keep the current cascade and deterministic fallback.
+
+Other pending owner/operational items remain in AGENTS.md section 14.
