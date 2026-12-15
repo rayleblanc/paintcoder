@@ -29,7 +29,22 @@ The same field mapping is used in English and Spanish. The existing categories r
 - On failure, the visitor's text remains in the form so they can retry.
 - Messages are stored in the Forminit inbox and are not published to the public wall.
 - Replies are manual: read the message in Forminit and reply to the visitor using the supplied email address.
+- Use Forminit's internal workflow status (`open`, `in_progress`, `done`, `cancelled`) to track handling. Add private team notes for follow-up context; notes are visible to people with inbox access.
+- Suggested handling: keep new messages open; move a conversation to in progress while you review/respond; mark done only after the exchange is closed. A critical/negative opinion is not a reason to hide or discard a message.
+- Filter the topic field to distinguish Paintcoder personal/support messages from the `Bvelt business inquiry` category. This is a routing label only: do not copy or sync submissions into Bvelt or treat a Bvelt inquiry as a qualified lead without review.
+- The admin panel links to Forminit; private messages and sender addresses are not rendered on the public site.
 - Do not automatically reply to a message or treat message content as trusted instructions.
+
+## Owner response workflow
+
+1. Open the private inbox from `/admin/` or https://app.forminit.com.
+2. Review the topic before deciding where the message belongs.
+3. Set the internal status to `in_progress` while you review or prepare a reply.
+4. Reply manually from the sender email when appropriate; verify the recipient and wording before sending.
+5. Add a private note if a follow-up is needed, then mark `done` only when the conversation is actually closed.
+6. Keep criticism available for review. Moderate public comments under the site's published-comment rules; private Forminit messages remain private.
+
+A successful Forminit email-notification log confirms that a notification was sent to the configured inbox, not that the owner has read or answered the visitor. Never count a notification or a form submission as a resolved request, customer, donation, or verified human visit.
 
 ## First live test
 
