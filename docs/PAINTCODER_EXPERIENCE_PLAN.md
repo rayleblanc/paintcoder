@@ -213,7 +213,7 @@ Implement in small, coherent slices. Keep the current site working and preserve 
 - [ ] Make all support paths discoverable from relevant story and journey contexts.
 - [x] Explain BTC and USDT networks immediately beside their addresses; add a direct bilingual homepage route to the exact wallet section and remove the unsupported USDC wording. Regression tests cover the published networks and anchors.
 - [x] Add a distinct Bvelt business-inquiry category to the existing private contact form in EN/ES, keeping it separate from personal-support topics and preserving the same Forminit backend.
-- [x] Define the owner response workflow using Forminit's private inbox states, stars and internal notes; replies remain owner-reviewed Gmail drafts and are never auto-sent.
+- [x] Define the private Forminit triage workflow (read/star/status/internal notes); [ ] complete a practical owner reply path after a submission supplies a verified reply address. Gmail drafts remain owner-reviewed and are never auto-sent.
 - [ ] Preserve private contact data and moderation.
 - [ ] Track aggregate intent events only if technically and legally appropriate.
 
@@ -304,3 +304,18 @@ Replies are owner-controlled. Review the submission and verify any supplied repl
 
 Acceptance: private inbox can be triaged without exposing messages publicly; all four states have documented meanings; reply requires a verified recipient and owner review; no auto-send or new paid dependency.
 
+
+
+## 9B. Inbox reality check — 2026-12-14
+
+A live check of the existing Forminit inbox confirms the form is active, public and V1, with one visible submission. That record is already marked read and `cancelled`; its submitted fields are `topic`, `message`, `tracking` and `sender`, with no usable email address field/value. Its status and the available metadata do not establish that it came from a real supporter or qualified business lead. Do not change or revive that record just to test the workflow, and do not attempt a reply.
+
+The earlier general note that the sender email is part of the submission schema must not be interpreted as proof that every submission contains a reply address. For each new message, check the actual submitted fields. If a valid email is present and a reply is appropriate, prepare a Gmail draft addressed only to that verified value; the owner reviews and sends it. If no reply address is supplied, keep the item in Forminit for review and use no inferred recipient.
+
+Current capability boundary:
+- Forminit connector: private listing/detail, read/star, statuses and internal notes.
+- Gmail connector: can create a draft when a verified address is available; sending remains an explicit owner decision.
+- No Paintcoder owner-facing inbox UI, automatic reply, cross-product forwarding, or automated response workflow has been implemented.
+- The one existing inbox record is not evidence of human traffic, a contribution, a Bvelt lead, or an unresolved support request.
+
+Operational statuses: `open` = awaiting review; `in_progress` = reviewed and awaiting owner action/reply; `done` = handled; `cancelled` = spam, duplicate, withdrawn or otherwise non-actionable. Do not mark a legitimate critical comment cancelled solely because it is negative.
