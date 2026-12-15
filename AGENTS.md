@@ -28,7 +28,7 @@ It is **not** a charity, a painting-services storefront, a painting/coding cours
 
 Work-enabling priorities: capable laptop, portable power station, compatible solar/charging, reliable connectivity, local transport, and dependable phone/headphones. Everyday needs are equally real and must never be omitted from the story or outreach: food, clothing, shoes/footwear, household essentials and flexible practical/financial help. Do not frame basic daily needs as less important simply because equipment enables work.
 
-- $2,000 first-stage figure is a historical initial goal, not a verified full budget. No progress bars without ledger proof.
+- No fixed public dollar target is currently published. The historical $2,000 figure was removed until a current itemized needs budget and delivery feasibility are verified. No progress bars without ledger proof.
 - Crypto: publish only owner-confirmed addresses and exact networks. BTC native; USDT BEP-20 only if that is what the live help pages state.
 - Zelle, Cash App, remittances: private coordination; do not invent handles.
 - Shipping: directory and caveats in `docs/SEO_GEO_DONOR_RESEARCH.md`. Confirm before anyone buys. Never promise last-mile to the Isle without confirmation.
@@ -67,7 +67,7 @@ Summary:
 - **Cloudflare deployment behavior:** Workers Builds is connected to this repository with `auto_build_enabled=true`, branch `main`, and production command `npx wrangler deploy`. Every push to `main` automatically deploys to production. Use a short-lived feature branch and PR for coherent changes; merge after full QA and log review, then verify the active 100% production deployment. Do not leave completed PRs open or claim deployment before Cloudflare confirms it.
 - Historical C1/C2 rollout: versions 87–90 introduced the presence UI, knowledge, shared assets and static publishing hardening. Later feature releases through version 97 supersede that original rollout.
 - C2 adds `POST /api/companion`, bilingual deterministic FAQ answers from `data/companion-knowledge.json`, a 4 KB request-body cap, 500-character message cap, same-origin JSON validation, and 8 requests / 10 minutes per IP hash using the existing D1 rate-limit table with a separate HMAC scope. It does not call an LLM and does not log visitor messages or raw IPs. The frontend only calls it after explicit free-text submission; chips still work locally.
-- C3 AI is enabled in production through the Cloudflare Workers AI binding; Cloudflare is the no-key fallback. No Groq, Gemini or OpenRouter secrets were added. The first controlled live free-text inference and provider-counter verification remain pending.
+- C3 AI is enabled in production. Cloudflare secret binding names for Groq, Gemini and OpenRouter are present; the owner confirms real Groq and Gemini key values have now been entered. Secret values were not read or exposed. OpenRouter's value is not owner-confirmed. A controlled live free-text inference and provider-counter verification remain pending.
 - GitHub Actions runs #107–#114 passed the E1/C3/E3 release gates. Run #121 passed on the Bvelt cross-link PR head, including Worker/browser syntax, deterministic Companion tests, Wrangler validation, isolated local D1 HTTP smoke tests and a no-deploy Cloudflare build. Remaining checks are a physical-device visual/keyboard review and one controlled production-origin AI inference. Preview URLs may bind to production D1: do not send test POSTs to a Preview URL.
 - Commit `fadf3d9e0a4cf0c0ef805aa8f98028a58302e5b9` adds `/tests/` to `.assetsignore`; its production build completed successfully as version 88. Later docs-only builds produced versions 89 and 90. The ignore rule keeps tests out of the static asset manifest.
 
@@ -132,7 +132,7 @@ Admin login, photo publish, comments, contact settings. No private data leaks.
 Laptop + power first; shipping directory honest; no invented payment handles.
 
 ### P4 — Measured social
-Facebook Page and YouTube connected via Windsor when available. Owner approves every post. No mass unsolicited messages. No paid ads by default.
+Facebook Page “Things I Think” and the dedicated Pinterest board “Paintcoder — Practical Help in Cuba” are connected via Windsor. The owner explicitly authorized recurring posts on those two destinations: two Facebook posts and three Pinterest Pins per daily run. Do not post to Facebook groups or change account/profile settings. No mass unsolicited messages. No paid ads by default.
 
 ### P5 — Measurement
 Search Console / Bing / Cloudflare analytics as available. Track qualified contact and real help, not vanity alone.
@@ -248,7 +248,7 @@ This is a mobile publishing workflow improvement; do not use R2 or paid services
 - They are illustrative only: no supplier prices, forecasts, promised income, delivery guarantees or invented milestones. They work without JavaScript, are keyboard-operable, and add no third-party service or database.
 - GitHub QA #49443907788 passed 33/33 tests and the Companion HTTP smoke suite; Wrangler dry-run read 331 assets (63.12 KiB; gzip 16.45 KiB).
 - Cloudflare Workers Build `490555fa-7aff-40e6-8d4c-03f61ff71241` completed successfully. The secret-only follow-up deployment is version `2c7e1803-9bd8-4a00-a232-507bdebca21a` at 100%. Production smoke verification of the newly shipped bilingual content remains a separate release check; do not claim it from build success alone.
-- The three optional external provider secret slots now exist in Production with empty values: `COMPANION_GROQ_API_KEY`, `COMPANION_GEMINI_API_KEY`, `COMPANION_OPENROUTER_API_KEY`. The owner only needs to paste real keys into Cloudflare Secrets when ready. Until then, Workers AI remains the no-key fallback. No API values were exposed or committed.
+- Historical correction (2026-12-15): the owner later confirmed Groq and Gemini key values are entered in Cloudflare. The connector verifies the matching secret binding names exist; values remain unread and unexposed. Do not repeat the earlier “empty slots” status. OpenRouter is not confirmed.
 - Next work is not another E3 redesign. Close the current release checks, then prioritize the remaining high-value journey/progress, owner inbox response, SEO/GEO verification and Companion live smoke tests. Mark each closed item in the canonical plan; once the bounded launch blockers are closed, move to maintenance rather than extending the roadmap indefinitely.
 
 
@@ -316,7 +316,7 @@ The owner clarified the narrative: Paintcoder should communicate a universal, or
 
 ## 11. Owner-authorized external publishing cadence — 2026-12-15
 - The owner explicitly requires at least five new Paintcoder social publications each night before sleep. This is an external distribution cadence, not an instruction to invent a new website Journey milestone every day.
-- An enabled daily automation targets approximately 19:00 in America/Havana and aims for five total publications: two distinct posts on the connected Facebook Page "Things I Think" and three distinct Pins on the dedicated Pinterest board "Paintcoder — Practical Help in Cuba". The schedule is flexible; verify each run's actual result before claiming completion.
+- An enabled daily automation targets approximately 23:00 in America/Havana (flexible timing) and aims for five total publications: two distinct posts on the connected Facebook Page "Things I Think" and three distinct Pins on the dedicated Pinterest board "Paintcoder — Practical Help in Cuba". The schedule is flexible; verify each run's actual result before claiming completion.
 - Publishing is authorized on those two exact destinations only. Do not post to Facebook groups, contact people privately, change account profile identity/website, or publish on other platforms without the relevant permission and channel review.
 - Rotate topics across the full life context: food, clothing, shoes, home and stability, house-painting work, software learning, remote-work opportunities, advice, introductions, internet/mobile data, electricity, tools and equipment. English-first with Spanish parity where useful.
 - Keep all claims factual and dignified. Paintcoder is a personal initiative, not a registered charity. No fake urgency, fabricated support/results, donor counts, income, testimonials, guilt or pressure. Do not turn every publication into a cash request.
