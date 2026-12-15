@@ -564,3 +564,11 @@ Research objective: make it possible for a supporter to purchase food/essentials
 ### Updated surfaces
 - Bilingual homepage story, Companion knowledge, `llms.txt`, media-kit draft and editorial mission updated in this branch. Online-store checkout/card/delivery restrictions are explicitly included; Cloudflare/Firebase are described as product-specific rather than universally blocked.
 - Next: add deterministic Companion tests for VPN/Stripe/Upwork access questions; verify current public pages and AI Companion response in production after merge/deploy.
+
+
+## 41. Online-store and cloud-tool availability details — 2026-12-15
+- The public sixth chapter now explicitly includes online stores, country-specific checkout/card acceptance and delivery-address restrictions. Do not claim every store blocks Cuba; state that availability varies by retailer, payment method and destination.
+- The story also explains that Cloudflare and Firebase can have product-specific feature, account-verification and billing limits. Do not claim the entire platforms are universally blocked.
+- Companion access guidance covers online-store checkout and distinguishes product-level access from account eligibility, billing and withdrawals.
+- A regression test checks the English and Spanish sixth chapters for the online-store, Cloudflare/Firebase and Bvelt/Stripe facts.
+- PR #43 is the final refinement; run CI and production verification before closing this item.
