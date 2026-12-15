@@ -61,7 +61,7 @@ Explore problem-led search content, relevant communities (only where participati
 
 ## Important owner constraints
 - Owner lives in Isla de la Juventud, Cuba; VPN/geolocation may be misleading. Do not infer location from IP.
-- About three hours of electricity per day, phone-first, an HP laptop usable only during electricity windows, and very slow internet. Android remains the primary device. Keep workflows light, resumable and mobile-friendly.
+- About three hours of electricity per day, phone-first, no laptop or desktop currently owned, and very slow internet. Android is the primary work device. Keep workflows light, resumable and mobile-friendly.
 - Solo developer, zero budget, free tiers only; avoid card-required services and paid AI/ads/connectors.
 - Owner values direct progress, no endless audits, no orphan PRs, deployment/log verification and documentation that lets another AI continue without asking for repeated context.
 
@@ -505,7 +505,7 @@ Research objective: make it possible for a supporter to purchase food/essentials
 - Continue to measure qualified conversations, confirmed offers, delivered goods/services and verified financial support separately from impressions, followers and clicks.
 
 ### Owner confirmation required before further public copy changes
-- Historical statement superseded by the owner's 2026-12-15 correction: he has an HP laptop but can use it only during electricity windows. Android remains primary. Public copy should explain the power constraint without claiming continuous laptop access or unverified hardware specifications.
+- Current owner correction (2026-12-15): Rainer owns no laptop or desktop computer. A laptop used briefly was borrowed and returned. He works primarily from Android. Public copy must request a suitable computer, with backup power and compatible solar as complementary needs.
 - Public contact details should also be confirmed by the owner before changing structured data or publishing a different email address.
 
 ### Next close-out order
@@ -519,7 +519,7 @@ Research objective: make it possible for a supporter to purchase food/essentials
 ## 37. Previous computer-availability wording — corrected
 
 - An earlier revision incorrectly suggested that a computer remained available to Rainer. That statement is withdrawn and must not be used as a current fact.
-- At that earlier checkpoint, the public English/Spanish homepages and Companion knowledge stated that no computer was available. This was later superseded by the owner's 2026-12-15 correction; update the current public facts in sync.
+- The no-computer statement is the current fact and must remain synchronized across English/Spanish pages, Companion knowledge, llms.txt, README, automation prompts and content.
 - A computer remains a practical work-enabling need; do not imply that one is already available or owned.
 
 
@@ -534,10 +534,10 @@ Research objective: make it possible for a supporter to purchase food/essentials
 
 ## 39. Owner correction: borrowed laptop returned — 2026-12-15
 
-- Historical owner clarification at that time: a previously used laptop had been borrowed and returned. This was superseded by the later 2026-12-15 owner correction that an HP laptop is now available during electricity windows.
-- Superseded by the later owner correction: accurately state that an HP laptop is available during electricity windows; do not imply unrestricted use or unverified specifications.
+- Owner correction: the laptop used briefly was borrowed for about one week and has been returned. No laptop or desktop is currently owned.
+- This earlier device-availability statement was incorrect and is withdrawn. Do not describe any laptop or desktop as currently available or owned.
 - Current copy updated in English and Spanish homepages and bilingual Companion knowledge. This correction is authoritative over older project notes, media drafts, generated content and scheduled posts.
-- Scheduled publishing must describe the HP laptop as usable only during electricity windows; do not imply unrestricted access.
+- Scheduled publishing must state that no laptop or desktop is currently owned. Ask for a complete working computer; compatible RAM, SSD/HDD, monitor and peripherals may help after compatibility checks. Explain that backup power and solar are complementary because grid power is limited.
 
 
 ## 40. Cuba digital-access and payment-control barriers — 2026-12-15
@@ -701,50 +701,21 @@ The owner clarified that ordinary publishing must not be restricted to a fixed h
 - QA passed. Cloudflare Workers Build `361bae19-bedf-451f-8054-d63913a30219` succeeded. Worker version 194 is deployed to 100% traffic and retains the production D1 binding.
 
 
-## 54. Owner correction: HP laptop access and media state — 2026-12-15
 
-- Current device reality: Rainer has an HP laptop but can use it only during electricity windows. The Android phone remains the primary device for most work. This supersedes the earlier December 15 note that the borrowed laptop had been returned and no computer was available; that earlier note was accurate at the time but is no longer current.
-- Public copy must not say he has no computer. Explain that power cuts limit laptop use and that reliable power/connectivity are the practical work-enabling needs. Do not claim the HP laptop is new, powerful or fully adequate; confirm its specifications before recommending upgrades or replacement.
-- HeyGen Video 2 (`b092fb9f986a4b0899ab619ef4fc791a`) is completed: 15 seconds, 9:16, 768p, no narration or on-screen text. It is not published. Remaining Free allowance is unknown; do not buy credits or upgrade. Do not publish directly from the HeyGen animated-short workflow.
+## 54. Owner correction: no computer currently owned — 2026-12-15
 
+- The prior claim that Rainer currently has a laptop was incorrect and is withdrawn. The laptop used briefly was borrowed for about one week and has been returned. He currently owns no laptop or desktop computer.
+- His Android phone is his current primary work device. Do not describe a borrowed, returned, broken or unavailable computer as owned or available.
+- The primary equipment need is a suitable, working laptop or desktop computer. A compatible power station (EcoFlow or alternative), solar charging and connectivity are complementary because grid electricity is available for approximately three hours on a typical day.
+- RAM, SSD/HDD, monitor, keyboard, mouse, cables and other components may also help after compatibility with a workable computer setup is confirmed. Do not imply a computer already exists to receive these parts.
+- Do not claim that a power station or EcoFlow is already owned unless the owner confirms this separately.
+- Keep public pages, Companion knowledge, llms.txt, README, automation prompts and future posts synchronized.
 
-## 55. Verified distribution and production closeout — 2026-12-15
+## 55. First-visitor visual refresh — 2026-12-15
 
-- New original Pinterest artwork `assets/pinterest/04-flexible-hours.svg` was published successfully to the Paintcoder board. Pin ID `677721443979269929`; URL: https://www.pinterest.com/pin/677721443979269929/. It uses dry, universal humour about flexible office hours and real power constraints; it does not depict a real event.
-- The flexible distribution automation was updated successfully. It now describes the HP laptop as usable only during electricity windows and records the new Pin in its no-repeat list. It remains enabled with flexible weekly safety-net timing; next check: 2026-12-16 19:00 America/Havana. No run history exists yet, so do not claim it has autonomously published anything.
-- GitHub QA run #331 passed for the current-device correction PR. Main commit `b8f653305cf50dec13f1b2f9b9fffbf166e2fdbf` deployed successfully through Cloudflare Workers Build `4debb983-dc3c-433d-ba50-c7e4e0ad28b8`; deployment `4f0792e3-b93d-4c69-b7bf-f5cc54dbfed3` assigns Worker version `8081d9fd-e571-45f7-8901-c87f9c6a8251` 100% traffic (2026-12-15 17:47:52 UTC).
-- The production content update now reflects the HP laptop / electricity-window reality in English and Spanish homepages, Ways to Help, Companion knowledge, `llms.txt` and README. No browser-level live-page fetch was available during this verification; deployment/build status is confirmed.
-- HeyGen Video 2 is complete but remains unpublished. Do not publish it directly from the HeyGen animated-short workflow. No paid credits, subscriptions or upgrades.
-
-
-## 55. New cross-platform editorial post — 2026-12-15
-
-- Added `assets/pinterest/05-next-workable-step.svg` (commit `88df29e8b568f04f2fd9822c35cdea9e24aa8033`). It uses a dark teal editorial workspace illustration and the line: “Perfect conditions? Still waiting for those. So I work with the next workable step.” This is illustrative artwork, not documentary evidence.
-- Published Pinterest Pin `677721443979270152`: https://www.pinterest.com/pin/677721443979270152/ on board `677721512615894651`.
-- Published Instagram image post, media ID `18133339036850815`, account `17841440840677897` (`@paint_coder`).
-- Published Facebook photo post `847820485088678_122156859045160573`, Page `847820485088678` (“Things I Think”).
-- Copy emphasizes builder mindset and real constraints without making the power cuts the entire identity. No paid promotion or fabricated outcomes.
-
-
-## 56. First-visitor readiness audit — 2026-12-15
-
-- A fresh production review covered both homepages, both help guides, both transparency pages, both journey archives, robots.txt and sitemap.xml. All primary routes returned readable content; the sitemap and robots file were accessible. Internal fragment links and duplicate element IDs were checked across the eight principal HTML pages; no broken local anchors or duplicate IDs were found.
-- The review found one bilingual parity defect: the Spanish homepage's reality card described only an Android phone and omitted the existing HP laptop, although the English homepage and canonical owner facts correctly state that the laptop is usable during electricity windows. The Spanish card is corrected to match the approved facts without claiming that the laptop is always available.
-- The English and Spanish help guides each repeated their Open Graph type, title and description metadata. The duplicate trio is removed so each page emits one authoritative value for each field.
-- Automated regression tests now protect the device facts in both languages and enforce unique Open Graph core tags on both help guides. The existing QA workflow runs these with the full test suite, Worker syntax checks, Wrangler validation, isolated D1 Companion smoke tests and a no-deploy build.
-- The latest pre-fix main QA run (#337) passed. No pull requests were open before this bounded fix. The Worker architecture/deployment check at 18:38 UTC confirmed the current production version at 100% traffic with the production D1 binding. Re-check after this PR is merged; do not call this patch live before that confirmation.
-- The audit does not close Companion C6–C10. Owner provenance/memory, a private handoff queue, visitor opt-in continuity, opportunity digest and privacy-safe outcome learning remain explicitly open. Do not imply these are available to first visitors.
-
-
-## 57. First-visitor release verified in production — 2026-12-15
-
-- PR #58 merged to main as commit `92321ea229caac334add7b893b633ac57835d7db`.
-- GitHub Actions Paintcoder QA run #339 completed successfully: https://github.com/rayleblanc/paintcoder/actions/runs/49617758038.
-- Cloudflare Workers Build `b6a8798d-82aa-48fb-bc6b-074f23cd0d2b` completed successfully. Worker version `7e644427-c4a4-43ea-81ea-f179e6dd7840` is deployed at 100% traffic under deployment `0375af53-f748-4992-ae35-37403b009d16` (created 2026-12-15 18:42:28 UTC). The Cloudflare Worker architecture read confirms the production D1 binding `paintcoder-content` (`f65c5f13-5bf7-411f-9521-53489b583d71`), not the preview database.
-- Post-deploy live fetch confirmed the Spanish homepage includes the HP laptop / Android reality card and both public help guides load. Source and QA checks confirm each help guide has exactly one Open Graph type, title and description.
-- Eight principal HTML pages passed static checks for duplicate IDs, broken same-page anchors and missing local image assets. All eight have one title, description, canonical URL and one each of the three core Open Graph tags. Sitemap and robots.txt are reachable.
-- Forminit `Paintcoder Contact` (`ujh1gi1e8xa`) is active and public. The connected Forminit health check reports zero forms with delivery or workflow issues in the last seven days. This is not a new independent visitor submission test; the earlier owner self-test remains the only documented end-to-end submission test.
-- Official Supermarket23 help pages were rechecked: delivery to Isla de la Juventud is listed at up to one day after approval, the published delivery fee is $7.52, and gift cards are listed at $50, $100 and $150. The live Cubamax homepage still advertises its December 2026 Isle promotion from $3.99/lb for up to 44 lb; exact item terms and next departure remain unverified and must be confirmed directly.
-- HeyGen Video 2 (`b092fb9f986a4b0899ab619ef4fc791a`) remains completed but unpublished. The HeyGen animated-short workflow explicitly forbids publishing that asset; do not bypass the restriction through another publisher. Video 1 remains the last confirmed HeyGen-related video publication across Instagram, Facebook and YouTube.
-- The seasonal holiday section remains temporary through December 31, 2026 and is configured for automatic removal at the start of January 1, 2027 Cuba local time. Do not extend it without fresh approval.
-- This closes the bilingual/SEO first-visitor code correction only. Companion C6–C10, GA4 web analytics (no Measurement ID is configured), independent visitor submission test and mobile-device visual acceptance remain open. Do not claim owner handoff queue, visitor follow-up opt-in, opportunity digest or outcome analytics are live.
+- Modernize the site with a bright, warm, contemporary light theme: warm white backgrounds, crisp white cards, coral calls to action, teal/blue trust accents and restrained amber. Avoid the previous funeral-like beige/grey impression and avoid dark-only styling.
+- Rebuild the story section as concise, scannable chapter cards with relevant genuine owner photographs beside the text. Avoid a narrow paragraph column beside a huge heading and avoid long book-like paragraphs.
+- Keep the seasonal card content-driven with no fixed height, no clipping, robust word wrapping and one-column layout at tablet/desktop-mode widths.
+- Preserve mobile-first behavior even when a phone browser requests desktop mode; collapse story and campaign grids at 980px.
+- AI visuals, if added later, must be clearly illustrative and never represent fake documentary evidence or equipment ownership.
+- Maintain low-bandwidth performance: local assets, lazy-loaded story images, no external fonts and no paid services.
