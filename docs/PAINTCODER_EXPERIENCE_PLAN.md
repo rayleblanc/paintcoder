@@ -1385,3 +1385,34 @@ This checkpoint supersedes earlier deployment and observability statements, incl
 8. The flexible publishing automation is enabled as a weekly safety net, with no prior run history at this checkpoint; next check is 2026-12-16 19:00 America/Havana. It is not a fixed publishing timetable or quota. Publish useful verified content ad hoc when ready, never merely to meet a quota.
 
 Keep the project in bounded maintenance. Do not reopen the visual redesign, create parallel roadmaps, add paid services, or mark external acceptance gates complete from code/CI evidence alone.
+
+
+## 60. Conditional local routes for clothing, footwear, year-end food and home research — 2026-12-15
+
+This section records public leads, not endorsements, confirmed inventory, partnerships or purchase commitments. Re-check stock, prices, eligibility, shipping and payment at checkout before recommending a specific item.
+
+### Clothing and footwear
+- Nercado's current Ropa y Moda catalog lists men's clothing, women's clothing and footwear, and states that it ships to all 16 Cuban provinces, including Isla de la Juventud. Its Isla delivery page lists Nueva Gerona among the covered localities; actual product availability and delivery cost must be checked after selecting Nueva Gerona at checkout.
+- Public catalog examples observed 2026-12-15 include men's casual footwear at US$31.86 in size 42 (26.3 cm), women's footwear at US$31.86 in size 40 (25.5 cm), and other clothing/footwear listings. These are examples only, not recommendations for the owner: his clothing and shoe sizes are not recorded. Never select or buy a size based on inference.
+- Nercado's FAQ says buyers can pay online with Visa/Mastercard, Apple Pay or Google Pay and that many products are delivered within a few days; exact item delivery estimate and shipping charges are shown during checkout. This route is conditional on a willing supporter being able to pay with an accepted method and the exact item being available for Nueva Gerona.
+- Bembete's Isla de la Juventud marketplace currently surfaces clothing/footwear listings, including shoes and a listing described as clothing in Gerona. Seller, stock, size, condition, price and delivery were not independently verified. Treat as a lead only.
+- No seller has been contacted, no item reserved, no order placed and no money transferred. The owner's exact clothing size, shoe size (EU/Cuba sizing plus foot length in cm), garment types and preferred fit remain owner inputs.
+
+### Christmas/New Year's food
+- Nercado's Isla de la Juventud delivery page lists Nueva Gerona and other island localities; it advertises delivery to 27 localities, with usual 24–48 hour delivery shown for listed areas. Its catalog includes groceries and meat products. This may be a practical route for a supporter to order ingredients, but the actual cart, availability, total delivery charge and date must be verified before relying on it for Christmas Eve or New Year's Eve.
+- Do not imply Nercado is a Paintcoder partner, that a supporter has agreed to pay, or that an order is guaranteed. The temporary public holiday note still expires at 2026-12-31 23:59 Cuba time and must not be extended automatically.
+
+### Home ownership
+- Bembete's Isla de la Juventud feed observed 2026-12-15 shows a house in Nueva Gerona advertised at US$26,000; a separate result page lists ads dated 2026-08-12 at US$8,000 and US$12,000. These are classifieds/aggregated advertisements; availability, condition, title, legal status and exact terms are not verified.
+- Casas Oasis shows a three-bedroom Nueva Gerona listing last priced at US$7,500, but it is explicitly off-market/expired in January 2026. It supports the plausibility of the owner's working estimate only; it is not a live property.
+- The local US$7,000–10,000 working estimate therefore remains plausible as an owner estimate, but no current verified property at that price has been established. Do not publish these examples as market averages or present the home as funded/for sale.
+- Any future property lead must be checked for ownership/title, legal documentation, construction condition, water/electricity, location, total price and any exchange/negotiation terms before it is considered actionable.
+
+### Source references checked 2026-12-15
+- Nercado clothing catalog: https://nercado.com/es/category/ropa-moda
+- Nercado delivery to Isla de la Juventud: https://nercado.com/es/envios/isla-de-la-juventud
+- Nercado footwear product examples: https://nercado.com/es/product/ropa-moda/calzado/tenis-deportivos-de-color-azul-para-hombre-lmd-talla-42-406054
+- Bembete Isla de la Juventud marketplace: https://bembete.com/isl/
+- Casas Oasis expired US$7,500 three-bedroom listing: https://casasoasis.com/es/venta/casas-independientes/isla-de-la-juventud/isla-de-la-juventud/nueva-gerona-isla-de-la-juventud/casa-independiente-3-habitaciones-7911
+
+Do not ask the owner to repeat general needs. Ask only for the missing exact clothing/shoe sizing when a concrete item shortlist or purchase coordination is requested.
