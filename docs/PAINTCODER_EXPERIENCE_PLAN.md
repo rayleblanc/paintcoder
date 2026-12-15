@@ -1506,3 +1506,11 @@ This is a permissions/connectivity inventory, not a review of private content. N
 - The token must be created in Cloudflare with least-privilege Workers deployment permissions and stored directly in GitHub Actions Secrets. Never paste it into chat or commit it.
 - The workflow was added after the current PR merges; GitHub connector writes do not provide a manual workflow-dispatch action in this session. To deploy the already-merged home-image fix once, open GitHub → Actions → Deploy Paintcoder → Run workflow after the two settings are present. Future successful main QA runs will trigger deployment automatically.
 - Until a new Cloudflare deployment is recorded, production still references the old chapter 3 home image (403). Main already contains the corrected URL, and QA run #434 passed.
+
+
+## 69. Mobile navigation and image CDN follow-up — 2026-12-15
+- Live browser acceptance on the deployed page found the nav link row extending beyond a 390 px viewport and an older Leonardo home-concept image returning HTTP 403.
+- The five original documentary photographs returned HTTP 200; the hero itself contains no inline portrait. The Open Graph social preview continues to use the real portrait.
+- A fresh Leonardo home-concept asset was generated for 8 credits and independently returned HTTP 200 to a browser HEAD request.
+- This patch adds mobile nav wrapping/min-width guards and updates both language versions plus image regression tests. It preserves all six story chapter visuals, all eight need-card visuals and the five real photos.
+- PR QA and post-deploy browser acceptance are required before calling the issue resolved.

@@ -398,10 +398,25 @@ test('Leonardo concept imagery illustrates all eight needs and all six story cha
     const generated = html.split('<img').slice(1).map(tag => tag.slice(0, tag.indexOf('>'))).filter(tag => tag.includes('cdn.leonardo.ai'));
     assert.equal(generated.length, 13);
     for (const image of generated) assert.ok(image.toLowerCase().includes('illustrative') || image.toLowerCase().includes('ilustrativa') || image.toLowerCase().includes('ilustrativo'));
-    assert.ok(html.includes('1f1f8d13-0de3-6bc0-866d-20e106734625'));
+    assert.ok(html.includes('1f1f8d18-914e-6fa0-b0d8-063ad350824a'));
     assert.ok(!html.includes('1f1f8cb8-e5ec-60e0-b23a-d858af1c0729'));
   }
   assert.ok(css.includes('.need-visual'));
   assert.ok(css.includes('.story-chapter-visual'));
 });
 
+
+
+test('mobile navigation cannot expand the viewport and replacement home image is current', () => {
+  const en = readFileSync('index.html', 'utf8');
+  const es = readFileSync('es/index.html', 'utf8');
+  const css = readFileSync('design-2026.css', 'utf8');
+  const currentHome = '1f1f8d18-914e-6fa0-b0d8-063ad350824a';
+  const unavailableHome = '1f1f8d13-0de3-6bc0-866d-20e106734625';
+  for (const html of [en, es]) {
+    assert.ok(html.includes(currentHome));
+    assert.ok(!html.includes(unavailableHome));
+  }
+  assert.match(css, /\.site-nav \.nav-links\{display:flex;flex:1 1 100%;width:100%;min-width:0;max-width:100%;flex-wrap:wrap/);
+  assert.match(css, /overflow-wrap:anywhere/);
+});
