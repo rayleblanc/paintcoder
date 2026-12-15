@@ -126,9 +126,9 @@ test('journal archive routes use native static-asset HTML handling without Worke
   assert.ok(first.includes('/favicon.ico'));
   assert.ok(!first.includes('/wall*'));
   assert.ok(!first.includes('/es/novedades*'));
-  assert.doesNotMatch(worker, /url\\.pathname === '\\/wall'[\\s\\S]*?\\/wall\\.html/);
-  assert.doesNotMatch(worker, /url\\.pathname === '\\/es\\/novedades'[\\s\\S]*?\\/es\\/novedades\\.html/);
-  assert.match(worker, /return env\\.ASSETS\\.fetch\\(request\\);/);
+  assert.ok(!worker.includes("url.pathname === '/wall'"));
+  assert.ok(!worker.includes("url.pathname === '/es/novedades'"));
+  assert.ok(worker.includes('return env.ASSETS.fetch(request);'));
   assert.match(readFileSync('wall.html', 'utf8'), /Updates from the journey/);
   assert.match(readFileSync('es/novedades.html', 'utf8'), /Novedades de mi camino/);
   const icon = readFileSync('assets/favicon.svg', 'utf8');
