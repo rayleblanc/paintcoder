@@ -413,10 +413,9 @@ test('homepage visuals are illustrative, Android-first and never depict an unown
     assert.equal((html.match(/phone-reality-visual/g) || []).length, 2);
     assert.equal(html.split('class="life-card').length - 1, 4);
     const generated = html.split('<img').slice(1).map(tag => tag.slice(0, tag.indexOf('>'))).filter(tag => tag.includes('cdn.leonardo.ai'));
-    assert.equal(generated.length, 11);
-    for (const image of generated) assert.ok(image.toLowerCase().includes('illustrative') || image.toLowerCase().includes('ilustrativa') || image.toLowerCase().includes('ilustrativo'));
-    assert.ok(html.includes('1f1f8d18-914e-6fa0-b0d8-063ad350824a'));
-    assert.ok(!html.includes('1f1f8cb8-e5ec-60e0-b23a-d858af1c0729'));
+    assert.equal(generated.length, 0);
+    assert.ok(!html.includes('cdn.leonardo.ai'));
+    assert.ok(html.includes('Typography panel, not a photograph') || html.includes('Panel tipográfico, no fotografía'));
     const imageTags = [...html.matchAll(/<img\b[^>]*>/gi)].map((match) => match[0]);
     assert.ok(!imageTags.some((image) => /laptop workspace|espacio de trabajo.*laptop/i.test(image)));
     assert.match(html, /Android phone|Móvil Android/);
@@ -432,11 +431,10 @@ test('mobile navigation cannot expand the viewport and replacement home image is
   const en = readFileSync('index.html', 'utf8');
   const es = readFileSync('es/index.html', 'utf8');
   const css = readFileSync('design-2026.css', 'utf8');
-  const currentHome = '1f1f8d18-914e-6fa0-b0d8-063ad350824a';
-  const unavailableHome = '1f1f8d13-0de3-6bc0-866d-20e106734625';
-  for (const html of [en, es]) {
-    assert.ok(html.includes(currentHome));
-    assert.ok(!html.includes(unavailableHome));
+  for (const [html, phrase] of [[en, 'LONG-TERM GOAL'], [es, 'META A LARGO PLAZO']]) {
+    assert.ok(html.includes(phrase));
+    assert.ok(!html.includes('cdn.leonardo.ai'));
+    assert.ok(!html.includes('1f1f8d13-0de3-6bc0-866d-20e106734625'));
   }
   assert.match(css, /\.site-nav \.nav-links\{display:flex;flex:1 1 100%;width:100%;min-width:0;max-width:100%;flex-wrap:wrap/);
   assert.match(css, /overflow-wrap:anywhere/);
@@ -500,6 +498,18 @@ test('Spanish homepage and help navigation stays on Spanish routes', () => {
   assert.ok(help.includes('href="/es/transparencia"'));
   assert.ok(help.includes('href="/ways-to-help"'));
   assert.ok(!help.includes('href="/es/#contact"'));
+});
+
+
+test('homepage uses owner-supplied photographs and no generated concept imagery', () => {
+  for (const path of ['index.html', 'es/index.html']) {
+    const html = readFileSync(path, 'utf8');
+    assert.doesNotMatch(html, /<img\b[^>]+cdn\.leonardo\.ai/i);
+    assert.equal((html.match(/class="story-chapter-visual visual-note"/g) || []).length, 4);
+    assert.equal((html.match(/class="need-visual visual-note"/g) || []).length, 7);
+  }
+  const css = readFileSync('design-2026.css', 'utf8');
+  assert.match(css, /\.visual-note/);
 });
 
 

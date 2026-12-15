@@ -171,3 +171,13 @@ html{scroll-behavior:smooth;scroll-padding-top:20px}body{background:var(--paper)
 .support-first .phone-reality-visual>span:not(.phone-visual-kicker){font-size:.92rem;font-weight:700;color:#e4edff}
 .support-first .phone-reality-visual small{font-size:.76rem;line-height:1.45;color:#c9d8f5}
 @media(max-width:680px){.support-first .phone-reality-visual{min-height:165px;aspect-ratio:16/10;border-radius:12px;padding:18px}}
+
+
+/* Paintcoder uses owner-supplied photographs for real life and text-led panels
+   for abstract goals; generated stock-like scenes are not used as personal evidence. */
+.support-first .visual-note{box-sizing:border-box;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:12px;padding:clamp(18px,4vw,28px);border:1px solid #d9e1ec;border-radius:15px;background:linear-gradient(145deg,#f4f6f9 0%,#e8edf4 100%);color:#17243a;object-fit:initial}
+.support-first .story-chapter-visual.visual-note{min-height:210px;max-height:340px;aspect-ratio:4/3}
+.support-first .need-visual.visual-note{min-height:145px;max-height:230px;aspect-ratio:16/9;margin:0 0 14px}
+.support-first .visual-note .visual-note-kicker{font-size:.68rem;font-weight:800;letter-spacing:.12em;color:#56657a}
+.support-first .visual-note strong{max-width:22ch;font-size:clamp(1.1rem,2.5vw,1.65rem);line-height:1.15;letter-spacing:-.025em;color:#17243a}
+@media(max-width:680px){.support-first .story-chapter-visual.visual-note{min-height:165px;aspect-ratio:16/10}.support-first .need-visual.visual-note{min-height:125px;aspect-ratio:16/9}}
