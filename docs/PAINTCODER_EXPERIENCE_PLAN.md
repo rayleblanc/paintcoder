@@ -1220,3 +1220,11 @@ The next Companion work is C6–C10, which remain open. The current public knowl
 ## Temporary seasonal campaigns — owner-approved guardrails
 
 A short-lived homepage message may surface a genuinely time-bound personal need (for example, holiday food, clothing or shoes) when the owner explicitly approves it. Keep the request specific, voluntary, calm and bilingual. Explain the real context without dramatizing it; preserve dignity and agency. Reuse only existing verified payment/contact/shipping routes. Do not invent a fundraising target, urgency, donor count, matching offer, charity status, tax deductibility or outcome. Set a fixed local expiry and remove the message from rendered HTML after that date; do not leave expired seasonal appeals visible or extend them automatically. The 2026 Christmas/New Year's note is approved through December 31, 2026 and is removed from homepage output starting January 1, 2027 at 00:00 Cuba time.
+
+
+## 37. Media production and current device-access correction — 2026-12-15
+
+- The owner's HP laptop is available only during electricity windows; Android is the primary device. Keep every workflow resumable and phone-first. Do not repeat the stale statement that he has no computer at all.
+- HeyGen Video 2 (`b092fb9f986a4b0899ab619ef4fc791a`) completed: 15 seconds, 9:16, 768p, no narration or on-screen text. The visual master is reusable for later audio/caption treatments. It is not published. The connector did not expose the post-generation Free allowance, so the remaining count is unknown; no purchase or upgrade is authorized.
+- The HeyGen animated-short workflow has a publication restriction. Do not publish this asset directly from that workflow or claim it was distributed. A separately permitted distribution workflow must be used only if it does not bypass that restriction.
+- Latest `main` commit observed: `52fcf9669500af85817cbba8e015d533c6cc7a8f`; latest QA run #328 passed; no open PRs were present at review. The documentation correction is tracked separately.
