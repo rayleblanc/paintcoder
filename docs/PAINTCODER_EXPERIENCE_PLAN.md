@@ -266,3 +266,29 @@ The owner can update the journey and respond to people from Android with low ban
 
 
 - 2026-12-15 — E4 contact routing: added explicit Bvelt business-inquiry categories to the existing English and Spanish contact forms. The same private Forminit backend remains in place; no second form, new database, or cross-product data integration was introduced. Forminit health check for the preceding 14 days showed no delivery/workflow issues. Regression tests verify bilingual category separation and preserve the existing endpoint. Owner response handling remains a separate follow-up.
+
+
+## 11. Owner inbox workflow — implemented operating model
+
+The existing Forminit form remains the single private intake point for Paintcoder feedback, personal-support questions/offers, and the separately labeled Bvelt business inquiry category. Do not create another form or merge the two products' records.
+
+Verified operational capabilities (2026-12-15):
+- The existing `Paintcoder Contact` form is active, public, and V1; its current notification workflow successfully delivered an email notification.
+- Forminit's inbox supports unread/read, star/unstar, private team notes, and four workflow states: `open`, `in_progress`, `done`, and `cancelled`.
+- Submission records include the sender's email field, so the owner can reply personally from their email app. Forminit's verified notification is an alert, not proof that a reply was sent.
+- The current inbox contains one submission. Its contents and sender identity remain private and are not evidence of a qualified lead, supporter, or real-world outcome.
+- No auto-reply, outbound email, new API key, extra database, or paid service was enabled.
+
+Recommended low-bandwidth routine:
+1. Open the Forminit dashboard inbox when a notification arrives; review the category before acting.
+2. Leave new messages `open`; mark them read after review. Star only messages needing follow-up.
+3. Set `in_progress` when preparing a personal response or checking an offer. Reply from the owner's email app, not by assuming the notification itself is a reply.
+4. Add a short private note only for useful operational context (for example, "replied by email; waiting for details"). Do not copy unnecessary personal data into notes.
+5. Set `done` only after the conversation has been handled; use `cancelled` only for spam, duplicates, or requests that genuinely require no action.
+6. Keep Bvelt inquiries distinct in handling and never transfer contact details to Bvelt or another system without the owner's decision.
+
+Response principles:
+- Acknowledge genuine questions and criticism calmly, including negative feedback. Do not delete or dismiss criticism merely because it is unfavorable.
+- Never promise support, shipping, purchases, or timelines before confirming feasibility.
+- Do not publish private messages, sender details, or attachments.
+- If the owner wants AI-assisted replies, draft them for review first. Sending remains an explicit owner action.
