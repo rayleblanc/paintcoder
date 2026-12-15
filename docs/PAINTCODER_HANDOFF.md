@@ -61,7 +61,7 @@ Explore problem-led search content, relevant communities (only where participati
 
 ## Important owner constraints
 - Owner lives in Isla de la Juventud, Cuba; VPN/geolocation may be misleading. Do not infer location from IP.
-- About three hours of electricity per day, mostly mobile, limited laptop access and very slow internet. Keep workflows light, resumable and mobile-friendly.
+- About three hours of electricity per day, phone-first, no computer currently available for software development, and very slow internet. Keep workflows light, resumable and mobile-friendly.
 - Solo developer, zero budget, free tiers only; avoid card-required services and paid AI/ads/connectors.
 - Owner values direct progress, no endless audits, no orphan PRs, deployment/log verification and documentation that lets another AI continue without asking for repeated context.
 
@@ -505,7 +505,7 @@ Research objective: make it possible for a supporter to purchase food/essentials
 - Continue to measure qualified conversations, confirmed offers, delivered goods/services and verified financial support separately from impressions, followers and clicks.
 
 ### Owner confirmation required before further public copy changes
-- The current public story describes software development as phone-first and says “no laptop.” Confirm current laptop availability and working condition before revising that statement or reprioritizing equipment needs. Do not guess or expose private details.
+- The owner has confirmed that he currently has no computer available for software development. Do not describe him as having laptop access; the computer need is current. Public copy should stay phone-first and should not expose private details about the previously borrowed device.
 - Public contact details should also be confirmed by the owner before changing structured data or publishing a different email address.
 
 ### Next close-out order
@@ -516,11 +516,11 @@ Research objective: make it possible for a supporter to purchase food/essentials
 5. Verify the first scheduled nightly publishing run by actual platform IDs/URLs; the schedule is active but no recorded run exists yet.
 
 
-## 37. Corrected laptop-access wording — 2026-12-15
+## 37. Previous computer-availability wording — corrected
 
-- Recent user context confirms limited access to an HP laptop; regular use is constrained by electricity and availability. Ownership and the laptop's condition are not established, so public copy must not say that Rainer owns it, and must not claim he has no laptop at all.
-- Updated English and Spanish homepages to say “limited access to an HP laptop” and explain that a reliable computer available consistently remains a practical work need. The main device used for development is still the Android phone.
-- Updated bilingual Companion knowledge and `llms.txt` to preserve the same distinction. No claims about ownership, model, condition or replacement purchase were added.
+- An earlier revision incorrectly stated that Rainer had limited access to an HP laptop. That statement is withdrawn and must not be used as a current fact.
+- The public English and Spanish homepages and the bilingual Companion knowledge were updated to say that no computer is currently available for software development and that Rainer works mainly from an Android phone.
+- A computer remains a practical work-enabling need; do not imply that one is already available or owned.
 
 
 ## 38. Static HTML cache freshness — 2026-12-15
@@ -530,3 +530,11 @@ Research objective: make it possible for a supporter to purchase food/essentials
 - CI must validate Wrangler configuration and the local Worker/asset path. After deployment, verify canonical English/Spanish pages without query parameters. Do not claim the cache issue is fixed until those live checks show the new copy.
 
 - Link QA: corrected the English payment-method URL to the current official article and added official shipping-hours/cost links in both languages. The $7.52 fee is paid on the platform with the order before checkout is completed; the recipient does not pay on delivery.
+
+
+## 39. Owner correction: borrowed laptop returned — 2026-12-15
+
+- Owner clarification: the laptop used temporarily was borrowed, not owned; its owner has collected it. Rainer currently has no laptop/computer available for development and works mainly from his Android phone.
+- Do not publish the prior HP/limited-access wording, do not imply current access, and do not claim ownership. Keep the laptop/computer as a current need only.
+- Current copy updated in English and Spanish homepages and bilingual Companion knowledge. This correction is authoritative over older project notes, media drafts, generated content and scheduled posts.
+- Scheduled publishing must avoid language that suggests current laptop access. Any new mention should be phrased as a need, not an existing asset.
