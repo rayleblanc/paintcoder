@@ -752,5 +752,31 @@ Do not assume every contribution must be shipped internationally. A supporter ma
 - Added live links to Fonoma, Ogbesa and Ding for top-ups; evergreen page copy avoids hard-coding expiring promotions. Inter6 could not be reliably identified; owner must provide the exact app/site link before it is added.
 - QA #182 passed all steps: Worker/browser syntax, deterministic Companion tests, Wrangler validation, isolated local-D1 HTTP smoke tests and non-deploy Worker/static-asset build. IndexNow #26 succeeded. No open PRs.
 - Cloudflare Build `ed681c2a-c570-46ff-b868-b66c39f5573d` succeeded; deployment `a0a3971b-20a0-4803-8c1f-adb66ba4fb2d` serves Worker version `5f27b029-52c9-4687-a33e-73012c4e0724` at 100%.
-- Live production fetches confirmed the new expanded support section in both language pages. The top hero sentence still needed matching copy at the time of this record; the follow-up commit will align it.
+- Live production fetches confirmed the new expanded support section in both language pages. Follow-up commit 04a39436e6d0697565920791bac0d60340c3f936 aligned the English and Spanish hero copy with the expanded invitation; Cloudflare build 04dd14ed-392d-4c54-82de-0390aff1b9dc succeeded and deployment 0d78f0cd-67c2-46fb-86a0-770bce477842 serves Worker version 73004f9d-0682-4e73-b71d-0489686f27b3 at 100%. Live production fetches confirm both hero paragraphs.
 - No local seller or top-up provider was contacted and no payment was made. Health/dental specifics remain unpublished pending approval of exact wording.
+
+
+## 24. Donor segments and ethical conversion design — 2026-12-15
+
+### What the research suggests
+- **Affluent donors:** the 2025 Bank of America Study of Philanthropy reports that affluent donors most often choose causes based on personal values/beliefs (68%), interest in the issue (57%), firsthand experience (50%), recognizable/reputable organization (48%) and perceived need (47%). A 2026 TPI study reports high-net-worth clients most often cite impact (53%) and personal fulfilment (50%); common hesitations include uncertainty that a gift will be used wisely (24%) and lack of knowledge/connection to the cause (19%). Implication: do not assume wealth alone predicts generosity. Give evidence, direct options, clear boundaries, and a genuine account of how support helps. Do not pretend Paintcoder is a registered charity.
+- **Very wealthy / billionaire philanthropy:** a 2026 analysis of Giving Pledge letters identifies self-expressed motives including impact, formative experiences and a sense of moral responsibility/stewardship. The letters are public self-presentations, not proof of private motives or a predictor that any billionaire will donate. Paintcoder should never build a plan around a hypothetical millionaire benefactor.
+- **Retired and older adults:** a 2026 U.S. study of 5,509 older adults found that increases in sense of purpose were associated with charitable giving, with differences by financial-planning horizon. This does not mean retirees are uniformly wealthy, generous or easy to persuade. Never target age-related vulnerability, loneliness or financial insecurity. Make the same honest information available to every visitor.
+- **Impulse buyers:** a 2024 systematic review of online impulse-buying research describes a broad set of interacting antecedents and contexts; it does not justify one magic trigger. Keep the interface easy to understand and low-friction for small voluntary actions, but require explicit confirmation for larger purchases, shipping or transfers. Do not use fake countdowns, scarcity, guilt, social-pressure cues or emotionally targeted nudges.
+- **Trust:** existing meta-analysis and qualitative philanthropy studies both support the importance of trust and relationship quality. The practical response is not more persuasion copy; it is verifiable receipts, candid limitations, respectful conversation, privacy and consistency.
+
+### Design consequences for Paintcoder
+1. Show a concise first-person story and the real priorities; do not frame the owner as destitute or as a charity case.
+2. Make all forms of support visible: cash, local food, clothes, shoes, mobile data, computing parts, full devices, energy, health/personal wellbeing, expertise, introductions and sharing.
+3. Explain direct local purchase: a supporter may pay a seller in Cuba (including Zelle only if the seller confirms) for goods already on the island. This may be more reliable than international shipping.
+4. Use separate states for cash received, goods received, services delivered and offers pending. Never add unfulfilled offers to a progress bar.
+5. A public target is a promise about what will be tracked. Keep a first-stage target only with an itemized cost basis; never choose $10k/$20k or $1m just because a large number might attract attention. A long-term home aspiration is separate from an immediate support target and must not be presented as already costed or secured.
+6. Give donors control: they can ask questions, decline, choose a small action or make a direct purchase without being pushed to complete a transaction.
+
+### Additional research sources
+- [2025 Bank of America Study of Philanthropy — affluent donor motivations](https://static1.squarespace.com/static/5d23cdc9a10ed400017d67a0/t/6949c4b0a6eb64318a060490/1766442160782/2025_BASPResearchReport_FINAL_ADA.pdf)
+- [2026 TPI Study of the Philanthropic Conversation](https://tpi.org/executive-summary-2026-tpi-study-the-philanthropic-conversation/)
+- [The Generosity of Billionaires (2026)](https://onlinelibrary.wiley.com/doi/10.1002/nvsm.70080)
+- [Older adults, purpose and charitable giving (2026)](https://pubmed.ncbi.nlm.nih.gov/42386694/)
+- [Impulse buying in the digital age — systematic review (2024)](https://onlinelibrary.wiley.com/doi/full/10.1002/cb.2360)
+- [Trust and relationships in philanthropists' giving decisions (2024)](https://onlinelibrary.wiley.com/doi/full/10.1002/nvsm.1854)
