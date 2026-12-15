@@ -619,3 +619,24 @@ Research references checked 2026-12-15:
 - Canadian Real Estate Association, November 2026 average home price: https://www.crea.ca/media-hub/news/canadian-home-sales-and-prices-soften-in-november/
 - Cuba Habitat, December 15, 2026 market data and thin island sample: https://cubahabitat.com/en/market-data
 - Cubisima, Isla de la Juventud listings: https://www.cubisima.com/casas/anuncios/isla-de-la-juventud
+
+
+## 58. Verified cross-platform publication and remaining release gates — 2026-12-15
+
+This is the newest operational checkpoint and supersedes older distribution notes where they conflict.
+
+### Verified release
+- Home/family independence copy is merged in PR #61 (`3c262d067537e4947299f987a6ef0935ac2f701c`). English and Spanish homepage, Companion knowledge, `llms.txt`, README, AGENTS and the experience plan now contain the same owner-approved goal and caveats.
+- PR #61 QA #407 passed on the PR head; main QA #408 passed after merge. There are zero open PRs at this checkpoint.
+- Cloudflare Build `d10a9fe4-5340-4d26-b00c-3eea1680ecb1` completed successfully. Production deployment `4b816e02-94f1-4477-a001-1f312dfbb7ad` runs Worker version `5cc5b6c1-8e58-4cb5-8e90-4ba1313f868d` at 100% traffic (2026-12-15 19:59 UTC).
+- HeyGen Video 1 (`b2c6519058e64418b983359ca3b04114`), “My office has flexible hours… Still building”, was published through Metricool to the five connected destinations: Facebook Reels https://facebook.com/reel/3941328132683208 ; Instagram Reels https://www.instagram.com/reel/Dg-0ts7B23c/ ; TikTok https://www.tiktok.com/@paintcoder/video/7719621245540519189 ; YouTube Shorts https://www.youtube.com/shorts/vuUiPATKaTU ; Pinterest https://www.pinterest.es/pin/677721443979271434 . This supersedes older notes saying Video 1 was only confirmed on Instagram, Facebook and YouTube.
+- Threads and LinkedIn are not connected and were not included. Do not claim distribution there. HeyGen Video 2 remains unpublished.
+
+### Remaining gates — do not mark complete without evidence
+1. **C3 live inference:** implementation is merged and production-enabled, but one successful, no-cost production-origin response with provider label/counters is still not verified. Use only a safe controlled path; if unavailable, leave pending rather than inventing success or consuming metered credits.
+2. **C4 measurement and hardening:** the Windsor GA4 connector can see a Paintcoder property, but a last-30-day read returned zero rows and no Measurement ID is configured in the site. Analytics are not live. A real Android visual/keyboard/slow-network acceptance and a bounded soft-launch observation also remain open.
+3. **Independent visitor test:** Forminit Paintcoder Contact (`ujh1gi1e8xa`) remains active/public/V1 and its seven-day health check shows zero forms with delivery/workflow issues. The 30-day stats show one submission on 2026-12-14 with `chatgpt.com` as referrer; treat it as the existing QA/self-test, not an independent visitor or supporter. Do not create another fake inbox record to close this.
+4. **C9 opportunity digest:** bilingual opportunity triage and owner review are shipped in the first C6–C10 slice. Automated external opportunity research/digest is still a future enhancement and must not be claimed as live.
+5. **Threads/LinkedIn:** remain unavailable until the accounts are connected and verified.
+
+C0–C2 are closed. C3 is implementation-complete but operationally unverified. C4 remains open. C5 is optional and should not start without evidence. The first C6–C10 slice is shipped; the items above remain outside that release. Keep the project in bounded maintenance rather than opening another redesign loop.
