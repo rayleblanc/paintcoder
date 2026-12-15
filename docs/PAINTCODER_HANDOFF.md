@@ -405,3 +405,41 @@ Research-only shortlist; no pitch, email, form or outreach has been sent.
 - Open Secrets' November 2026 call confirms a $50 payment for general essays after finalization, paid via Venmo, Zelle or PayPal; free or paid subscribers anywhere in the world may submit one unpublished exclusive essay of 1,000–2,500 words by January 31, 2027, unless the call closes earlier. It prohibits AI-written content. Payment accessibility from Cuba through those services is unverified, and the publication seeks deeply personal stories about topics people were taught to keep secret; do not pursue unless the owner independently wants that editorial exposure and the payment method is viable. https://opensecretsmagazine.com/p/writing-guidelines-personal-essays-open-secrets
 - The three outlets above were researched independently of the Tradewinds Brief/Despierta Cuba shortlist. No pitch or submission has been sent. A payment rate is not an offer of work or guaranteed income.
 - QA #217 for commit `39c91f0523a7ddb90e3fe651105bcd7286d3295d` completed successfully. QA #218 for commit `9d6752b80b1fc41faf3e20f68dad9842d364542a` was in progress at the last read. The newest commit `d43a2b2c98765e21fc991c9e780d7f6f53833c61` had not yet appeared in the Actions run list when checked. Recheck CI before declaring the newest documentation changes verified.
+
+## 34. Follow-up continuation — publishing schedule, channel signals and next media targets — 2026-12-15
+
+### Nightly publishing schedule correction
+- The Paintcoder publishing automation (`6b20be78898c81919a4cbfa701bfc4cf`) was inspected after creation. Its stored next-run time initially appeared as 23:00 America/Havana, not the intended evening target.
+- Updated the existing automation schedule with an explicit local DTSTART of 19:00 America/Havana and daily RRULE. Update succeeded; the tool now reports next run `2026-12-15T19:00:00-05:00`, enabled/active, flexible timing.
+- No automatic run has yet been recorded (`last_run_time: null`). The first scheduled execution must be verified for actual post IDs and count. Five previously published items were manually confirmed; they are not evidence of recurring automation success.
+- The automation target remains 2 distinct Facebook Page posts + 3 distinct Pinterest Pins per nightly run. Do not call it guaranteed delivery.
+
+### Early channel measurement (connector read, 2026-12-15)
+- Facebook Page `Things I Think`, last-7-days pull: connector returned daily page rows and three individual post rows from 2026-12-14. Page impressions row showed 20; the three post rows showed 3, 5 and 6 impressions respectively, with zero comments/shares in those rows. These rows did not include the latest bilingual launch post IDs, so do not treat them as a complete read of all new posts or as proof of total reach. More observations needed.
+- Pinterest account `rainerblanco`: account follower count returned as 1. The Paintcoder board's returned Pins showed 0 impressions, outbound clicks and saves in the current connector data. The overall Pinterest pull included many unrelated boards; isolate the Paintcoder board for future analysis. Treat current performance as no measurable traction yet, not proof that nobody saw the Pins.
+- Google Search Console property `https://paintcoder.raybg.workers.dev/`, last-28-days request returned only one daily row (2026-12-13) with 0 clicks and 0 impressions. Coverage is insufficient to claim zero traffic across the entire 28-day period. Re-query with page/query dimensions and inspect the exact date coverage before decisions.
+- Strategic implication: continue consistent distribution, but improve discovery and referral pathways; do not increase volume or open new platforms solely because current reach is low. Track qualified conversations, outbound visits, shares, saves, offers and verified support, not impressions alone.
+
+### New editorial opportunities researched (no outreach sent)
+- Tradewinds Brief: official page accepts Caribbean/African/diaspora reporting, first-person diaspora essays, photography and analysis. It says accepted work is paid, rates are agreed before assignment, and it responds to all contributors within two weeks. Requires a two-sentence pitch, full/substantial draft, short author/location note, and rate expectation if any. Best current fit for a first-person, fact-grounded story about building digital work from Nueva Gerona amid limited power/connectivity; this must not be a disguised press release or fundraising appeal. Suitability and pay are not guaranteed.
+  - https://tradewindsbrief.com/about/submit/
+- Cuba Counterpoints: accepts unsolicited creative nonfiction and essays by Cuban/Cuban-American authors or work engaging Cuba themes; unpublished-in-English requirement; features generally 1,000–1,500 words; compensation is uncertain and contingent on funding. Could offer targeted visibility, not a dependable income route.
+  - https://cubacounterpoints.com/submission-guidelines.html
+- Moko: accepts Caribbean/diaspora essays and visual work, but is volunteer-run and explicitly cannot pay contributors currently; unpublished-work and rights terms apply. Low priority unless owner values reach more than payment.
+  - https://mokomagazine.org/submit/
+- Periódico Cubano: accepts reader chronicles, commentary and photo reports; unpaid, unpublished work requested, distribution rights ceded. Visibility-only option.
+  - https://www.periodicocubano.com/colabora-con-nosotros/
+- No pitch, submission, subscription, email or external contact has been sent. The owner must supply and approve the personal voice, facts, images and final text; follow each outlet's AI policy.
+
+### Repository and deployment verification
+- Latest main commit at this check: `efe58307f39a9e08decb674b35d7ccac6e5598a8`.
+- QA run #49541392542 completed successfully for that commit.
+- No open PRs were verified in this specific check due a GitHub API fetch failure; previous state was zero open PRs. Recheck before claiming current count.
+- Cloudflare Worker `paintcoder` remains on the previously observed 100% version; latest changes in this sequence are documentation-only and did not require deployment. Do not claim a new deployment.
+
+### Next execution order
+1. Verify the 19:00 local automation's first run; count only confirmed publications and capture IDs/URLs.
+2. Prepare a private owner-voice outline for Tradewinds Brief; do not send. Owner supplies/approves the actual essay and rate expectations.
+3. Re-run Search Console with exact date coverage and page/query dimensions; compare social links/referrals only where measured.
+4. Continue the itemized needs inventory and budget without fabricated prices: food, clothing, shoes, connectivity, electricity, equipment, local transport and housing/stability. For every item, mark compatibility, local availability, price source/date, delivery route and unknowns.
+5. Inspect Companion/admin production behavior and Forminit workflow configuration only through available read-only evidence; current Forminit connector exposes activity/inbox but no workflow editor, and there are no workflow runs. Do not create another inbox or auto-reply as the owner.
