@@ -325,7 +325,7 @@ Operational statuses: `open` = awaiting review; `in_progress` = reviewed and awa
 
 Cloudflare Workers Observability was queried for the exact production host `paintcoder.raybg.workers.dev`, not just the account-wide Worker script (which also contains preview deployments). Window: 2026-12-14 01:45:44 UTC through 2026-12-15 01:45:44 UTC.
 
-Production host totals: 147 Worker events — 104 HTTP 200 and 43 HTTP 404. No production-host 401, 500, `exceededCpu`, or `canceled` outcomes appeared in this window. The 404s break down as:
+Production host totals: 148 Worker events — 105 HTTP 200 and 43 HTTP 404. No production-host 401, 500, `exceededCpu`, or `canceled` outcomes appeared in this window. The 404s break down as:
 - 17 requests for `/favicon.ico` (the site had only an inline data-URI favicon).
 - 10 requests for a redacted `.txt` challenge path and 7 for `/BingSiteAuth.xml` (automated verification/probe paths, not broken first-party content).
 - 4 requests for the Spanish journal aliases `/es/novedades` and `/es/novedades.html` (2 each); the canonical content file exists as `es/novedades.html`, but the extensionless alias was not routed explicitly.
@@ -349,3 +349,12 @@ No user data, D1 records, contact submissions, or production secrets were change
 The private Android-friendly editor now loads a story's existing photo gallery when editing. Existing photos remain in the ordered gallery unless the owner explicitly removes them; the owner can reorder, remove, update alt text, and append newly compressed images in one save. The four-photo limit applies to the combined gallery, not just newly selected files. The Worker validates the ordered manifest against images already belonging to that story, validates new file type/signatures and size, and applies image changes in the same D1 batch as the post update. No public upload bucket or paid storage service is introduced.
 
 This prevents an edit that adds one new photo from silently replacing the story's existing gallery.
+
+
+## 13. Release and production-log closeout — 2026-12-15
+
+PR #30 is merged to `main` as `2b3a4d439aaae2fa2f368273dc9b35347a989e7d`. The photo editor now preserves existing images during edits, supports ordered removal/reordering and appending compressed images, and validates the ordered manifest in the Worker. GitHub QA passed 32/32 tests. Cloudflare production build `c8541f5c-f2c7-41d5-b70d-1feb5c9d3655` succeeded; Worker version 105 is active at 100%, with the production D1 binding confirmed. GitHub has zero open PRs.
+
+Latest 24-hour telemetry snapshot: 327 Worker events total; 148 production/no-preview events (105 HTTP 200, 43 HTTP 404) and 179 Preview events. No production CPU-exceeded/canceled outcomes or active Worker issues. The 32 CPU-exceeded and two canceled media requests were associated with Preview deployments. Production 404s included earlier missing favicon and Spanish journal alias requests; those routes are fixed in the active release. Remaining 404s include crawler/security probes and paths that are not published routes.
+
+These request totals are not visitor counts. Google InspectionTool, Bingbot, curl, preview traffic and browser-like user agents appear; there is not enough evidence to attribute unique people or claim confirmed independent supporters. Forminit's only current submission is a privately annotated QA record, not a lead or real inquiry.
