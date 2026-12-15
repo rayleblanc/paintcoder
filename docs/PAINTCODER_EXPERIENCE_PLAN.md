@@ -1292,3 +1292,12 @@ A short-lived homepage message may surface a genuinely time-bound personal need 
 - Opportunity intake is bilingual and asks for location eligibility including Cuba, role, skills, compensation/payment method, timing and a public source. It classifies enquiries but does not claim to perform automated external research or produce a scheduled digest.
 - Outcome learning is a private append-only D1 register with evidence quality. It is not a public donation total, progress bar or success counter. No visitor email/phone is accepted in summaries.
 - Full QA run 49628312417 passed local migration application, deterministic tests, HTTP smoke tests and Wrangler no-deploy build. Production D1 migration, production deployment and independent visitor form submission still require verification after merge.
+
+
+## 60. Companion and first-visitor release deployed — 2026-12-15
+
+- PR #60 merged to main as `1b33de29dd6bc04120065e1299741cc52d5fabbc`. Main QA runs `49628930545` and `49628930433` passed.
+- Production D1 migration `0004_companion_evidence_outcomes.sql` was applied before Worker rollout. Production `pc_owner_evidence` contains 7 seeded records; `pc_outcome_events` is empty. The no-computer ownership fact is public and owner-confirmed; EcoFlow/power-station ownership is unknown and internal-only.
+- Cloudflare build `35faecc8-b197-44b0-8e97-b0aa8e4c4c7f` succeeded. Deployment `dd064008-c380-4ddd-9269-06564b6d90aa` assigns Worker version `8c1d981e-b48d-4d05-b250-50f169acde39` 100% traffic.
+- Live English and Spanish homepages and the help page return HTTP 200. Both homepages contain the corrected no-computer fact, Cuba locator map and responsive story visuals; static live checks found no stale HP ownership claim. The owner-evidence API returns 401 without authentication.
+- Remaining non-blockers: real Android visual acceptance and an independent visitor contact-form submission. Do not claim either is complete. C9's automated external opportunity research/digest is also a future enhancement; current shipped scope is bilingual opportunity triage and owner review.
