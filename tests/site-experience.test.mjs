@@ -273,8 +273,8 @@ test('story chapters pair the bilingual narrative with relevant genuine local ph
   const css = readFileSync('style.css', 'utf8');
   assert.match(en, /story-chapter-1[\s\S]*story-chapter-visual/);
   assert.match(es, /historia-chapter-1[\s\S]*story-chapter-visual/);
-  assert.match(en, /06-cuba-island-map\\.svg/);
-  assert.match(es, /06-cuba-island-map-es\\.svg/);
+  assert.match(en, /06-cuba-island-map\.svg/);
+  assert.match(es, /06-cuba-island-map-es\.svg/);
   assert.match(css, /@media\(max-width:980px\)/);
   assert.match(css, /holiday-note-inner\{grid-template-columns:minmax\\(0,1fr\\)/);
   assert.match(css, /overflow-wrap:anywhere/);
