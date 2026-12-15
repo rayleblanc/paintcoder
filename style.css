@@ -7,7 +7,7 @@
 .photo-item{min-width:0}.photo-controls{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}.photo-controls button{font-size:.65rem;padding:3px 0}
 
 /* Support-first visual system: A (visual diary) + B (documentary editorial). */
-.support-first{max-width:1080px;--paper:#f4f0e8;--ink:#292521;--muted:#746d65;--line:#ded6ca;--card:#fffdf9;--terra:#8e4938;--blue:#385d72}
+.support-first{max-width:1080px;--paper:#fbfcfe;--ink:#1d2939;--muted:#596579;--line:#e5eaf1;--card:#ffffff;--terra:#e56b4f;--blue:#167f86;--gold:#f1b94e;--mint:#e7f5f0}
 .support-first .site-nav{min-height:76px}
 .support-first .help-hero{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(245px,.65fr);gap:clamp(24px,5vw,64px);align-items:center;padding:clamp(42px,7vw,82px) 0 64px;border-bottom:1px solid var(--line)}
 .support-first .hero-copy h1{font:500 clamp(2.75rem,6.3vw,5.5rem)/.99 var(--serif);letter-spacing:-.055em;max-width:760px;margin:0}
