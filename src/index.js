@@ -1,5 +1,6 @@
 import { matchCompanionIntent, buildCompanionResponse } from './companion-core.mjs';
 import { generateCompanionAnswer } from './companion-ai.mjs';
+import { validateEvidenceInput, validateOutcomeInput, publicEvidenceRows } from './companion-evidence.mjs';
 const JSON_HEADERS = { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' };
 const MAX_IMAGE_BYTES = 1800000;
 const SESSION_SECONDS = 12 * 60 * 60;
@@ -185,6 +186,35 @@ async function adminApi(request, env, url) {
   }
   if (!await verifyAdmin(request, env)) return json({ error: 'Unauthorized' }, 401);
   if (path === '/admin/api/me' && request.method === 'GET') return json({ ok: true });
+  if (path === '/admin/api/evidence' && request.method === 'GET') {
+    var evidence = await env.DB.prepare('SELECT id,fact_key,value_text,evidence_status,source_type,source_ref,consent_scope,observed_at,valid_until,created_at FROM pc_owner_evidence ORDER BY created_at DESC LIMIT 100').all();
+    return json({ evidence: evidence.results || [], append_only: true });
+  }
+  if (path === '/admin/api/evidence' && request.method === 'POST') {
+    if (!sameOrigin(request)) return json({ error: 'Origin rejected' }, 403);
+    var evidenceBody; try { evidenceBody = await request.json(); } catch (_) { return json({ error: 'Invalid request' }, 400); }
+    var validatedEvidence = validateEvidenceInput(evidenceBody);
+    if (!validatedEvidence.ok) return json({ error: validatedEvidence.error }, 400);
+    var evidenceNow = new Date().toISOString(), evidenceId = randomId(), ev = validatedEvidence.value;
+    await env.DB.prepare('INSERT INTO pc_owner_evidence (id,fact_key,value_text,evidence_status,source_type,source_ref,consent_scope,observed_at,valid_until,created_at) VALUES (?,?,?,?,?,?,?,?,?,?)')
+      .bind(evidenceId,ev.fact_key,ev.value_text,ev.evidence_status,ev.source_type,ev.source_ref,ev.consent_scope,evidenceNow,null,evidenceNow).run();
+    return json({ ok: true, id: evidenceId, append_only: true });
+  }
+  if (path === '/admin/api/outcomes' && request.method === 'GET') {
+    var outcomeCounts = await env.DB.prepare('SELECT outcome_type,evidence_status,COUNT(*) AS count FROM pc_outcome_events GROUP BY outcome_type,evidence_status ORDER BY outcome_type,evidence_status').all();
+    var outcomeRows = await env.DB.prepare('SELECT id,outcome_type,evidence_status,summary,evidence_ref,occurred_at,created_at FROM pc_outcome_events ORDER BY occurred_at DESC,created_at DESC LIMIT 80').all();
+    return json({ counts: outcomeCounts.results || [], outcomes: outcomeRows.results || [], append_only: true });
+  }
+  if (path === '/admin/api/outcomes' && request.method === 'POST') {
+    if (!sameOrigin(request)) return json({ error: 'Origin rejected' }, 403);
+    var outcomeBody; try { outcomeBody = await request.json(); } catch (_) { return json({ error: 'Invalid request' }, 400); }
+    var validatedOutcome = validateOutcomeInput(outcomeBody);
+    if (!validatedOutcome.ok) return json({ error: validatedOutcome.error }, 400);
+    var outcomeNow = new Date().toISOString(), outcomeId = randomId(), outcome = validatedOutcome.value;
+    await env.DB.prepare('INSERT INTO pc_outcome_events (id,outcome_type,evidence_status,summary,evidence_ref,occurred_at,created_at) VALUES (?,?,?,?,?,?,?)')
+      .bind(outcomeId,outcome.outcome_type,outcome.evidence_status,outcome.summary,outcome.evidence_ref,outcome.occurred_at,outcomeNow).run();
+    return json({ ok: true, id: outcomeId, append_only: true });
+  }
   if (path === '/admin/api/posts' && request.method === 'GET') {
     var rows = await env.DB.prepare("SELECT p.id,p.slug,p.title_en,p.title_es,p.category,p.status,p.published_at,p.updated_at,(SELECT COUNT(*) FROM post_images i WHERE i.post_id=p.id) AS image_count FROM posts p ORDER BY p.updated_at DESC LIMIT 100").all();
     return json({ posts: rows.results || [] });
@@ -376,10 +406,25 @@ async function companionApi(request, env) {
     if (!knowledgeResponse.ok) throw new Error('Knowledge asset unavailable');
     var knowledge = await knowledgeResponse.json();
     if (!knowledge || !knowledge.faq_intents || !knowledge.answers) throw new Error('Knowledge asset invalid');
+    var evidenceResult = await env.DB.prepare(
+      "SELECT fact_key,value_text,evidence_status,source_type,source_ref,observed_at,valid_until FROM (SELECT fact_key,value_text,evidence_status,source_type,source_ref,observed_at,valid_until,ROW_NUMBER() OVER (PARTITION BY fact_key ORDER BY created_at DESC,id DESC) AS rn FROM pc_owner_evidence) WHERE rn=1 AND consent_scope='companion_public' AND evidence_status!='unknown' AND (valid_until IS NULL OR valid_until>=?)"
+    ).bind(new Date().toISOString()).all();
+    knowledge.owner_evidence = publicEvidenceRows(evidenceResult.results || []);
     var intent = matchCompanionIntent(message, knowledge.faq_intents);
     if (!intent) {
       var aiResult = await generateCompanionAnswer(env, message, locale, knowledge);
-      if (aiResult) return json({ ok: true, reply: aiResult.reply, intent: 'ai', actions: [], degraded: false, provider: aiResult.provider });
+      if (aiResult) return json({
+        ok: true,
+        reply: aiResult.reply,
+        intent: 'ai',
+        actions: [{
+          type: 'navigate',
+          label: knowledge.action_labels && knowledge.action_labels[locale] && knowledge.action_labels[locale].contact || (locale === 'es' ? 'Contactar a Rainer' : 'Contact Rainer'),
+          href: locale === 'es' ? '/es/#contacto' : '/#contact'
+        }],
+        degraded: false,
+        provider: aiResult.provider
+      });
     }
     var result = buildCompanionResponse(intent, locale, knowledge);
     return json({ ok: true, reply: result.reply, intent: result.intent, actions: result.actions, degraded: !intent });
