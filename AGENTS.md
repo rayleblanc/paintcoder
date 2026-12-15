@@ -142,7 +142,7 @@ QA, Preview vs Production D1, explicit approval for material production releases
 7. Never print secrets, setup keys, or private admin material.
 8. Do not use Bvelt business accounts for Paintcoder content.
 9. Describe Bvelt as **in production and actively developing/evolving**. It is a separate product for contractors and local service businesses; Paintcoder may link to it as proof of active software work and a path for interested business owners, but never merge the two brands, datasets, customer leads, support records, or purposes. Never claim Bvelt is finished or invent customers, revenue, testimonials, case studies, or outcomes.
-9. Prefer smallest shippable slice; mark completed plan items done to avoid loops.
+10. Prefer smallest shippable slice; mark completed plan items done to avoid loops.
 
 ## 8. Release notes pointer
 
