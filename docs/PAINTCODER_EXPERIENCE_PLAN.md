@@ -1233,9 +1233,9 @@ A short-lived homepage message may surface a genuinely time-bound personal need 
 ## 55. Verified distribution and production closeout — 2026-12-15
 
 - New original Pinterest artwork `assets/pinterest/04-flexible-hours.svg` was published successfully to the Paintcoder board. Pin ID `677721443979269929`; URL: https://www.pinterest.com/pin/677721443979269929/. It uses dry, universal humour about flexible office hours and real power constraints; it does not depict a real event.
-- The flexible distribution automation was updated successfully. It now describes the HP laptop as usable only during electricity windows and records the new Pin in its no-repeat list. It remains enabled with flexible weekly safety-net timing; next check: 2026-12-16 19:00 America/Havana. No run history exists yet, so do not claim it has autonomously published anything.
+- The flexible distribution automation was updated successfully. It records the new Pin in its no-repeat list and remains enabled with flexible weekly safety-net timing. No run history existed at that checkpoint, so do not claim it had autonomously published anything.
 - GitHub QA run #331 passed for the current-device correction PR. Main commit `b8f653305cf50dec13f1b2f9b9fffbf166e2fdbf` deployed successfully through Cloudflare Workers Build `4debb983-dc3c-433d-ba50-c7e4e0ad28b8`; deployment `4f0792e3-b93d-4c69-b7bf-f5cc54dbfed3` assigns Worker version `8081d9fd-e571-45f7-8901-c87f9c6a8251` 100% traffic (2026-12-15 17:47:52 UTC).
-- The production content update now reflects the HP laptop / electricity-window reality in English and Spanish homepages, Ways to Help, Companion knowledge, `llms.txt` and README. No browser-level live-page fetch was available during this verification; deployment/build status is confirmed.
+- The production content update at that historical checkpoint reflected the then-reported computer availability across English/Spanish pages, Companion knowledge, llms.txt and README. That device statement was later withdrawn by the owner; do not reuse it.
 - HeyGen Video 2 is complete but remains unpublished. Do not publish it directly from the HeyGen animated-short workflow. No paid credits, subscriptions or upgrades.
 
 
