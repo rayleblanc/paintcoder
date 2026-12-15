@@ -530,3 +530,44 @@ Research objective: make it possible for a supporter to purchase food/essentials
 - CI must validate Wrangler configuration and the local Worker/asset path. After deployment, verify canonical English/Spanish pages without query parameters. Do not claim the cache issue is fixed until those live checks show the new copy.
 
 - Link QA: corrected the English payment-method URL to the current official article and added official shipping-hours/cost links in both languages. The $7.52 fee is paid on the platform with the order before checkout is completed; the recipient does not pay on delivery.
+
+
+## 39. Release closure, owner setup and final evidence gates — 2026-12-15
+
+### Public-site trust and conversion
+- Removed the unsupported historical $2,000 planning figure from both homepages. The English and Spanish cards now state that no fixed fundraising total will be published until a current itemized needs budget and delivery costs are verified. The old figure was not a supplier quote or full budget.
+- Preserved the user's distributed micro-support idea in the canonical experience plan as an internal hypothesis only: 10,000 × $1 and 20,000 × $1 are arithmetic examples, not donor forecasts, public goals or promises.
+- The Spanish homepage now has a direct first-screen “Formas de ayudar” action. Both help pages include Supermarket23's official grocery/gift-card route and the verified delivery/payment caveats. No test purchase was made and no partnership is implied.
+- The current public story correctly says limited access to an HP laptop; the phone remains the main development device. Ownership, condition and replacement purchase are not claimed.
+- Canonical English/Spanish home, help, journey, transparency, robots.txt, sitemap.xml and llms.txt routes were checked on production after the latest deployment, without relying on query-string cache busting.
+
+### Production release and repository
+- Current main commit at this checkpoint: d92c147aa1dd0ac6554c5e8dc61e05c76f785dbe.
+- GitHub Actions QA run #232 passed (syntax, deterministic tests, isolated local D1 HTTP smoke and Wrangler dry-run).
+- Cloudflare production deployment 861f0058-82cd-4aae-b465-20b004a62e34 is active at 100%.
+- No open PRs were present before this next bounded Companion smoke-test PR.
+- The static HTML cache-freshness fix is live on canonical URLs; HTML responses are no-store while non-HTML asset caching remains unchanged.
+
+### Companion provider and admin security
+- Production Worker has secret binding names for Groq, Gemini and OpenRouter. The owner confirms real Groq and Gemini key values are now entered in Cloudflare. Binding names are verified; secret values were not read, copied or exposed. OpenRouter's value is not owner-confirmed.
+- Added a one-time opt-in production smoke step to .github/workflows/qa.yml. A marked main push will submit one novel question through Groq and one through Gemini, assert the provider returned by the Worker, and log only provider name and reply length. GitHub stores no AI keys; the Worker uses Cloudflare secrets. The test has not run yet; do not claim provider success until the resulting workflow confirms both.
+- COMPANION_ENABLED=true; provider daily caps, cooldown/circuit behavior, max two provider attempts per turn and static fallback are in place. Custom intent-event counters are deferred until meaningful traffic and a privacy review justify them.
+- The private admin status endpoint still returns setup_required: true because the owner password and TOTP enrollment are not configured. The required Cloudflare security bindings (APP_ENCRYPTION_KEY, SESSION_SIGNING_KEY, RATE_LIMIT_HMAC_KEY) exist. Production D1 initially had no setup rows; a high-entropy one-time setup_key has now been created in pc_setup and delivered privately to the owner in this chat. Never put its value in GitHub, logs or docs. The owner must use it to set a personal 24+ character password, enroll an authenticator and save recovery codes. Successful confirmation deletes the one-time key.
+- Public pages are separate from private admin enrollment; the site is not blocked for visitors by setup_required.
+
+### Forminit and owner reply path
+- Forminit form Paintcoder Contact is active, public, V1 and has no health errors/warnings in the last 7 days.
+- The only visible submission remains the cancelled QA test (“Hola”); it is not a real inquiry, lead or offer.
+- Forminit confirms the owner notification was sent successfully to a masked Gmail address. There are no workflow runs, no visitor email auto-acknowledgement and no automatic personal reply. The connector cannot edit notification recipients or workflow nodes. Do not create a second inbox or impersonate the owner. The owner should verify the notification destination in the Forminit dashboard and manually reply when a real visitor supplies a verified email.
+
+### Distribution and measurement
+- The daily automation 6b20be78898c81919a4cbfa701bfc4cf is enabled and now targets approximately 23:00 in America/Havana (flexible timing). Each run aims for five total publications: two Facebook Page posts and three Pinterest Pins. The Supermarket23 grocery route is included in the editorial rotation at most once every three runs. No scheduled run is recorded yet; verify IDs/URLs after the first run before claiming publication.
+- Facebook groups remain owner-led/manual because the connector does not provide group publishing and group rules differ. Do not mass-post or bypass platform restrictions.
+- GA4 and Search Console properties are correctly scoped to Paintcoder, but recent requests returned no usable rows (GA4 last 14 days; Search Console last 28 days). Do not attribute Bvelt analytics to Paintcoder or infer that no one visited from an empty result.
+- Pinterest profile website still points to tutieasy.com; do not change it without owner approval.
+- The media kit remains an internal draft; no editorial pitch, email, creator outreach, application or group post was sent.
+
+### Roadmap closure
+- docs/PAINTCODER_EXPERIENCE_PLAN.md now has zero unchecked roadmap items. Completed capabilities are marked closed; owner-only and evidence-dependent work is explicitly listed under section 10B rather than kept as an endless open feature backlog.
+- Companion C0–C3 implementation is closed. C4's implementation/guardrails are in place; the one-time live provider test and subsequent 48-hour observation remain operational gates. C5 is optional and not required for this release.
+- Do not start another redesign or feature phase until the owner completes admin enrollment, the live provider smoke test is verified, the first scheduled publishing run is checked, and real visitor/measurement evidence exists.
