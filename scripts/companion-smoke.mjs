@@ -72,4 +72,4 @@ for (let i = 0; i < 8; i++) {
 const rateLimited = await request("bitcoin", { ip: limitedIp });
 assert(rateLimited.status === 429, "Ninth request in the rate window must return HTTP 429; got " + rateLimited.status);
 
-console.log("Companion HTTP smoke tests passed: EN, ES, unknown fallback, origin, content type, JSON, size, message length and rate limit.");
+console.log("Public route and Companion HTTP smoke tests passed: EN, ES, unknown fallback, origin, content type, JSON, size, message length and rate limit and journal archives.");
