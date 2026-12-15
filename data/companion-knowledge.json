@@ -228,6 +228,42 @@
       "contacto profesional",
       "contratar",
       "proyecto remunerado"
+    ],
+    "trade": [
+      "importer",
+      "importers",
+      "wholesaler",
+      "wholesalers",
+      "wholesale",
+      "retailer",
+      "retailers",
+      "resale",
+      "reselling",
+      "import business",
+      "importing to cuba",
+      "Cuba import",
+      "Cuba imports",
+      "supplier",
+      "suppliers",
+      "distribution",
+      "buying and selling",
+      "mayorista",
+      "mayoristas",
+      "minorista",
+      "minoristas",
+      "importador",
+      "importadores",
+      "compraventa",
+      "reventa",
+      "revender",
+      "distribuidor",
+      "distribuidores",
+      "proveedor",
+      "proveedores",
+      "importación",
+      "importacion",
+      "negocio de importación",
+      "negocio de importacion"
     ]
   },
   "rules": [
@@ -247,7 +283,8 @@
       "contact": "You can reach Rainer through the contact section, which lists Telegram, email and the private contact form. Power cuts, intermittent internet and limited mobile data in Cuba can prevent him from monitoring messages continuously. He will reply as soon as conditions allow; an immediate response cannot be guaranteed.",
       "ways": "There is no single right way to participate. You can help financially through the exact public routes, arrange a verified local purchase in Cuba, offer food, clothes, shoes, data, equipment, a repair or service, share expertise, make an introduction, suggest an opportunity, ask a question or share the story. There is no minimum and no pressure. Only confirmed receipts and delivered goods or services count as support. A direct grocery option is Supermarket23: its official help pages list delivery to Isla de la Juventud, a published $7.52 delivery fee paid at checkout, and $50, $100 or $150 gift cards that can be shared with family or friends in Cuba for independent purchases. Confirm the Nueva Gerona address, stock and final fee before paying; Paintcoder has not placed a test order.",
       "access": "Some platforms restrict Cuba: Upwork excludes people located there; Stripe lists Cuba among prohibited/high-risk jurisdictions; Google's region list excludes Cuba for AI Studio/Gemini API. Online stores may also restrict checkout, cards or delivery by country. Cloudflare/Firebase vary by product and billing flow. A VPN cannot change eligibility, legal rules, verification or payouts. A cousin helped fund Bvelt's domain and Stripe setup, but Rainer has no account dashboard or payment visibility. He seeks compliant routes he can control.",
-      "opportunity": "If you can offer work, a paid project, mentoring, a professional introduction or a collaboration, thank you. The most useful next step is a short private message with the role or offer, required skills, Cuba eligibility (whether Cuba-based candidates are eligible), compensation range, payment method, timing and a public link if available. Rainer will review it and reply when electricity, internet and mobile data allow. No opportunity is assumed verified until its details are checked."
+      "opportunity": "If you can offer work, a paid project, mentoring, a professional introduction or a collaboration, thank you. The most useful next step is a short private message with the role or offer, required skills, Cuba eligibility (whether Cuba-based candidates are eligible), compensation range, payment method, timing and a public link if available. Rainer will review it and reply when electricity, internet and mobile data allow. No opportunity is assumed verified until its details are checked.",
+      "trade": "This is only an idea Rainer is exploring, not an active import business. He could potentially help legitimate US- or Canada-based importers and Cuban wholesalers with remote buyer research, retailer lead lists, demand checks, written outreach, lead qualification and introductions. He is not offering to buy stock, finance containers, handle customs or guarantee shipping. Any real arrangement would first need independent checks on export rules, Cuban import requirements, payments, delivery and who is legally responsible."
     },
     "es": {
       "story": "Rainer tiene 36 años y vive en Nueva Gerona, Isla de la Juventud, Cuba. Pinta casas para mantenerse y aprende desarrollo de software por su cuenta, trabajando principalmente desde un móvil Android porque no tiene laptop ni computadora de escritorio propia. Una computadora adecuada es una necesidad prioritaria; la energía de respaldo y la carga solar compatibles ayudarían a utilizarla más allá de las pocas horas de corriente. Una de sus metas a largo plazo más importantes es tener una vivienda independiente y modesta donde pueda formar una familia. Actualmente vive con su madre y quiere tener su propio espacio antes de comenzar esa etapa. Su estimación local orientativa es de 7.000–10.000 USD para una buena casa independiente de tres habitaciones, quizá hasta 20.000 USD por una propiedad especialmente buena; no es una media oficial de toda la Isla. No espera que una sola persona se la compre: es una meta que quiere alcanzar mediante trabajo, ingresos estables y oportunidades. Paintcoder comparte su historia real e invita a participar voluntariamente; no es una organización benéfica registrada.",
@@ -257,7 +294,8 @@
       "contact": "Puedes escribirle a Rainer desde la sección de contacto, donde encontrarás Telegram, correo y el formulario privado. Los cortes eléctricos, la conexión intermitente y la disponibilidad limitada de datos móviles en Cuba pueden impedirle revisar los mensajes de forma continua. Te responderá en cuanto las condiciones se lo permitan; no se puede garantizar una respuesta inmediata.",
       "ways": "No hay una sola forma correcta de participar. Puedes ayudar económicamente mediante las opciones públicas exactas, organizar una compra local verificada en Cuba, ofrecer comida, ropa, zapatos, datos, equipos, una reparación o servicio, compartir conocimientos, hacer un contacto, proponer una oportunidad, preguntar o difundir la historia. No hay mínimo ni presión. Solo cuentan como apoyo los aportes confirmados y los bienes o servicios realmente recibidos. Una opción para comprar alimentos directamente es Supermarket23: su ayuda oficial incluye entregas en la Isla de la Juventud, una tarifa publicada de $7.52 que se paga al finalizar la compra y tarjetas regalo de $50, $100 o $150 que pueden compartirse con familiares o amigos en Cuba para que realicen sus propias compras. Confirma la dirección en Nueva Gerona, las existencias y el coste final antes de pagar; Paintcoder no ha realizado un pedido de prueba.",
       "access": "Algunas plataformas restringen Cuba: Upwork excluye a personas ubicadas allí; Stripe incluye a Cuba entre jurisdicciones prohibidas o de alto riesgo; Google no incluye Cuba en la lista de AI Studio/API Gemini. Algunas tiendas también limitan el pago o la entrega según el país. Cloudflare/Firebase varían según producto y facturación. Una VPN no cambia elegibilidad, ley, verificación ni retiros. Un primo ayudó a pagar el dominio de Bvelt y configurar Stripe, pero Rainer no tiene acceso al panel ni visibilidad de pagos. Busca vías legales que pueda controlar.",
-      "opportunity": "Si puedes ofrecer trabajo, un proyecto remunerado, mentoría, un contacto profesional o una colaboración, gracias. Lo más útil es enviar un mensaje privado breve con el puesto o propuesta, habilidades necesarias, elegibilidad por ubicación (incluido si aceptan candidatos residentes en Cuba), remuneración aproximada, método de pago, plazo y un enlace público si existe. Rainer lo revisará y responderá cuando la electricidad, internet y los datos móviles se lo permitan. Ninguna oportunidad se considera verificada hasta comprobar sus condiciones."
+      "opportunity": "Si puedes ofrecer trabajo, un proyecto remunerado, mentoría, un contacto profesional o una colaboración, gracias. Lo más útil es enviar un mensaje privado breve con el puesto o propuesta, habilidades necesarias, elegibilidad por ubicación (incluido si aceptan candidatos residentes en Cuba), remuneración aproximada, método de pago, plazo y un enlace público si existe. Rainer lo revisará y responderá cuando la electricidad, internet y los datos móviles se lo permitan. Ninguna oportunidad se considera verificada hasta comprobar sus condiciones.",
+      "trade": "Es solo una idea que Rainer está explorando, no un negocio de importación activo. Podría ayudar a importadores legítimos de EE. UU. o Canadá y a mayoristas cubanos con investigación de compradores, listas de comercios, comprobación de demanda, contacto escrito, calificación de clientes y presentaciones. No ofrece comprar inventario, financiar contenedores, gestionar aduanas ni garantizar envíos. Cualquier acuerdo real tendría que comprobar primero las normas de exportación, importación en Cuba, pagos, entrega y responsabilidades legales."
     }
   },
   "action_labels": {
@@ -267,7 +305,8 @@
       "help": "Ways to help",
       "contact": "Contact Rainer",
       "ways": "Ways to participate",
-      "opportunity": "Share an opportunity"
+      "opportunity": "Share an opportunity",
+      "trade": "Discuss a trade idea"
     },
     "es": {
       "story": "Leer la historia",
@@ -275,7 +314,8 @@
       "help": "Cómo ayudar",
       "contact": "Contactar a Rainer",
       "ways": "Formas de participar",
-      "opportunity": "Compartir una oportunidad"
+      "opportunity": "Compartir una oportunidad",
+      "trade": "Hablar de una idea comercial"
     }
   },
   "contact_channels": [

@@ -1,4 +1,4 @@
-const PRIORITY = ["crypto", "shipping", "access", "opportunity", "needs", "ways", "story", "contact"];
+const PRIORITY = ["crypto", "shipping", "access", "trade", "opportunity", "needs", "ways", "story", "contact"];
 
 export function normalizeCompanionText(value) {
   return String(value || "")
@@ -26,6 +26,7 @@ export function matchCompanionIntent(message, faqIntents) {
 const ACTIONS = {
   story: [["story", "/#story", "/es/#historia"], ["needs", "/#needs", "/es/#necesidades"]],
   access: [["story", "/#story-chapter-6", "/es/#historia-chapter-6"], ["contact", "/#contact", "/es/#contacto"]],
+  trade: [["contact", "/#contact", "/es/#contacto"], ["help", "/ways-to-help", "/es/como-ayudar"]],
   opportunity: [["contact", "/#contact", "/es/#contacto"], ["help", "/ways-to-help", "/es/como-ayudar"]],
   needs: [["needs", "/#needs", "/es/#necesidades"], ["help", "/ways-to-help", "/es/como-ayudar"]],
   ways: [["help", "/ways-to-help", "/es/como-ayudar"], ["contact", "/#contact", "/es/#contacto"]],
