@@ -126,7 +126,7 @@ The goal is not to maximize time-on-site. The goal is to help the right visitor 
 - Compress before upload, preserve readable quality, and provide visible upload progress / retry where feasible.
 - Every photo needs accurate alt text and a caption limited to what is known. Do not infer date, location, identity, purchase, recipient, or event from pixels alone.
 - Use consistent image ratios, predictable crops, symmetrical card layouts, and one-column mobile layouts.
-- Updates should be short and useful. No daily-post obligation.
+- Website Journey updates should be short and useful; there is no obligation to create a new on-site milestone every day. External social distribution follows the separately owner-authorized nightly publishing routine in section 30.
 - Preserve the existing admin, D1 storage approach, and working contact flow unless a measured requirement justifies change. No R2 or card-required service by default.
 
 ## 8. Participation and conversation
@@ -997,3 +997,13 @@ This research changes the opportunity ranking but does not create any partnershi
 ### Next practical step
 - Owner reviews the media kit draft and chooses approved photos/wording. Until then, keep distribution internal.
 - Continue to measure qualified offers and completed support rather than page views or inbox volume.
+
+
+## 30. Nightly distribution and publishing — 2026-12-15
+- The owner requires at least five social publications each night before sleep. Treat this as a daily distribution target, distinct from the evidence-led website Journey archive; do not fabricate a website milestone merely to meet social cadence.
+- An enabled daily automation targets approximately 19:00 America/Havana and attempts five total publications per run: 2 Facebook Page posts and 3 Pinterest Pins. Timing is flexible. Every run must report confirmed successful posts, IDs/URLs, failures and any shortfall. Never equate a scheduled run with completed publication.
+- Publish only on the authorized Facebook Page "Things I Think" and the dedicated Pinterest board "Paintcoder — Practical Help in Cuba". Do not post to Facebook groups or modify profile settings. No connected Instagram/LinkedIn/TikTok organic publishing account was confirmed in the latest connector inspection.
+- Initial five-publication batch is confirmed: Facebook IDs 847820485088678_122156781147160573 and 847820485088678_122156781165160573; Pinterest IDs 677721443979261298, 677721443979261300 and 677721443979261301. New Pins use three distinct existing public site images. Full content and URLs are recorded in docs/PAINTCODER_HANDOFF.md section 30.
+- Rotate distinct editorial angles across practical essentials (including food, clothing and shoes), house painting, software learning, remote-work opportunities, useful advice/introductions, connectivity, electricity, equipment, home and long-term stability. Use English-first copy with Spanish parity where useful.
+- Keep the site and every post factual: personal initiative, not a registered charity; no fabricated supporters, donations, prices, outcomes, urgency or professional seniority. Do not make every item a cash appeal. Respect group rules, platform policies, privacy and owner review boundaries.
+- Before increasing volume or opening more channels, review reach, outbound clicks, saves, meaningful replies, qualified opportunities and confirmed support. Do not optimize for impressions or follower count alone. Review the Pinterest account's mismatched profile website (tutieasy.com) before scaling; do not change it without owner approval.
