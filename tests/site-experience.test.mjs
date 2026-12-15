@@ -186,6 +186,19 @@ test('bilingual homepage hero communicates universal goals and voluntary partici
 });
 
 
+test('bilingual story explains Cuba-specific work, store and developer access barriers', () => {
+  const en = readFileSync('index.html', 'utf8');
+  const es = readFileSync('es/index.html', 'utf8');
+  assert.match(en, /id="story-chapter-6"/);
+  assert.match(en, /online stores, AI\/developer services/);
+  assert.match(en, /Cloudflare and Firebase/);
+  assert.match(en, /The Stripe account is not mine/);
+  assert.match(es, /id="historia-chapter-6"/);
+  assert.match(es, /tiendas en línea/);
+  assert.match(es, /Cloudflare y Firebase/);
+  assert.match(es, /La cuenta de Stripe no es mía/);
+});
+
 test('machine-readable public facts use only the current approved payment routes', () => {
   const llms = readFileSync('llms.txt', 'utf8');
   assert.match(llms, /home, a family, health, stability, meaningful work and dignity/i);
