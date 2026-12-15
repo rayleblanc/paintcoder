@@ -1638,3 +1638,8 @@ This is a permissions/connectivity inventory, not a review of private content. N
 - GitHub QA run 49670564560 passed: 70/70 tests, including Worker/browser syntax, D1 migrations, Companion HTTP smoke test and Wrangler static-asset dry-run. IndexNow run 49670564552 succeeded.
 - Cloudflare build e48f1a53-4a37-4a0b-95ca-a4c5bf5eb62b completed successfully. Deployment 0ded4e5d-4d62-409f-b3d1-9c4bbf7cdb15 serves Worker version f369f2f8-c78c-4719-b2d9-024b88e1c7d0 at 100%.
 - No new image/video generation credits were used.
+
+
+## Correction — website positioning and approved illustrations (2026-12-15)
+
+The previous “vibecoder identity” change was an overreach and is superseded. The public website, SEO metadata, structured data and Companion must present the core activity as building software/applications and working toward an independent life. “Vibecoder” is optional social-media vocabulary only, never the site's central identity. Restore and retain the previously approved Leonardo concept illustrations on both homepages (computer/workstation, backup power station, solar charging/panels and other clearly illustrative needs). The tablet/designer objection applied only to two social posts/pins; it did not authorize removing approved website imagery.

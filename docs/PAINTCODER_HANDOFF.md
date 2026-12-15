@@ -806,3 +806,8 @@ The public holiday note remains live through 2026-12-31 and automatically disapp
 - QA 49670564560 passed 70/70 tests; IndexNow 49670564552 succeeded.
 - Cloudflare build e48f1a53-4a37-4a0b-95ca-a4c5bf5eb62b succeeded; deployment 0ded4e5d-4d62-409f-b3d1-9c4bbf7cdb15, Worker version f369f2f8-c78c-4719-b2d9-024b88e1c7d0 at 100%.
 - No new AI media credits used. Real Android visual, keyboard and slow-network acceptance remains owner-side and is not claimed as tested.
+
+
+## Correction — Paintcoder public identity and website imagery (2026-12-15)
+
+The previous “vibecoder identity” direction was incorrect and is superseded. Keep the website centered on building software and applications, not on the label “vibecoder”. That term may be used occasionally in social-media posts only. Restore the approved Leonardo illustrations on the English and Spanish homepages; they represent future equipment and practical needs, not equipment already owned. The rejected tablet/designer visuals were rejected for social posts and pins only.

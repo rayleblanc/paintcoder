@@ -1,6 +1,6 @@
 # Paintcoder
 
-> Paintcoder is a personal story and practical-support project from Nueva Gerona, Isla de la Juventud, Cuba. Rainer paints houses and is a vibecoder: he builds software with AI-assisted tools, learns as he goes and works mainly from an Android phone. He is working toward an ordinary goal shared by many people: a home, a family, health, stability, meaningful work and dignity. The site explains his real journey and invites voluntary participation in many forms.
+> Paintcoder is a personal story and practical-support project from Nueva Gerona, Isla de la Juventud, Cuba. Rainer paints houses, teaches himself software development and is working toward an ordinary goal shared by many people: a home, a family, health, stability, meaningful work and dignity. The site explains his real journey and invites voluntary participation in many forms.
 
 ## Identity and purpose
 - Paintcoder is an individual's personal support page and visual diary, not a registered charity, NGO, retailer, software agency, painting marketplace or coding course.
@@ -12,7 +12,7 @@
 
 ## The person and the journey
 - Rainer is 36 and lives in Nueva Gerona, Isla de la Juventud, Cuba.
-- He paints houses to support himself and identifies as a vibecoder, building software with AI-assisted tools, learning as he goes and working mainly from an Android phone.
+- He paints houses to support himself and teaches himself software development, often from an Android phone.
 - He has described limited electricity and slow internet; estimates can change and should not be dramatized.
 - He does not currently own a laptop or desktop computer and works mainly from an Android phone. A suitable computer is a primary equipment need.
 - He faces additional country-specific barriers: some job platforms explicitly exclude Cuba, Stripe lists Cuba as a prohibited/high-risk jurisdiction, Google's published availability lists exclude Cuba from some AI/developer services, and online stores may restrict checkout, card payments or delivery to Cuban addresses. Some websites may require a VPN to reach, but a VPN does not change provider eligibility, legal restrictions, payment verification or withdrawal rules.
