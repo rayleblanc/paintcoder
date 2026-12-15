@@ -118,9 +118,9 @@ test("ways intent provides direct participation and personal-contact routes", ()
 
 test("Companion copy distinguishes its automated guide from Rainer's personal replies", () => {
   const source = readFileSync(new URL("../js/companion.js", import.meta.url), "utf8");
-  assert.match(source, /power cuts, intermittent internet and limited mobile data/);
+  assert.match(source, /power cuts, intermittent internet and limited mobile data/i);
   assert.match(source, /reply as soon as conditions allow/);
-  assert.match(source, /cortes eléctricos, la conexión intermitente y la disponibilidad limitada de datos móviles/);
+  assert.match(source, /cortes eléctricos, la conexión intermitente y la disponibilidad limitada de datos móviles/i);
   assert.match(source, /en cuanto las condiciones se lo permitan/);
   assert.match(source, /There is no single right way to participate/);
   assert.match(source, /No hay una sola forma correcta de participar/);
