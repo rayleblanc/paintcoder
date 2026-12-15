@@ -548,7 +548,7 @@ The owner clarified that ordinary publishing must not be restricted to a fixed h
 - Prioritize original vertical short-form video: Instagram Reels and Facebook Reels first, with YouTube Shorts when the finished asset and connected channel support it. Use concise story-led hooks, clear narration/captions and a real next step. Reuse/adapt a strong master video across channels only when format, copy and audience fit.
 - Supporting posts, carousels and Pinterest Pins remain useful, but should complement rather than displace video production. Do not pass off a still image as a Reel.
 - The owner has standing authorization for routine, truthful organic posts on the connected Instagram @paint_coder, Facebook Page “Things I Think”, Pinterest board “Paintcoder — Practical Help in Cuba”, and connected YouTube channel. Threads is not connected and remains unavailable until verified.
-- HeyGen Free currently reports 3 of 3 monthly video allowances remaining (checked 2026-12-15); do not buy credits or upgrade. The previously prepared faceless story script still requires explicit owner approval before generation. After generation, inspect the render, confirm public video URL/format, then publish and record each platform's returned ID/URL.
+- HeyGen Free allowance was observed as 3/3 before the second generation; after Video 2 completed, the connector did not expose the remaining count. Do not infer a balance, buy credits or upgrade. Video 2 is complete and must be inspected before any permitted distribution; do not publish it directly from the HeyGen animated-short workflow.
 - Latest confirmed ad-hoc publication: Facebook Page “Things I Think”, post ID `847820485088678_122156853231160573`, about realistic response delays caused by electricity, internet and mobile-data limitations. This is a confirmed publication, not evidence of reach or engagement.
 - The flexible distribution automation `6b20be78898c81919a4cbfa701bfc4cf` was updated successfully: its weekly check is explicitly a safety net; priority is reviewed short-form video, then suitable supporting organic posts. Its next scheduled check remains Wednesday, 2026-12-16 at 19:00 America/Havana.
 - Never invent reach, views, saves, clicks, supporters or outcomes. Record platform-confirmed IDs and URLs; report analytics only after reading them from the connected source.
@@ -569,3 +569,11 @@ The owner approved a short-lived, bilingual homepage note for the 2026 holiday p
 - Cloudflare Worker removes the marked section from homepage HTML at or after 2027-01-01 00:00 Cuba local time (UTC−05:00), so it is no longer visible after the holiday period. HTML is already served with no-store cache headers.
 - Do not extend the expiry or reuse the seasonal wording in a later year without asking the owner. Any later campaign requires fresh, date-appropriate facts and approval.
 - QA includes bilingual content and Worker expiry assertions. Verify production after merge/deploy; do not claim deployment until Cloudflare confirms it.
+
+
+## 54. Media and device-access correction — 2026-12-15
+
+- Device availability is: HP laptop usable only during electricity windows; Android phone is the primary device. Do not describe the owner as having no computer at all, and do not assume continuous laptop access.
+- HeyGen Video 2 (`b092fb9f986a4b0899ab619ef4fc791a`) completed successfully: 15 seconds, vertical 9:16, 768p, no narration or on-screen text. It is a reusable visual master; it has not been published. The connector did not expose the remaining Free allowance after generation, so the exact balance is unknown. No paid credits or upgrade.
+- The video remains a HeyGen-produced asset. Respect the applicable production workflow restriction: do not publish it directly from the HeyGen workflow. Do not claim cross-platform publication until another permitted, verified distribution path actually returns post IDs/URLs.
+- Latest `main` commit at review: `52fcf9669500af85817cbba8e015d533c6cc7a8f`. Latest Paintcoder QA run #328 completed successfully. No open PRs were present at review. This documentation correction is being handled separately on a short-lived branch.
