@@ -506,7 +506,7 @@ test('Spanish homepage and help navigation stays on Spanish routes', () => {
 test('homepage uses owner-supplied photographs and no generated concept imagery', () => {
   for (const path of ['index.html', 'es/index.html']) {
     const html = readFileSync(path, 'utf8');
-    assert.doesNotMatch(html, /<img\\b[^>]+cdn\\.leonardo\\.ai/i);
+    assert.doesNotMatch(html, /<img\b[^>]+cdn\.leonardo\.ai/i);
     assert.equal((html.match(/class="story-chapter-visual visual-note"/g) || []).length, 4);
     assert.equal((html.match(/class="need-visual visual-note"/g) || []).length, 7);
   }
