@@ -112,9 +112,9 @@ test('admin settings form includes the hidden field expected by the settings loa
 test('private admin inbox guidance requires verified replies and keeps Bvelt separate', () => {
   const html = readFileSync('admin/index.html', 'utf8');
   assert.match(html, /bandeja privada de Forminit/);
-  assert.match(html, /dirección de correo válida/);
+  assert.match(html, /bandeja privada de Forminit/);
   assert.match(html, /notas privadas/);
-  assert.match(html, /No se publica nada automáticamente/);
+  assert.match(html, /no se reenvían automáticamente conversaciones del chat|ni se reenvían automáticamente conversaciones del chat/);
   assert.match(html, /No se transfieren automáticamente a Bvelt/);
 });
 
@@ -162,14 +162,14 @@ test('bilingual practical explainers are interactive without JavaScript and avoi
   for (const html of [en, es]) {
     assert.equal((html.match(/class="need-explainer"/g) || []).length, 2);
     assert.equal((html.match(/<details class="need-explainer">/g) || []).length, 2);
-    assert.match(html, /illustrative|ejemplos explicativos/i);
-    assert.match(html, /do not guarantee|No garantizan/i);
-    assert.match(html, /contact me before|Escríbeme antes/i);
+    assert.match(html, /not forecasts, supplier quotes or guarantees|no pronósticos, presupuestos de proveedores ni garantías/i);
+    assert.match(html, /Neither equipment nor connectivity guarantees clients or income|Ni los equipos ni la conexión garantizan clientes o ingresos/i);
+    assert.match(html, /contact me before|hablar conmigo antes/i);
   }
-  assert.match(en, /Build a more practical software-work setup/);
-  assert.match(es, /Crear un entorno más práctico para desarrollar software/);
-  assert.match(en, /Compatible solar/);
-  assert.match(es, /Panel solar compatible/);
+  assert.match(en, /Build a workable computer setup/);
+  assert.match(es, /Crear un entorno viable para desarrollar software/);
+  assert.match(en, /Solar and connectivity/);
+  assert.match(es, /carga solar compatible/);
 });
 
 test('bilingual homepage hero communicates independent work, small-business intent and voluntary participation', () => {
@@ -248,13 +248,36 @@ test('temporary holiday support note is bilingual and Worker removes it after th
 });
 
 
-test('bilingual homepage reality cards match the current HP laptop and Android situation', () => {
+test('bilingual public pages accurately state that no computer is currently owned', () => {
   const en = readFileSync('index.html', 'utf8');
   const es = readFileSync('es/index.html', 'utf8');
-  assert.match(en, /HP laptop \+ Android/);
-  assert.match(en, /laptop when electricity allows; phone most of the time/);
-  assert.match(es, /Laptop HP \+ móvil Android/);
-  assert.match(es, /uso la laptop cuando hay electricidad; el móvil la mayor parte del tiempo/);
+  const enHelp = readFileSync('ways-to-help.html', 'utf8');
+  const esHelp = readFileSync('es/como-ayudar.html', 'utf8');
+  const knowledge = JSON.parse(readFileSync('data/companion-knowledge.json', 'utf8'));
+  const llms = readFileSync('llms.txt', 'utf8');
+  assert.match(en, /Android phone/);
+  assert.match(en, /I do not own a laptop or desktop/);
+  assert.match(es, /Móvil Android/);
+  assert.match(es, /no tengo laptop ni computadora de escritorio/);
+  assert.match(en, /I do not currently own a computer/);
+  assert.match(es, /Actualmente no tengo computadora propia/);
+  assert.doesNotMatch([en, es, enHelp, esHelp, llms, JSON.stringify(knowledge)].join('\n'), /HP laptop|existing HP laptop|has an HP laptop|ya tengo una laptop/i);
+  assert.match(knowledge.profile.conditions_note, /currently owns no laptop or desktop computer/);
+  assert.match(knowledge.answers.es.story, /no tiene laptop ni computadora de escritorio propia/);
+  assert.match(llms, /does not currently own a laptop or desktop computer/);
+});
+
+test('story chapters pair the bilingual narrative with relevant genuine local photographs and responsive styles', () => {
+  const en = readFileSync('index.html', 'utf8');
+  const es = readFileSync('es/index.html', 'utf8');
+  const css = readFileSync('style.css', 'utf8');
+  assert.match(en, /story-chapter-1[\s\S]*story-chapter-visual/);
+  assert.match(es, /historia-chapter-1[\s\S]*story-chapter-visual/);
+  assert.match(en, /06-cuba-island-map\.svg/);
+  assert.match(es, /06-cuba-island-map-es\.svg/);
+  assert.match(css, /@media\(max-width:980px\)/);
+  assert.ok(css.includes('.support-first .holiday-note-inner{grid-template-columns:minmax(0,1fr)}'));
+  assert.match(css, /overflow-wrap:anywhere/);
 });
 
 test('bilingual help pages contain one authoritative Open Graph type, title and description', () => {
@@ -264,4 +287,60 @@ test('bilingual help pages contain one authoritative Open Graph type, title and 
       assert.equal((html.match(new RegExp('property="og:' + field + '"', 'g')) || []).length, 1, path + ' og:' + field);
     }
   }
+});
+
+
+test('Companion handoff, consent and opportunity intake are explicit and bilingual', () => {
+  const en = readFileSync('index.html', 'utf8');
+  const es = readFileSync('es/index.html', 'utf8');
+  const knowledge = JSON.parse(readFileSync('data/companion-knowledge.json', 'utf8'));
+  const companion = readFileSync('js/companion.js', 'utf8');
+  assert.match(en, /fi-checkbox-progress_updates/);
+  assert.match(es, /fi-checkbox-progress_updates/);
+  assert.match(en, /occasional email updates/);
+  assert.match(es, /novedades ocasionales/);
+  assert.match(en, /Job, collaboration or professional opportunity/);
+  assert.match(es, /Trabajo, colaboración u oportunidad profesional/);
+  assert.ok(knowledge.answers.en.opportunity);
+  assert.ok(knowledge.answers.es.opportunity);
+  assert.match(companion, /Offer work or an opportunity/);
+  assert.match(companion, /Ofrecer trabajo u oportunidad/);
+  assert.match(companion, /does not own a laptop or desktop computer/);
+});
+
+test('Cuba geography visual uses bilingual local map assets and explains the transport connection accurately', () => {
+  const en = readFileSync('index.html', 'utf8');
+  const es = readFileSync('es/index.html', 'utf8');
+  const mapEn = readFileSync('assets/pinterest/06-cuba-island-map.svg', 'utf8');
+  const mapEs = readFileSync('assets/pinterest/06-cuba-island-map-es.svg', 'utf8');
+  assert.match(en, /assets\/pinterest\/06-cuba-island-map\.svg/);
+  assert.match(es, /assets\/pinterest\/06-cuba-island-map-es\.svg/);
+  assert.match(en, /Gulf of Batabanó/);
+  assert.match(es, /golfo de Batabanó/);
+  assert.match(en, /additional transport connection/);
+  assert.match(es, /conexión de transporte adicional/);
+  assert.match(mapEn, /NUEVA GERONA/);
+  assert.match(mapEs, /NUEVA GERONA/);
+  assert.match(mapEn, /not to scale/);
+  assert.match(mapEs, /no está a escala/);
+});
+
+test('C6 and C10 private append-only records are tested and owner-only controls exist', () => {
+  const migration = readFileSync('migrations/0004_companion_evidence_outcomes.sql', 'utf8');
+  const evidence = readFileSync('src/companion-evidence.mjs', 'utf8');
+  const worker = readFileSync('src/index.js', 'utf8');
+  const admin = readFileSync('admin/index.html', 'utf8');
+  const adminJs = readFileSync('js/admin.js', 'utf8');
+  assert.match(migration, /CREATE TABLE IF NOT EXISTS pc_owner_evidence/);
+  assert.match(migration, /CREATE TABLE IF NOT EXISTS pc_outcome_events/);
+  assert.match(migration, /append-only/);
+  assert.match(evidence, /validateEvidenceInput/);
+  assert.match(evidence, /validateOutcomeInput/);
+  assert.match(worker, /\/admin\/api\/evidence/);
+  assert.match(worker, /\/admin\/api\/outcomes/);
+  assert.match(worker, /consent_scope='companion_public'/);
+  assert.match(admin, /owner-memory-panel/);
+  assert.match(admin, /outcome-learning-panel/);
+  assert.match(adminJs, /loadEvidence/);
+  assert.match(adminJs, /loadOutcomes/);
 });

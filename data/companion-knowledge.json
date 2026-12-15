@@ -10,10 +10,10 @@
       "Self-taught software development"
     ],
     "devices": [
-      "HP laptop (usable only during electricity windows)",
-      "Android phone (primary device most of the time)"
+      "Android phone (current primary work device)",
+      "No laptop or desktop computer currently owned"
     ],
-    "conditions_note": "Rainer has an HP laptop but can use it only during electricity windows; he works mainly from an Android phone. Reliable power and connectivity are current work-enabling needs. Electricity is intermittent, with approximately three hours on a typical day; internet access is slow and unreliable (around 200 kb/s when available), and mobile data is limited. These are estimates, not guarantees.",
+    "conditions_note": "Rainer currently owns no laptop or desktop computer and works primarily from an Android phone. A suitable laptop or desktop is a primary work-enabling need. A compatible power station (EcoFlow or alternative), solar charging and connectivity are complementary because electricity is intermittent, with approximately three hours on a typical day. Internet access is slow and unreliable (around 200 kb/s when available), and mobile data is limited. These are estimates, not guarantees.",
     "not_claiming": [
       "Extreme poverty",
       "Starvation",
@@ -26,7 +26,8 @@
     "Food, groceries and everyday household essentials",
     "Clothing, work clothes and shoes",
     "Mobile data / Cubacel top-ups, Nauta where applicable, router and Wi-Fi",
-    "Reliable power and connectivity for the existing HP laptop; confirm specifications before any hardware upgrade or replacement", "Monitor and compatible computer parts only if verified as useful",
+    "A suitable laptop or desktop computer; compatible backup power, solar charging and connectivity; RAM, SSD/HDD, monitor and other components after compatibility is confirmed",
+    "Monitor and compatible computer parts only if verified as useful",
     "Portable power station and compatible solar charging",
     "Local mobility, phone and headphones",
     "Flexible financial help through verified routes",
@@ -188,6 +189,31 @@
       "compras online",
       "metodo de pago",
       "metodos de pago"
+    ],
+    "opportunity": [
+      "job offer",
+      "offer work",
+      "work opportunity",
+      "paid work",
+      "collaboration",
+      "mentor",
+      "mentorship",
+      "introduce a client",
+      "client introduction",
+      "hire me",
+      "contract opportunity",
+      "professional introduction",
+      "oferta de trabajo",
+      "oportunidad de trabajo",
+      "trabajo pagado",
+      "colaboración",
+      "colaboracion",
+      "mentoría",
+      "mentoria",
+      "presentar un cliente",
+      "contacto profesional",
+      "contratar",
+      "proyecto remunerado"
     ]
   },
   "rules": [
@@ -200,22 +226,24 @@
   ],
   "answers": {
     "en": {
-      "story": "Rainer is 36 and lives in Nueva Gerona, Isla de la Juventud, Cuba. He paints houses to support himself and teaches himself software development. He has an HP laptop but can use it only during electricity windows, so his Android phone remains the primary device for most work. Like many people, he hopes to have a home of his own, build a family and live with greater stability and dignity. Paintcoder shares that real journey and invites voluntary participation; it is not a registered charity.",
-      "needs": "Practical needs include food, groceries, clothing, shoes, mobile data, a router, reliable power and connectivity for Rainer's existing HP laptop, compatible portable power and solar charging, local mobility and everyday essentials. He can use the HP laptop only during electricity windows and works mainly from an Android phone. Confirm its specifications before proposing a hardware upgrade or replacement. Financial help, a direct local purchase, a useful item, repair, advice, expertise, an introduction, an opportunity or sharing can all be useful. Confirm the exact need and delivery before buying or shipping.",
+      "story": "Rainer is 36 and lives in Nueva Gerona, Isla de la Juventud, Cuba. He paints houses to support himself and teaches himself software development, currently working mainly from an Android phone because he does not own a laptop or desktop computer. A suitable computer is a primary need; compatible backup power and solar charging would help him use it beyond the limited grid hours. Paintcoder shares his real journey and invites voluntary participation; it is not a registered charity.",
+      "needs": "Practical needs include a suitable laptop or desktop computer, a compatible power station (EcoFlow or alternative), solar charging, internet/mobile data, a router, local mobility, food, groceries, clothing, shoes and everyday essentials. RAM, an SSD/HDD, monitor, cables and peripherals may also help after compatibility with a workable computer setup is confirmed. Rainer currently works mainly from an Android phone and does not own a laptop or desktop. Confirm the exact item, compatibility and delivery before buying or shipping. Financial help, a direct local purchase, a useful item, repair, advice, expertise, an introduction, an opportunity or sharing can all be useful.",
       "shipping": "Please contact Rainer before buying or sending anything. Confirm the exact item, carrier, battery rules, customs, total cost and final delivery to the Isle of Youth. Recipient details are shared privately; no home address is published.",
       "crypto": "Bitcoin is accepted on the native Bitcoin network only. USDT is accepted on BNB Smart Chain (BEP-20) only. BTC address: bc1q39rtf7w2jm5c2ttag28rykxvgt6p6l4q86etqj. USDT address: 0x533Fb6fb014421852184DB97e6b6E5Ae2f08D207. Verify the asset, network and full address before sending; transfers are generally irreversible.",
       "contact": "You can reach Rainer through the contact section, which lists Telegram, email and the private contact form. Power cuts, intermittent internet and limited mobile data in Cuba can prevent him from monitoring messages continuously. He will reply as soon as conditions allow; an immediate response cannot be guaranteed.",
       "ways": "There is no single right way to participate. You can help financially through the exact public routes, arrange a verified local purchase in Cuba, offer food, clothes, shoes, data, equipment, a repair or service, share expertise, make an introduction, suggest an opportunity, ask a question or share the story. There is no minimum and no pressure. Only confirmed receipts and delivered goods or services count as support. A direct grocery option is Supermarket23: its official help pages list delivery to Isla de la Juventud, a published $7.52 delivery fee paid at checkout, and $50, $100 or $150 gift cards that can be shared with family or friends in Cuba for independent purchases. Confirm the Nueva Gerona address, stock and final fee before paying; Paintcoder has not placed a test order.",
-      "access": "Some platforms restrict Cuba: Upwork excludes people located there; Stripe lists Cuba among prohibited/high-risk jurisdictions; Google's region list excludes Cuba for AI Studio/Gemini API. Online stores may also restrict checkout, cards or delivery by country. Cloudflare/Firebase vary by product and billing flow. A VPN cannot change eligibility, legal rules, verification or payouts. A cousin helped fund Bvelt's domain and Stripe setup, but Rainer has no account dashboard or payment visibility. He seeks compliant routes he can control."
+      "access": "Some platforms restrict Cuba: Upwork excludes people located there; Stripe lists Cuba among prohibited/high-risk jurisdictions; Google's region list excludes Cuba for AI Studio/Gemini API. Online stores may also restrict checkout, cards or delivery by country. Cloudflare/Firebase vary by product and billing flow. A VPN cannot change eligibility, legal rules, verification or payouts. A cousin helped fund Bvelt's domain and Stripe setup, but Rainer has no account dashboard or payment visibility. He seeks compliant routes he can control.",
+      "opportunity": "If you can offer work, a paid project, mentoring, a professional introduction or a collaboration, thank you. The most useful next step is a short private message with the role or offer, required skills, Cuba eligibility (whether Cuba-based candidates are eligible), compensation range, payment method, timing and a public link if available. Rainer will review it and reply when electricity, internet and mobile data allow. No opportunity is assumed verified until its details are checked."
     },
     "es": {
-      "story": "Rainer tiene 36 años y vive en Nueva Gerona, Isla de la Juventud, Cuba. Pinta casas para mantenerse y aprende desarrollo de software por su cuenta. Tiene una laptop HP, pero solo puede utilizarla cuando hay electricidad, por lo que su móvil Android sigue siendo el dispositivo principal la mayor parte del tiempo. Como tantas personas, espera tener una casa propia, formar una familia y vivir con más estabilidad y dignidad. Paintcoder comparte ese camino real e invita a participar voluntariamente; no es una organización benéfica registrada.",
-      "needs": "Las necesidades prácticas incluyen comida, compras básicas, ropa, zapatos, datos móviles, router, energía fiable y conectividad para la laptop HP que ya tiene Rainer, energía portátil y carga solar compatibles, movilidad local y artículos cotidianos. Solo puede utilizar la laptop cuando hay electricidad y trabaja principalmente desde un móvil Android. Comprueba sus especificaciones antes de proponer una mejora o sustitución. También puede ayudar una aportación económica, una compra local directa, un artículo útil, una reparación, un consejo, conocimientos, un contacto, una oportunidad o compartir la página. Confirma la necesidad y la entrega antes de comprar o enviar.",
+      "story": "Rainer tiene 36 años y vive en Nueva Gerona, Isla de la Juventud, Cuba. Pinta casas para mantenerse y aprende desarrollo de software por su cuenta, trabajando actualmente sobre todo desde un móvil Android porque no tiene laptop ni computadora de escritorio propia. Una computadora adecuada es una necesidad prioritaria; una energía de respaldo y carga solar compatibles permitirían utilizarla más allá de las pocas horas de corriente. Paintcoder comparte su camino real e invita a participar voluntariamente; no es una organización benéfica registrada.",
+      "needs": "Las necesidades prácticas incluyen una laptop o computadora de escritorio adecuada, una estación de energía compatible (EcoFlow o alternativa), carga solar, internet/datos móviles, router, movilidad local, comida, compras básicas, ropa, zapatos y artículos cotidianos. RAM, SSD/HDD, monitor, cables y periféricos también pueden servir después de confirmar su compatibilidad con un sistema completo. Rainer trabaja principalmente desde un móvil Android y actualmente no tiene laptop ni computadora de escritorio. Confirma el artículo exacto, la compatibilidad y la entrega antes de comprar o enviar. También puede ayudar una aportación económica, una compra local directa, un artículo útil, una reparación, un consejo, conocimientos, un contacto, una oportunidad o compartir la página.",
       "shipping": "Contacta con Rainer antes de comprar o enviar algo. Hay que confirmar el artículo exacto, la agencia, las reglas para baterías, aduana, coste total y entrega final en la Isla de la Juventud. Los datos del destinatario se comparten en privado; no se publica una dirección particular.",
       "crypto": "Bitcoin se acepta únicamente en la red Bitcoin nativa. USDT se acepta únicamente en BNB Smart Chain (BEP-20). Dirección BTC: bc1q39rtf7w2jm5c2ttag28rykxvgt6p6l4q86etqj. Dirección USDT: 0x533Fb6fb014421852184DB97e6b6E5Ae2f08D207. Verifica el activo, la red y la dirección completa antes de enviar; las transferencias suelen ser irreversibles.",
       "contact": "Puedes escribirle a Rainer desde la sección de contacto, donde encontrarás Telegram, correo y el formulario privado. Los cortes eléctricos, la conexión intermitente y la disponibilidad limitada de datos móviles en Cuba pueden impedirle revisar los mensajes de forma continua. Te responderá en cuanto las condiciones se lo permitan; no se puede garantizar una respuesta inmediata.",
       "ways": "No hay una sola forma correcta de participar. Puedes ayudar económicamente mediante las opciones públicas exactas, organizar una compra local verificada en Cuba, ofrecer comida, ropa, zapatos, datos, equipos, una reparación o servicio, compartir conocimientos, hacer un contacto, proponer una oportunidad, preguntar o difundir la historia. No hay mínimo ni presión. Solo cuentan como apoyo los aportes confirmados y los bienes o servicios realmente recibidos. Una opción para comprar alimentos directamente es Supermarket23: su ayuda oficial incluye entregas en la Isla de la Juventud, una tarifa publicada de $7.52 que se paga al finalizar la compra y tarjetas regalo de $50, $100 o $150 que pueden compartirse con familiares o amigos en Cuba para que realicen sus propias compras. Confirma la dirección en Nueva Gerona, las existencias y el coste final antes de pagar; Paintcoder no ha realizado un pedido de prueba.",
-      "access": "Algunas plataformas restringen Cuba: Upwork excluye a personas ubicadas allí; Stripe incluye a Cuba entre jurisdicciones prohibidas o de alto riesgo; Google no incluye Cuba en la lista de AI Studio/API Gemini. Algunas tiendas también limitan el pago o la entrega según el país. Cloudflare/Firebase varían según producto y facturación. Una VPN no cambia elegibilidad, ley, verificación ni retiros. Un primo ayudó a pagar el dominio de Bvelt y configurar Stripe, pero Rainer no tiene acceso al panel ni visibilidad de pagos. Busca vías legales que pueda controlar."
+      "access": "Algunas plataformas restringen Cuba: Upwork excluye a personas ubicadas allí; Stripe incluye a Cuba entre jurisdicciones prohibidas o de alto riesgo; Google no incluye Cuba en la lista de AI Studio/API Gemini. Algunas tiendas también limitan el pago o la entrega según el país. Cloudflare/Firebase varían según producto y facturación. Una VPN no cambia elegibilidad, ley, verificación ni retiros. Un primo ayudó a pagar el dominio de Bvelt y configurar Stripe, pero Rainer no tiene acceso al panel ni visibilidad de pagos. Busca vías legales que pueda controlar.",
+      "opportunity": "Si puedes ofrecer trabajo, un proyecto remunerado, mentoría, un contacto profesional o una colaboración, gracias. Lo más útil es enviar un mensaje privado breve con el puesto o propuesta, habilidades necesarias, elegibilidad por ubicación (incluido si aceptan candidatos residentes en Cuba), remuneración aproximada, método de pago, plazo y un enlace público si existe. Rainer lo revisará y responderá cuando la electricidad, internet y los datos móviles se lo permitan. Ninguna oportunidad se considera verificada hasta comprobar sus condiciones."
     }
   },
   "action_labels": {
@@ -224,14 +252,16 @@
       "needs": "See the needs",
       "help": "Ways to help",
       "contact": "Contact Rainer",
-      "ways": "Ways to participate"
+      "ways": "Ways to participate",
+      "opportunity": "Share an opportunity"
     },
     "es": {
       "story": "Leer la historia",
       "needs": "Ver necesidades",
       "help": "Cómo ayudar",
       "contact": "Contactar a Rainer",
-      "ways": "Formas de participar"
+      "ways": "Formas de participar",
+      "opportunity": "Compartir una oportunidad"
     }
   },
   "contact_channels": [

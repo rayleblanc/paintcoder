@@ -21,7 +21,7 @@ It is **not** a charity, a painting-services storefront, a painting/coding cours
 - Primary acquisition hypothesis: people in the US and Canada who already help individuals; Europe (especially Spain) secondary. Cuban supporters remain welcome.
 - English primary; Spanish complete equivalent.
 - Direct, dignified, specific. No pity, guilt, sensationalism or false urgency.
-- Facts only: age 36, Cuba, paints houses, teaches himself software from an Android phone, and has an HP laptop that is usable only during electricity windows; Android remains the primary device. Electricity/internet limits only if still accurate. Country-based access barriers are real but must be described precisely. No invented hardship, charity status, tax deductibility, donor counts or testimonials.
+- Facts only: age 36, Cuba, paints houses and teaches himself software from an Android phone. He currently owns no laptop or desktop computer; Android is his primary work device. Electricity/internet limits only if still accurate. Country-based access barriers are real but must be described precisely. No invented hardship, charity status, tax deductibility, donor counts or testimonials.
 - Location is Nueva Gerona, Isla de la Juventud, Cuba — never invent another country.
 
 ## 2A. Cuba-specific digital access barriers — owner-confirmed
@@ -35,7 +35,7 @@ It is **not** a charity, a painting-services storefront, a painting/coding cours
 
 ## 3. Needs and support routes
 
-Work-enabling priorities: reliable power for the existing HP laptop, compatible solar/charging, reliable connectivity, local transport, and dependable phone/headphones. Confirm the laptop's specifications before recommending any upgrade or replacement. Everyday needs are equally real and must never be omitted from the story or outreach: food, clothing, shoes/footwear, household essentials and flexible practical/financial help. Do not frame basic daily needs as less important simply because equipment enables work.
+Work-enabling priorities: a suitable laptop or desktop computer (none currently owned), compatible backup power (EcoFlow or alternative) and solar/charging, reliable connectivity, local transport, and dependable phone/headphones. RAM, SSD/HDD, monitor, cables and peripherals may help after compatibility with a workable computer setup is checked. Everyday needs are equally real and must never be omitted from the story or outreach: food, clothing, shoes/footwear, household essentials and flexible practical/financial help. Do not frame basic daily needs as less important simply because equipment enables work.
 
 - $2,000 first-stage figure is a historical initial goal, not a verified full budget. No progress bars without ledger proof.
 - Crypto: publish only owner-confirmed addresses and exact networks. BTC native; USDT BEP-20 only if that is what the live help pages state.
@@ -138,7 +138,7 @@ Live EN/ES pages, contact, admin, SEO basics, mobile, low-bandwidth.
 Admin login, photo publish, comments, contact settings. No private data leaks.
 
 ### P3 — Donor clarity and logistics
-Reliable power and connectivity for the existing HP laptop first; confirm specifications before suggesting hardware upgrades; shipping directory honest; no invented payment handles.
+A suitable laptop/desktop computer, compatible backup power and connectivity; check component compatibility and shipping feasibility before purchase; no invented payment handles.
 
 ### P4 — Measured social
 Facebook Page and YouTube connected via Windsor when available. Owner approves every post. No mass unsolicited messages. No paid ads by default.
@@ -346,7 +346,7 @@ This section supersedes older status snapshots above when they conflict. It is a
 
 ### Current factual baseline — owner-confirmed
 - Rainer lives in Nueva Gerona, Isla de la Juventud, Cuba. VPN/geolocation can misidentify the country; do not rewrite the location based on IP-derived context.
-- Current owner correction (2026-12-15): he has an HP laptop but can use it only during electricity windows; Android remains the primary device. An earlier borrowed laptop was returned, but that historical fact must not be generalized into a claim that he has no computer now. Do not imply continuous laptop access or ownership details beyond the owner's current confirmation.
+- Current owner correction (2026-12-15): Rainer currently owns no laptop or desktop computer and works primarily from an Android phone. A laptop used briefly was borrowed and has been returned. Do not state or imply that any computer is currently available or owned.
 - Electricity and internet constraints are approximate and changeable; older values (about three hours of electricity and 200 kb/s) must be framed as owner-reported estimates, not universal daily measurements.
 - Country-based barriers include service reachability, provider eligibility, identity/account verification, card/payment acceptance, billing, online-store checkout/delivery and payout. These are distinct failure points. A VPN may help with basic reachability but does not create legal eligibility, residency, KYC, supported payment credentials, billing access or withdrawal rights.
 - Never claim every Cloudflare, Firebase, Google or AI product is blocked. Verify each named product, feature, account, billing path and intended use separately.
@@ -404,7 +404,7 @@ This is the newest verified state at this checkpoint and supersedes section 12's
 - GitHub Actions on that commit: Paintcoder QA run #253 succeeded; Paintcoder IndexNow run #37 succeeded.
 - Cloudflare Workers Build `38b5ae17-516b-4a80-b125-ffc796d1b46b` completed with `build_outcome=success`, for exact commit `21bfb08699fe4b317d4a149a48e8d4f6615f6d5f`.
 - Cloudflare deployment `0b99956a-9acb-4f7e-8581-bb8f8fa6ac6e` assigned Worker version `beb5ae56-5eff-477b-b38c-a5a11b0245a2` 100% traffic, created 2026-12-15 14:05:53 UTC.
-- Historical production fetch verified `/`, `/es/` and `/llms.txt` with the then-current no-computer wording. That statement is superseded by the owner's 2026-12-15 correction: an HP laptop is now available during electricity windows. Update public EN/ES pages, Companion knowledge and `llms.txt` together.
+- Historical production fetches verified `/`, `/es/` and `/llms.txt`. Current owner facts must be taken from the latest correction: no laptop or desktop is currently owned; Android is the primary work device. Keep public EN/ES pages, Companion knowledge and `llms.txt` synchronized.
 - No raw visitor messages, IPs, provider keys or payment credentials were inspected or copied.
 
 ### Companion status — implementation versus operational proof
@@ -558,7 +558,7 @@ The owner clarified that ordinary publishing must not be restricted to a fixed h
 
 The Companion now explicitly explains, in English and Spanish, that power cuts, intermittent internet and limited mobile data in Cuba can prevent Rainer from monitoring messages continuously. It directs visitors to the public contact section, which lists Telegram, email and the private Forminit form, and says he will reply as soon as conditions allow; it never promises an immediate response or claims a message was read. Deterministic contact intent matching includes reply-delay questions, so this works without an external AI provider. PR #51 merged as `33883c7f85a3956fab50e3c110e48f6bd79affef` and PR #52 merged as `4af2c4b9cd5b33944f5ad51701c92fdbe1514fff`; QA passed and Cloudflare Worker version 194 is deployed at 100% traffic.
 
-C6–C10 audit baseline: the public knowledge JSON is not an owner-only memory system and has no provenance/consent ledger; D1 currently has no dedicated owner-profile or source-ledger tables. Forminit Paintcoder Contact is active and public. A self-test from the owner's own email produced a successful Forminit email-notification log and matching Gmail notification; it is not an independent visitor test. Forminit reported no issues in the last seven days. Do not add duplicate notifications. No dedicated private handoff queue, owner reply workflow, visitor opt-in continuity, opportunity digest or privacy-safe outcome analytics has been implemented yet. Treat C6–C10 as open work, not completed phases.
+C6–C10 baseline (superseded by the first implementation slice recorded in section 56): the public knowledge JSON alone was not an owner-only memory system. The first slice now adds append-only, provenance-labelled owner evidence and outcome records in D1; reuses the existing Forminit inbox/notification path for human handoff; adds an optional, manual-only progress-update consent field; classifies opportunity enquiries and requests eligibility/payment details; and provides a private owner-only outcome review panel. It deliberately does not create a duplicate alert queue, automatic newsletter, automated external opportunity digest, or public success metrics. Forminit's earlier owner self-test is still the only documented end-to-end notification test; do not call it an independent visitor test.
 
 
 ## 53. Temporary Christmas and New Year's practical-support note — 2026-12-15
@@ -571,41 +571,32 @@ The owner approved a short-lived, bilingual homepage note for the 2026 holiday p
 - QA includes bilingual content and Worker expiry assertions. Verify production after merge/deploy; do not claim deployment until Cloudflare confirms it.
 
 
-## 54. Owner correction: HP laptop access and media state — 2026-12-15
 
-- Current device reality: Rainer has an HP laptop but can use it only during electricity windows. The Android phone remains the primary device for most work. This supersedes the earlier December 15 note that the borrowed laptop had been returned and no computer was available; that earlier note was accurate at the time but is no longer current.
-- Public copy must not say he has no computer. Explain that power cuts limit laptop use and that reliable power/connectivity are the practical work-enabling needs. Do not claim the HP laptop is new, powerful or fully adequate; confirm its specifications before recommending upgrades or replacement.
-- HeyGen Video 2 (`b092fb9f986a4b0899ab619ef4fc791a`) is completed: 15 seconds, 9:16, 768p, no narration or on-screen text. It is not published. Remaining Free allowance is unknown; do not buy credits or upgrade. Do not publish directly from the HeyGen animated-short workflow.
+## 54. Owner correction: no computer currently owned — 2026-12-15
 
+- The previous claims that Rainer currently has a laptop were incorrect and are withdrawn. A laptop he used briefly was borrowed for about one week and has been returned. He currently owns no laptop or desktop computer.
+- His Android phone is his current primary work device. Do not describe an old, borrowed, broken or unavailable computer as equipment he owns or can use.
+- A suitable, working laptop or desktop computer is the primary work-enabling equipment need. A compatible power station (EcoFlow or alternative), suitable solar charging and connectivity are complementary needs: grid electricity is available for approximately three hours on a typical day, so a computer alone may be usable only during that window.
+- RAM, SSD/HDD, monitor, keyboard, mouse, cables and other parts may also help, but only after confirming they can be matched to a workable computer. Do not imply that loose components are automatically useful or that a computer already exists to receive them.
+- Do not claim that a power station or EcoFlow is already owned unless the owner confirms that fact separately.
+- This correction supersedes every earlier device-ownership statement in this file and all project surfaces. Keep the public pages, Companion knowledge, llms.txt, README, automation prompts and future content synchronized.
 
-## 55. Verified distribution and production closeout — 2026-12-15
+## 55. First-visitor visual refresh — 2026-12-15
 
-- New original Pinterest artwork `assets/pinterest/04-flexible-hours.svg` was published successfully to the Paintcoder board. Pin ID `677721443979269929`; URL: https://www.pinterest.com/pin/677721443979269929/. It uses dry, universal humour about flexible office hours and real power constraints; it does not depict a real event.
-- The flexible distribution automation was updated successfully. It now describes the HP laptop as usable only during electricity windows and records the new Pin in its no-repeat list. It remains enabled with flexible weekly safety-net timing; next check: 2026-12-16 19:00 America/Havana. No run history exists yet, so do not claim it has autonomously published anything.
-- GitHub QA run #331 passed for the current-device correction PR. Main commit `b8f653305cf50dec13f1b2f9b9fffbf166e2fdbf` deployed successfully through Cloudflare Workers Build `4debb983-dc3c-433d-ba50-c7e4e0ad28b8`; deployment `4f0792e3-b93d-4c69-b7bf-f5cc54dbfed3` assigns Worker version `8081d9fd-e571-45f7-8901-c87f9c6a8251` 100% traffic (2026-12-15 17:47:52 UTC).
-- The production content update now reflects the HP laptop / electricity-window reality in English and Spanish homepages, Ways to Help, Companion knowledge, `llms.txt` and README. No browser-level live-page fetch was available during this verification; deployment/build status is confirmed.
-- HeyGen Video 2 is complete but remains unpublished. Do not publish it directly from the HeyGen animated-short workflow. No paid credits, subscriptions or upgrades.
-
-
-## 56. First-visitor readiness audit — 2026-12-15
-
-- A fresh production review covered both homepages, both help guides, both transparency pages, both journey archives, robots.txt and sitemap.xml. All primary routes returned readable content; the sitemap and robots file were accessible. Internal fragment links and duplicate element IDs were checked across the eight principal HTML pages; no broken local anchors or duplicate IDs were found.
-- The review found one bilingual parity defect: the Spanish homepage's reality card described only an Android phone and omitted the existing HP laptop, although the English homepage and canonical owner facts correctly state that the laptop is usable during electricity windows. The Spanish card is corrected to match the approved facts without claiming that the laptop is always available.
-- The English and Spanish help guides each repeated their Open Graph type, title and description metadata. The duplicate trio is removed so each page emits one authoritative value for each field.
-- Automated regression tests now protect the device facts in both languages and enforce unique Open Graph core tags on both help guides. The existing QA workflow runs these with the full test suite, Worker syntax checks, Wrangler validation, isolated D1 Companion smoke tests and a no-deploy build.
-- The latest pre-fix main QA run (#337) passed. No pull requests were open before this bounded fix. The Worker architecture/deployment check at 18:38 UTC confirmed the current production version at 100% traffic with the production D1 binding. Re-check after this PR is merged; do not call this patch live before that confirmation.
-- The audit does not close Companion C6–C10. Owner provenance/memory, a private handoff queue, visitor opt-in continuity, opportunity digest and privacy-safe outcome learning remain explicitly open. Do not imply these are available to first visitors.
+- The site direction is a modern, bright, warm and trustworthy personal-support experience, not a dark dashboard, funeral palette, old-fashioned blog or pity-driven charity page.
+- Use a light warm background, clean white cards, confident coral accents, teal/blue for trust and clear status, and small amber accents. Maintain strong contrast and accessible text sizes.
+- Replace long editorial text walls with short, scannable story chapters. Each chapter should pair concise text with a relevant genuine owner photograph where one exists. Genuine photos remain documentary; any AI-generated illustration must be visibly illustrative and must never be passed off as evidence.
+- Keep the seasonal holiday card readable at mobile and desktop widths: no clipped text, no fixed-height containers, and collapse its columns at tablet widths. A desktop-mode mobile viewport must also collapse the story and campaign layouts.
+- The first work request must distinguish the missing computer from complementary backup power. A complete laptop or desktop is the clearest ask; compatible RAM, SSD/HDD, monitor and peripherals are also welcome after compatibility is checked.
+- Keep the site light and resilient on low bandwidth: local images, lazy loading for story photos, no external web fonts, no paid services or new required third-party scripts.
 
 
-## 57. First-visitor release verified in production — 2026-12-15
+## 56. Companion C6–C10 first implementation slice — 2026-12-15
 
-- PR #58 merged to main as commit `92321ea229caac334add7b893b633ac57835d7db`.
-- GitHub Actions Paintcoder QA run #339 completed successfully: https://github.com/rayleblanc/paintcoder/actions/runs/49617758038.
-- Cloudflare Workers Build `b6a8798d-82aa-48fb-bc6b-074f23cd0d2b` completed successfully. Worker version `7e644427-c4a4-43ea-81ea-f179e6dd7840` is deployed at 100% traffic under deployment `0375af53-f748-4992-ae35-37403b009d16` (created 2026-12-15 18:42:28 UTC). The Cloudflare Worker architecture read confirms the production D1 binding `paintcoder-content` (`f65c5f13-5bf7-411f-9521-53489b583d71`), not the preview database.
-- Post-deploy live fetch confirmed the Spanish homepage includes the HP laptop / Android reality card and both public help guides load. Source and QA checks confirm each help guide has exactly one Open Graph type, title and description.
-- Eight principal HTML pages passed static checks for duplicate IDs, broken same-page anchors and missing local image assets. All eight have one title, description, canonical URL and one each of the three core Open Graph tags. Sitemap and robots.txt are reachable.
-- Forminit `Paintcoder Contact` (`ujh1gi1e8xa`) is active and public. The connected Forminit health check reports zero forms with delivery or workflow issues in the last seven days. This is not a new independent visitor submission test; the earlier owner self-test remains the only documented end-to-end submission test.
-- Official Supermarket23 help pages were rechecked: delivery to Isla de la Juventud is listed at up to one day after approval, the published delivery fee is $7.52, and gift cards are listed at $50, $100 and $150. The live Cubamax homepage still advertises its December 2026 Isle promotion from $3.99/lb for up to 44 lb; exact item terms and next departure remain unverified and must be confirmed directly.
-- HeyGen Video 2 (`b092fb9f986a4b0899ab619ef4fc791a`) remains completed but unpublished. The HeyGen animated-short workflow explicitly forbids publishing that asset; do not bypass the restriction through another publisher. Video 1 remains the last confirmed HeyGen-related video publication across Instagram, Facebook and YouTube.
-- The seasonal holiday section remains temporary through December 31, 2026 and is configured for automatic removal at the start of January 1, 2027 Cuba local time. Do not extend it without fresh approval.
-- This closes the bilingual/SEO first-visitor code correction only. Companion C6–C10, GA4 web analytics (no Measurement ID is configured), independent visitor submission test and mobile-device visual acceptance remain open. Do not claim owner handoff queue, visitor follow-up opt-in, opportunity digest or outcome analytics are live.
+- C6 — owner evidence: additive D1 migration 0004_companion_evidence_outcomes.sql creates append-only owner evidence records with fact key, value, evidence status, source type/reference, public-vs-private scope, observed time and optional expiry. Seeded facts explicitly state that no laptop/desktop is owned, Android is the primary device, electricity/internet are estimates, the computer is the primary need, and EcoFlow ownership is unknown. Only the latest explicitly public, non-unknown fact per key is supplied to the AI; internal evidence and source references are not exposed.
+- C7 — human handoff: reuse the existing active Forminit Contact form, private inbox and verified notification configuration. The Companion exposes the human contact route; it does not forward chat text or create a second notification queue. The owner panel documents manual status/reply handling and opens the existing inbox.
+- C8 — visitor continuity: both language versions now have a separate unchecked opt-in for occasional, manual Paintcoder progress updates. The purpose and no-fixed-schedule wording is disclosed, and the visitor can withdraw by replying to an update or contacting Rainer. No automatic email sequence or marketing subscription is started.
+- C9 — opportunity triage: deterministic Companion intent and a dedicated form topic identify paid work, collaboration, mentoring and introductions. Visitors are asked for role, skills, Cuba eligibility, compensation/payment method, timing and a public link. This is intake/triage, not an automated external opportunity-ranking or digest service.
+- C10 — outcome learning: a private append-only D1 event log records support, goods, delivery, expenses, opportunity stages and project milestones with verified/owner-reported/unknown status. The owner panel displays counts and events; validation rejects visitor email/phone data in summaries. Nothing is published as a success metric automatically.
+- QA run 49628312417 passed the full suite, local D1 migration history, public Companion HTTP smoke test (including 401 protection for owner evidence/outcomes) and Wrangler no-deploy build. This is the bounded first release slice; automated opportunity discovery/digest and independent visitor submission testing remain out of scope and must not be claimed as shipped.
+- Production D1 migration and Cloudflare deployment must be verified after merge. Do not call this live before the production migration and Worker version are confirmed.

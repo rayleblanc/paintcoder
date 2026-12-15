@@ -69,7 +69,7 @@
 </section>
 <section class="admin-card">
 <h2>Mensajes privados</h2>
-<p class="muted small">Los mensajes llegan a la bandeja privada de Forminit. Revisa cada envío antes de responder: comprueba que tenga una dirección de correo válida. No se publica nada automáticamente.</p>
+<p class="muted small">Los mensajes llegan a la bandeja privada de Forminit y siguen usando sus notificaciones verificadas. Esa bandeja es el handoff privado del Companion; no se crea una segunda cola ni se reenvían automáticamente conversaciones del chat. Revisa cada envío, comprueba que incluya una dirección de correo válida antes de responder y usa sus estados internos para dar seguimiento. Si el visitante marcó la casilla de novedades, el permiso es solo para actualizaciones ocasionales y manuales; no es una newsletter ni una secuencia automática.</p>
 <ol class="muted small">
 <li>Revisa el tema para distinguir apoyo personal, comentarios y consultas sobre Bvelt.</li>
 <li>Usa los estados internos: abierto, en curso, resuelto o cancelado. No marques resuelto hasta cerrar la conversación; no canceles una opinión solo por ser crítica.</li>
@@ -78,6 +78,50 @@
 </ol>
 <p class="muted small">Las consultas sobre Bvelt siguen siendo mensajes privados de Paintcoder. No se transfieren automáticamente a Bvelt.</p>
 <a class="text-link" href="https://app.forminit.com" target="_blank" rel="noopener">Abrir la bandeja privada de Forminit ↗</a>
+</section>
+<section class="admin-card" id="owner-memory-panel">
+<h2>Memoria privada y procedencia</h2>
+<p class="muted small">Registro versionado de hechos confirmados, estimaciones y datos pendientes. Cada nueva corrección crea una versión; las anteriores no se borran. Solo los hechos marcados para el Companion se comparten con la guía pública. No guardes contraseñas, datos de pago, frases de recuperación ni conversaciones completas.</p>
+<form id="evidence-form">
+<label for="evidence-key">Hecho / categoría</label>
+<select id="evidence-key" required>
+<option value="computer_ownership">Disponibilidad de computadora</option>
+<option value="primary_device">Dispositivo principal</option>
+<option value="electricity_window">Disponibilidad de electricidad</option>
+<option value="internet_access">Conectividad</option>
+<option value="computer_needs">Necesidades de equipo</option>
+<option value="backup_power_status">Estado de estación de energía</option>
+<option value="reply_availability">Disponibilidad para responder</option>
+<option value="location">Ubicación general</option>
+</select>
+<label for="evidence-value">Hecho o resumen breve</label><textarea id="evidence-value" rows="3" maxlength="1200" required></textarea>
+<label for="evidence-status">Estado de la evidencia</label>
+<select id="evidence-status" required><option value="owner_confirmed">Confirmado por Rainer</option><option value="verified">Verificado con fuente</option><option value="owner_estimate">Estimación de Rainer</option><option value="unknown">Desconocido / sin confirmar</option></select>
+<label for="evidence-source">Tipo de fuente</label>
+<select id="evidence-source" required><option value="owner_statement">Declaración del propietario</option><option value="official_source">Fuente oficial</option><option value="connected_service">Servicio conectado</option><option value="owner_review">Revisión del propietario</option><option value="unknown">Desconocida</option></select>
+<label for="evidence-reference">Referencia / enlace de fuente (opcional)</label><input id="evidence-reference" maxlength="240">
+<label for="evidence-scope">¿Puede usarlo el Companion?</label>
+<select id="evidence-scope" required><option value="internal_only">Solo memoria privada</option><option value="companion_public">Compartir con Companion</option></select>
+<button class="button" type="submit">Añadir versión del hecho →</button>
+</form>
+<div id="owner-evidence-list" class="admin-list"><p class="muted">Cargando memoria…</p></div>
+</section>
+<section class="admin-card" id="outcome-learning-panel">
+<h2>Resultados verificados y aprendizaje</h2>
+<p class="muted small">Registro privado, acumulativo y sin datos personales de visitantes. Introduce un resultado solo cuando exista evidencia; distingue lo verificado de lo que Rainer ha reportado y de lo desconocido. No es un contador público ni una prueba automática de ingresos.</p>
+<form id="outcome-form">
+<label for="outcome-type">Tipo de resultado</label>
+<select id="outcome-type" required>
+<option value="support_received">Apoyo recibido</option><option value="goods_received">Artículo recibido</option><option value="delivery_confirmed">Entrega confirmada</option><option value="expense_confirmed">Gasto comprobado</option><option value="opportunity_received">Oportunidad recibida</option><option value="opportunity_qualified">Oportunidad cualificada</option><option value="opportunity_completed">Oportunidad completada</option><option value="project_milestone">Hito de proyecto</option>
+</select>
+<label for="outcome-status">Calidad de evidencia</label>
+<select id="outcome-status" required><option value="verified">Verificado</option><option value="owner_reported">Reportado por Rainer, aún sin verificación externa</option><option value="unknown">Sin confirmar</option></select>
+<label for="outcome-description">Resumen sin datos privados</label><textarea id="outcome-description" rows="3" maxlength="280" required></textarea>
+<label for="outcome-reference">Referencia de evidencia (sin datos personales)</label><input id="outcome-reference" maxlength="240">
+<label for="outcome-date">Fecha del hecho (opcional)</label><input id="outcome-date" type="date">
+<button class="button" type="submit">Registrar resultado (no se puede borrar) →</button>
+</form>
+<div id="outcome-list" class="admin-list"><p class="muted">Cargando resultados…</p></div>
 </section>
 <section class="admin-card">
 <h2>Vías de contacto públicas</h2>

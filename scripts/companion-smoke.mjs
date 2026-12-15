@@ -46,6 +46,19 @@ const spanishBody = await spanish.json();
 assert(spanishBody.intent === "shipping", "Spanish shipping intent was not matched");
 assert(spanishBody.actions.every(action => action.href.startsWith("/es/")), "Spanish actions must use localized routes");
 
+const opportunity = await request("I have a paid work opportunity and would like to collaborate.", { ip: "198.51.100.31" });
+assert(opportunity.status === 200, "Opportunity inquiry should return HTTP 200; got " + opportunity.status);
+const opportunityBody = await opportunity.json();
+assert(opportunityBody.intent === "opportunity", "Job or collaboration offer should be classified as opportunity");
+assert(opportunityBody.actions.some(action => action.href === "/#contact"), "Opportunity should expose the verified human contact route");
+
+const privateEvidence = await fetch(BASE + "/admin/api/evidence");
+const privateEvidenceBody = await privateEvidence.text();
+assert(privateEvidence.status === 401 || privateEvidence.status === 403, "Owner evidence must remain private without an admin session; got " + privateEvidence.status + ": " + privateEvidenceBody);
+const privateOutcomes = await fetch(BASE + "/admin/api/outcomes");
+const privateOutcomesBody = await privateOutcomes.text();
+assert(privateOutcomes.status === 401 || privateOutcomes.status === 403, "Outcome learning must remain private without an admin session; got " + privateOutcomes.status + ": " + privateOutcomesBody);
+
 const unknown = await request("What will the weather be tomorrow?", { ip: "198.51.100.22" });
 assert(unknown.status === 200, "Unknown question should degrade gracefully with HTTP 200");
 const unknownBody = await unknown.json();
@@ -79,4 +92,4 @@ for (let i = 0; i < 8; i++) {
 const rateLimited = await request("bitcoin", { ip: limitedIp });
 assert(rateLimited.status === 429, "Ninth request in the rate window must return HTTP 429; got " + rateLimited.status);
 
-console.log("Public route and Companion HTTP smoke tests passed: EN, ES, unknown fallback, origin, content type, JSON, size, message length and rate limit and journal archives.");
+console.log("Public route and Companion HTTP smoke tests passed: EN, ES, unknown fallback, origin, content type, JSON, size, message length, rate limit, opportunity handoff, private owner evidence/outcomes and journal archives.");
