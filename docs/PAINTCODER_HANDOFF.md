@@ -64,3 +64,10 @@ Explore problem-led search content, relevant communities (only where participati
 - About three hours of electricity per day, mostly mobile, limited laptop access and very slow internet. Keep workflows light, resumable and mobile-friendly.
 - Solo developer, zero budget, free tiers only; avoid card-required services and paid AI/ads/connectors.
 - Owner values direct progress, no endless audits, no orphan PRs, deployment/log verification and documentation that lets another AI continue without asking for repeated context.
+
+### Follow-up verification — 2026-12-15
+- Search Console Sitemaps-table read also returned zero rows for the connected property; sitemap submission/indexing is unverified, not proven absent.
+- Latest continuation commits: plan evidence 5ffef3419620c6ea8e98735afdf92e0eb5ae83aa; AGENTS handoff instruction 08e0a7c61a81c9fe587ebaf3dc894dbc2822dacb; this handoff file c5ff6898f2b8e5decdc75ab29b7a91a9fe7bae24.
+- QA run #171 was still in progress; its early syntax, browser JS, deterministic Companion and Wrangler checks passed, but isolated HTTP smoke/build had not yet completed.
+- Cloudflare plan build was running and AGENTS/handoff builds queued at last check. Latest observed 100% deployment remained befdfdfc-62d7-4c53-b9c3-1fab5074b26c, predating these commits. Verify queue completion and latest deployment before declaring this handoff fully deployed.
+
