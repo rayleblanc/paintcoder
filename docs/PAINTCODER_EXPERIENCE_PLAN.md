@@ -1498,3 +1498,11 @@ This is a permissions/connectivity inventory, not a review of private content. N
 - Mobile and desktop page scrapes confirmed route availability and image-source presence. Firecrawl generated screenshots, but the screenshot pixels were not independently inspected in this environment. Do not claim full visual inspection, keyboard/focus acceptance or physical Android acceptance. Structural CSS checks confirm desktop alternating image/text layout, mobile stacked chapter layout, native disclosures and horizontal snap gallery.
 - Five real documentary photographs remain unchanged. The portrait is not in the hero. The six narrative chapters and eight practical-needs cards each have contextual imagery. Five local photos and eight concept assets are represented in the page; the chapter 3 replacement brings documented Leonardo usage to 97 credits.
 - See `docs/CUBA_TRADE_INTERMEDIATION_RESEARCH_2026-12-15.md` for the separate Cuban wholesale/import opportunity research and recommended no-capital employment/service model.
+
+
+## 68. Repeatable production deployment path — 2026-12-15
+- Added `.github/workflows/deploy.yml`. It listens for successful `Paintcoder QA` runs on main and also supports manual `workflow_dispatch`.
+- It deploys the exact QA-tested commit with `npx --yes wrangler@4 deploy`, including the full static asset directory, only when both GitHub settings exist: secret `CLOUDFLARE_API_TOKEN` and repository variable `CLOUDFLARE_ACCOUNT_ID`.
+- The token must be created in Cloudflare with least-privilege Workers deployment permissions and stored directly in GitHub Actions Secrets. Never paste it into chat or commit it.
+- The workflow was added after the current PR merges; GitHub connector writes do not provide a manual workflow-dispatch action in this session. To deploy the already-merged home-image fix once, open GitHub → Actions → Deploy Paintcoder → Run workflow after the two settings are present. Future successful main QA runs will trigger deployment automatically.
+- Until a new Cloudflare deployment is recorded, production still references the old chapter 3 home image (403). Main already contains the corrected URL, and QA run #434 passed.
