@@ -433,9 +433,9 @@ test('mobile navigation cannot expand the viewport and replacement home image is
   const en = readFileSync('index.html', 'utf8');
   const es = readFileSync('es/index.html', 'utf8');
   const css = readFileSync('design-2026.css', 'utf8');
-  for (const [html, phrase] of [[en, 'LONG-TERM GOAL'], [es, 'META A LARGO PLAZO']]) {
-    assert.ok(html.includes(phrase));
+  for (const html of [en, es]) {
     assert.equal((html.match(/cdn\.leonardo\.ai/g) || []).length, 13);
+    assert.match(html, /laptop workspace|espacio de trabajo.*laptop/i);
     assert.ok(!html.includes('1f1f8d13-0de3-6bc0-866d-20e106734625'));
   }
   assert.match(css, /\.site-nav \.nav-links\{display:flex;flex:1 1 100%;width:100%;min-width:0;max-width:100%;flex-wrap:wrap/);
