@@ -1481,3 +1481,10 @@ This is a permissions/connectivity inventory, not a review of private content. N
 - Follow-up UX uses native `details/summary` chapter disclosures (first chapter open, remaining chapters collapsed) and a horizontal swipe gallery on narrow screens. Desktop chapter cards use alternating image/text alignment; mobile cards stack. No scroll-jacking, autoplay or external font dependency.
 - Image URLs and alt text are present in both English and Spanish source. Firecrawl page scrapes list the local and Leonardo image sources on preview and production. Automated scrape output does not prove every image fully rendered or substitute for manual Android visual review. Continue to mark physical device, keyboard/focus and slow-network acceptance as pending until independently verified.
 - Do not introduce orange. Keep the navy, cobalt, teal and acid-lime palette.
+
+
+## 66. Broken Leonardo asset replacement — 2026-12-15
+- Post-deployment HTTP checks confirmed all five local documentary photos returned 200/image/jpeg. Eleven of the twelve tested concept images also returned 200; the original house concept returned 403 AccessDenied.
+- Generated a replacement modest Caribbean home concept with Leonardo Auto Image (8 credits). The new CDN URL was independently checked and returned HTTP 200/image/jpeg with a house image description.
+- Branch `fix-home-illustration-image-2026-12-15` replaces the broken URL in English and Spanish chapter 3 and adds a regression assertion. Total documented Leonardo usage is now 97 credits (65 original + 24 UX additions + 8 replacement).
+- Do not close the image QA item until the post-merge production image URL is checked again.
