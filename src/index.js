@@ -3,7 +3,7 @@ import { generateCompanionAnswer } from './companion-ai.mjs';
 const JSON_HEADERS = { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' };
 const MAX_IMAGE_BYTES = 1800000;
 const SESSION_SECONDS = 12 * 60 * 60;
-const SEASONAL_CAMPAIGN_EXPIRES_AT = Date.parse('2027-01-02T00:00:00-05:00');
+const SEASONAL_CAMPAIGN_EXPIRES_AT = Date.parse('2027-01-01T00:00:00-05:00');
 function json(data, status, extra) { return new Response(JSON.stringify(data), { status: status || 200, headers: Object.assign({}, JSON_HEADERS, extra || {}) }); }
 function html(value) { return String(value == null ? '' : value).replace(/[&<>"']/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]; }); }
 function paragraphs(value) { return String(value || '').split(/\n{2,}/).map(function (p) { return '<p>' + html(p).replace(/\n/g, '<br>') + '</p>'; }).join(''); }
