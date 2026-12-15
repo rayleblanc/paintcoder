@@ -144,6 +144,12 @@ QA, Preview vs Production D1, explicit approval for material production releases
 9. Describe Bvelt as **in production and actively developing/evolving**. It is a separate product for contractors and local service businesses; Paintcoder may link to it as proof of active software work and a path for interested business owners, but never merge the two brands, datasets, customer leads, support records, or purposes. Never claim Bvelt is finished or invent customers, revenue, testimonials, case studies, or outcomes.
 10. Prefer smallest shippable slice; mark completed plan items done to avoid loops.
 
+## 7A. Payment-route clarity handoff
+
+- Public crypto routes are native BTC on the Bitcoin network and USDT on BNB Smart Chain (BEP-20) only. Do not mention USDC as a public receiving option unless the owner confirms a supported address/network and the pages are updated together.
+- Homepage EN/ES payment copy must match those exact routes and link to `/ways-to-help#money-options` or `/es/como-ayudar#money-options`. The detailed wallet cards and irreversible-transfer warning remain on those pages.
+- Wallet display/copy is not proof of payment, balance or on-chain verification.
+
 ## 8. Release notes pointer
 
 Detailed SEO/GEO indexing verification, IndexNow, and production deploy IDs for 2026-12-14 are in `docs/SEO_GEO_INDEXING_STATUS_2026-12-14.md` and the implementation log. Re-check live state before claiming what is deployed.
@@ -156,3 +162,6 @@ Admin first-run setup may still be required on Production (`setup_required`). Ne
 C3 is merged to `main` via PR #11 (squash commit `cd5e8fc42c81c6c66858b901b5951c33c1c2cdf7`) and included in Cloudflare Worker version 97 at 100%. Production settings confirm the `AI` binding and `COMPANION_ENABLED=true`; the existing production D1 contains `pc_setup` for daily counters and cooldowns. The cascade is Groq → Cloudflare Workers AI → Gemini → OpenRouter, with FAQ-first routing, provider caps/cooldowns, at most two attempts per visitor turn, and no-key Cloudflare fallback. No provider API keys were added. First controlled live inference and provider-counter verification remain pending; do not use a Preview URL for POST testing because its D1 may be production.
 
 - PR #16 is merged to `main` as `468147bc7b2d32f03c7411fc3954b49c1ace735a`. Cloudflare Workers Build `503703b0-f530-4c5c-a83e-4a807405d045` completed successfully; Worker version 97 is active at 100%. Version metadata, not the intermediate build summary, is authoritative for binding verification and confirms production D1 `f65c5f13-5bf7-411f-9521-53489b583d71`, `AI`, and `COMPANION_ENABLED=true`. No active Cloudflare issues. GitHub has zero open PRs after the merge.
+
+
+E4 payment clarity slice is prepared on branch `paintcoder-crypto-route-clarity`: homepage copy now matches the two owner-confirmed public wallet routes and points directly to the wallet section. Verify the matching test suite and deployment before treating it as released.
