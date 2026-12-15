@@ -5,6 +5,14 @@ Paintcoder exists to make a personal request for practical support understandabl
 
 Rainer lives in Nueva Gerona, Isla de la Juventud, Cuba. He paints houses to earn money and teaches himself software development, currently from an Android phone. He has described typical access of roughly three hours of electricity per day and internet around 200 kb/s. These are approximate, owner-stated conditions and may change.
 
+## Structural access barriers are part of the story
+
+- Rainer's constraints are not only personal equipment, electricity and connectivity. Country-based restrictions affect access to online work, AI/developer tools, payment providers, account verification, cards, billing and withdrawals.
+- Use precise examples and current official eligibility sources. Upwork explicitly says people located in Cuba and Cuban nationals cannot register/use its platform. Stripe lists Cuba among prohibited/high-risk jurisdictions. Google's published regional availability for Google AI Studio and Gemini API does not include Cuba. These examples do not prove that every Google, Cloudflare, Firebase or AI product is unavailable; check each service and product separately.
+- Rainer may need a VPN to reach some sites or tools, but a VPN does not create legal eligibility or override provider terms. Never advise false location, false identity, borrowed payment credentials or circumvention of sanctions/provider rules.
+- Bvelt's domain was purchased by a cousin, who also helped make an initial Stripe setup possible. The Stripe account is not Rainer's; he has no dashboard/settings access or independent payment visibility. Never describe it as a functioning payment rail he controls.
+- The story should show that Rainer is actively learning, building and seeking work, while the digital infrastructure needed to turn that effort into paid work is unevenly available from Cuba.
+
 ## What support is for
 1. **Laptop** — the main work computer needed to develop and manage projects more effectively than a phone allows.
 2. **Portable power station (EcoFlow-type or suitable equivalent)** — to keep equipment and communication usable during power cuts.

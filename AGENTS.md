@@ -21,8 +21,17 @@ It is **not** a charity, a painting-services storefront, a painting/coding cours
 - Primary acquisition hypothesis: people in the US and Canada who already help individuals; Europe (especially Spain) secondary. Cuban supporters remain welcome.
 - English primary; Spanish complete equivalent.
 - Direct, dignified, specific. No pity, guilt, sensationalism or false urgency.
-- Facts only: age 36, Cuba, paints houses, teaches himself software (often from Android). Electricity/internet limits only if still accurate. No invented hardship, charity status, tax deductibility, donor counts or testimonials.
+- Facts only: age 36, Cuba, paints houses, teaches himself software from an Android phone, and currently has no computer available for development. Electricity/internet limits only if still accurate. Country-based access barriers are real but must be described precisely. No invented hardship, charity status, tax deductibility, donor counts or testimonials.
 - Location is Nueva Gerona, Isla de la Juventud, Cuba — never invent another country.
+
+## 2A. Cuba-specific digital access barriers — owner-confirmed
+
+- Rainer's obstacles include more than equipment, electricity and slow internet. Country-based restrictions can affect access to work platforms, payment gateways, AI/developer tools, online stores, account verification, cards, billing and withdrawals.
+- Verified examples: Upwork excludes people located in Cuba and Cuban nationals; Stripe lists Cuba among prohibited/high-risk jurisdictions; Google's published regional list for Google AI Studio/Gemini API does not include Cuba. Google also notes that some business services are restricted in Cuba. These examples do not mean every Cloudflare, Firebase, Google or AI product is unavailable; verify each exact service and use case.
+- VPN may help reach a website but does not create eligibility or override provider terms, sanctions, KYC, payment, billing or payout rules. Never recommend false location, borrowed identity or using another person's payment credentials to bypass restrictions.
+- Bvelt's domain was paid for by a cousin, who also made an initial Stripe setup possible. That Stripe account is not Rainer's; he has no dashboard/settings access or independent payment visibility. Never describe it as a payment system he controls.
+- The narrative must show agency: Rainer is actively learning and building; the missing piece is fair, compliant access to the infrastructure that lets him find work, use tools and receive payment.
+- Sources and detailed copy rules: `docs/PAINTCODER_HANDOFF.md` section 40 and `docs/PAINTCODER_EXPERIENCE_PLAN.md` section 31.
 
 ## 3. Needs and support routes
 

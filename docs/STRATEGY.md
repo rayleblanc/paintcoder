@@ -153,3 +153,11 @@ See docs/SEO_GEO_DONOR_RESEARCH.md for research, audience hypotheses, donor ques
 - State clearly that BTC uses the Bitcoin network and USDT uses BNB Smart Chain BEP-20 only. Warn against sending the wrong asset/network; crypto transfers are generally irreversible.
 - Do not describe the USDT address as TRC-20, ERC-20 or multi-network. Do not imply that the address has been independently verified or that a transfer has arrived.
 - For first-time transfers, suggest donors verify the address and consider a small test transfer. Do not publish private keys, seed phrases or home address.
+
+
+## 2026-12-15 — Cuba-specific digital access barriers
+- Structural access restrictions are part of the core Paintcoder story, not an excuse or a claim of inactivity. Rainer is actively learning and building software, but job platforms, payment gateways, AI/developer tools, account verification, cards, billing and withdrawals may be restricted by country or unreliable without a VPN.
+- Verified examples: Upwork says people located in Cuba and Cuban nationals cannot register or use its platform; Stripe lists Cuba among prohibited/high-risk jurisdictions; Google's official regional availability list for AI Studio/Gemini API excludes Cuba. Google also notes that some business services are restricted in Cuba. Do not generalize these restrictions to every product from the same provider; verify each service separately.
+- A VPN may solve a network/IP access issue but does not change eligibility, sanctions, payment processor terms, identity or withdrawal requirements. Never advise evasion or false location/identity.
+- Bvelt domain funding and initial Stripe setup were enabled by a cousin. The Stripe account is not Rainer's; he cannot access its dashboard/settings or independently see whether payments arrive. It is not an independent payment solution.
+- Positioning: Rainer is not asking someone to do the work for him. He is trying to obtain the basic conditions and lawful infrastructure to turn his own work into sustainable income.

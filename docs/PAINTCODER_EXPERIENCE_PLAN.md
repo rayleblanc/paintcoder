@@ -1007,3 +1007,41 @@ This research changes the opportunity ranking but does not create any partnershi
 - Rotate distinct editorial angles across practical essentials (including food, clothing and shoes), house painting, software learning, remote-work opportunities, useful advice/introductions, connectivity, electricity, equipment, home and long-term stability. Use English-first copy with Spanish parity where useful.
 - Keep the site and every post factual: personal initiative, not a registered charity; no fabricated supporters, donations, prices, outcomes, urgency or professional seniority. Do not make every item a cash appeal. Respect group rules, platform policies, privacy and owner review boundaries.
 - Before increasing volume or opening more channels, review reach, outbound clicks, saves, meaningful replies, qualified opportunities and confirmed support. Do not optimize for impressions or follower count alone. Review the Pinterest account's mismatched profile website (tutieasy.com) before scaling; do not change it without owner approval.
+
+
+## 31. Country-based digital access barriers and independent payment control — 2026-12-15
+
+### Strategic decision
+Paintcoder's story must explain that the owner's difficulty is not simply a lack of equipment or effort. Living in Cuba can restrict access to the digital infrastructure required to find work, use developer/AI tools, create verified accounts, pay for services and receive money. The page must describe this as a structural constraint without turning it into political theatre or a pity appeal.
+
+### Verified examples and wording discipline
+- Upwork's current eligibility page explicitly excludes people located in Cuba and Cuban nationals from registering or using the platform.
+- Stripe's current restricted-jurisdiction page lists Cuba among prohibited/high-risk jurisdictions.
+- Google's official availability list for Google AI Studio and the Gemini API does not include Cuba; Google separately says some business services are restricted in Cuba while personal services can differ.
+- Do not infer that every product from Cloudflare, Google, Firebase or every AI company is blocked. Restrictions vary by product, account, service, billing method and provider. Verify the exact product before making a public claim.
+- A VPN may make a site reachable or change the apparent IP location; it does not grant legal eligibility, residency, KYC, card, billing or withdrawal capability. Never advise false location, borrowed identity or account sharing to bypass rules.
+
+### Owner-confirmed Bvelt payment context
+- A cousin paid for Bvelt's domain and helped make an initial Stripe setup possible.
+- The Stripe account is not Rainer's; he has no access to its dashboard/settings or payment records and cannot independently confirm whether a customer has paid.
+- This is evidence of the need for a compliant, independently controlled payment path, not evidence of a working Stripe account or accessible funds.
+
+### Narrative implementation
+- Add a sixth chapter to the bilingual homepage, after the chapter about what Paintcoder is for.
+- Explain the chain of friction: work-platform eligibility → account verification → tools and connectivity → billing/cards → payout. These are separate hurdles, not one generic “internet problem”.
+- State clearly that Rainer continues learning, building Bvelt and seeking work; he is asking for the conditions and lawful infrastructure to make that effort usable, not asking others to do the work for him.
+- Keep the cousin's role factual and respectful. Do not publish account credentials, identifiers, private family details or any unsupported payment status.
+- Add matching Companion knowledge, public `llms.txt`, editorial standards, media kit and this handoff. English and Spanish must be equivalent.
+
+### Evidence sources
+- Upwork eligibility: https://support.upwork.com/hc/en-us/articles/211067778-Who-s-eligible-to-join-and-use-Upwork
+- Stripe restricted jurisdictions: https://stripe.com/legal/restricted-businesses
+- Google AI Studio / Gemini API regions: https://ai.google.dev/gemini-api/docs/available-regions
+- Google Workspace regional service restrictions: https://knowledge.workspace.google.com/admin/support/troubleshooting/countries-or-regions-where-google-workspace-is-available
+
+### Closure criteria
+- [ ] Bilingual story includes country-based platform/payment barriers and the Bvelt/Stripe limitation accurately.
+- [ ] Companion recognizes VPN, Upwork, Stripe and access questions in both languages without recommending circumvention.
+- [ ] Media kit, `llms.txt`, editorial mission and handoff carry the same facts.
+- [ ] QA passes; production canonical English/Spanish pages and Companion are checked after deployment.
+- [ ] No stale copy implies Rainer controls Stripe or has a payment dashboard.
