@@ -290,7 +290,8 @@ test('bilingual story chapters are scannable, illustrated and preserve the five 
     const hs = html.indexOf('<header class="help-hero">');
     const he = html.indexOf('</header>', hs);
     const hero = html.slice(hs, he);
-    assert.ok(!hero.includes('/assets/photos/') && !hero.includes('cdn.leonardo.ai'));
+    assert.ok(hero.includes('/assets/photos/03-paint-shirt.jpg'));
+    assert.match(hero, /Portrait of Rainer alone|Retrato de Rainer solo/i);
     for (const photo of ['01-stone-floor.jpg','02-interior-scaffold.jpg','03-paint-shirt.jpg','04-roof-by-the-water.jpg','05-phone.jpg']) {
       assert.ok(html.includes('/assets/photos/' + photo));
     }
@@ -401,7 +402,7 @@ test('Leonardo concept imagery illustrates all eight needs and all six story cha
   for (const html of [en, es]) {
     assert.equal(html.split('class="need-visual"').length - 1, 8);
     assert.equal(html.split('class="story-chapter-visual"').length - 1, 6);
-    assert.equal(html.split('class="life-card').length - 1, 5);
+    assert.equal(html.split('class="life-card').length - 1, 4);
     const generated = html.split('<img').slice(1).map(tag => tag.slice(0, tag.indexOf('>'))).filter(tag => tag.includes('cdn.leonardo.ai'));
     assert.equal(generated.length, 13);
     for (const image of generated) assert.ok(image.toLowerCase().includes('illustrative') || image.toLowerCase().includes('ilustrativa') || image.toLowerCase().includes('ilustrativo'));
