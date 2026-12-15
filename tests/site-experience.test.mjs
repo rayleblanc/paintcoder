@@ -128,7 +128,10 @@ test('journal archive routes use native static-asset HTML handling without Worke
   assert.ok(!first.includes('/es/novedades*'));
   assert.ok(!worker.includes("url.pathname === '/wall'"));
   assert.ok(!worker.includes("url.pathname === '/es/novedades'"));
-  assert.ok(worker.includes('return env.ASSETS.fetch(request);'));
+  assert.ok(worker.includes('var assetResponse = await env.ASSETS.fetch(request);'));
+  assert.ok(worker.includes("assetContentType.includes('text/html')"));
+  assert.ok(worker.includes("assetHeaders.set('Cache-Control', 'no-store, no-cache, must-revalidate, max-age=0')"));
+  assert.ok(worker.includes("assetHeaders.set('Cloudflare-CDN-Cache-Control', 'no-store')"));
   assert.match(readFileSync('wall.html', 'utf8'), /Updates from the journey/);
   assert.match(readFileSync('es/novedades.html', 'utf8'), /Novedades de mi camino/);
   const icon = readFileSync('assets/favicon.svg', 'utf8');
