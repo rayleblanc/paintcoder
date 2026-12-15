@@ -376,3 +376,15 @@ It must not invent a model/specification, price, quote, budget, shipping route, 
 
 Keep answers concise and visitor-led: understand the actual question, give the most useful verified information, then offer one relevant next step. Keep the financial-support route easy to reach without forcing every visitor into it. Use the existing private intake and bilingual knowledge source; do not create a second inbox, public comment feature, persistent visitor profile or unsolicited follow-up.
 
+
+
+## 15. Production release checkpoint — 2026-12-15
+
+- Same-origin request fix merged in main commit `21bfb08699fe4b317d4a149a48e8d4f6615f6d5f`.
+- `sameOrigin()` accepts a matching Origin; when Origin is absent it checks Referer origin; if both are absent it accepts only `Sec-Fetch-Site: same-origin`. Cross-origin requests remain rejected.
+- GitHub Paintcoder QA #253 and IndexNow #37 passed. Cloudflare build `38b5ae17-516b-4a80-b125-ffc796d1b46b` succeeded; Worker version `beb5ae56-5eff-477b-b38c-a5a11b0245a2` is assigned 100% traffic.
+- Production public EN/ES pages and `/llms.txt` were fetched after deployment. This verifies public page availability and copy, not Companion inference.
+- **Still unverified:** one controlled free-text production request after the fix, provider identity/counter confirmation for Groq and Gemini, and physical Android/mobile keyboard interaction. Owner confirms Groq/Gemini secret values are entered, but secret values were not read and their validity is not established.
+- The previous 403 browser test occurred before provider selection. Do not use it as evidence that provider keys are invalid.
+- Do not POST to Worker Preview URLs because Preview may bind to production D1. Any production test must be intentional and limited; it writes normal rate-limit and provider-counter state. Prefer an isolated local D1 test in CI or a clearly labeled controlled production test. Under the zero-budget rule, do not invoke metered browser automation merely to manufacture a smoke test.
+- No Companion reimplementation is required: the remaining work is operational verification only. Keep the static deterministic FAQ fallback and kill switch intact.
