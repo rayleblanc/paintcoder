@@ -190,7 +190,7 @@ test('bilingual story explains Cuba-specific work, store and developer access ba
   const en = readFileSync('index.html', 'utf8');
   const es = readFileSync('es/index.html', 'utf8');
   assert.match(en, /id="story-chapter-6"/);
-  assert.match(en, /online stores, AI\/developer services/);
+  assert.match(en, /online stores and AI\/developer services/);
   assert.match(en, /Cloudflare and Firebase/);
   assert.match(en, /The Stripe account is not mine/);
   assert.match(es, /id="historia-chapter-6"/);
