@@ -513,3 +513,8 @@ The Companion must explain Rainer's real-world availability accurately and natur
 - Suggested English wording: “You can write to Rainer directly. He may not be able to check messages continuously because electricity, internet access and mobile data can be unreliable where he lives in Cuba. He’ll get back to you as soon as conditions allow.”
 - Suggested Spanish wording: “Puedes escribirle directamente a Rainer. No siempre puede revisar los mensajes de inmediato porque la electricidad, la conexión a Internet y los datos móviles pueden fallar o no estar disponibles. Te responderá en cuanto las condiciones se lo permitan.”
 - These are approved examples, not mandatory scripts. The Companion should avoid sounding repetitive and should not insert this explanation into unrelated answers.
+
+
+### Direct contact channels confirmed in Companion — 2026-12-15
+
+PR #52 (`4af2c4b9cd5b33944f5ad51701c92fdbe1514fff`) adds explicit references to the verified public contact routes in the English/Spanish knowledge, offline browser fallback and AI system guidance: Telegram, email and the private Forminit form. The contact action routes visitors to the public contact section, where the available channels are displayed; the chat does not copy raw contact values. QA passed and Cloudflare Worker v194 is live at 100% traffic. This complements, but does not replace, the C6–C10 work that remains open.
