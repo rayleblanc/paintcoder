@@ -779,3 +779,13 @@ The public holiday note remains live through 2026-12-31 and automatically disapp
 - The owner approved the current Canva H3 Max video task and its use. The Canva preview still requires sign-in in the inspection environment, so do not claim visual QA, embed it, or publish it until a reviewable render and public media URL/export are available. No replacement generation without fresh approval.
 - Physical Android visual, keyboard and slow-connection acceptance remains unverified.
 - The English and Spanish contact sections now explain that power cuts, intermittent internet and limited mobile data may delay message checks; Rainer will reply as soon as conditions allow. This matches the existing bilingual Companion answer without promising an immediate response.
+
+
+## 59. PR #79 production closeout — 2026-12-15
+
+- PR #79 is merged to main at 7066ce74fe2532e3c1956c5233d6e73a7ff54097.
+- QA run 49667318118 passed 68/68 tests; D1 migrations, Companion HTTP smoke tests and Wrangler static-asset dry-run passed. IndexNow run 49667318032 succeeded.
+- Cloudflare build ada1a737-0309-4a5e-ba88-dbd11d5b1a19 completed successfully. Deployment 306632a6-71b9-4701-a326-66d35a2f62e5 serves Worker version e9ab4ef9-cc5f-42c2-92c0-3fd51a0fa7ef at 100%.
+- Production checks fetched EN/ES homepages and help pages without errors. Spanish navigation, Android-first panels and the bilingual response-delay explanation are present in the deployed HTML.
+- No new image/video generation was used for the page changes. Existing Canva H3 Max video is approved by the owner, but it is not embedded/published yet because the actual render cannot be visually inspected without Canva sign-in and no public media export URL has been confirmed.
+- Remaining external acceptance: real Android visual/keyboard/slow-network review and an independent visitor form submission.
