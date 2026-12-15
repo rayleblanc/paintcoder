@@ -4,7 +4,7 @@
 
 Paintcoder is a **personal support page and visual diary**, not a course business, painting-services storefront, or vibecoding portfolio. Its purpose is to explain Rainer's real situation in Nueva Gerona, Isla de la Juventud, Cuba; make practical needs visible; invite direct conversation; and document genuine progress and the use of support.
 
-The editorial approach is **A + B: visual diary + documentary editorial**. Photographs and first-person stories should make the person and circumstances understandable. The site must be emotionally clear without inventing hardship, overstating outcomes, or using manipulative claims.
+The editorial approach combines a **real personal story, documentary evidence and persuasive creative**. The page should make a voluntary act of helping feel positive and meaningful by speaking to empathy, values, purpose, personal satisfaction, pride, agency, reciprocity and recognition. Supporters may have mixed motives; we do not judge them. Persuasion must remain truthful and voluntary, never deceptive or coercive.
 
 Public site: https://paintcoder.raybg.workers.dev
 
@@ -30,7 +30,7 @@ Improve Rainer's real living and working conditions in Nueva Gerona through prac
 4. Transport (electric bicycle), phone/headphones and everyday essentials: food, clothing and shoes.
 5. Flexible support only through a verified payment route.
 
-See `AGENTS.md` and `docs/STRATEGY.md` for full plan and evidence.
+See `AGENTS.md`, `docs/PAINTCODER_EXPERIENCE_PLAN.md` and `docs/SEO_GEO_DONOR_RESEARCH.md` for the canonical strategy and evidence. `docs/STRATEGY.md` is retained as a historical summary and is not the source of truth.
 
 ## Experience direction
 
@@ -50,11 +50,21 @@ Phased implementation plan, API budget rules and secret names: [`docs/PAINTCODER
 Open `/admin/`: enter the private one-time setup key on first use and create a password of at least 24 characters; write English and Spanish stories; select up to four real photos; publish or save draft; moderate comments; configure WhatsApp, Telegram and email. Normal publishing needs no GitHub token or manual repository edit.
 
 ## Content and photo rules
-- Use owner-supplied authentic photographs only. Never generate or source stock imagery to depict Rainer, his home, work, living conditions, gifts or supporters.
+- Use real owner-supplied/approved photographs for documentary proof of Rainer, his home/work, real supporters, gifts or outcomes. His photo is not required in every social post. For ordinary campaigns, use AI-generated conceptual images, original illustrations, typography-led graphics, licensed stock and faceless B-roll. Never present illustrative scenes as real events, donations, supporters, purchases or outcomes.
 - Every photo needs accurate alt text, a short caption describing what is visibly shown, and a first-person story only when the owner supplied enough context.
 - Never infer date, location, identity, hardship, purchase, recipient or event from an image alone. Ask for missing context.
 - Mobile layout: one column for need cards and story cards; consistent image ratios; even spacing.
 - English primary; Spanish must contain equivalent information and calls to action.
+
+
+## Human motivation and AI-led creative
+
+- Make helping feel like a positive, voluntary action: someone can make another person's day better, contribute to a real step forward, act on their values, feel useful, or take pride in making a difference.
+- Understand that motives may include empathy, personal satisfaction, moral identity, reciprocity/karma, pride, ego, status, recognition, belonging or mixed reasons. The donor's private motive does not need to be pure if the action is informed, voluntary and genuinely useful.
+- Use confident storytelling and memorable creative. Never deceive, shame, coerce, fabricate urgency/social proof/impact, or target individual vulnerabilities.
+- The objective is larger than donations: practical support, essentials, equipment, contacts, mentorship, paid work, clients, collaborations, grants where eligible, and a future independent business all matter. A million-dollar future may remain an open-ended aspiration, not a forecast or guarantee.
+- AI should handle most routine strategy, research, copy, bilingual adaptation, images, video, captions, alt text, repurposing and ordinary publishing on authorized connected channels. The owner handles only unavoidable manual steps and material personal decisions.
+- Current authorized organic destinations: Instagram @paint_coder, Facebook Page “Things I Think”, Pinterest board “Paintcoder — Practical Help in Cuba”. Threads remains pending connection and verification. No paid spending or unsolicited outreach without specific approval.
 
 ## Data and privacy
 - Production D1: `paintcoder-content`; Preview D1: `paintcoder-content-preview`.
