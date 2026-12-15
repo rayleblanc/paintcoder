@@ -1224,8 +1224,8 @@ A short-lived homepage message may surface a genuinely time-bound personal need 
 
 ## 37. Current device access and completed media — 2026-12-15
 
-- Owner correction: an HP laptop is available, but only during electricity windows. Android remains the primary device. Replace older phone-only/no-computer statements on active surfaces; preserve historical notes only when clearly dated and superseded.
-- The practical constraint is not absence of a computer but limited usable hours due to power availability and connectivity. Prioritize reliable power, compatible charging/solar and internet. Confirm HP model/specifications before proposing a replacement or upgrade.
+- Owner correction (2026-12-15): Rainer currently owns no laptop or desktop computer. A laptop used briefly was borrowed for about one week and has been returned. He works primarily from an Android phone. A suitable computer is a primary need; backup power, compatible solar charging and connectivity are complementary.
+- The practical constraint includes the absence of a computer as well as limited electricity and connectivity. Prioritize a suitable laptop or desktop, then compatible backup power (EcoFlow or alternative), solar charging and internet. RAM, SSD/HDD, monitor and peripherals may help after checking compatibility with a workable system. Do not state that a computer or power station is already owned.
 - HeyGen Video 2 (`b092fb9f986a4b0899ab619ef4fc791a`) completed: 15 seconds, vertical 9:16, 768p, no narration or on-screen text. It remains unpublished. The connector did not expose the remaining Free allowance after generation; no exact balance is known and no paid credits or upgrade are permitted.
 - Do not publish this asset directly from the HeyGen animated-short workflow. Do not claim publication without verified post IDs/URLs from a permitted distribution path.
 
@@ -1270,3 +1270,15 @@ A short-lived homepage message may surface a genuinely time-bound personal need 
 - HeyGen Video 2 (`b092fb9f986a4b0899ab619ef4fc791a`) remains completed but unpublished. The HeyGen animated-short workflow explicitly forbids publishing that asset; do not bypass the restriction through another publisher. Video 1 remains the last confirmed HeyGen-related video publication across Instagram, Facebook and YouTube.
 - The seasonal holiday section remains temporary through December 31, 2026 and is configured for automatic removal at the start of January 1, 2027 Cuba local time. Do not extend it without fresh approval.
 - This closes the bilingual/SEO first-visitor code correction only. Companion C6–C10, GA4 web analytics (no Measurement ID is configured), independent visitor submission test and mobile-device visual acceptance remain open. Do not claim owner handoff queue, visitor follow-up opt-in, opportunity digest or outcome analytics are live.
+
+
+## 58. Owner correction and 2026 first-visitor visual direction — 2026-12-15
+
+- Current device truth: no laptop or desktop computer is owned. The laptop used for about one week was borrowed and returned. The Android phone is the only current primary work device. Remove the previous false laptop-ownership claim from all current pages, docs, prompts and memory-derived responses.
+- The main computer request is a suitable complete laptop or desktop. A compatible power station (EcoFlow or alternative), solar charging and connectivity are complementary: with about three hours of grid electricity on a typical day, the computer needs a workable power plan to be useful beyond that window.
+- RAM, SSD/HDD, monitor, keyboard, mouse, cables and other components can be accepted as partial help only after compatibility with a suitable complete system is checked. Never imply that the owner already has a computer waiting for upgrades. Do not claim an EcoFlow/power station is already owned without explicit confirmation.
+- Visual refresh: replace the beige/grey editorial/funeral impression with a bright, warm, contemporary light theme. Use warm white, crisp white cards, coral for action, teal/blue for trust and restrained amber for highlights. Avoid dark-only surfaces, low-contrast muted text and dated serif-heavy presentation.
+- Story UX: remove the oversized two-column title-vs-paragraph arrangement. Use short, readable chapter cards with genuine owner photographs alongside relevant explanations, concise paragraphs, visible chapter navigation and responsive one-column layout below tablet/desktop-mode widths. Do not create giant paragraphs or leave half the mobile screen empty.
+- Holiday card: allow content-driven height, flexible columns, word wrapping and a one-column layout below 980px; never clip copy or actions.
+- AI imagery may be used as clearly labelled conceptual illustration only. Never fabricate documentary evidence, equipment ownership, a donation or a real event. Prefer genuine owner photographs for actual work history.
+- Preserve low-bandwidth constraints: no external fonts, no paid image service, lazy-load non-hero photos, and keep responsive CSS local.
