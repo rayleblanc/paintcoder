@@ -628,3 +628,27 @@ This is the latest owner-approved direction. It supersedes earlier handoff wordi
 - Authorized organic destinations: Instagram @paint_coder, Facebook Page “Things I Think”, Pinterest board “Paintcoder — Practical Help in Cuba”. Threads remains pending connection and verification. No paid ads/AI/subscriptions/spend without approval. No unsolicited personal DMs, mass outreach, applications or organization pitches without specific approval.
 - Diversify routes: social, SEO/GEO, creators/editors, communities, international and professional networks, equipment programmes, work, clients, collaborations and business development. Verify eligibility and logistics; no single channel is a dependency.
 - Future agents must read AGENTS.md and docs/PAINTCODER_EXPERIENCE_PLAN.md as the primary strategic source. Produce finished assets and carry them through publication when authorized tools permit; verify actual post IDs/URLs and record outcomes. Do not ask the owner to repeat documented facts.
+
+
+## 49. Personal intelligence, visitor continuity and owner escalation — 2026-12-15
+
+The owner has explicitly requested a much more capable Paintcoder agent: it should understand his documented life and goals deeply, proactively find ways forward, accompany site visitors during and after their visit when they choose, and notify him when a human answer or decision is needed.
+
+### Required operating model
+- **Owner knowledge:** combine direct owner updates, canonical Paintcoder/Bvelt project facts when relevant, approved notes and authorized connected sources. Track provenance, confidence, freshness, temporary vs durable facts and corrections. Do not claim perfect knowledge or fill gaps by guessing.
+- **Profile/message review:** inspect public profiles, posts, analytics and private inboxes only when the exact account is connected, the provider exposes the needed read scope and the owner has authorized it. A social connector/profile connection does not imply private-message access. Do not scrape or bypass access controls.
+- **Opportunity discovery:** research practical support, everyday goods, equipment, power, connectivity, transport, mentorship, introductions, paid work, clients, collaborations, eligible programmes and small-business routes. Apply Cuba eligibility, logistics, cost and no-card constraints. Label evidence and recommend one concrete next action.
+- **Visitor accompaniment:** understand intent and page context; answer in the visitor's language; offer a relevant next step. Do not trap visitors or optimize time-on-page at the expense of trust. Post-visit follow-up requires explicit opt-in, stated purpose/frequency, a supported channel and unsubscribe/stop.
+- **Human escalation:** offers, meaningful opportunities, personal questions, unresolved facts, sensitive issues and owner-specific decisions should create a concise private handoff. Include only information the visitor intentionally provided for contact. Notify the owner through a verified channel and provide a suggested response.
+- **Reply workflow:** the agent can draft replies based on approved facts. It must disclose its AI identity and never impersonate Rainer or claim that he has read/replied. Personal replies, negotiations, commitments and sensitive disclosures remain owner-controlled.
+
+### Existing capability assessment
+- Forminit Paintcoder Contact is the first system to inspect for private inquiries and owner notifications; prior handoff records show owner notification delivery succeeded for a QA submission, but there is no verified automated workflow or visitor auto-reply. Do not claim a production escalation loop exists.
+- Resend is connected, but an owner notification destination, message template and end-to-end delivery must be verified before relying on it for Companion alerts.
+- Gmail or other connected channels may be considered only after exact account/scope authorization and a test. Do not assume a connector can send messages to arbitrary personal channels.
+- Until a verified owner notification route exists, show the visitor the existing private contact option and do not promise that Rainer has been notified.
+
+### Implementation authority and sequence
+The owner has approved adding this strategic direction to the canonical plan. Implement it through Companion phases C6–C10 in `docs/PAINTCODER_COMPANION_SPEC.md`: C6 owner knowledge/provenance; C7 owner handoff/notification; C8 consent-based visitor continuity; C9 proactive opportunity intelligence; C10 privacy-safe outcome learning. Do not rebuild C0–C5 or claim C6–C10 are implemented merely because they are documented.
+
+Maintain separate owner and visitor data, source/consent/retention records, no hidden fingerprinting, no sensitive-trait profiling, no unnecessary raw-message retention, no raw PII in logs, bilingual parity, static fallback, provider budgets and zero-cost defaults. No unsolicited follow-up, third-party outreach, applications, purchases, spending or consequential commitments without the relevant explicit authorization.
