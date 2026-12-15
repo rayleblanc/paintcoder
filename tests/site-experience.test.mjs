@@ -244,4 +244,5 @@ test('temporary holiday support note is bilingual and Worker removes it after th
   assert.match(worker, /SEASONAL_CAMPAIGN_EXPIRES_AT = Date\.parse\('2027-01-01T00:00:00-05:00'\)/);
   assert.match(worker, /Date\.now\(\) >= SEASONAL_CAMPAIGN_EXPIRES_AT/);
   assert.match(worker, /data-seasonal-campaign=/);
+  assert.match(worker, /assetBody\\.replace\\(\\/<section\\\\b/);
 });
