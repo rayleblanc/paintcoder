@@ -1348,3 +1348,40 @@ Sources checked 2026-12-15:
 - Threads and LinkedIn are not connected. Publish only to verified connected destinations.
 
 The next work should be limited to the gates above. Do not reopen the completed visual redesign or Companion C0–C2 without a reproducible defect. If no safe, no-cost production inference path or independent visitor is available, keep those items explicitly pending and continue with maintenance rather than fabricating closure.
+
+
+## 59. Verified release, essentials and remaining acceptance gates — 2026-12-15 20:14 UTC
+
+This checkpoint supersedes earlier deployment and observability statements, including the PR #62 bot comment that still showed "Building" at 20:01 UTC. Cloudflare's deployment API was read again after that comment.
+
+### Verified main and production
+- PR #61 and PR #62 are merged. Main is at `e4c03e913988c5add3a67189cf897494b0873290`; there are zero open PRs.
+- Main QA run #410 (`49634353970`) passed. The complete job log shows 56 tests passed, 0 failed, 0 skipped; Worker and browser JavaScript syntax, all four local D1 migrations, local Companion HTTP smoke tests, Wrangler configuration and no-deploy build passed.
+- Non-blocking toolchain warnings remain: Node's `punycode` deprecation, `node-domexception` package deprecation and GitHub Actions warning that checkout@v4/setup-node@v4 still target Node 20. They did not fail QA; schedule dependency/action maintenance separately rather than changing versions without testing.
+- Latest Cloudflare production deployment is `0ceeacad-49ec-433d-85d9-5c13eb958f08`, created 2026-12-15 20:02:33 UTC, assigning Worker version `5369f04b-a04c-4cf5-a15f-388a3bff03dc` (version 214) 100% traffic. This is the post-PR #62 deployment; the earlier 20:01 bot status was stale.
+- Cloudflare Observability for 2026-12-14 20:00 through 2026-12-15 20:00 UTC returned 1,740 Paintcoder events, zero active detected issues and zero HTTP 5xx. Status distribution: 200=530, 307=1,181, 404=10, 401=6, 403=4, 304=3, 301=2 and status 0=4.
+- The sampled 404 events are requests for unsupported `/v1/models` and `OPTIONS /v1/chat/completions` endpoints from automated/keyless compatibility probes, including old preview versions; they are not broken primary page routes. Sampled 401s are unauthenticated requests to private owner APIs; sampled 403s include Companion API requests without an allowed Origin. These are expected rejection paths, not server failures. Recheck if they become real visitor reports.
+- Forminit Paintcoder Contact (`ujh1gi1e8xa`) remains active, public, V1. Its last-7-day health check has zero forms with errors or warnings; the notification log records successful email delivery for the existing QA submission. There is still only one ChatGPT-referred QA/self-test submission, not an independently verified visitor or supporter.
+
+### Personal needs that must remain visible and accurately framed
+- The English and Spanish homepages already carry the temporary Christmas/New Year's note through 2026-12-31. It explains the current lack of suitable clothes/shoes and asks for modest Christmas Eve and New Year's Eve meals; it uses the local roast-pork/yuca/congrí context without presenting a fried egg as a tragedy. The Worker removes the marked note from rendered homepage HTML from 2027-01-01 00:00 Cuba time. Do not extend or reuse it without fresh approval.
+- Clothing and footwear are also listed on the bilingual Ways to Help pages. Exact garment type, clothing size and shoe size are not currently documented. Do not invent sizes, place an order or promise a particular item; confirm fit/specification, seller, stock, payment and Nueva Gerona delivery first.
+- The home/family independence goal is already integrated in English/Spanish homepages, Companion knowledge, `llms.txt`, README, AGENTS and this plan. The US$7,000–10,000 local estimate (up to around US$20,000 for an especially good property) remains owner-reported context, not a verified island-wide market average or a current fundraising target. Do not imply one supporter is expected to buy the home.
+- Current equipment truth remains: no laptop or desktop is owned; Android is the primary work device. A complete computer is the primary work-enabling need; backup power, solar charging and connectivity are complementary. No EcoFlow ownership is confirmed.
+- No local purchase, mobile recharge, gift-card order or shipping arrangement has been made on the owner's behalf. Verify item, total price, payment recipient, stock and delivery before any purchase.
+
+### Visual acceptance
+- The bright, warm 2026 visual refresh and responsive story/holiday layouts are merged in PR #60. The CSS collapses story layouts at 980px and the holiday note at 760px; it uses local assets and no external fonts. Automated tests protect bilingual chapter imagery, responsive rules, seasonal content wrapping/expiry and bilingual help content.
+- CI and source checks are not a substitute for a real Android visual, keyboard/focus, desktop-mode viewport and slow-connection acceptance. This physical-device acceptance remains open; do not claim it was performed.
+
+### Remaining gates — do not mark complete without evidence
+1. C3: obtain one controlled, no-cost production-origin Companion inference with provider label/counter evidence. Do not use paid/metered credits or mistake test fallback exceptions for a successful live inference.
+2. C4: implement privacy-safe aggregate measurement without paid services; no GA4 Measurement ID is configured and the connected GA4 read returned no data. Search Console for the canonical Paintcoder property returned zero rows for the last 28 days and no sitemap rows for the last 30 days; this does not prove the site is unindexed. Verify sitemap submission and URL indexing separately.
+3. Perform real Android visual/keyboard/slow-network acceptance and a bounded soft-launch observation.
+4. Obtain one genuine independent visitor submission through the existing Forminit form; never manufacture a submission.
+5. C9 automated external opportunity research/digest remains future work; current bilingual intake/triage is shipped.
+6. Threads and LinkedIn remain unconnected. Do not claim publication there.
+7. A Metricool cross-post for "The plan is simple: keep building with the resources actually available" (post 469947948) succeeded on Facebook, Pinterest and TikTok but failed on Instagram with "Media container not created by unknown cause". A separate Instagram-only retry (post 470095141) was queued for 2026-12-15 16:20 Atlantic/Bermuda; its final status must be checked before calling it published.
+8. The flexible publishing automation is enabled as a weekly safety net, with no prior run history at this checkpoint; next check is 2026-12-16 19:00 America/Havana. It is not a fixed publishing timetable or quota. Publish useful verified content ad hoc when ready, never merely to meet a quota.
+
+Keep the project in bounded maintenance. Do not reopen the visual redesign, create parallel roadmaps, add paid services, or mark external acceptance gates complete from code/CI evidence alone.
