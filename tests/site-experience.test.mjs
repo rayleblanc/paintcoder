@@ -48,3 +48,15 @@ for (const page of pages) {
     assert.equal((html.match(/class="need-impact"><strong>/g) || []).length, 8);
   });
 }
+
+for (const page of pages) {
+  test(`${page.language} homepage presents Bvelt as a separate product in production`, () => {
+    const html = readFileSync(page.path, 'utf8');
+    assert.match(html, /id="bvelt"/);
+    assert.match(html, /href="https:\/\/bvelt\.app\//);
+    assert.match(html, /target="_blank" rel="noopener noreferrer"/);
+    assert.match(html, page.language === 'es' ? /EN PRODUCCIÓN/ : /IN PRODUCTION/);
+    assert.match(html, page.language === 'es' ? /producto independiente de Paintcoder/ : /separate product from Paintcoder/);
+    assert.match(html, page.language === 'es' ? /Hablar conmigo sobre Bvelt/ : /Talk with me about Bvelt/);
+  });
+}
