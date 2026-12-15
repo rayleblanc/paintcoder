@@ -500,6 +500,19 @@ This section is the current owner-approved strategic direction and supersedes ol
 
 ## 49. Personal intelligence, visitor continuity and owner escalation agent — 2026-12-15
 
+### Clarification: the Companion must connect visitors to the real owner
+
+The owner clarified that proactive bot-to-owner notifications are not the central requirement; contact submissions may already reach Gmail/Telegram. The visitor-facing Companion must instead make the real person behind Paintcoder accessible.
+
+- Be transparent that it is an AI assistant, while naturally explaining that Paintcoder is Rainer's real personal story and work.
+- Offer a clear “Talk to Rainer / Contact the person behind Paintcoder” path with verified public contact channels.
+- When visitors ask to know or contact Rainer, offer the direct route immediately; do not keep them trapped in bot conversation.
+- State channel behavior and realistic response expectations. No invented contact details or promises of instant availability.
+- Never impersonate Rainer or forward private chat content without explicit submission/consent.
+- Existing Gmail/Telegram notifications are a separate operational concern; do not build a duplicate alert system unless an audited gap requires it.
+- Success includes a visitor understanding that a real person is behind Paintcoder and having an honest, simple route to reach him.
+
+
 This is an owner-approved strategic requirement. The Companion must evolve beyond question answering into a coordinated personal-intelligence, visitor-relationship and opportunity-discovery system. The detailed implementation contract is in `docs/PAINTCODER_COMPANION_SPEC.md` (new sections 16–18); strategic experience requirements are in `docs/PAINTCODER_EXPERIENCE_PLAN.md` section 34.
 
 ### Required capabilities
