@@ -1,6 +1,17 @@
 const BASE = process.env.COMPANION_BASE_URL || "http://127.0.0.1:8787";
 const endpoint = BASE + "/api/companion";
 
+for (const [path, marker] of [
+  ["/wall", "Updates from the journey"],
+  ["/es/novedades", "Novedades de mi camino"]
+]) {
+  const response = await fetch(BASE + path, { redirect: "manual" });
+  assert(response.status === 200, path + " should serve HTTP 200 without a redirect; got " + response.status);
+  assert((response.headers.get("content-type") || "").includes("text/html"), path + " should return HTML");
+  const html = await response.text();
+  assert(html.includes(marker), path + " should render the expected archive page");
+}
+
 async function request(message, options = {}) {
   const headers = {
     "Content-Type": options.contentType || "application/json",
