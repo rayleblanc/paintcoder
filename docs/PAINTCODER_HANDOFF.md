@@ -811,3 +811,9 @@ The public holiday note remains live through 2026-12-31 and automatically disapp
 ## Correction — Paintcoder public identity and website imagery (2026-12-15)
 
 The previous “vibecoder identity” direction was incorrect and is superseded. Keep the website centered on building software and applications, not on the label “vibecoder”. That term may be used occasionally in social-media posts only. Restore the approved Leonardo illustrations on the English and Spanish homepages; they represent future equipment and practical needs, not equipment already owned. The rejected tablet/designer visuals were rejected for social posts and pins only.
+
+
+## QA follow-up — approved homepage restoration
+
+- PR #85 restored the 13 approved Leonardo concept illustrations on both homepages, including the two laptop-workspace concepts, and restored the software/app-building positioning. “Vibecoder” is reserved for occasional social posts, not the site.
+- The first post-merge QA run identified one obsolete test phrase from the removed text-panel version; the test was corrected to verify the restored illustrations instead. This follow-up adds a site-wide regression guard against reintroducing “vibecoder” as the website identity. Await the fresh QA run before considering deployment complete.
