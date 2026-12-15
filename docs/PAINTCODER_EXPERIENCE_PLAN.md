@@ -204,7 +204,7 @@ Implement in small, coherent slices. Keep the current site working and preserve 
 
 ### E3 — Explore possibilities
 - [x] Explain what each of the eight current needs enables, which practical limitation it addresses, and what it does not guarantee; keep the explanation bilingual and understandable without JavaScript.
-- [ ] Add one or two lightweight interactive explainers for practical needs and what they enable.
+- [x] Add two lightweight bilingual native `<details>` explainers: how laptop, power, solar and connectivity complement each other; and how phone, local mobility and essentials support day-to-day stability. Both work without JavaScript and avoid prices, forecasts or guarantees.
 - [ ] Scenarios must be labeled illustrative, not forecasts or guarantees.
 - [ ] Avoid calculators that invent equipment prices, shipping costs, or income outcomes.
 - [ ] Ensure the page remains understandable without JavaScript.
@@ -358,3 +358,9 @@ PR #30 is merged to `main` as `2b3a4d439aaae2fa2f368273dc9b35347a989e7d`. The ph
 Latest 24-hour telemetry snapshot: 327 Worker events total; 148 production/no-preview events (105 HTTP 200, 43 HTTP 404) and 179 Preview events. No production CPU-exceeded/canceled outcomes or active Worker issues. The 32 CPU-exceeded and two canceled media requests were associated with Preview deployments. Production 404s included earlier missing favicon and Spanish journal alias requests; those routes are fixed in the active release. Remaining 404s include crawler/security probes and paths that are not published routes.
 
 These request totals are not visitor counts. Google InspectionTool, Bingbot, curl, preview traffic and browser-like user agents appear; there is not enough evidence to attribute unique people or claim confirmed independent supporters. Forminit's only current submission is a privately annotated QA record, not a lead or real inquiry.
+
+
+### E3 interactive explainers — implementation handoff
+- Added two bilingual, native HTML disclosure explainers immediately after the practical-needs list. They connect the individual needs into understandable pathways without adding calculators, prices, forecasts, AI calls or external dependencies.
+- The explainers are readable with JavaScript disabled, keyboard-operable through native `<details>`, responsive, and clearly labeled as illustrative rather than predictions or guarantees.
+- Regression coverage verifies both languages, both disclosures, the no-guarantee language and the key equipment relationships.
