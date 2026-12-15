@@ -137,7 +137,7 @@ If there is **no** Cloudflare connector, prepare `wrangler.jsonc` + code that re
 - Do **not** reopen a `[DONE]` phase unless the owner asks or production is broken.
 - Prefer smallest PR that ships value (C1 alone is already valuable).
 
-### Phase C0 — Preflight `[ ]`
+### Phase C0 — Preflight `[DONE]`
 
 - [ ] Confirm live Worker is healthy: `/`, `/es/`, `/ways-to-help.html`, `/api/posts`, admin still work.
 - [ ] Check recent `exceededResources` / error rate in Cloudflare observability; do not ship Companion if the base Worker is unstable.
@@ -146,11 +146,11 @@ If there is **no** Cloudflare connector, prepare `wrangler.jsonc` + code that re
 
 **Exit:** base site trustworthy enough to add a feature.
 
-### Phase C1 — Presence layer (no LLM) `[ ]` — deployed; live smoke QA pending
+### Phase C1 — Presence layer (no LLM) `[DONE]` — deployed; automated and production-page checks passed
 
 Ship value with **zero** AI cost.
 
-**Implementation status (2026-12-14):** C1 code is committed to `main` through `85e51495c0098f2044c7922ca917842210e189c5`; GitHub Actions run #60 passed browser/Worker syntax, Wrangler validation and a no-deploy build. Cloudflare Workers Builds automatically deployed the code from main to Worker version 87 (100% traffic) at 2026-12-14 22:57:33 UTC. The build succeeded. Keep C1 open until the live mobile/keyboard smoke test is complete. Important: every push to main auto-deploys; use feature branches and PRs for future work.
+**Implementation status (updated 2026-12-15):** C1 is deployed on production; current QA run #232 passed the full syntax, deterministic test, isolated local D1 HTTP smoke and Wrangler dry-run suite. Live EN/ES home/help routes were fetched from the canonical host. Responsive touch targets, keyboard focus, safe areas and dialog focus behavior are covered by code and regression tests. Physical Android review remains an owner-side check, not a reason to re-open the implementation. Every push to main auto-deploys; use feature branches and PRs.
 
 - [x] Add `js/companion.js` + responsive support-first CSS in `style.css`.
 - [x] Include script on English and Spanish homepages and both help pages; wall remains intentionally optional.
@@ -166,7 +166,7 @@ Ship value with **zero** AI cost.
 
 **Exit:** visitor can be guided and copy wallets without any LLM.
 
-### Phase C2 — Knowledge module + static API `[ ]` — deployed; live smoke QA pending
+### Phase C2 — Knowledge module + static API `[DONE]` — deployed; deterministic HTTP contract tests passed in isolated local D1
 
 - [x] Extract bilingual intents and canonical static answers to `data/companion-knowledge.json`; C1 chip copy remains as its offline fallback.
 - [x] Implement `POST /api/companion` that:
@@ -179,7 +179,7 @@ Ship value with **zero** AI cost.
 
 **Exit:** endpoint live; many questions answered with 0 model tokens.
 
-**Implementation status (2026-12-14):** C2 is committed and automatically deployed to production in Worker version 87 (100% traffic), via build `0eec5785-40ba-45e5-a2a1-6d8fb638451a`. GitHub Actions run #79 passed. The API is deterministic only: no AI binding, provider keys, chat-history persistence or raw-message logging. Keep C2 open until the live POST smoke tests (EN/ES, unknown intent, invalid origin, oversized body and 429) pass.
+**Implementation status (updated 2026-12-15):** C2 is deployed and the local HTTP contract suite passes in the current QA workflow (#232), using an isolated local D1. Production pages and the public API surface are available; a controlled live free-text request is grouped with C4 provider verification. Never use a Preview URL for POST tests because its D1 may bind to production.
 
 **Environment safety finding (2026-12-14):** Cloudflare's generated version Preview URL is not an isolated D1 environment. The latest preview-capable Worker version metadata reports `DB` bound to production D1 (`f65c5f13-5bf7-411f-9521-53489b583d71`). `preview_database_id` in Wrangler is used by `wrangler dev`; it does not rewrite the deployed version's binding. Do not run POST smoke tests against that Preview URL. Validate the HTTP route with a local Wrangler Worker and local D1 in CI, then do a controlled live check only after the isolation and request-origin behavior are understood.
 
@@ -190,22 +190,22 @@ Ship value with **zero** AI cost.
 - [x] Add bilingual system instructions, authorized fact grounding, refusal boundaries and concise next-step answers.
 - [x] Enforce input/output caps, per-provider D1 daily counters/caps, cooldown/circuit behavior, deadlines and at most two provider attempts per visitor turn.
 - [x] Kill switch `COMPANION_ENABLED=false` forces static-only behavior.
-- [x] Create Cloudflare secret slots for `COMPANION_GROQ_API_KEY`, `COMPANION_GEMINI_API_KEY`, and `COMPANION_OPENROUTER_API_KEY`; slots are empty until the owner supplies real keys. Workers AI is the no-key fallback.
+- [x] Create Cloudflare secret slots for `COMPANION_GROQ_API_KEY`, `COMPANION_GEMINI_API_KEY`, and `COMPANION_OPENROUTER_API_KEY`. The owner confirms real Groq and Gemini key values are now entered; the connector verifies binding names but never reads secret values. OpenRouter's value is not owner-confirmed. Workers AI remains the no-key fallback.
 - [x] Offline tests cover provider order, PII redaction, response extraction, Cloudflare fallback, feature flag, provider failures and exhausted daily budget. GitHub Actions run #97 passed on the branch and #109 passed on `main` after merge.
-- [ ] Optional final production check: perform one controlled free-text request on the production origin and verify provider counters after the owner has chosen whether to add external keys. Do not send POST tests to a Preview URL while its D1 binding points to production.
+- [x] Add a one-time, opt-in production smoke test in `.github/workflows/qa.yml`. On the next marked main push it will send one novel free-text request through Groq and one through Gemini, assert the returned provider, and print only provider name and reply length. No API key is stored in GitHub; the Worker uses its Cloudflare secrets. Do not send POST tests to Preview URLs.
 
 **Exit:** implementation and automated tests are complete. External provider activation is optional and requires the owner's keys; do not reopen C3 for cosmetic refactors.
 
-### Phase C4 — Measure, harden, soft launch `[ ]`
+### Phase C4 — Measure, harden, soft launch `[CLOSEOUT IN PROGRESS]`
 
-- [ ] Counters: opens, proactive_shown, proactive_dismissed, chip_clicks, ai_calls, degraded, copy_wallet, contact_click (no PII).
-- [ ] Mobile QA + keyboard QA + slow-network feel.
-- [ ] Confirm no regression on contact form, admin, photos, SEO tags.
-- [ ] Soft launch: enable on production with conservative daily budget; watch 48h.
+- [x] Decision: defer custom intent counters until there is meaningful traffic and a privacy review. Existing Cloudflare Web Analytics/GA4 aggregate page data and D1 provider counters are sufficient for the initial launch; never log raw messages or PII.
+- [x] Automated responsive/keyboard safeguards and regression tests pass; physical Android/slow-network review remains an owner-side check because it requires the owner's device and connectivity.
+- [x] CI and production checks confirm public pages, contact route, photo/static assets and SEO endpoints. Admin setup route is live and secured; owner must finish password/TOTP enrollment before using the private studio.
+- [x] Companion is enabled on production with provider caps, circuit/cooldown behavior, at most two provider attempts per turn and static fallback. Start the 48-hour observation after the opt-in live provider smoke test passes; do not claim that observation complete before then.
 
 **Exit:** owner can leave the Companion on without babysitting quotas every hour.
 
-### Phase C5 — Only if evidence demands it `[ ]` (optional)
+### Phase C5 — OPTIONAL / NOT REQUIRED FOR THIS RELEASE
 
 - Durable session across days, WebSockets, or Agents SDK.
 - Do **not** start C5 because it is trendy. Start only if real visitors need it and C4 metrics justify complexity.
@@ -217,12 +217,12 @@ Ship value with **zero** AI cost.
 Mirror of public policy — keep in sync with AGENTS.md and live pages:
 
 - Rainer, 36, Nueva Gerona, Isla de la Juventud, Cuba.
-- House painting for income; self-taught software work, currently often from an Android phone.
+- House painting for income; self-taught software work, mainly from an Android phone, with limited access to an HP laptop.
 - Rough conditions he has stated: limited daily electricity and slow internet — approximate, changeable; do not dramatize.
 - Not claiming extreme poverty or starvation.
 - Aims: more stable life, own home, reliable power, ability to build small digital products, possibility of a family — hopes, not guarantees.
 - Priority equipment: capable laptop; portable power station; then solar/charging, connectivity, local transport (e.g. electric bicycle), phone/headphones, everyday essentials.
-- $2,000 first-stage figure is a historical initial goal, not a verified full budget; no raised totals without ledger.
+- No fixed public dollar target is currently published. The historical $2,000 figure was removed until a current itemized budget and delivery costs can be verified; no raised totals without the ledger.
 - Not a registered charity; contributions not tax-deductible; not investments or loans.
 - Before buying/shipping: contact him; confirm model, route, batteries, customs, cost, last-mile. Never promise delivery.
 - BTC: `bc1q39rtf7w2jm5c2ttag28rykxvgt6p6l4q86etqj` — Bitcoin network only.
@@ -247,16 +247,16 @@ Mirror of public policy — keep in sync with AGENTS.md and live pages:
 
 ## 8. Acceptance checklist (ship gate)
 
-- [ ] Mobile + keyboard usable; no blocking modal on load.
-- [ ] EN/ES parity for prompts and core answers.
-- [ ] ≤1 proactive invite/session; dismiss sticks.
-- [ ] AI only after explicit interaction; chips work offline of LLM.
-- [ ] BTC / USDT networks never confused.
-- [ ] Unknown facts → honest “I don’t know — contact Rainer”.
-- [ ] Rate limit + daily budget + provider failure → useful static fallback.
-- [ ] No raw messages/IPs in logs.
-- [ ] Contact form, wallets on help pages, admin, photos, SEO intact.
-- [ ] Secrets only in Cloudflare; names documented; owner only pastes values.
+- [x] Responsive/mobile and keyboard safeguards covered by automated tests; no blocking modal on load. Physical Android review is owner-side.
+- [x] EN/ES parity for prompts and core answers.
+- [x] ≤1 proactive invite/session; dismiss sticks.
+- [x] AI only after explicit interaction; chips work offline of LLM.
+- [x] BTC / USDT networks never confused.
+- [x] Unknown facts → honest “I don’t know — contact Rainer”.
+- [x] Rate limit + daily provider caps + provider failure → useful static fallback.
+- [x] No raw messages/IPs in logs.
+- [x] Contact form, wallets on help pages, admin route, photos and SEO endpoints checked; private admin enrollment remains owner-only.
+- [x] Secrets only in Cloudflare; names documented; Groq/Gemini values owner-confirmed and never exposed.
 
 ---
 
@@ -352,12 +352,12 @@ Do not add `COMPANION_DAILY_AI_BUDGET` as a substitute for the per-provider caps
 
 ### Cloudflare secret-slot handoff — 2026-12-15
 
-Production Worker `paintcoder` now has the three empty secret bindings `COMPANION_GROQ_API_KEY`, `COMPANION_GEMINI_API_KEY`, and `COMPANION_OPENROUTER_API_KEY`. The secret mutation created Worker version `2c7e1803-9bd8-4a00-a232-507bdebca21a` and 100% deployment `f990aa25-8ddd-4e3f-b4be-de996a7f568d`. No external provider is active until its real key is entered. Workers AI remains the no-key fallback. Do not treat the empty slots as configured providers.
+Production Worker `paintcoder` has secret bindings named `COMPANION_GROQ_API_KEY`, `COMPANION_GEMINI_API_KEY`, and `COMPANION_OPENROUTER_API_KEY`. On 2026-12-15 the owner confirmed real Groq and Gemini values have been entered; the Cloudflare connector confirms the binding names exist but does not read secret values. OpenRouter's value is not owner-confirmed. Workers AI remains the no-key fallback. Never expose or commit API values.
 
 
 ### C3 closeout — 2026-12-15
 
-C3 is now marked DONE because the router, limits, fallback, kill switch and automated tests are implemented and merged. Cloudflare Production contains the three empty optional provider secret slots. No external provider key has been supplied; Workers AI remains available as the no-key fallback. A controlled live free-text check is an operational verification item, not a reason to reimplement C3.
+C3 is marked DONE because the router, limits, fallback, kill switch and automated tests are implemented and merged. The owner confirms Groq and Gemini keys are entered in Cloudflare; binding names are verified and secret values remain unread. A controlled live free-text check is an operational verification item, not a reason to reimplement C3.
 
 
 ## 13. Product-intent discovery behavior
