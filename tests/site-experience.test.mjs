@@ -117,3 +117,19 @@ test('private admin inbox guidance requires verified replies and keeps Bvelt sep
   assert.match(html, /No se publica nada automáticamente/);
   assert.match(html, /No se transfieren automáticamente a Bvelt/);
 });
+
+
+test('legacy journal routes and favicon are served through the Worker asset binding', () => {
+  const worker = readFileSync('src/index.js', 'utf8');
+  const config = JSON.parse(readFileSync('wrangler.jsonc', 'utf8'));
+  const first = config.assets.run_worker_first;
+  assert.ok(first.includes('/favicon.ico'));
+  assert.ok(first.includes('/wall'));
+  assert.ok(first.includes('/es/novedades'));
+  assert.match(worker, /url\.pathname === '\/favicon\.ico'[\s\S]*?\/assets\/favicon\.svg/);
+  assert.match(worker, /url\.pathname === '\/wall'[\s\S]*?\/wall\.html/);
+  assert.match(worker, /url\.pathname === '\/es\/novedades'[\s\S]*?\/es\/novedades\.html/);
+  const icon = readFileSync('assets/favicon.svg', 'utf8');
+  assert.match(icon, /<svg/);
+  assert.match(icon, /viewBox="0 0 64 64"/);
+});
