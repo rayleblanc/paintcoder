@@ -2,7 +2,7 @@
 
 > **Read this file first whenever a new AI, developer or collaborator enters Paintcoder.** It is the canonical handoff and decision record. If another document conflicts with this one, follow this file and update the conflicting document rather than creating another parallel plan.
 >
-> Last consolidated: 2026-12-14. This document records verified connector state and the owner's decisions; re-check live service state before any release or external publication.
+> Last consolidated: 2026-12-15. This document records verified connector state and the owner's decisions; re-check live service state before any release or external publication.
 >
 > **Paintcoder Companion:** full phased plan lives only in [`docs/PAINTCODER_COMPANION_SPEC.md`](docs/PAINTCODER_COMPANION_SPEC.md); current AI provider limits and cascade policy live in [`docs/COMPANION_AI_PROVIDER_MATRIX_2026-12-14.md`](docs/COMPANION_AI_PROVIDER_MATRIX_2026-12-14.md). Presence-first host (not a generic chatbot). Mark phases `[DONE]` there and append the Completed log — do not invent parallel companion plans.
 >
@@ -97,12 +97,12 @@ Delivery order and acceptance criteria live in the experience plan. Do not creat
 
 ## 5B. Experience implementation handoff — E1
 
-- Active feature branch: `paintcoder-experience-e1-discovery`, based on `paintcoder-experience-roadmap` (which contains the strategy documentation proposed in PR #12).
+- E1 is merged to `main` via PR #12 (squash commit `7b4391402f8fa7314e632f1ba07029da6117c7b0`). The discovery cards and five bilingual story chapters are now part of the production codebase.
 - E1 first slice adds the three visitor paths to both homepages: The Story / The Journey / Make It Happen (Spanish equivalents), with matching section anchors and responsive, reduced-motion-aware cards.
 - The homepage previously contained two `id="latest-list"` elements. `js/site.js` uses `getElementById`, so the hidden placeholder could capture the script update instead of the visible updates area. E1 removes that duplicate from both languages.
 - Existing `/wall` and `/es/novedades`, D1-backed posts, admin photo publishing, and `/media/:id` remain the journey foundation. No new feed, database table, storage vendor, analytics or production configuration is introduced.
-- PR #12 now contains both the strategy and E1 implementation. GitHub Actions run #101 passed all steps: Worker/browser syntax, complete Node test suite (including `tests/site-experience.test.mjs`), Wrangler validation, isolated local D1 smoke test, and Cloudflare dry-run build. The homepage structure was also checked directly: both languages have three path cards, one `latest-list` mount, and no duplicate element IDs. The story has now been divided into five navigable chapters per language; chapter anchors and links are covered by `tests/site-experience.test.mjs`.
-- Do not merge without explicit owner release approval because `main` auto-deploys.
+- PR #12 is merged. GitHub Actions runs #107 (PR head) and #108 (main after merge) passed every step: Worker/browser syntax, full Node tests including `tests/site-experience.test.mjs`, Wrangler validation, isolated local D1 Companion HTTP smoke test, and Cloudflare dry-run build. Both homepages have three path cards, five navigable story chapters, one `latest-list` mount, and unique IDs.
+- Release workflow: finish a coherent slice, run full QA and inspect production/preview logs, then merge it to `main`; do not leave completed work parked in an open PR. `main` auto-deploys, so verify the resulting Cloudflare production version and its bindings after each merge. Never call a change deployed until the active 100% deployment confirms it. Preview URLs may bind to production D1: never use them for POST smoke tests.
 
 ## 6. Execution plan (ordered)
 
@@ -151,4 +151,4 @@ Admin first-run setup may still be required on Production (`setup_required`). Ne
 
 ## Companion C3 implementation note — 2026-12-14
 
-A feature branch adds the bounded multi-provider AI cascade in `src/companion-ai.mjs`. It uses Groq → Cloudflare Workers AI → Gemini → OpenRouter, with D1 daily provider counters, cooldowns, at most two provider attempts per visitor turn, and static FAQ-first behavior. Cloudflare GLM-4.7-Flash is the no-key fallback. `COMPANION_ENABLED` is enabled in the branch config; provider credentials remain Cloudflare secrets and are not committed. Read `docs/COMPANION_AI_PROVIDER_MATRIX_2026-12-14.md` for current limits, model choices, data-use caveats and official docs. Changes are not production until the PR is reviewed and merged.
+C3 is merged to `main` via PR #11 (squash commit `cd5e8fc42c81c6c66858b901b5951c33c1c2cdf7`) and deployed in Cloudflare Worker version 93 at 100%. Production settings confirm the `AI` binding and `COMPANION_ENABLED=true`; the existing production D1 contains `pc_setup` for daily counters and cooldowns. The cascade is Groq → Cloudflare Workers AI → Gemini → OpenRouter, with FAQ-first routing, provider caps/cooldowns, at most two attempts per visitor turn, and no-key Cloudflare fallback. No provider API keys were added. First controlled live inference and provider-counter verification remain pending; do not use a Preview URL for POST testing because its D1 may be production.
