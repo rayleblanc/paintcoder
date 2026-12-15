@@ -9,8 +9,10 @@ The editorial approach is **A + B: visual diary + documentary editorial**. Photo
 Public site: https://paintcoder.raybg.workers.dev
 
 ## What the site must communicate
-- Rainer paints houses to earn a living and is self-teaching software development using an Android phone.
+- Rainer paints houses to earn a living and is self-teaching software development mainly from an Android phone; he currently has no computer available for development.
 - Current owner-stated constraints: around three hours of electricity on a typical day and internet around 200 kb/s. Treat these as approximate, changeable conditions.
+- Country-based digital barriers also affect access to job platforms, payment providers, online stores, AI/developer tools, account verification, card payments and withdrawals. Restrictions vary by service and product; a VPN does not override eligibility or provider rules. See `AGENTS.md` section 2A for verified examples and safe wording.
+- Bvelt's domain was purchased with help from a cousin, who also made an initial Stripe setup possible. The Stripe account is not Rainer's; he has no dashboard/settings access or independent payment visibility.
 - Support is intended to improve the chance of stable work and everyday life, not to sell lessons or promise investment returns.
 - Needs: laptop; EcoFlow-type portable power station; compatible solar panel; internet/mobile data; electric bicycle for local errands/deliveries/work; dependable phone and headphones; food, clothing, shoes and other essentials; flexible financial help.
 - Laptop and portable power are the primary work-enabling needs. Confirm specifications, shipping feasibility and costs directly before anyone buys or ships equipment.

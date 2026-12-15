@@ -330,3 +330,65 @@ The owner clarified the narrative: Paintcoder should communicate a universal, or
 - Rotate topics across the full life context: food, clothing, shoes, home and stability, house-painting work, software learning, remote-work opportunities, advice, introductions, internet/mobile data, electricity, tools and equipment. English-first with Spanish parity where useful.
 - Keep all claims factual and dignified. Paintcoder is a personal initiative, not a registered charity. No fake urgency, fabricated support/results, donor counts, income, testimonials, guilt or pressure. Do not turn every publication into a cash request.
 - The first five-post batch is recorded in docs/PAINTCODER_HANDOFF.md section 30 and the distribution rule in docs/PAINTCODER_EXPERIENCE_PLAN.md section 30. Inspect the automation's run record and connector IDs/URLs; scheduled does not mean published.
+
+
+## 12. Authoritative continuation checkpoint — 2026-12-15 13:55 UTC
+
+This section supersedes older status snapshots above when they conflict. It is a dated checkpoint, not a claim that every launch task is complete.
+
+### Current repository and release evidence
+- Repository: `rayleblanc/paintcoder`; production branch: `main`; Cloudflare Worker: `paintcoder`; public host: `https://paintcoder.raybg.workers.dev`.
+- Latest merged main commit at this checkpoint: `20b1aadd4a443b678fe720bed272fdd1b0fd0d4c` (PR #44, final Cuba digital-access story refinements).
+- GitHub Actions for that commit: Paintcoder QA run #247 succeeded; Paintcoder IndexNow run #35 succeeded.
+- Cloudflare Workers Build triggered by that exact main commit is build `78dca08f-1951-419f-a94c-778cebfdb47c`, status `queued` at 13:55 UTC. The latest deployment visible at this checkpoint is Worker version 161 (`fa0ca75d-28a0-4b8c-97a6-0f8341d928b3`) at 100%, created before PR #44 merged. Therefore PR #44 is merged and CI-green, but its production deployment and live post-deploy verification are NOT yet confirmed. Recheck the build, deployment metadata, and canonical EN/ES pages before marking it released.
+- No open issues were returned by the GitHub issue query. PR #45 is an active, unmerged correction branch; do not describe it as complete or deployed.
+- Do not trust older deployment/version IDs in this file as current. Always read the latest Cloudflare deployment and version metadata before release claims.
+
+### Current factual baseline — owner-confirmed
+- Rainer lives in Nueva Gerona, Isla de la Juventud, Cuba. VPN/geolocation can misidentify the country; do not rewrite the location based on IP-derived context.
+- He currently has NO laptop or computer available for software development and works mainly from an Android phone. A previously used laptop was borrowed and has been returned. Any laptop/computer reference must describe a current need or a possible voluntary offer, never current access or ownership.
+- Electricity and internet constraints are approximate and changeable; older values (about three hours of electricity and 200 kb/s) must be framed as owner-reported estimates, not universal daily measurements.
+- Country-based barriers include service reachability, provider eligibility, identity/account verification, card/payment acceptance, billing, online-store checkout/delivery and payout. These are distinct failure points. A VPN may help with basic reachability but does not create legal eligibility, residency, KYC, supported payment credentials, billing access or withdrawal rights.
+- Never claim every Cloudflare, Firebase, Google or AI product is blocked. Verify each named product, feature, account, billing path and intended use separately.
+- Bvelt's domain was paid for by a cousin who helped with an initial Stripe setup. That Stripe account is not controlled by Rainer; he has no dashboard/settings or payment-record access and cannot independently verify its transactions. Never describe it as his independently operable checkout.
+- Never recommend false location, borrowed identity, account sharing or another person's payment credentials to bypass restrictions.
+
+### Mission and audience — invariant
+- Paintcoder is a personal support page and visual diary documenting a real person's journey toward an ordinary, stable life: home, family, food, clothing, shoes, health, meaningful work, stability and dignity.
+- It is not a registered charity, NGO, store, affiliate site, software agency, painting marketplace, coding course, generic portfolio, social network or donation game.
+- Primary audience hypothesis: ordinary people in the US and other English-speaking markets; Europe is also relevant. The Cuban diaspora is welcome but secondary. Do not build the entire acquisition strategy around wealthy people, celebrities or a hypothetical millionaire donor.
+- Financial support is a primary route, but the invitation is open to any sincere practical help: food, clothing, shoes, local purchases, mobile data, equipment, repairs, expertise, work opportunities, introductions, advice, questions, constructive criticism and sharing. Do not minimize everyday essentials in favor of technology.
+- “20,000 people, one shared opportunity” is an aspirational community concept only. Arithmetic such as 20,000 × $1 = $20,000 is not a forecast, current target, donor count or guarantee. Do not add a progress bar or publish a $10k/$20k goal without an owner-approved itemized budget and reliable confirmed-support ledger.
+- A home/family aspiration is separate from immediate support needs and must never be presented as fully costed, secured or guaranteed.
+
+### Ethical donor and visitor psychology
+- People may participate because a story resonates with their values, because they understand a practical need, because they see a credible use for help, because they have relevant experience, or because they want to make a useful connection. These are audience-level hypotheses, not labels to assign to individual visitors.
+- Trust is earned through specific facts, authentic owner-approved photographs, clear limitations, simple voluntary choices, timely honest updates, verified receipts and separation of pending offers from received support.
+- Design for agency: visitors can understand, ask, offer, contribute, share or leave. No guilt, pity framing, emotional blackmail, fake urgency/scarcity, invented social proof, countdowns, donor rankings, pressure or manipulative targeting.
+- Do not infer a visitor's wealth, age, vulnerability, health, loneliness, politics or likelihood to donate. Make the same information available to everyone.
+- Small voluntary actions should be easy to understand; larger transfers, purchases, shipments and high-value offers require explicit human confirmation and clear logistics.
+- Never call wallet copies, page views, clicks, messages, promises or social impressions donations. Count cash only after confirmed receipt, goods after actual receipt, and services after delivery.
+
+### Operating constraints and collaboration protocol
+- The owner works primarily from Android, has limited electricity and slow connectivity, and needs low-bandwidth, mobile-maintainable workflows. Prefer concise review steps and small diffs.
+- Budget is zero by default. Do not introduce paid services, paid AI, ads, subscriptions, card-required dependencies or new payment services without explicit approval. Do not assume a VPN solves provider restrictions.
+- English is primary; Spanish must contain equivalent facts, support routes and current constraints. Keep the two language versions semantically aligned, not merely translated word-for-word.
+- Use connected GitHub, Cloudflare, Forminit, Gmail, Search Console/analytics and authorized social connectors where relevant. Inspect existing configuration before asking the owner to repeat manual work.
+- Do not send outreach, contact suppliers, apply to programmes, purchase goods, publish personal disclosures or make changes to account profiles without explicit approval. Existing publishing authorization is limited to the exact Facebook Page and Pinterest board documented in section 11 and the distribution plan.
+- Work one bounded slice at a time. Before editing, check whether the issue is already fixed on main or in an open PR. Never duplicate completed work. After implementation, run the relevant tests, inspect CI, merge only after QA, verify Cloudflare production, verify public EN/ES output, and update this file plus the canonical experience plan/handoff. Close the item with evidence.
+- Keep one canonical plan. New ideas belong in the experience plan as hypotheses with mechanism, cost, risk, smallest test and success measure; they do not automatically become implementation tasks. Once launch blockers are closed, prefer maintenance and measured experiments over an endless feature backlog.
+
+### Bounded remaining work — ordered, not a parallel roadmap
+1. **Release PR #44 — complete:** merged as `20b1aadd4a443b678fe720bed272fdd1b0fd0d4c`; GitHub QA run #245 passed; Cloudflare Workers Build `78dca08f-1951-419f-a94c-778cebfdb47c` succeeded and deployed version `e8d34c15-4787-4df7-872e-b0888b08412a` at 100% (2026-12-15 13:55 UTC). The English homepage, Spanish homepage and `/llms.txt` were fetched from production. The Spanish page still had one stale phrase implying occasional laptop access in a practical explainer; PR #45 fixes that final wording and must be verified after merge.
+2. **Correct Spanish laptop claim:** PR #45 removes the stale phrase implying occasional laptop access from `es/index.html`. Run CI, verify the diff, merge only when green, then verify the live Spanish page. Do not claim this correction is in production before that check.
+3. **Companion live smoke:** from the public production origin only, ask one low-risk factual question in English and Spanish; verify answer grounding, provider/fallback counters and no raw message/IP persistence. Never POST to a Preview URL that may bind to production D1. Keep AI spend/budget safeguards and static fallback.
+4. **Owner-only administration:** the public status endpoint previously reported `setup_required: true`. Rainer must personally complete private admin setup (strong password and second factor) through the secure UI. Never request, create, store or transmit credentials in chat.
+5. **Owner operations:** verify the Android photo editor, story draft/publish flow, existing-gallery preservation, comments moderation and contact settings with owner-controlled test content. Do not invent posts or public milestones.
+6. **Contact autonomy:** Forminit remains the single private intake. Its only previously observed record was a cancelled QA submission, not a real inquiry. Verify current workflow health and notification delivery; do not create a second inbox, auto-send personal replies or expose message data. Gmail may prepare a draft only for a verified recipient and owner review.
+7. **Search discovery:** recheck the authenticated Paintcoder Search Console page-indexing report after processing; distinguish sitemap discovery, IndexNow notification, crawls and indexed URLs. Do not attribute Bvelt Search Console/GA4 rows to Paintcoder.
+8. **Budget and support logistics:** prepare a private, owner-confirmed itemized list for food/household essentials, clothing/shoes, connectivity, laptop, power/solar and transport. Record source, exact item/specification, date, price, stock, payment method, delivery fee, customs/battery limits and last-mile feasibility. Do not change the public $2,000 planning reference or add a progress bar until the budget and ledger are defensible. Never promise delivery to Isla de la Juventud.
+9. **Media and distribution:** owner must approve the internal media kit wording/photos before external pitches. Verify the daily five-publication automation by actual Facebook/Pinterest IDs and URLs; its existence or schedule is not proof of a run. Keep authorized destinations and no-spam rules. Review the Pinterest profile's mismatched website only with owner approval.
+10. **Bounded discovery pilots:** after release blockers, choose at most two zero-cost experiments (e.g. one useful search-led resource and one relevant community/newsletter/ally path). Research platform rules first; do not mass-post, unsolicited-DM, pay for placement or claim partnerships without confirmation.
+
+### Reopen policy
+A completed item stays closed. Reopen only for a reproducible defect, new contradictory evidence, a changed owner fact or an explicit owner request. Do not restart a broad audit because a new AI has a different preference. Record any correction with the exact affected surface, evidence, test and release status.
