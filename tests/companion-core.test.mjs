@@ -71,6 +71,8 @@ test("public knowledge has bilingual answers and exact wallet networks", () => {
   assert.equal(knowledge.wallets.usdt.network, "BNB Smart Chain BEP-20 only");
   assert.ok(knowledge.faq_intents.shipping.includes("aduana"));
   assert.ok(knowledge.faq_intents.contact.includes("no responde"));
+  assert.match(knowledge.answers.en.contact, /Telegram.*email.*private contact form/i);
+  assert.match(knowledge.answers.es.contact, /Telegram.*correo.*formulario privado/i);
   assert.match(knowledge.answers.en.contact, /power cuts.*internet.*mobile data/i);
   assert.match(knowledge.answers.es.contact, /cortes eléctricos.*conexión.*datos móviles/i);
   assert.ok(knowledge.faq_intents.access.includes("cloudflare"));
@@ -118,6 +120,8 @@ test("ways intent provides direct participation and personal-contact routes", ()
 
 test("Companion copy distinguishes its automated guide from Rainer's personal replies", () => {
   const source = readFileSync(new URL("../js/companion.js", import.meta.url), "utf8");
+  assert.match(source, /Telegram, email and the private form/i);
+  assert.match(source, /Telegram, correo y el formulario privado/i);
   assert.match(source, /power cuts, intermittent internet and limited mobile data/i);
   assert.match(source, /reply as soon as conditions allow/);
   assert.match(source, /cortes eléctricos, la conexión intermitente y la disponibilidad limitada de datos móviles/i);
