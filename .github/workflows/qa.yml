@@ -37,11 +37,8 @@ jobs:
       - name: Validate Wrangler configuration
         run: node -e "JSON.parse(require('node:fs').readFileSync('wrangler.jsonc', 'utf8'))"
 
-      - name: Prepare isolated local D1 for Companion HTTP tests
-        run: npx --yes wrangler@4 d1 execute paintcoder-content --local --command "CREATE TABLE IF NOT EXISTS comment_rate_limits (ip_hash TEXT PRIMARY KEY, window_started_at INTEGER NOT NULL, hits INTEGER NOT NULL);"
-
-      - name: Apply additive Companion evidence and outcome schema to isolated local D1
-        run: npx --yes wrangler@4 d1 execute paintcoder-content --local --file=migrations/0004_companion_evidence_outcomes.sql
+      - name: Apply the complete D1 migration history to isolated local D1
+        run: npx --yes wrangler@4 d1 migrations apply paintcoder-content --local
 
       - name: Set temporary local-only Worker secret
         run: printf 'RATE_LIMIT_HMAC_KEY=paintcoder-ci-only-test-secret\nCOMPANION_ENABLED=false\n' > .dev.vars
