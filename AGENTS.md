@@ -211,3 +211,10 @@ Latest Cloudflare Observability review used the exact production host `paintcode
 Account-wide telemetry also contained preview traffic: 32 CPU-exceeded and 2 canceled media requests on preview hosts. Keep those separate from production; do not report them as production failures. The 147 production requests are not 147 people. Country and user-agent signals are not enough to prove unique humans, owner traffic, or ChatGPT attribution.
 
 PR fix: serve `/favicon.ico` from `/assets/favicon.svg`, explicitly serve `/wall` from `/wall.html` and `/es/novedades` from `/es/novedades.html`, and include the aliases in `assets.run_worker_first`. Tests cover the route mapping. Verify CI, merge to main, and confirm the Cloudflare deployment and active version before declaring complete.
+
+
+## 9B. Phone photo editor — preserve existing galleries
+
+The admin photo editor loads existing images on edit and submits an explicit ordered `image_manifest`. Existing images are retained unless explicitly removed; reorder, removal, alt-text edits and new compressed images are saved together. The Worker validates every retained ID against the post, requires each uploaded file to appear exactly once in the manifest, validates MIME type/signature/size, enforces four total photos and applies updates in one D1 batch. Do not revert to deleting the full gallery whenever new photos are uploaded.
+
+This is a mobile publishing workflow improvement; do not use R2 or paid services. Tests cover the editor/Worker contract.

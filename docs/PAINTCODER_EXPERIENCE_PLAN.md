@@ -342,3 +342,10 @@ Fix included in the same release:
 - Add regression tests for the routes and asset.
 
 No user data, D1 records, contact submissions, or production secrets were changed.
+
+
+## 12. Safe photo editing from the phone — implemented
+
+The private Android-friendly editor now loads a story's existing photo gallery when editing. Existing photos remain in the ordered gallery unless the owner explicitly removes them; the owner can reorder, remove, update alt text, and append newly compressed images in one save. The four-photo limit applies to the combined gallery, not just newly selected files. The Worker validates the ordered manifest against images already belonging to that story, validates new file type/signatures and size, and applies image changes in the same D1 batch as the post update. No public upload bucket or paid storage service is introduced.
+
+This prevents an edit that adds one new photo from silently replacing the story's existing gallery.

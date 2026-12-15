@@ -133,3 +133,19 @@ test('legacy journal routes and favicon are served through the Worker asset bind
   assert.match(icon, /<svg/);
   assert.match(icon, /viewBox="0 0 64 64"/);
 });
+
+
+test('editing a story preserves, reorders and removes existing photos without replacing the whole gallery', () => {
+  const admin = readFileSync('js/admin.js', 'utf8');
+  const html = readFileSync('admin/index.html', 'utf8');
+  const worker = readFileSync('src/index.js', 'utf8');
+  assert.match(html, /las fotos existentes se conservan/i);
+  assert.match(admin, /selected=\(p\.images\|\|\[\]\)\.map/);
+  assert.match(admin, /entry\.existing/);
+  assert.match(admin, /image_manifest/);
+  assert.match(admin, /selected\.length/);
+  assert.match(worker, /image_manifest/);
+  assert.match(worker, /UPDATE post_images SET alt_en = \?, alt_es = \?, sort_order = \?/);
+  assert.match(worker, /DELETE FROM post_images WHERE id = \? AND post_id = \?/);
+  assert.match(worker, /imageManifest\.length > 4/);
+});

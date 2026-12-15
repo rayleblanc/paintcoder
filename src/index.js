@@ -197,16 +197,51 @@ async function adminApi(request, env, url) {
     if (existing) statements.push(env.DB.prepare('UPDATE posts SET slug=?,title_en=?,title_es=?,excerpt_en=?,excerpt_es=?,body_en=?,body_es=?,category=?,status=?,published_at=?,updated_at=? WHERE id=?').bind(slug,titleEn,titleEs,excerptEn,excerptEs,bodyEn,bodyEs,category,status,publishedAt,now,id));
     else statements.push(env.DB.prepare('INSERT INTO posts (id,slug,title_en,title_es,excerpt_en,excerpt_es,body_en,body_es,category,status,published_at,created_at,updated_at) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)').bind(id,slug,titleEn,titleEs,excerptEn,excerptEs,bodyEn,bodyEs,category,status,publishedAt,now,now));
     var files = form.getAll('photos').filter(function (f) { return f && typeof f.arrayBuffer === 'function' && f.size > 0; });
-    if (files.length > 4) return json({error:'A story can contain at most four photos.'},413);
-    var totalPhotoBytes=files.reduce(function(total,file){return total+file.size;},0);
-    if(totalPhotoBytes>5*1024*1024)return json({error:'The combined photo upload must stay under 5 MB.'},413);
-    if (files.length) {
-      for (var i = 0; i < files.length; i++) if (!/^image\/(jpeg|webp|png)$/.test(files[i].type) || files[i].size > MAX_IMAGE_BYTES) return json({ error: 'Each photo must be JPEG, WebP or PNG under 1.8 MB after compression' }, 413);
-      statements.push(env.DB.prepare('DELETE FROM post_images WHERE post_id = ?').bind(id));
-      for (var j = 0; j < files.length; j++) {
-        var file = files[j], bytes = new Uint8Array(await file.arrayBuffer());
-        if(!validImageSignature(file.type,bytes))return json({error:'The uploaded file content does not match its image type.'},415);
-        statements.push(env.DB.prepare('INSERT INTO post_images (id,post_id,mime_type,alt_en,alt_es,data,size_bytes,sort_order,created_at) VALUES (?,?,?,?,?,?,?,?,?)').bind(randomId(),id,file.type,String(form.get('alt_en_' + j) || form.get('alt_en') || '').slice(0,180),String(form.get('alt_es_' + j) || form.get('alt_es') || '').slice(0,180),bytes,bytes.byteLength,j,now));
+    if (files.length > 4) return json({ error: 'A story can contain at most four photos.' }, 413);
+    var totalPhotoBytes = files.reduce(function (total, file) { return total + file.size; }, 0);
+    if (totalPhotoBytes > 5 * 1024 * 1024) return json({ error: 'The combined photo upload must stay under 5 MB.' }, 413);
+    var existingImages = existing ? await env.DB.prepare('SELECT id,alt_en,alt_es FROM post_images WHERE post_id = ? ORDER BY sort_order').bind(id).all() : { results: [] };
+    var existingById = new Map((existingImages.results || []).map(function (image) { return [image.id, image]; }));
+    var manifestValue = form.get('image_manifest'), imageManifest;
+    if (manifestValue === null) {
+      imageManifest = files.map(function (_, index) { return { kind: 'new', index: index, alt_en: String(form.get('alt_en_' + index) || ''), alt_es: String(form.get('alt_es_' + index) || '') }; });
+      if (!files.length && existing) imageManifest = (existingImages.results || []).map(function (image) { return { kind: 'existing', id: image.id, alt_en: image.alt_en || '', alt_es: image.alt_es || '' }; });
+    } else {
+      try { imageManifest = JSON.parse(String(manifestValue)); } catch (_) { return json({ error: 'Invalid photo list.' }, 400); }
+    }
+    if (!Array.isArray(imageManifest) || imageManifest.length > 4) return json({ error: 'A story can contain at most four photos.' }, 413);
+    var keptImageIds = new Set(), seenNewIndexes = new Set();
+    for (var m = 0; m < imageManifest.length; m++) {
+      var imageEntry = imageManifest[m];
+      if (!imageEntry || typeof imageEntry !== 'object') return json({ error: 'Invalid photo list.' }, 400);
+      if (imageEntry.kind === 'existing') {
+        var keepId = String(imageEntry.id || '');
+        if (!existing || !existingById.has(keepId) || keptImageIds.has(keepId)) return json({ error: 'The photo list contains an invalid existing image.' }, 400);
+        keptImageIds.add(keepId);
+      } else if (imageEntry.kind === 'new') {
+        var newIndex = Number(imageEntry.index);
+        if (!Number.isInteger(newIndex) || newIndex < 0 || newIndex >= files.length || seenNewIndexes.has(newIndex)) return json({ error: 'The photo list contains an invalid new image.' }, 400);
+        seenNewIndexes.add(newIndex);
+      } else return json({ error: 'Invalid photo list.' }, 400);
+    }
+    if (seenNewIndexes.size !== files.length) return json({ error: 'The uploaded photos do not match the photo list.' }, 400);
+    for (var v = 0; v < files.length; v++) {
+      if (!/^image\/(jpeg|webp|png)$/.test(files[v].type) || files[v].size > MAX_IMAGE_BYTES) return json({ error: 'Each photo must be JPEG, WebP or PNG under 1.8 MB after compression' }, 413);
+      var signatureBytes = new Uint8Array(await files[v].arrayBuffer());
+      if (!validImageSignature(files[v].type, signatureBytes)) return json({ error: 'The uploaded file content does not match its image type.' }, 415);
+    }
+    for (var oldIndex = 0; oldIndex < (existingImages.results || []).length; oldIndex++) {
+      var oldImage = existingImages.results[oldIndex];
+      if (!keptImageIds.has(oldImage.id)) statements.push(env.DB.prepare('DELETE FROM post_images WHERE id = ? AND post_id = ?').bind(oldImage.id, id));
+    }
+    for (var order = 0; order < imageManifest.length; order++) {
+      var orderedImage = imageManifest[order];
+      var altEn = String(orderedImage.alt_en || '').slice(0, 180), altEs = String(orderedImage.alt_es || '').slice(0, 180);
+      if (orderedImage.kind === 'existing') {
+        statements.push(env.DB.prepare('UPDATE post_images SET alt_en = ?, alt_es = ?, sort_order = ? WHERE id = ? AND post_id = ?').bind(altEn, altEs, order, String(orderedImage.id), id));
+      } else {
+        var newFile = files[Number(orderedImage.index)], newBytes = new Uint8Array(await newFile.arrayBuffer());
+        statements.push(env.DB.prepare('INSERT INTO post_images (id,post_id,mime_type,alt_en,alt_es,data,size_bytes,sort_order,created_at) VALUES (?,?,?,?,?,?,?,?,?)').bind(randomId(), id, newFile.type, altEn, altEs, newBytes, newBytes.byteLength, order, now));
       }
     }
     await env.DB.batch(statements);
