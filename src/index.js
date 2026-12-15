@@ -407,7 +407,7 @@ async function companionApi(request, env) {
     var knowledge = await knowledgeResponse.json();
     if (!knowledge || !knowledge.faq_intents || !knowledge.answers) throw new Error('Knowledge asset invalid');
     var evidenceResult = await env.DB.prepare(
-      "SELECT fact_key,value_text,evidence_status,source_type,source_ref,observed_at,valid_until FROM (SELECT fact_key,value_text,evidence_status,source_type,source_ref,consent_scope,observed_at,valid_until,ROW_NUMBER() OVER (PARTITION BY fact_key ORDER BY created_at DESC,id DESC) AS rn FROM pc_owner_evidence) WHERE rn=1 AND consent_scope='companion_public' AND evidence_status!='unknown' AND (valid_until IS NULL OR valid_until>=?)"
+      "SELECT fact_key,value_text,evidence_status,source_type,source_ref,consent_scope,observed_at,valid_until FROM (SELECT fact_key,value_text,evidence_status,source_type,source_ref,consent_scope,observed_at,valid_until,ROW_NUMBER() OVER (PARTITION BY fact_key ORDER BY created_at DESC,id DESC) AS rn FROM pc_owner_evidence) WHERE rn=1 AND consent_scope='companion_public' AND evidence_status!='unknown' AND (valid_until IS NULL OR valid_until>=?)"
     ).bind(new Date().toISOString()).all();
     knowledge.owner_evidence = publicEvidenceRows(evidenceResult.results || []);
     var intent = matchCompanionIntent(message, knowledge.faq_intents);
