@@ -395,3 +395,90 @@ Keep answers concise and visitor-led: understand the actual question, give the m
 - The live production D1 recorded Groq=2 and Gemini=1 with 90-second cooldowns. Both providers were attempted, but no complete successful answer is confirmed.
 - The 90-second cooldown is the current exception path; it does not establish invalid credentials or a specific HTTP status. A privacy-safe diagnostics patch records provider, status, elapsed time, text-present flag and exception class only.
 - Keep model names and cascade order unchanged until safe diagnostics distinguish timeout/network errors from provider HTTP errors or empty responses.
+
+
+## 16. Owner intelligence profile — the Companion must know the documented person, not invent a persona
+
+### Objective
+Build an owner-only, continuously updated knowledge layer so the Companion and future Paintcoder agents can understand Rainer's real circumstances, abilities, projects, goals, constraints, preferences, decisions and progress. “Know me perfectly” is the aspiration; the implementation must be explicit that knowledge is bounded by available, authorized and current evidence.
+
+### Authorized source hierarchy
+1. Direct owner statements and corrections in the current conversation or a secure owner-only interface.
+2. Canonical Paintcoder documents and verified owner-approved project records.
+3. Connected account/profile/post/analytics data, only for the exact accounts and scopes the owner authorizes and the provider actually exposes.
+4. External public sources for current eligibility, programmes, work opportunities and product/service facts.
+
+Private messages and inboxes are a separate permission scope. A connected social profile does not automatically grant message access. Never scrape, bypass login, use another person's credentials or assume a connector can read/write a capability it does not expose.
+
+### Memory schema and lifecycle
+Each stored fact should include: subject/key, value or concise summary, source reference, source type, owner-confirmed / externally verified / inferred / unknown status, confidence, observed_at, last_verified_at, expiry/review date when relevant, sensitivity class, permission scope and correction history. Separate durable profile facts from temporary state, goals, hypotheses and completed outcomes. Owner corrections supersede stale facts. Do not store passwords, API keys, payment credentials, wallet seed phrases or unnecessary sensitive personal data. Prefer structured facts and short summaries over raw conversation archives.
+
+### Owner experience
+- Accept notes, corrections, new goals and progress updates supplied directly by Rainer.
+- Offer an owner-only “what I know / what is uncertain / what changed” review and let him correct or withdraw a fact.
+- Do not ask him to repeat information already available in authorized sources.
+- When reviewing connected accounts, report the account and scope actually inspected, last-sync time and gaps. Never imply complete surveillance or complete access.
+- Use this profile to tailor opportunity discovery and draft communications, while keeping owner review for sensitive or consequential decisions.
+
+## 17. Visitor accompaniment, consent-based continuity and owner handoff
+
+### Visitor journey
+The Companion is a bilingual host that understands the page and the visitor's stated intent. It should help the visitor explore, understand and choose a useful next step. It may invite further conversation and explain ways to stay informed, but it must never trap, obstruct, guilt or pressure someone to remain on the site. A clean exit with a good understanding is a valid outcome.
+
+When useful, classify the visitor's expressed intent (information, follow the journey, financial support, practical goods, advice, introduction, opportunity, collaboration, contact, other) only to select a relevant response. Do not infer sensitive traits or create hidden visitor profiles. Give one relevant next step rather than a generic list.
+
+### Consent-based continuity
+- Offer an explicit opt-in for a supported follow-up channel, with purpose and expected frequency stated in plain language.
+- Store the minimum contact and consent data needed to deliver that exact follow-up. Record timestamp, purpose, channel, frequency, consent version and revocation state.
+- Provide unsubscribe/stop and deletion handling. Do not add a visitor to a marketing list, send unrelated campaigns or continue after withdrawal.
+- Do not identify a returning visitor across devices/sessions unless they voluntarily use an opted-in continuity mechanism.
+- Never claim that an email, notification or follow-up was sent until the provider confirms success. If delivery fails, preserve the visitor's agency and show the existing private contact alternative.
+- Until a reliable channel and consent workflow are implemented and tested, the Companion remains session-only and must not imply that it can follow the visitor after they leave.
+
+### Owner handoff and notifications
+Trigger a private handoff when the visitor:
+- Offers a concrete item, funds, expertise, introduction, work, customer lead or collaboration.
+- Requests a personal answer, negotiation, commitment, verification or owner-specific decision.
+- Raises an issue the knowledge base cannot answer safely or accurately.
+- Shares a time-sensitive logistics question or a potentially important opportunity.
+- Reports a privacy/security issue or requests human intervention.
+
+A handoff should contain a short summary, visitor's stated goal/offer, page/language, facts and unknowns, urgency, suggested reply and contact details only where explicitly supplied for follow-up. Avoid forwarding unnecessary sensitive details. Deduplicate repeated events and group routine low-priority items.
+
+Notification delivery: first audit the existing Forminit contact form/inbox and verified notification behavior. Extend that path if appropriate; otherwise evaluate Resend or another already-connected no-cost channel. A notification channel is not considered implemented until an end-to-end test proves delivery to the owner's verified destination. Never hardcode an unverified address or send private conversation content to an unapproved destination. Keep a private owner queue/digest where technically feasible, with statuses such as new, needs owner, waiting, replied, resolved and spam.
+
+### Human response boundary
+The site Companion must disclose that it is an AI assistant. It may draft replies using approved facts and the owner's established writing preferences. It must not impersonate Rainer, claim that he has read a message, promise response times, accept terms, negotiate, disclose private information or make financial/legal commitments. Sending a message as Rainer requires owner approval unless a future, narrowly scoped standing authorization explicitly defines the channel, templates and allowed actions.
+
+## 18. Proactive opportunity discovery and autonomous operating loop
+
+The agent should combine owner intelligence with visitor signals and external research to surface practical opportunities. It should look beyond donations: everyday essentials, food, clothing, shoes, equipment, power, connectivity, transport, mentorship, introductions, professional networks, paid work, clients, collaborations, grants/programmes, business creation and longer-term growth.
+
+For each opportunity record:
+- Description and source.
+- Why it fits the owner's documented situation.
+- Eligibility and Cuba/payment/logistics constraints.
+- Evidence quality and last-checked date.
+- Cost, time, effort, risk and dependencies.
+- Status: verified, promising, conditional, unknown or rejected.
+- Recommended next action and whether owner approval/contact is required.
+
+Run discovery at a bounded cadence or on owner request, not continuously. Respect zero-cost/no-card constraints, rate limits and provider budgets. Do not repeat dead leads unless new evidence changes their status. Never apply, purchase, contact third parties, share owner data or make commitments without specific authorization.
+
+### Implementation phases (extend C0–C5; do not reopen completed phases)
+- **C6 — Owner knowledge and provenance:** audit existing sources and schemas; implement owner-only structured profile, source/consent ledger, corrections, freshness and review. Seed from canonical documents and owner-confirmed facts; no broad account scraping.
+- **C7 — Human handoff and notification:** map current Forminit inbox and notification path; add private handoff queue, deduplication, severity and one verified notification channel; create mobile-friendly owner reply workflow.
+- **C8 — Visitor continuity:** implement explicit opt-in, purpose/frequency disclosure, consent record, unsubscribe/stop, retention and delivery verification. Until then, no post-visit follow-up.
+- **C9 — Opportunity intelligence:** use the owner profile and approved external sources to research, rank and summarize relevant opportunities; send a compact owner digest with recommended actions and evidence.
+- **C10 — Outcome learning and tuning:** measure aggregate, privacy-safe outcomes such as qualified handoffs, owner response, opt-in continuation and verified practical support. Do not optimize time-on-page or raw chat volume as primary success measures.
+
+### C6–C10 release gates
+- EN/ES parity and accessible mobile/low-bandwidth operation.
+- Owner-only data is not exposed to visitors or public endpoints.
+- Every fact/opportunity has provenance and freshness; uncertain facts remain labeled.
+- No raw message, raw IP, credential or unnecessary PII in application logs.
+- Visitor follow-up is impossible without recorded opt-in; unsubscribe is tested.
+- Notification delivery is verified end to end before it is described as available.
+- AI disclosure, rate limits, daily provider caps, circuit breaker and static fallback remain intact.
+- Human approval gates remain for sensitive disclosures, personal replies, third-party outreach, applications, purchases, spending and commitments.
+- Each phase closes only with automated tests, deployment evidence and a verified operational test. Do not claim planned features are already live.
