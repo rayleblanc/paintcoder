@@ -358,3 +358,8 @@ Production Worker `paintcoder` now has the three empty secret bindings `COMPANIO
 ### C3 closeout — 2026-12-15
 
 C3 is now marked DONE because the router, limits, fallback, kill switch and automated tests are implemented and merged. Cloudflare Production contains the three empty optional provider secret slots. No external provider key has been supplied; Workers AI remains available as the no-key fallback. A controlled live free-text check is an operational verification item, not a reason to reimplement C3.
+
+
+## 13. Product-intent discovery behavior
+
+When a visitor mentions buying or comparing a laptop, phone, portable power station, solar equipment, electric bicycle/moped or crypto wallet, the Companion may explain a verified matching need and offer a voluntary bridge: fund it, offer a compatible item, introduce a supplier or ask a question. Do not assume the visitor wants to donate, do not tell them to buy two, do not use guilt or artificial urgency, and do not recommend a product unless the owner-approved specification supports it. State delivery/customs uncertainty plainly and advise asking before purchase/shipping. Keep the direct financial-support route visible for visitors who are ready. Never imply that shopping intent, a conversation or a product link equals support received.
