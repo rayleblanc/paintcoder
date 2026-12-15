@@ -479,6 +479,11 @@ test('bilingual homepage hero is concise and the portrait/reality cards have com
   const esDeck = es.match(/class="hero-deck">([\s\S]*?)<\/p>/)?.[1] || '';
   assert.ok(enDeck.length < 430);
   assert.ok(esDeck.length < 430);
+  assert.match(en, /<h1>I'm a vibecoder building a more independent life from Cuba\.<\/h1>/);
+  assert.match(es, /<h1>Soy vibecoder y construyo una vida más independiente desde Cuba\.<\/h1>/);
+  assert.match(enDeck, /AI-assisted tools/);
+  assert.match(esDeck, /desarrollo software con IA/);
+  assert.doesNotMatch(enDeck + esDeck, /laptop|tablet|computadora de escritorio/i);
   assert.match(css, /@media\(min-width:981px\)/);
   assert.match(css, /\.support-first \.hero-visual\{grid-template-columns:minmax\(0,1fr\) minmax\(0,1fr\)/);
   assert.match(css, /\.support-first \.reality-card\{grid-template-columns:repeat\(3,minmax\(0,1fr\)\)/);
