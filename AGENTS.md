@@ -51,12 +51,8 @@ Summary:
 - C0 preflight → C1 zero-cost presence UI → C2 knowledge + static `/api/companion` → C3 multi-provider LLM with hard budgets → C4 measure → C5 only with evidence.
 - Free-tier discipline: no AI on page load; rate limit; daily AI budget; max two providers per request; circuit breaker; static fallback.
 - Prefer Groq/Gemini free, then OpenRouter `:free`, Workers AI (10k Neurons/day) last.
-- Secrets (AI creates **names** via Cloudflare connector when available; owner only pastes values):
-  - `COMPANION_GROQ_API_KEY`
-  - `COMPANION_GEMINI_API_KEY`
-  - `COMPANION_OPENROUTER_API_KEY`
-  - `COMPANION_DAILY_AI_BUDGET`
-  - `COMPANION_ENABLED`
+- Cloudflare secrets: `COMPANION_GROQ_API_KEY`, `COMPANION_GEMINI_API_KEY`, `COMPANION_OPENROUTER_API_KEY`. The owner confirms Groq and Gemini values are entered; never read or expose secret values.
+- Plain-text Worker vars (versioned in `wrangler.jsonc`): `COMPANION_ENABLED=true`, Groq cap 30/day, Gemini cap 15/day, Cloudflare AI cap 5/day, OpenRouter cap 5/day. These are internal safety ceilings, not provider quota promises.
 - When a phase finishes: mark `[DONE]` and append the Completed log in the Companion spec. Do not re-implement finished phases. Do not create parallel companion plan files.
 
 **Verified continuation state — 2026-12-15**
@@ -171,7 +167,7 @@ Admin first-run setup may still be required on Production (`setup_required`). Ne
 
 ## Companion C3 implementation note — 2026-12-14
 
-C3 is merged to `main` via PR #11 (squash commit `cd5e8fc42c81c6c66858b901b5951c33c1c2cdf7`) and included in Cloudflare Worker version 97 at 100%. Production settings confirm the `AI` binding and `COMPANION_ENABLED=true`; the existing production D1 contains `pc_setup` for daily counters and cooldowns. The cascade is Groq → Cloudflare Workers AI → Gemini → OpenRouter, with FAQ-first routing, provider caps/cooldowns, at most two attempts per visitor turn, and no-key Cloudflare fallback. No provider API keys were added. First controlled live inference and provider-counter verification remain pending; do not use a Preview URL for POST testing because its D1 may be production.
+C3 is merged to `main` via PR #11 (squash commit `cd5e8fc42c81c6c66858b901b5951c33c1c2cdf7`) and included in Cloudflare Worker version 97 at 100%. Production settings confirm the `AI` binding and `COMPANION_ENABLED=true`; the existing production D1 contains `pc_setup` for daily counters and cooldowns. The cascade is FAQ-first; Groq is the ordinary-question first choice, Gemini is first for complex questions, Cloudflare Workers AI is the no-key fallback, and OpenRouter is last. Provider caps/cooldowns, at most two attempts per visitor turn and static fallback are implemented. The owner later confirmed Groq and Gemini keys are entered; binding names exist and values were not read. Controlled live inference remains pending; do not use a Preview URL for POST testing because its D1 may be production.
 
 - PR #16 is merged to `main` as `468147bc7b2d32f03c7411fc3954b49c1ace735a`. Cloudflare Workers Build `503703b0-f530-4c5c-a83e-4a807405d045` completed successfully; Worker version 97 is active at 100%. Version metadata, not the intermediate build summary, is authoritative for binding verification and confirms production D1 `f65c5f13-5bf7-411f-9521-53489b583d71`, `AI`, and `COMPANION_ENABLED=true`. No active Cloudflare issues. GitHub has zero open PRs after the merge.
 
