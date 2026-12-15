@@ -49,5 +49,7 @@ export function validateOutcomeInput(input) {
 }
 
 export function publicEvidenceRows(rows) {
-  return (Array.isArray(rows) ? rows : []).filter(row => row && row.consent_scope === 'companion_public' && row.evidence_status !== 'unknown');
+  return (Array.isArray(rows) ? rows : [])
+    .filter(row => row && row.consent_scope === 'companion_public' && row.evidence_status !== 'unknown')
+    .map(row => ({ fact_key: row.fact_key, value_text: row.value_text, evidence_status: row.evidence_status, source_type: row.source_type, observed_at: row.observed_at }));
 }
