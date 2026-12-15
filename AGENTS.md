@@ -742,3 +742,10 @@ C0–C2 are closed. C3 is implementation-complete but operationally unverified. 
 - Use owner-supplied photographs for real work and actual devices. For abstract needs/goals, use clear typography-led panels, not generated stock-like imagery. Clearly label any future conceptual image if one is specifically requested and approved.
 - PR #84 merged at 6aafe3f27f7e462cde20812eb04afe21657afa85. QA passed 70/70; Cloudflare deployment 0ded4e5d-4d62-409f-b3d1-9c4bbf7cdb15 has version f369f2f8-c78c-4719-b2d9-024b88e1c7d0 at 100%.
 - No new AI image/video credits were used for this release.
+
+
+## Correction — Paintcoder identity and approved website imagery
+
+- The website's primary positioning is building software and applications while working toward a more independent life. Do not use “vibecoder” as the homepage headline, SEO identity, Companion identity or general site positioning. That term is reserved for occasional social-media wording when it fits the post.
+- Keep the previously approved Leonardo concept illustrations on the English and Spanish homepages, including the computer/workstation, backup power station and solar-panel imagery. These are explicitly illustrative concepts, not claims of owned equipment.
+- The rejected tablet/designer visuals were a social-post and pin problem only. Do not generalize that rejection to approved website illustrations.
