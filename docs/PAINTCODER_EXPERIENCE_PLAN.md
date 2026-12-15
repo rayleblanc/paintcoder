@@ -1282,3 +1282,13 @@ A short-lived homepage message may surface a genuinely time-bound personal need 
 - Holiday card: allow content-driven height, flexible columns, word wrapping and a one-column layout below 980px; never clip copy or actions.
 - AI imagery may be used as clearly labelled conceptual illustration only. Never fabricate documentary evidence, equipment ownership, a donation or a real event. Prefer genuine owner photographs for actual work history.
 - Preserve low-bandwidth constraints: no external fonts, no paid image service, lazy-load non-hero photos, and keep responsive CSS local.
+
+
+## 59. Companion C6–C10 first release slice — 2026-12-15
+
+- Owner evidence now has an append-only D1 record with source, status, consent scope, observation time and optional expiry. The public Companion receives only the latest explicitly public, non-unknown facts. The current device fact is unequivocal: no laptop or desktop is owned; the briefly used laptop was borrowed and returned; Android is the primary device. A complete computer is the primary equipment request; compatible backup power, solar and connectivity are complementary. Component offers are welcome only after compatibility is checked.
+- Human handoff reuses Forminit's existing private contact inbox and verified notification path. No second queue or duplicate alert path is created. The chat never silently forwards its content.
+- Visitor continuity is a separate, optional, unchecked form consent for occasional manual progress updates. No automatic newsletter or follow-up sequence is enabled.
+- Opportunity intake is bilingual and asks for location eligibility including Cuba, role, skills, compensation/payment method, timing and a public source. It classifies enquiries but does not claim to perform automated external research or produce a scheduled digest.
+- Outcome learning is a private append-only D1 register with evidence quality. It is not a public donation total, progress bar or success counter. No visitor email/phone is accepted in summaries.
+- Full QA run 49628312417 passed local migration application, deterministic tests, HTTP smoke tests and Wrangler no-deploy build. Production D1 migration, production deployment and independent visitor form submission still require verification after merge.
