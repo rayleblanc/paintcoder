@@ -267,20 +267,30 @@ test('bilingual public pages accurately state that no computer is currently owne
   assert.match(llms, /does not currently own a laptop or desktop computer/);
 });
 
-test('story chapters use a separate real-photo gallery, natural image proportions and no illustrative map', () => {
+test('bilingual story chapters are scannable, illustrated and preserve the five real documentary photos', () => {
   const en = readFileSync('index.html', 'utf8');
   const es = readFileSync('es/index.html', 'utf8');
   const css = readFileSync('design-2026.css', 'utf8');
-  for (const html of [en, es]) {
-    assert.equal((html.match(/class="life-card/g) || []).length, 5);
-    assert.doesNotMatch(html, /story-chapter-visual|06-cuba-island-map/);
+  for (const [html, prefix] of [[en, 'story'], [es, 'historia']]) {
+    assert.equal(html.split('class="life-card').length - 1, 5);
+    assert.equal(html.split('class="story-chapter story-chapter-fold').length - 1, 6);
+    assert.equal(html.split('class="story-chapter-visual"').length - 1, 6);
+    assert.ok(html.includes('<details class="story-chapter story-chapter-fold" id="' + prefix + '-chapter-1" open>'));
+    for (let chapter = 1; chapter <= 6; chapter += 1) {
+      assert.ok(html.includes('id="' + prefix + '-chapter-' + chapter + '"'));
+      assert.ok(html.includes('href="#' + prefix + '-chapter-' + chapter + '"'));
+    }
+    const hs = html.indexOf('<header class="help-hero">');
+    const he = html.indexOf('</header>', hs);
+    const hero = html.slice(hs, he);
+    assert.ok(!hero.includes('/assets/photos/') && !hero.includes('cdn.leonardo.ai'));
     for (const photo of ['01-stone-floor.jpg','02-interior-scaffold.jpg','03-paint-shirt.jpg','04-roof-by-the-water.jpg','05-phone.jpg']) {
       assert.ok(html.includes('/assets/photos/' + photo));
     }
   }
-  assert.match(css, /object-fit:contain/);
-  assert.match(css, /aspect-ratio:auto/);
-  assert.match(css, /@media\(max-width:680px\)/);
+  assert.ok(css.includes('scroll-snap-type:x mandatory'));
+  assert.ok(css.includes('story-chapter-fold'));
+  assert.ok(css.includes('@media(max-width:680px)'));
 });
 
 test('bilingual help pages contain one authoritative Open Graph type, title and description', () => {
@@ -377,18 +387,19 @@ test('Paintcoder 2026 design system removes orange across legacy, Companion and 
 
 
 
-test('Leonardo concept imagery is clearly illustrative and separate from the real photo gallery', () => {
+test('Leonardo concept imagery illustrates all eight needs and all six story chapters', () => {
   const en = readFileSync('index.html', 'utf8');
   const es = readFileSync('es/index.html', 'utf8');
   const css = readFileSync('design-2026.css', 'utf8');
   for (const html of [en, es]) {
-    assert.equal((html.match(/class="need-visual"/g) || []).length, 4);
-    assert.equal((html.match(/class="story-illustration/g) || []).length, 2);
+    assert.equal(html.split('class="need-visual"').length - 1, 8);
+    assert.equal(html.split('class="story-chapter-visual"').length - 1, 6);
+    assert.equal(html.split('class="life-card').length - 1, 5);
     const generated = html.split('<img').slice(1).map(tag => tag.slice(0, tag.indexOf('>'))).filter(tag => tag.includes('cdn.leonardo.ai'));
-    assert.equal(generated.length, 6);
-    for (const image of generated) assert.match(image, /alt="[^"]*(?:illustrativ|ilustrativ)/i);
-    assert.equal((html.match(/class="life-card/g) || []).length, 5);
+    assert.equal(generated.length, 13);
+    for (const image of generated) assert.ok(image.toLowerCase().includes('illustrative') || image.toLowerCase().includes('ilustrativa') || image.toLowerCase().includes('ilustrativo'));
   }
-  assert.match(css, /\.need-visual/);
-  assert.match(css, /\.story-illustration/);
+  assert.ok(css.includes('.need-visual'));
+  assert.ok(css.includes('.story-chapter-visual'));
 });
+
