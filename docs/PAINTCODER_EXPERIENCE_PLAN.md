@@ -237,6 +237,6 @@ The owner can update the journey and respond to people from Android with low ban
 ## Change log
 
 - 2026-12-14 — Baseline mapping confirmed existing bilingual story, updates archive, admin photo publishing, D1 image storage, help routes, transparency log and Companion. Identified and documented duplicate homepage `latest-list` IDs that could hide published updates from the visible section.
-- 2026-12-14 — E1 discovery slice: added bilingual Story / Journey / Make It Happen entry cards and navigation anchors, removed the redundant hidden `latest-list` placeholder so the visible recent-updates list can be populated by `site.js`, and added responsive/reduced-motion styling. Awaiting CI before marking this slice validated.
+- 2026-12-14 — E1 discovery slice: added bilingual Story / Journey / Make It Happen entry cards and navigation anchors, removed the redundant hidden `latest-list` placeholder so the visible recent-updates list can be populated by `site.js`, and added responsive/reduced-motion styling. Validated by GitHub Actions run #101: all tests, local Worker smoke tests, Wrangler configuration validation and the no-deploy build passed.
 
 - 2026-12-14 — Initial strategy established: evolving personal journey, Story / Journey / Make It Happen, ethical behavioral design, evidence-based progress, participation, privacy-conscious measurement, and staged delivery roadmap.
