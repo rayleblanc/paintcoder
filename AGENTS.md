@@ -734,3 +734,13 @@ C0–C2 are closed. C3 is implementation-complete but operationally unverified. 
 - Keep the distinction clear: Paintcoder is a personal visual diary/support page, not an agency, course, art shop or generic design portfolio.
 - Keep voluntary/no-pressure language intact. Do not imply that support guarantees clients, income, a home or any other outcome.
 - Keep the bilingual homepage, first story chapter and Companion story answer aligned.
+
+
+## 69. Contact-form response expectations and Forminit guardrails — 2026-12-15
+
+- Successful contact submissions must not promise an immediate response. Use the bilingual wording that Rainer will reply personally as soon as power, internet and mobile-data conditions allow.
+- The Paintcoder Contact Forminit form is active/public. A seven-day health check returned zero delivery, spam-protection or workflow issues.
+- The form currently accepts submissions from any Referer. Do not restrict its allowed domains without explicit owner approval; when approved, use only verified production hostnames.
+- Keep the progress-update checkbox optional and separate from the required message submission. Never make marketing/update consent a condition of contact.
+- Do not send fake submissions merely to test the form. Treat real visitor/device submission as an external acceptance test.
+- Latest PR #83 merge: 4a6117734c324fe8ed574dab0b5469895ce82c3a. Verify Cloudflare build and production before claiming its contact confirmation is deployed.
