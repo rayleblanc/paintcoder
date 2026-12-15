@@ -1205,7 +1205,7 @@ The owner explicitly rejects a rigid posting timetable. The weekly automation is
 - Make vertical short-form video the primary creative priority: Instagram Reels and Facebook Reels, then YouTube Shorts when appropriate. Build a strong master story with an immediate but truthful hook, concise narration, readable captions and one useful next step. Adapt copy and format per platform.
 - Static posts, carousels and Pinterest Pins remain supporting formats. Never present a still as a Reel or publish an unreviewed render.
 - Routine publication is authorized on the connected Instagram, Facebook Page, Pinterest board and YouTube channel. Threads remains unconnected.
-- HeyGen Free allowance checked 2026-12-15: 3/3 video generations remaining. The previously drafted faceless Paintcoder story still requires explicit script approval before generation; no paid credits or upgrade.
+- HeyGen Free allowance was last observed as 3/3 before the second generation. After Video 2 completed, the connector did not expose the remaining allowance; do not infer an exact balance, buy credits or upgrade. Video 2 is complete (15 seconds, 9:16, 768p, no narration or on-screen text) and is not yet published.
 - Confirmed new Facebook post: `847820485088678_122156853231160573`, explaining that electricity, internet and mobile-data constraints can delay replies. This confirms publication only, not reach or engagement.
 - Automation `6b20be78898c81919a4cbfa701bfc4cf` was updated to treat the weekly run as a safety net, prioritize reviewed short-form video, and allow ad-hoc publishing. Next check remains 2026-12-16 19:00 America/Havana.
 
