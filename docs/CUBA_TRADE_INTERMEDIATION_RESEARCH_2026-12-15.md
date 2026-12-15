@@ -241,3 +241,27 @@ The CCICC profile says its Cuba activity has been managed since 2012. It is less
 Write to the CCICC first, not to a random investor. Ask whether any Canadian member currently exports construction/maintenance materials to Cuba and would consider a paid local market-research or sales-support resource for Isla de la Juventud. Also ask whether Cayer Construction remains active in the Cuban market. Do not claim to hold import/wholesale authorization, do not request investment, and do not promise sales volume. The offer is local buyer intelligence and written follow-up, under the legal structure of the partner.
 
 No outreach has been sent. Contacting these organizations requires the user's approval.
+
+
+## 11. Positioning statement and pilot offer
+
+### Positioning (English)
+
+> I can help your company validate demand for construction and maintenance products in Isla de la Juventud, identify and verify local business buyers, collect product specifications and acceptable price ranges, and provide Spanish-language written follow-up under your company's authorized import and distribution structure. I do not hold inventory or handle customer funds.
+
+### Posicionamiento (español)
+
+> Puedo ayudar a su empresa a validar la demanda de materiales de construcción y mantenimiento en Isla de la Juventud, identificar y verificar compradores comerciales locales, recopilar especificaciones y rangos de precios aceptables, y dar seguimiento escrito en español dentro de la estructura autorizada de importación y distribución de su empresa. No custodio inventario ni recibo dinero de compradores.
+
+### Pilot deliverables
+
+- One product family (construction finishes, waterproofing, plumbing or electrical components).
+- 15–20 potential business buyers identified; 10–15 demand checks documented.
+- Product specifications, quantity ranges, purchase frequency and price ceilings.
+- Three supplier quotations where available, with origin, warranty and minimum order.
+- A landed-cost worksheet including transport to Isla de la Juventud.
+- A written report and recommended next step; no inventory purchase or binding order during validation.
+
+Compensation should be agreed in a written employment or legally permitted services contract. A fixed pilot fee or salary is safer than an informal commission-only promise. Any incentive must be confirmed as lawful and included in the contract.
+
+This is a positioning draft, not an outreach message. No email or proposal has been sent.
