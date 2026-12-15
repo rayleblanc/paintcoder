@@ -1619,3 +1619,11 @@ This is a permissions/connectivity inventory, not a review of private content. N
 - The two laptop-workspace concept images were removed from both homepages. No new AI image credits were used. The computer remains an explicitly stated future need, not a device the owner owns.
 - The current Canva H3 Max video remains owner-approved for use, but its preview requires Canva sign-in in the inspection environment. Do not embed or publish until a reviewable render and usable public media URL/export are confirmed.
 - Production deployment is confirmed. Physical Android visual/keyboard acceptance and independent visitor contact-form testing remain unverified; do not represent them as completed.
+
+
+## 78. Make the vibecoder identity explicit — 2026-12-15
+
+- The homepage hero now identifies Rainer as a vibecoder building a more independent life from Cuba. It briefly explains the work as AI-assisted software development, mainly from an Android phone, while learning as he goes.
+- The English and Spanish first story chapters use the same identity and describe the AI-assisted workflow accurately. The Companion's bilingual story answer is aligned.
+- Keep Paintcoder framed as a personal visual diary and support page, not an agency, course, art shop or generic design project. Preserve the no-pressure/voluntary participation message.
+- Regression tests assert the bilingual vibecoder identity and AI-assisted development context. No new images or video generations are required.
