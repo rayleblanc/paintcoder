@@ -62,6 +62,10 @@
     "binding": "AI"
   },
   "vars": {
-    "COMPANION_ENABLED": "true"
+    "COMPANION_ENABLED": "true",
+    "COMPANION_GROQ_DAILY_CAP": "30",
+    "COMPANION_GEMINI_DAILY_CAP": "15",
+    "COMPANION_CLOUDFLARE_DAILY_CAP": "5",
+    "COMPANION_OPENROUTER_DAILY_CAP": "5"
   }
 }
