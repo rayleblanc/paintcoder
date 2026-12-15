@@ -315,3 +315,29 @@ No outreach, purchases, personal disclosures, public media-kit release or owner-
 - The first routine's editorial mix explicitly includes food, clothing, shoes, home/stability, work, software learning, connectivity, electricity, equipment, advice, introductions, remote opportunities and sharing. Keep dignity and agency central; Paintcoder is a personal initiative, not a registered charity. No invented outcomes, prices, supporters, urgency, or donation claims.
 - Current channel limits: connected organic publishing is confirmed for Facebook Page and Pinterest. Facebook groups have no supported connector action and must not be mass-posted. No connected Instagram/LinkedIn/TikTok publishing account was confirmed in this check. Five nightly publications are a target, not a claim that all future runs have succeeded; inspect run results and platform IDs each day.
 - Latest repository QA check at the time of this update: Paintcoder QA run 49460762847 completed successfully on commit 0744a7d4c8c299b28689cc986cc70acefc3f807e. This verifies that docs-only commit's QA workflow, not a new Cloudflare deployment or production change.
+
+## 31. Operational follow-up — 2026-12-15
+
+### Nightly publishing automation
+- Automation ID: `6b20be78898c81919a4cbfa701bfc4cf`; title: "Publicar Paintcoder cada noche"; enabled and active.
+- Schedule: daily, flexible target 19:00 America/Havana. Next scheduled run reported as 2026-12-15 19:00 -05:00. No completed run was recorded at the time of this check (`last_run_time: null`); therefore the first five-post batch is a separately confirmed manual execution, not proof that the automation has run.
+- The automation targets 2 Facebook Page posts and 3 Pinterest Pins per run. Verify the first scheduled run's recorded outcome and actual platform IDs before treating recurring execution as operational.
+- The account's task automation is not a guarantee of exact timing or successful publication. Record actual success counts and any shortfall.
+
+### Forminit inbox recheck
+- Form `ujh1gi1e8xa` (Paintcoder Contact) remains active, public, V1, no file uploads, timezone UTC, and `allowed_domains: []` (no domain restriction). Owner can edit settings. Do not restrict allowed domains without owner approval and origin verification.
+- Inbox read on 2026-12-15 returned exactly one submission: the known QA message "Hola", submitted 2026-12-14, status `cancelled`, already seen. No real inquiry or offer is evidenced by the current inbox.
+- Analytics for 2026-11-16 through 2026-12-15 also show one total submission. This is not a qualified lead, donation or support outcome.
+- The current connector exposes form/inbox management but no evidence of a configured visitor receipt acknowledgement or automated personal reply. Keep the single inbox; do not impersonate the owner. Next safe investigation: inspect the existing Forminit workflow's actual configuration/free-tier capabilities in its dashboard or integration path, then implement only a neutral factual receipt notice if supported without paid services.
+- Do not send test submissions that create fake inbox activity unless explicitly needed and clearly cancelled/labelled.
+
+### Repository / CI state
+- Latest main commit observed: `ff71c0b02c4b936b40c67f4c963be6ca0dcda5a3`.
+- Paintcoder QA run #216 (`49461775911`) completed successfully on that commit.
+- Open PR count: zero.
+- These are docs-only changes. No new Cloudflare deployment or production behavior change was verified in this check.
+
+### Next execution priority
+1. Confirm the first scheduled publishing automation run and its five actual posts (or precise shortfall).
+2. Investigate the existing Forminit workflow for a neutral receipt acknowledgement without creating a second inbox or auto-sending owner-voice messages.
+3. Continue the owner-approved itemized needs budget, including food, clothing, shoes, connectivity, energy and equipment, with confirmed local prices and delivery caveats.
