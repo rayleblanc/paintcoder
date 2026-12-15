@@ -1028,7 +1028,7 @@ Paintcoder's story must explain that the owner's difficulty is not simply a lack
 
 ### Narrative implementation
 - Add a sixth chapter to the bilingual homepage, after the chapter about what Paintcoder is for.
-- Explain the chain of friction: work-platform eligibility → account verification → tools and connectivity → billing/cards → payout. These are separate hurdles, not one generic “internet problem”.
+- Explain the chain of friction: work-platform eligibility → account verification → tools and connectivity → online-store checkout/delivery → billing/cards → payout. These are separate hurdles, not one generic “internet problem”.
 - State clearly that Rainer continues learning, building Bvelt and seeking work; he is asking for the conditions and lawful infrastructure to make that effort usable, not asking others to do the work for him.
 - Keep the cousin's role factual and respectful. Do not publish account credentials, identifiers, private family details or any unsupported payment status.
 - Add matching Companion knowledge, public `llms.txt`, editorial standards, media kit and this handoff. English and Spanish must be equivalent.

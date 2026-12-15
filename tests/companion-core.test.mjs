@@ -4,7 +4,7 @@ import { readFileSync } from "node:fs";
 import { matchCompanionIntent, normalizeCompanionText, buildCompanionResponse } from "../src/companion-core.mjs";
 
 const intents = {
-  access: ["vpn", "stripe", "upwork", "firebase", "restricciones", "bloqueado"],
+  access: ["vpn", "stripe", "upwork", "firebase", "online stores", "restricciones", "bloqueado"],
   story: ["who", "story", "historia", "quién"],
   needs: ["laptop", "power", "necesidades"],
   shipping: ["shipping", "battery", "envío", "aduana"],
@@ -24,6 +24,7 @@ test("matches English and Spanish intents", () => {
   assert.equal(matchCompanionIntent("Why is Upwork blocked in Cuba?", intents), "access");
   assert.equal(matchCompanionIntent("¿Necesito VPN para usar Stripe desde Cuba?", intents), "access");
   assert.equal(matchCompanionIntent("Is Firebase available in Cuba?", intents), "access");
+  assert.equal(matchCompanionIntent("Can I order from online stores in Cuba?", intents), "access");
   assert.equal(matchCompanionIntent("quiero leer tu historia", intents), "story");
   assert.equal(matchCompanionIntent("quiero escribirte", intents), "contact");
   assert.equal(matchCompanionIntent("How can I help?", intents), "ways");
@@ -68,8 +69,10 @@ test("public knowledge has bilingual answers and exact wallet networks", () => {
   assert.equal(knowledge.wallets.usdt.network, "BNB Smart Chain BEP-20 only");
   assert.ok(knowledge.faq_intents.shipping.includes("aduana"));
   assert.ok(knowledge.faq_intents.access.includes("cloudflare"));
+  assert.ok(knowledge.faq_intents.access.includes("online stores"));
+  assert.match(knowledge.answers.en.access, /online stores may also restrict checkout/i);
   assert.match(knowledge.answers.en.access, /cannot change eligibility/i);
-  assert.match(knowledge.answers.en.access, /no dashboard or payment visibility/i);
+  assert.match(knowledge.answers.en.access, /no account dashboard or payment visibility/i);
   assert.match(knowledge.answers.es.access, /no cambia elegibilidad/i);
 });
 
