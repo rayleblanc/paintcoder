@@ -780,3 +780,24 @@ Do not assume every contribution must be shipped internationally. A supporter ma
 - [Older adults, purpose and charitable giving (2026)](https://pubmed.ncbi.nlm.nih.gov/42386694/)
 - [Impulse buying in the digital age — systematic review (2024)](https://onlinelibrary.wiley.com/doi/full/10.1002/cb.2360)
 - [Trust and relationships in philanthropists' giving decisions (2024)](https://onlinelibrary.wiley.com/doi/full/10.1002/nvsm.1854)
+
+
+## 25. Production route and indexing closeout — 2026-12-15
+
+### Journal route fix
+
+- Production telemetry exposed HTTP 307 responses for /wall and /es/novedades. The Worker had been rewriting these extensionless paths to wall.html and es/novedades.html while the Static Assets handler could redirect those file paths back to the extensionless canonical paths.
+- PR #33 was merged to main as b0b3b09936fe9d0421a4a62cf3c790c9888b8bcf. Both archive routes were removed from assets.run_worker_first; the redundant Worker rewrite handlers were removed. Native Static Assets routing now resolves the extensionless paths.
+- Added regression coverage and local HTTP smoke checks for both language routes. Post-merge GitHub QA #188 passed all 33 tests and the HTTP smoke suite. IndexNow #28 succeeded.
+- Production deployment 0dca4043-e4f5-42db-b1a6-c79a459d615a, Worker version fef6fe8f-96a6-4e71-a0c0-56d7b3ce798c, is active at 100%. Live fetches confirmed both routes and their canonical/language metadata.
+
+### Search Console state
+
+- Authenticated Google Search Console property: https://paintcoder.raybg.workers.dev/.
+- Sitemap /sitemap.xml: submitted and last read 14 Dec 2026; status Correcto; 9 discovered pages, 0 videos, no sitemap errors or warnings.
+- Page indexing coverage remains in processing. Do not claim that the 9 discovered URLs are indexed.
+- Windsor Search Console connector returned no Paintcoder rows in this check. This does not override the authenticated GSC sitemap result or establish de-indexing.
+
+### Next bounded action
+
+Recheck the GSC page-indexing report after its processing window. In parallel, prepare an owner-confirmed, itemized equipment and delivery budget before retaining or changing the public $2,000 planning figure or adding any fundraising progress indicator. Keep cash, goods received, services delivered and pending offers separate. Do not publish exact dental details without approval.
