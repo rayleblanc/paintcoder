@@ -425,3 +425,12 @@ These request totals are not visitor counts. Google InspectionTool, Bingbot, cur
 - Scope stays bounded: no public profiles, likes, follower counts, public chat, donor rankings, gamification or endless feed. Prioritize credibility, meaningful participation, completed contributions, owner response and evidence-based updates.
 - Delivery anti-loop rule: every completed slice is checked off and recorded with its commit, CI and production deployment. Do not reopen completed tasks absent a reproducible defect or explicit owner request. Once release blockers and high-value completion items are closed, declare the current site complete and move to maintenance.
 
+
+
+## 15. Strategy and configuration handoff — 2026-12-15
+
+- Visitor-centered participation and meaningful help are now part of the canonical strategy and agent rules. Financial support remains the primary outcome; conversation, ideas, practical help, contacts, opportunities and sharing are welcome additional paths. The scope explicitly excludes social-network mechanics and endless redesign.
+- The two E3 practical explainers are complete, bilingual, no-JavaScript and illustrative. Their implementation is recorded above; do not reopen them without a defect.
+- Cloudflare Production Worker `paintcoder`: created secret bindings `COMPANION_GROQ_API_KEY`, `COMPANION_GEMINI_API_KEY` and `COMPANION_OPENROUTER_API_KEY` with empty values. They are safe slots, not configured provider credentials; the Companion continues to use the built-in Workers AI fallback until real keys are pasted into Cloudflare Secrets. No API key values were supplied, viewed or committed.
+- Cloudflare confirms the secret update produced a 100% deployment: Worker version `2c7e1803-9bd8-4a00-a232-507bdebca21a`, deployment `f990aa25-8ddd-4e3f-b4be-de996a7f568d`, created 2026-12-15 02:16:55 UTC. The active version still needs its normal post-release smoke check; do not infer that external providers are active.
+- GitHub docs commits: experience plan `f47517c78f177fd642b41226c29e02c419c798c0`; AGENTS `af16f177a1032d362dd67dd7b693a226224e2cf5`; Companion spec `fe25e2a967eddf9f61f1b43d293f5ce905a68fa1`. The latest QA run was still in progress at handoff; record its final outcome after it completes.
