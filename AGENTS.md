@@ -734,3 +734,11 @@ C0–C2 are closed. C3 is implementation-complete but operationally unverified. 
 - Keep the distinction clear: Paintcoder is a personal visual diary/support page, not an agency, course, art shop or generic design portfolio.
 - Keep voluntary/no-pressure language intact. Do not imply that support guarantees clients, income, a home or any other outcome.
 - Keep the bilingual homepage, first story chapter and Companion story answer aligned.
+
+
+## 70. No generated concept photos as personal evidence — 2026-12-15
+
+- Public Paintcoder homepages must not use Leonardo-generated or other AI-generated photorealistic concept scenes to depict the owner's devices, workspaces, possessions, products, home or daily life. The owner has no laptop or desktop; the current work device is Android. Do not show tablets, design palettes, art tools or invented workstations.
+- Use owner-supplied photographs for real work and actual devices. For abstract needs/goals, use clear typography-led panels, not generated stock-like imagery. Clearly label any future conceptual image if one is specifically requested and approved.
+- PR #84 merged at 6aafe3f27f7e462cde20812eb04afe21657afa85. QA passed 70/70; Cloudflare deployment 0ded4e5d-4d62-409f-b3d1-9c4bbf7cdb15 has version f369f2f8-c78c-4719-b2d9-024b88e1c7d0 at 100%.
+- No new AI image/video credits were used for this release.
