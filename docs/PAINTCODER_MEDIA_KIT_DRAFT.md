@@ -100,3 +100,20 @@ This kit is a draft. No email, DM, press pitch, community post, creator outreach
 - [ ] Select the exact photos permitted for external sharing.
 - [ ] Confirm which needs remain current before each distribution cycle.
 - [ ] Approve the exact outreach message and destination before anything is sent.
+
+
+## 12. Future company and product collaborations — exploratory only
+
+Paintcoder may eventually attract interest from companies whose products could make a practical difference in Rainer's daily life or work: technology and computing, electricity/solar/power, food, clothing and footwear, connectivity, logistics and useful household/work equipment.
+
+Possible collaboration formats, if a genuine relationship develops, include a useful product contribution, a loaned item, a sample, a service, shipping assistance or an independent review based on actual use. This is a future possibility, not a current sponsorship programme, partnership, audience claim or promise of coverage.
+
+Editorial safeguards:
+- Never claim a company is a partner or sponsor until the relationship is real and approved for public mention.
+- Clearly disclose gifted, loaned, discounted or sponsored products and any other material connection.
+- Keep reviews honest and independent. Do not promise positive coverage, a rating, sales, reach, or a fixed number of posts in exchange for a product.
+- Do not inflate follower counts, impressions, engagement or audience demographics. Any future media kit must use current, dated, verified metrics and explain limitations.
+- Confirm that the product is genuinely useful, compatible, safe, legal and deliverable to Nueva Gerona, including battery/shipping/customs/warranty details, before accepting.
+- Do not let brand activity turn Paintcoder into a product-review channel or obscure the personal-support purpose.
+
+No company outreach is authorized by this draft. Any future pitch requires the owner's approval of the exact recipient, message, proposed collaboration and assets.
