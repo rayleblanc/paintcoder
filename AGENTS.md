@@ -243,3 +243,9 @@ The source changes for AI discovery and documentation must pass the full existin
 - The release updates the robots.txt policy comments and extends the existing llms.txt while preserving its prior approved factual content, routes, public contact details and need descriptions. The crawler allow/deny behavior itself was not changed.
 - The GitHub Deploy Paintcoder workflow wrapper completed green but its Wrangler deploy step was skipped because repository Cloudflare credentials are absent. Do not confuse that wrapper result with the independently verified active Cloudflare deployment.
 - No visual layout, payment route, profile, wallet or mission changes were made in this release. The external web-reader extraction of the homepages was indexed two days earlier, so it is not a fresh HTTP verification of the new static files.
+
+### First-party conversion measurement — implemented
+
+Cloudflare Web Analytics still handles page views and performance reporting; its official FAQ says it does not support custom events or UTM query-string reporting. Paintcoder now has a first-party POST endpoint at /api/analytics/event. It records only an allowlisted event type, canonical page path, referrer hostname, Cloudflare country code and timestamp. Events cover help CTA clicks, contact clicks, payment-options section visits, wallet-copy clicks and successful contact-form submissions.
+
+Privacy and abuse controls: same-origin validation, strict event/path allowlists, a 1 KB request cap and HMAC-IP-based rate limiting using the existing rate-limit table. The event table does not store raw IP addresses, email addresses, cookies, user-agent strings or full referrer URLs. No user identity or donation amount is collected. Query D1 aggregates for reporting; do not expose raw event rows publicly. The production D1 table has been created; verify the endpoint after the matching Worker deployment before treating events as live.

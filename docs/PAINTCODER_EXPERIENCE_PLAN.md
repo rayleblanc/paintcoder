@@ -464,3 +464,9 @@ The next stage is narrowed: preserve current audience focus (US, Canada, UK, Aus
 ### Measurement limitation discovered — 2026-12-16
 
 Cloudflare Web Analytics currently provides page-view/performance reporting, but its official FAQ says it does not support custom events or UTM query-string reporting. Do not claim that the existing beacon measures CTA clicks, payment clicks or successful contact conversions. Forminit can confirm successful form submissions and notification delivery. Meaningful click/conversion events remain an implementation task if they are needed; use a small privacy-conscious first-party event endpoint or another genuinely free option, and do not introduce a paid service or collect unnecessary personal data.
+
+### First-party conversion measurement — implemented
+
+Cloudflare Web Analytics still handles page views and performance reporting; its official FAQ says it does not support custom events or UTM query-string reporting. Paintcoder now has a first-party POST endpoint at /api/analytics/event. It records only an allowlisted event type, canonical page path, referrer hostname, Cloudflare country code and timestamp. Events cover help CTA clicks, contact clicks, payment-options section visits, wallet-copy clicks and successful contact-form submissions.
+
+Privacy and abuse controls: same-origin validation, strict event/path allowlists, a 1 KB request cap and HMAC-IP-based rate limiting using the existing rate-limit table. The event table does not store raw IP addresses, email addresses, cookies, user-agent strings or full referrer URLs. No user identity or donation amount is collected. Query D1 aggregates for reporting; do not expose raw event rows publicly. The production D1 table has been created; verify the endpoint after the matching Worker deployment before treating events as live.
