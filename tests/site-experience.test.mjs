@@ -262,12 +262,12 @@ test('bilingual public pages accurately state that no computer is currently owne
   const llms = readFileSync('llms.txt', 'utf8');
   assert.match(en, /Android phone/);
   assert.match(en, /I do not own a laptop or desktop/);
-  assert.match(es, /Móvil Android/);
+  assert.match(es, /móvil Android/i);
   assert.match(es, /no tengo laptop ni computadora de escritorio/);
   assert.match(en, /I do not currently own a computer/);
-  assert.match(es, /Actualmente no tengo computadora propia/);
+  assert.match(es, /Actualmente no tengo laptop ni computadora de escritorio/i);
   assert.doesNotMatch([en, es, enHelp, esHelp, llms, JSON.stringify(knowledge)].join('\n'), /HP laptop|existing HP laptop|has an HP laptop|ya tengo una laptop/i);
-  assert.match(knowledge.profile.conditions_note, /currently owns no laptop or desktop computer/);
+  assert.match(knowledge.profile.conditions_note, /does not own a laptop or desktop computer/i);
   assert.match(knowledge.answers.es.story, /no tiene laptop ni computadora de escritorio propia/);
   assert.match(llms, /does not currently own a laptop or desktop computer/);
 });
