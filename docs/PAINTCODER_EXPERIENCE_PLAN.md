@@ -340,11 +340,11 @@ The owner has approved a more direct, emotionally intelligent experience. This s
 Check the English and Spanish homepages at narrow mobile (320–390 CSS px), common mobile (390–430 px), tablet and desktop widths. Verify hero and CTA hierarchy, no horizontal overflow, readable contrast, no floating Companion overlap, no image distortion/crop changes, visible illustrative labels, section order, and desktop balance. Verify the actual deployed Worker version and live pages after release. Record physical Android acceptance as pending until the owner confirms it.
 
 ### Bounded implementation batch — current
-1. [ ] Update both hero hooks and CTA copy; remove apologetic hero language.
-2. [ ] Move practical needs closer to the hero and remove redundant homepage navigation cards without deleting story content.
-3. [ ] Add visible bilingual labels to all Leonardo illustrations without replacing or editing their source assets.
-4. [ ] Verify EN/ES parity, responsive CSS, accessibility and existing links.
-5. [ ] Run available QA, commit directly to main, deploy through the authorized Cloudflare connection, and verify production at mobile/tablet/desktop viewport sizes where tooling permits.
+1. [x] Update both hero hooks and CTA copy; remove apologetic hero language.
+2. [x] Move practical needs closer to the hero and remove redundant homepage navigation cards without deleting story content.
+3. [x] Add visible bilingual labels to all Leonardo illustrations without replacing or editing their source assets.
+4. [x] Verify EN/ES parity, responsive CSS source rules, accessibility and existing links.
+5. [x] Run available QA, commit directly to main, deploy through the authorized Cloudflare connection, and verify live production content and responsive CSS. Rendered viewport screenshots remain outstanding.
 6. [ ] Ask the owner for physical Android confirmation; do not mark it complete remotely.
 
 
@@ -359,5 +359,7 @@ The owner-approved first implementation batch is committed to `main`.
 - Preserved all seven existing personal-photo references per homepage, including existing gallery/story repetitions. No personal photo or approved Leonardo asset was deleted, regenerated or replaced.
 - Updated `tests/site-experience.test.mjs` to validate help-first order, preserved story navigation, new hero copy and visible illustration labels.
 - GitHub Actions QA run `49709528269` completed successfully: browser/Worker syntax, deterministic tests, Wrangler validation, full D1 migration application, local Worker startup, Companion HTTP smoke test and static-assets build/dry-run all passed.
-- Cloudflare confirms active deployment `079af401-40c3-4039-83f0-81dbc5d201c2`, version `b766c845-dbe1-4c14-bc0b-06621bf40630` (#291), with 100% traffic. Live English and Spanish pages return the new hero, CTA, needs-first order and visible illustration labels; the live stylesheet includes the label styling and existing responsive breakpoints.
-- Remote content and source-level responsive checks are complete. Rendered screenshot review at mobile and desktop widths has not been completed, and physical Android acceptance remains with the owner. Do not claim either visual step is complete until actually inspected and confirmed.
+- Cloudflare deployment history now reports active deployment `7d5a85c2-30cd-4af4-af2a-bc5a347a2c21`, version `cefa04ec-6b6e-40bf-9640-32b5e63512a8` (#294), with 100% traffic. The first deployment containing this batch was #291; later Wrangler versions #292–#294 are also in the deployment history.
+- A fresh production fetch confirms both English and Spanish pages serve the updated hero, CTA, needs-first order and visible illustration labels. The production stylesheet serves the label styling and responsive rules at mobile, tablet and desktop breakpoints.
+- GitHub Actions QA run `49709528269` passed all 13 validation/build steps. A separate docs-only QA run `49709686665` also passed.
+- Source and live-content checks are complete. A rendered screenshot inspection at narrow mobile, tablet and desktop viewport sizes has not been completed with the available tooling, and physical Android acceptance remains with the owner. Do not claim either visual step is complete until actually inspected and confirmed.
