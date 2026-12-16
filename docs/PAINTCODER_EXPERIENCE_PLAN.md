@@ -277,3 +277,33 @@ Do not make Bvelt the center of Paintcoder; make “vibecoder” the public iden
 **Conclusion:** the candidate page communicates a credible personal story without turning Bvelt into a sales funnel or using guilt. No broader redesign is recommended. The review is complete; do not run more persona simulations unless the owner asks.
 
 **Release caveat:** QA passed on commit 19a05aa58ca190f829b8c04466d9cd03a9f79504 (run 49692604344). The GitHub deploy wrapper skipped its actual deploy step because its Cloudflare credentials are not configured. Cloudflare's latest observed production deployment predates this content commit. The new story must not be described as live until the full static-assets deployment is independently verified.
+
+## 13. Immediate help and the secondary 10,000 USDT possibility
+
+The owner clarified that the page must not make a long-term objective a prerequisite for receiving help. A small contribution can help with food or another immediate need now. That is a meaningful outcome in itself, even if it does not buy equipment or permanently change the owner's circumstances. Keep immediate support visible and welcoming; do not suggest that only large contributions matter.
+
+A discreet, expandable section on the Ways to Help page may offer a second motivation for visitors who want to contribute to a shared longer-term objective: an initial personal goal of **10,000 USDT** to explore the possibility of leaving Cuba and establishing himself somewhere with reliable electricity, internet and normal access to international payment services. Keep it secondary and collapsed by default. Do not place this amount in the homepage hero, make it the site's identity, or replace the existing needs and payment options.
+
+This figure is an aspirational target, not a verified migration budget, guaranteed route or promise that the owner can relocate. Do not claim that 10,000 USDT is sufficient until destination, legal pathway, documentation, travel, initial accommodation and living costs have been researched. The owner would remain responsible for deciding among lawful, viable options; the page must not imply a visa, job or successful new start is guaranteed.
+
+### Contribution attribution and progress counter
+
+- Long-term goal contributions are USDT on BNB Smart Chain (BEP-20) only. Keep the existing BTC and other support routes available for general personal support.
+- The current public USDT address also receives general personal support. Therefore, the transaction hash and an explicit private designation from the contributor are required before an incoming transfer can be assigned to the long-term goal. Never guess based on amount or timing.
+- Do not display a zero balance, a percentage or a progress bar until the existing wallet history has been reconciled and a verified starting baseline is established. The initial page copy should say that no verified running total is published yet.
+- After the baseline, publish only the aggregate of received, confirmed and explicitly designated transfers. Update after verification; never count pledges, screenshots without transaction confirmation, pending transfers or ambiguous deposits. Protect supporter identities and transaction privacy where practical.
+- If an incoming transfer cannot be attributed confidently, leave it as general support and do not include it in the goal total. If a total cannot be reconciled, state that progress is not verified.
+- Do not imply funds are held in a separate wallet or legally ring-fenced when the same public address is used. If a separate wallet is introduced later, it requires the owner's explicit approval and a verified address.
+
+The emotional design should let both motivations coexist without competition: a small contribution may help today, while a person who wants to participate in a larger goal can help build a longer-term possibility. No guilt, false urgency, donor leaderboard, reward, investment return or guaranteed outcome.
+
+## 14. Current implementation batch — secondary goal
+
+- [x] Keep the homepage's central story, current support paths and no-general-target presentation unchanged.
+- [x] Add a collapsed bilingual long-term-goal section beneath the existing wallet information on the Ways to Help pages.
+- [x] Clarify that small contributions for food and immediate needs remain valuable and independent of the long-term goal.
+- [x] Set 10,000 USDT as an aspirational secondary goal, not a verified cost or guarantee.
+- [x] Define transaction-hash attribution and verification rules before publishing a running total.
+- [ ] Reconcile the existing USDT wallet history with the owner before publishing any starting balance or progress bar.
+- [ ] Verify bilingual rendering and responsive behavior on the owner's Android device.
+- [ ] Complete the full-assets Cloudflare deployment through a supported path and verify production.
