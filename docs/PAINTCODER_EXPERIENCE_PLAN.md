@@ -32,9 +32,9 @@ The page should leave a visitor free to help, ask a question, share the story or
 
 ## 2. Audience and primary markets
 
-Paintcoder's primary international discovery markets are the **United States, Canada, the United Kingdom and Australia**. English is the primary language for discovery and distribution; Spanish remains a complete, natural equivalent for the owner and Spanish-speaking visitors.
+Paintcoder's international discovery is open across the **United States, Canada, the United Kingdom, Australia and Europe as a whole**, while also welcoming discovery from **Asian countries and other regions**. The four English-speaking countries remain initial distribution anchors, not an exclusive boundary. Europe is an explicit broad target; Asia is open for exploration rather than treated as one homogeneous audience. English remains the primary international discovery language for now, with Spanish as a complete, natural equivalent. Add localized language or channel experiments only where evidence, translation quality and practical reach justify them.
 
-This is a market/channel priority, not a demographic claim. Do not assume that people in these countries are wealthy, comfortable, generous or able to help. The intended emotional connection is with people who may have had more reliable access to electricity, internet, education, equipment, international payment services and consumer choices than Rainer currently has. The story should let visitors recognize that contrast through concrete facts, without accusing them of having trivial problems or making them feel guilty.
+This is a market/channel scope, not a demographic claim. Do not assume that people in these countries are wealthy, comfortable, generous or able to help. The intended emotional connection is with people who may have had more reliable access to electricity, internet, education, equipment, international payment services and consumer choices than Rainer currently has. The story should let visitors recognize that contrast through concrete facts, without accusing them of having trivial problems or making them feel guilty.
 
 The Cuban diaspora and Latino communities are not the centre of the acquisition strategy. Some people in those communities may already have relatives or friends in Cuba and their own commitments; shared identity does not create an obligation or guarantee willingness to help. They remain welcome and may surprise us, but the strategy must not depend on them.
 
@@ -163,15 +163,16 @@ Bvelt is part of Rainer's story because he has spent time building it under diff
 ## 10. Audience discovery and distribution
 
 ### Primary market focus
-- Prioritize organic discovery in the United States, Canada, the United Kingdom and Australia.
-- Use natural English as the primary international copy. Keep Spanish fully available and accurate.
-- Adapt examples and distribution context for these markets without suggesting that visitors' lives are easy, their problems are unimportant or that they owe help.
+- Prioritize organic discovery in the United States, Canada, the United Kingdom, Australia and Europe broadly; keep Asian countries and all other regions open for discovery and selective testing.
+- Use natural English as the primary international copy for now. Keep Spanish fully available and accurate; test additional language adaptations only when there is a credible audience/channel reason and high-quality translation.
+- Adapt examples and distribution context to local language and platform norms without suggesting that visitors' lives are easy, their problems are unimportant or that they owe help.
+- Do not treat Europe or Asia as single cultures or assume uniform income, values, payment access or willingness to help. Prioritize by actual reach, qualified conversations, payment feasibility and practical support options.
 - Do not make Cuban diaspora or Latino audiences the centre of acquisition. They remain welcome secondary audiences; never presume that shared identity means capacity or obligation.
 - Technology beginners can be encouraged by the story, but are not the assumed source of financial/material help.
 - Keep all other audiences open; do not hard-code wealth, nationality or occupation as a donor proxy.
 
 ### Experiments and channel learning
-- Test a small number of organic posts or placements in relevant, rules-compliant spaces in the four primary markets. No paid reach, spam, mass DMs or unsolicited mass outreach.
+- Test a small number of organic posts or placements in relevant, rules-compliant spaces across the initial English-speaking markets and selected European/Asian contexts as evidence permits. No paid reach, spam, mass DMs or unsolicited mass outreach.
 - Use the actual story: house painting in Cuba + software development from Android + real access constraints + a direct invitation to practical help.
 - Separate inspiration content from direct support requests. A post can motivate someone without asking that person to donate.
 - Track attention, site discovery, help-page interest, contact/payment intent, real conversations and realized support separately.
@@ -451,7 +452,7 @@ This stage does not reopen W0–W7 or require a broad redesign. Keep the 10,000 
 
 ## 16. AI accessibility and conversion readiness — 2026-12-16
 
-The homepage and Spanish homepage were extractable by an external web-reading service. The Worker does not branch on user-agent or block bots, and the homepage has no noindex. The robots.txt policy allows OAI-SearchBot/ChatGPT-User, Claude-SearchBot/Claude-User and PerplexityBot/Perplexity-User. It intentionally blocks GPTBot and ClaudeBot (training crawlers) and Google-Extended. Google's official guidance confirms Google-Extended disallow also excludes pages from non-Search grounding in Gemini Apps and Vertex AI. Do not enable it without understanding that this permits both Gemini grounding and training-related use. Exact AI product names and error messages are required before making provider-specific claims. A web-reader result was an indexed snapshot two days old, not a fresh production HTTP check.
+The homepage and Spanish homepage were extractable by an external web-reading service. The Worker does not branch on user-agent or block bots, and the homepage has no noindex. The earlier selective crawler policy described in this historical note has been superseded. The current live robots.txt permits all crawlers by default and disallows only private/admin routes. This does not guarantee every AI provider can fetch the site; provider-specific errors still require separate diagnosis. A web-reader result was an indexed snapshot two days old, not a fresh production HTTP check.
 
 A root llms.txt has been added with canonical EN/ES routes, a factual project summary, the approved primary markets, help options, accountability boundaries and payment-network warnings. It is an optional discovery aid, not a universal crawler standard and not a bypass for robots rules.
 
@@ -459,7 +460,7 @@ Forminit's live status check: Paintcoder Contact is active/public, no domain res
 
 Payment instructions were checked in repository source: BTC uses Bitcoin; USDT uses BNB Smart Chain (BEP-20) only. No transfer or ownership verification was performed. Zelle, Cash App and remittance are private inquiry options, not configured payment buttons.
 
-The next stage is narrowed: preserve current audience focus (US, Canada, UK, Australia), finish AI discoverability checks, measure meaningful conversions, review the social profile mismatch only with explicit owner approval, and run controlled distribution experiments. Do not redesign the site or create another generic batch. The 10,000 USDT goal remains secondary and unpublished until reconciliation.
+The next stage is narrowed: preserve the expanded audience scope (US, Canada, UK, Australia, Europe broadly, and open discovery in Asia), finish AI discoverability checks, measure meaningful conversions, review the social profile mismatch only with explicit owner approval, and run controlled distribution experiments. Do not redesign the site or create another generic batch. The 10,000 USDT goal remains secondary and unpublished until reconciliation.
 
 ### Measurement limitation discovered — 2026-12-16
 
@@ -472,10 +473,9 @@ Cloudflare Web Analytics still handles page views and performance reporting; its
 Privacy and abuse controls: same-origin validation, strict event/path allowlists, a 1 KB request cap and HMAC-IP-based rate limiting using the existing rate-limit table. The event table does not store raw IP addresses, email addresses, cookies, user-agent strings or full referrer URLs. No user identity or donation amount is collected. Query D1 aggregates for reporting; do not expose raw event rows publicly. The production D1 table has been created; verify the endpoint after the matching Worker deployment before treating events as live.
 
 
-## AI assistant page access — 2026-12-16
+## AI assistant page access — current verified state, 2026-12-16
 
-- The robots.txt policy now permits all crawlers by default, including AI search and user-requested page-fetch agents (Google/Gemini, Microsoft/Bing/Copilot, OpenAI, Anthropic/Claude, Perplexity and xAI/Grok where their agents follow robots.txt).
-- Only private/admin routes remain disallowed: /admin/ and /admin/api/.
-- AI access to public website content does not grant repository access or write permissions. GitHub authentication and explicit owner approval remain required for repository changes.
-- This removes the robots.txt opt-outs previously applied to GPTBot, ClaudeBot, Google-Extended, Applebot-Extended and CCBot. In particular, Google's Google-Extended directive covers Gemini grounding and training-related use, so allowing it may permit both uses under Google's published policy; this is broader than page viewing alone.
-- robots.txt is a voluntary crawler policy, not an access-control or firewall rule. If an assistant still cannot fetch the URL, diagnose HTTP status, Cloudflare security/bot challenges, TLS/redirect handling and the assistant's own fetch capability separately. Do not claim this change guarantees every AI product can open the page.
+- Live `robots.txt` permits all crawlers by default and disallows only `/admin/` and `/admin/api/`.
+- Live `llms.txt` is fetchable and supplies canonical public routes and factual context.
+- Public page access does not grant repository access or write permission. GitHub authentication and explicit owner approval remain required for repository changes.
+- This broad policy may allow use under provider-specific search, grounding or training rules; it is not view-only access. `robots.txt` remains voluntary and does not bypass Cloudflare security or guarantee every assistant can fetch the site.
