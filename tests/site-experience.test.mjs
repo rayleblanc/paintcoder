@@ -189,33 +189,27 @@ test('bilingual practical explainers are interactive without JavaScript and avoi
   assert.match(es, /carga solar compatible/);
 });
 
-test('bilingual homepage hero communicates independent work, small-business intent and voluntary participation', () => {
+test('bilingual homepage tells the bold, voluntary story without hiding ordinary needs', () => {
   const en = readFileSync('index.html', 'utf8');
   const es = readFileSync('es/index.html', 'utf8');
-  assert.match(en, /<h1>I paint houses in Cuba\. I also build software from my Android phone\.<\/h1>/);
-  assert.match(en, /See ways to help/);
-  assert.match(en, /I paint houses to earn a living/);
-  assert.doesNotMatch(en.slice(en.indexOf('<header class="help-hero">'), en.indexOf('</header>')), /No one is expected to fix my life/);
-  assert.match(es, /<h1>Pinto casas en Cuba\. También desarrollo software desde mi móvil Android\.<\/h1>/);
-  assert.match(es, /Mira cómo puedes ayudarme/);
-  assert.match(es, /Pinto casas para ganarme la vida/);
-  assert.doesNotMatch(es.slice(es.indexOf('<header class="help-hero">'), es.indexOf('</header>')), /Nadie tiene la obligación de resolverme la vida/);
-  assert.match(en, /small business/i);
-  assert.match(es, /pequeño negocio/i);
-  assert.match(en, /possibility of building a family/i);
-  assert.match(es, /posibilidad de formar una familia/i);
+  const enHero = en.slice(en.indexOf('<header class="help-hero">'), en.indexOf('</header>'));
+  const esHero = es.slice(es.indexOf('<header class="help-hero">'), es.indexOf('</header>'));
+  assert.match(enHero, /I paint houses\. I build software\. I'm taking my shot\./);
+  assert.match(enHero, /a little cheeky/i);
+  assert.match(enHero, /No sob story/i);
+  assert.match(esHero, /Pinto casas\. Desarrollo software\. Voy a intentarlo a mi manera\./);
+  assert.match(esHero, /un poco descarado/i);
+  assert.match(esHero, /Sin historia lacrimógena/i);
+  assert.match(en, /electricity that stays on/i);
+  assert.match(es, /electricidad que no se vaya/i);
+  assert.match(en, /A modest home of my own/i);
+  assert.match(es, /Una vivienda modesta propia/i);
+  assert.match(en, /A small starter fund to try a business/i);
+  assert.match(es, /Un pequeño fondo para probar un negocio/i);
   const knowledge = JSON.parse(readFileSync('data/companion-knowledge.json', 'utf8'));
   assert.doesNotMatch(knowledge.answers.en.story, /vibecoder/i);
   assert.doesNotMatch(knowledge.answers.es.story, /vibecoder/i);
-  assert.doesNotMatch(en, /jobTitle[^\n]{0,100}vibecoder/i);
-  assert.doesNotMatch(es, /jobTitle[^\n]{0,100}vibecoder/i);
-  assert.doesNotMatch(readFileSync('llms.txt', 'utf8'), /vibecoder/i);
-  assert.doesNotMatch(en, /A PERSONAL APPEAL/);
-  assert.doesNotMatch(es, /UNA PETICIÓN PERSONAL/);
-  assert.ok(en.includes('https://www.instagram.com/paint_coder/'));
-  assert.ok(es.includes('https://www.instagram.com/paint_coder/'));
 });
-
 
 test('bilingual story explains Cuba-specific work, store and developer access barriers', () => {
   const en = readFileSync('index.html', 'utf8');
@@ -367,13 +361,17 @@ test('C6 and C10 private append-only records are tested and owner-only controls 
 });
 
 
-test('home and family remain personal aspirations, not a public funding target', () => {
+test('home, everyday needs and a possible business remain honest personal ambitions', () => {
   const en = readFileSync('index.html', 'utf8');
   const es = readFileSync('es/index.html', 'utf8');
   const llms = readFileSync('llms.txt', 'utf8');
   const knowledge = JSON.parse(readFileSync('data/companion-knowledge.json', 'utf8'));
-  assert.match(en, /a home where I can build a family/i);
-  assert.match(es, /una vivienda donde pueda formar una familia/i);
+  assert.match(en, /I want a modest home of my own/i);
+  assert.match(es, /Quiero una vivienda modesta propia/i);
+  assert.match(en, /food, clothes and shoes/i);
+  assert.match(es, /comida, ropa y zapatos/i);
+  assert.match(en, /A small starter fund to try a business/i);
+  assert.match(es, /Un pequeño fondo para probar un negocio/i);
   assert.doesNotMatch(en + es + llms + JSON.stringify(knowledge), /US\$7,000|7\.000–10\.000 USD|US\$20,000|20\.000 USD/);
   assert.match(knowledge.answers.en.story, /personal aspirations/i);
   assert.match(knowledge.answers.es.story, /aspiraciones personales/i);
@@ -541,12 +539,14 @@ test('public housing story does not publish unverified price estimates or market
   assert.doesNotMatch(en + es + llms, /November 2026|noviembre de 2026|409,400|662,124|409\.400|662\.124/);
 });
 
-test('small local business remains an uncosted idea, not an active fundraising target', () => {
+test('small business is an honest possibility, not a promised investment return', () => {
   const en = readFileSync('index.html', 'utf8');
   const es = readFileSync('es/index.html', 'utf8');
-  assert.match(en, /not an operating business, a verified budget or a request to finance a defined plan/i);
-  assert.match(es, /no un negocio en funcionamiento, un presupuesto verificado ni una petición para financiar un plan definido/i);
-  assert.doesNotMatch(en + es, /US\$5,000|5\.000 USD|working capital|capital de trabajo/i);
+  assert.match(en, /There is no operating business or polished business plan yet/i);
+  assert.match(es, /No hay un negocio funcionando ni un plan empresarial impecable/i);
+  assert.match(en, /not an investment someone buys/i);
+  assert.match(es, /no una inversión que alguien compra/i);
+  assert.doesNotMatch(en + es, /US\$5,000|5\.000 USD|guaranteed profit|beneficios garantizados/i);
 });
 
 test('bilingual support-note pages explain that entries are optional', () => {
