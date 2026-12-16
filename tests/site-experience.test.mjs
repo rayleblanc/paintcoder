@@ -12,18 +12,22 @@ function ids(html) {
 }
 
 for (const page of pages) {
-  test(`${page.language} homepage exposes the three experience paths`, () => {
+  test(`${page.language} homepage prioritizes the help path and retains the story navigation`, () => {
     const html = readFileSync(page.path, 'utf8');
     assert.match(html, new RegExp(`href="#${page.story}"`));
     assert.match(html, new RegExp(`href="#${page.journey}"`));
     assert.match(html, new RegExp(`href="#${page.needs}"`));
-    assert.match(html, /experience-path-card/g);
+    assert.doesNotMatch(html, /experience-path-card/);
     const storySlug = page.language === 'es' ? 'historia' : 'story';
     for (let chapter = 1; chapter <= 5; chapter += 1) {
       assert.match(html, new RegExp('href="#' + storySlug + '-chapter-' + chapter + '"'));
       assert.match(html, new RegExp('id="' + storySlug + '-chapter-' + chapter + '"'));
     }
     assert.match(html, new RegExp(`id="${page.journey}"`));
+    const heroEnd = html.indexOf('</header>');
+    const needsStart = html.indexOf(`<section id="${page.needs}"`);
+    assert.ok(needsStart > heroEnd, 'Needs should follow the hero immediately');
+    assert.ok(needsStart < html.indexOf(page.language === 'es' ? 'id="fotos"' : 'id="photos"'), 'Needs should appear before the photo/story sections');
   });
 
   test(`${page.language} homepage has no duplicate element IDs`, () => {
@@ -466,10 +470,15 @@ test('internal public pages load the shared 2026 design system', () => {
   }
 });
 
-test('journey cards enforce readable contrast on blue and teal backgrounds', () => {
+test('approved Leonardo concept images have visible illustrative labels in both languages', () => {
+  const en = readFileSync('index.html', 'utf8');
+  const es = readFileSync('es/index.html', 'utf8');
   const css = readFileSync('design-2026.css', 'utf8');
-  assert.match(css, /experience-path-card:nth-child\(2\)>strong[^}]*color:#fff!important/);
-  assert.match(css, /experience-path-card:nth-child\(3\)>strong[^}]*color:#062f3c!important/);
+  assert.equal((en.match(/class="illustrative-image-label"/g) || []).length, 12);
+  assert.equal((es.match(/class="illustrative-image-label"/g) || []).length, 12);
+  assert.equal((en.match(/<figcaption class="illustrative-image-label">Illustrative image<\/figcaption>/g) || []).length, 12);
+  assert.equal((es.match(/<figcaption class="illustrative-image-label">Imagen ilustrativa<\/figcaption>/g) || []).length, 12);
+  assert.match(css, /\.illustrative-image-label\{[^}]*background:#edf2ff[^}]*color:#1742a5/);
 });
 
 
@@ -481,8 +490,8 @@ test('bilingual homepage hero is concise and the portrait/reality cards have com
   const esDeck = es.match(/class="hero-deck">([\s\S]*?)<\/p>/)?.[1] || '';
   assert.ok(enDeck.length < 430);
   assert.ok(esDeck.length < 430);
-  assert.match(en, /<h1>I'm building software and working toward a more independent life\.<\/h1>/);
-  assert.match(es, /<h1>Desarrollo software y trabajo por una vida más independiente\.<\/h1>/);
+  assert.match(en, /<h1>I paint houses in Cuba\. I also build software from my Android phone\.<\/h1>/);
+  assert.match(es, /<h1>Pinto casas en Cuba\. También desarrollo software desde mi móvil Android\.<\/h1>/);
   assert.match(enDeck, /build software from my Android phone/i);
   assert.match(esDeck, /desarrollo software desde mi móvil Android/i);
   assert.doesNotMatch(enDeck + esDeck, /laptop|tablet|computadora de escritorio/i);
