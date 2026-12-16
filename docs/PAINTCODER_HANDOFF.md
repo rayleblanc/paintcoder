@@ -13,7 +13,7 @@ Paintcoder tells Rainer's real story and invites people who are willing and able
 - Bvelt is a separate product he built and launched; it currently has no paying customers. It can be mentioned as evidence of effort and learning, never as a sales pitch or proof of commercial success.
 - Possible routes to a better life include continued software work, a modest independent home and family in the future, everyday needs including electricity, food, clothing and connectivity, a motorina/electric motorcycle for local deliveries, and exploring a roughly US$5,000 wholesale-purchases/small-stall idea between Havana and Nueva Gerona. These are possibilities with different levels of readiness, not guaranteed outcomes or simultaneous fundraising targets.
 - Do not say “extreme poverty,” “next Elon Musk,” “next Facebook,” or imply a guaranteed business result.
-- The approved Leonardo illustrations for future workstation/laptop, power station and solar panels belong on the website. The rejected tablet/graphic-designer visuals were a social-post/Pin issue only. Do not remove approved website art because of that correction.
+- Preserve all owner-approved real photographs and the approved Leonardo website illustrations (workstation/laptop, power station and solar panels). Organize real photos as identity, everyday life, work/effort and progress. Present the power station and solar panels as one integrated energy system. The tablet/graphic-designer objection applied to social posts/Pins, not website illustrations.
 
 ## Emotional and motivational principles
 
