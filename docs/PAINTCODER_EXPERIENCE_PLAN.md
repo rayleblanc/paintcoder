@@ -346,3 +346,18 @@ Check the English and Spanish homepages at narrow mobile (320–390 CSS px), com
 4. [ ] Verify EN/ES parity, responsive CSS, accessibility and existing links.
 5. [ ] Run available QA, commit directly to main, deploy through the authorized Cloudflare connection, and verify production at mobile/tablet/desktop viewport sizes where tooling permits.
 6. [ ] Ask the owner for physical Android confirmation; do not mark it complete remotely.
+
+
+## Release record — help-first homepage implementation
+
+The owner-approved first implementation batch is committed to `main`.
+
+- Main implementation commit: `031cb3031be7427fc84db2855348aab6192f94ca` (final bilingual hero-test alignment; preceding homepage and CSS commits: `12adce2709b882ae71c647eae0a1c167c1b5fddd`, `ac3af2f0542d85d1a2ceaed19946e96bc2786caa`, `66bbf4d7ef6b8f4eefd9a5a839216d619d31f26c`).
+- Updated English and Spanish hooks to state that Rainer paints houses in Cuba and also develops software from his Android phone. The primary CTA leads directly to ways to help; the secondary link leads to the story.
+- Moved the existing seven-need section directly below the hero and removed only the redundant three-card orientation strip. The story chapters, real-photo gallery, Bvelt context, temporary holiday note and all need details remain.
+- Added visible bilingual labels to all 12 Leonardo illustration occurrences per homepage. Original image URLs, alt text and image focal-point rules remain unchanged.
+- Preserved all seven existing personal-photo references per homepage, including existing gallery/story repetitions. No personal photo or approved Leonardo asset was deleted, regenerated or replaced.
+- Updated `tests/site-experience.test.mjs` to validate help-first order, preserved story navigation, new hero copy and visible illustration labels.
+- GitHub Actions QA run `49709528269` completed successfully: browser/Worker syntax, deterministic tests, Wrangler validation, full D1 migration application, local Worker startup, Companion HTTP smoke test and static-assets build/dry-run all passed.
+- Cloudflare confirms active deployment `079af401-40c3-4039-83f0-81dbc5d201c2`, version `b766c845-dbe1-4c14-bc0b-06621bf40630` (#291), with 100% traffic. Live English and Spanish pages return the new hero, CTA, needs-first order and visible illustration labels; the live stylesheet includes the label styling and existing responsive breakpoints.
+- Remote content and source-level responsive checks are complete. Rendered screenshot review at mobile and desktop widths has not been completed, and physical Android acceptance remains with the owner. Do not claim either visual step is complete until actually inspected and confirmed.
