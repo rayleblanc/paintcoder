@@ -139,3 +139,10 @@ The narrative should connect these as one person's real life: everyday needs, to
 **Current website implementation:** English and Spanish homepages now use the "house painter + Android software builder + taking my shot" hook. The story openly names the everyday wish list and the larger dreams. The long-term needs group includes the electric motorbike, a modest home and a small business starter fund. The Ways to Help pages explain that flexible money can support daily expenses and that help may be direct goods, cash, advice, introductions or opportunities. The business idea remains exploratory: no operating business, verified budget or promised return.
 
 Do not remove these needs in future edits. Improve how they are told, not whether they are allowed to be told.
+
+### Additional content decisions
+
+- Keep the Android phone as the real current tool, not a request for a replacement phone. The practical needs list focuses on the missing laptop, power, internet/data, food, clothing/shoes, flexible daily money and local electric transport.
+- The homepage's three needs groups are expanded by default so the needs are visible without requiring visitors to discover collapsed menus.
+- The long-term group explicitly includes the small electric motorbike, a modest home and a modest business starter fund. These remain possibilities/ambitions, not a priced campaign or guaranteed outcomes.
+- Search and social preview metadata (description, Open Graph and Twitter card fields) must match the new candid copy; stale charity-like titles and descriptions should not remain in shares.
