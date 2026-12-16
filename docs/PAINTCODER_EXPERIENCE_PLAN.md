@@ -280,7 +280,7 @@ Do not make Bvelt the center of Paintcoder; make “vibecoder” the public iden
 
 ## 13. Immediate help and the secondary 10,000 USDT possibility
 
-The owner clarified that the page must not make a long-term objective a prerequisite for receiving help. A small contribution can help with food or another immediate need now. That is a meaningful outcome in itself, even if it does not buy equipment or permanently change the owner's circumstances. Keep immediate support visible and welcoming; do not suggest that only large contributions matter.
+The owner clarified that the page must not make a long-term objective a prerequisite for receiving help. A small contribution can help with food or another immediate need now. That is a meaningful outcome in itself, even if it does not buy equipment or permanently change the owner's circumstances. Recurring support may also provide breathing room to keep developing software or pursuing another workable path, without assuming Bvelt will succeed. Keep immediate support visible and welcoming; do not suggest that only large contributions matter.
 
 A discreet, expandable section on the Ways to Help page may offer a second motivation for visitors who want to contribute to a shared longer-term objective: an initial personal goal of **10,000 USDT** to explore the possibility of leaving Cuba and establishing himself somewhere with reliable electricity, internet and normal access to international payment services. Keep it secondary and collapsed by default. Do not place this amount in the homepage hero, make it the site's identity, or replace the existing needs and payment options.
 
