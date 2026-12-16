@@ -517,6 +517,29 @@ test('homepage retains the approved Leonardo concept illustrations for practical
 });
 
 
+test('bilingual needs keep the mobile need simple and the solar energy system unified', () => {
+  const en = readFileSync('index.html', 'utf8');
+  const es = readFileSync('es/index.html', 'utf8');
+  const enHelp = readFileSync('ways-to-help.html', 'utf8');
+  const esHelp = readFileSync('es/como-ayudar.html', 'utf8');
+  assert.doesNotMatch(en + es, /headphones|audífonos/i);
+  assert.match(en, /Integrated solar energy system/);
+  assert.match(es, /Sistema integrado de energía solar/);
+  assert.match(enHelp, /integrated power-and-solar system/);
+  assert.match(esHelp, /sistema integrado de energía y paneles solares/);
+  assert.match(enHelp, /can be bought as a bundle or separately/);
+  assert.match(esHelp, /pueden comprarse en un paquete o por separado/);
+  assert.doesNotMatch(en + es, /<h3>Solar panel<\/h3>|<h3>Panel solar<\/h3>/);
+});
+
+test('housing story uses a local estimate rather than unrelated US and Canada market comparisons', () => {
+  const en = readFileSync('index.html', 'utf8');
+  const es = readFileSync('es/index.html', 'utf8');
+  assert.match(en, /US\$7,000–\$10,000/);
+  assert.match(es, /7\.000–10\.000 USD/);
+  assert.doesNotMatch(en + es, /November 2026|noviembre de 2026|409,400|662,124|409\.400|662\.124/);
+});
+
 test('contact form confirmation does not promise an immediate reply', () => {
   const script = readFileSync('js/contact.js', 'utf8');
   assert.match(script, /Te responderé personalmente en cuanto las condiciones lo permitan/);
