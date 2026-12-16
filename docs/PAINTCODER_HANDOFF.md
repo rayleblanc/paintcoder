@@ -4,7 +4,7 @@ Read [`AGENTS.md`](../AGENTS.md) first. It is the binding mission, audience, eth
 
 ## Release status
 
-PR #88 is merged into main. Latest QA run `49687654497` passed, including 70 tests, D1 migration application, local Worker/Companion smoke test and Wrangler build/dry-run. Deploy Paintcoder run `49687751015` completed successfully for main commit `e7579b8703aeb591704a0cf84fa1533ac24d1bcd`. Live checks confirmed the English and Spanish home/help pages and `/updates` redirect to `/wall`. The transparency route is reachable. Remaining W6 item: one bounded rendered mobile viewport/accessibility pass; do not reopen completed work without a demonstrated defect.
+PR #88 is merged into main. The follow-up PR #89 was closed after its two intended changes were applied directly to main, avoiding a stale conflicting branch. Main commit `461dff4becd915d32d4dd9fcb1016924548be2bd` passed QA run `49688229493`: 74 deterministic tests, D1 migrations, local Worker/Companion smoke test and Wrangler build/dry-run. The Cloudflare deployment job is not actually publishing: its deploy step is skipped because GitHub Actions lacks `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`. Live checks show the updated homepage/help copy and `/updates` → `/wall`; `/log` and `/es/transparencia` still show the old loading placeholders. Remaining W6 work is limited to restoring authorized deployment, verifying both ledger routes, and one bounded mobile visual/accessibility pass. Do not reopen completed work without a demonstrated defect.
 
 ## Active implementation status
 
