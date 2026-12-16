@@ -332,8 +332,8 @@ test('Cuba geography stays in factual story text but the inaccurate schematic ma
   const es = readFileSync('es/index.html', 'utf8');
   assert.doesNotMatch(en, /06-cuba-island-map\.svg/);
   assert.doesNotMatch(es, /06-cuba-island-map-es\.svg/);
-  assert.match(en, /Gulf of Batabanó/);
-  assert.match(es, /golfo de Batabanó/);
+  assert.match(en, /Isla de la Juventud/);
+  assert.match(es, /Isla de la Juventud/);
   assert.match(en, /additional transport connection/);
   assert.match(es, /conexión de transporte adicional/);
 });
