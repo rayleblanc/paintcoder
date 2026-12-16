@@ -441,7 +441,3 @@ Latest story-copy commits:
 These commits require workflow/production verification; do not claim tests or deployment passed until checked.
 
 The current need cards do not ask for a replacement phone: the Android phone is the device Rainer currently uses. The visible list now has eight cards: everyday essentials, flexible financial help, laptop/desktop, integrated solar power, internet/data, electric motorbike, modest home and small-business starter fund. All three groups are expanded by default. Open Graph/Twitter metadata was aligned with the new wording. Live verification and the latest QA run still need final confirmation.
-
-## Payment accuracy refinement — OFAC digital remittance caveat
-
-The English and Spanish Ways to Help pages now state that a direct BTC/USDT wallet transfer to Cuba must not be assumed automatically authorized for anyone subject to U.S. sanctions rules. They link to OFAC FAQ 1090 (digital payments) and FAQ 732 (remittance categories). Companion's bilingual crypto answers carry the same warning. This is deliberately cautious: donative remittances may be authorized under specified conditions, but digital-payment provider eligibility and other restrictions still matter. Do not state that crypto is categorically prohibited or categorically authorized for every U.S. donor. Do not offer legal advice. The relevant public guidance is on ofac.treasury.gov.
