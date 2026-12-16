@@ -363,3 +363,62 @@ The owner-approved first implementation batch is committed to `main`.
 - Latest GitHub Actions QA run `49709985437` completed successfully after the documentation and test alignment. The earlier stale run `49709409617` failed because it executed before the updated assertions landed; it is superseded by the successful latest run.
 - A fresh production extraction of both `/` and `/es/` confirms the updated bilingual hero, primary “See ways to help” / “Mira cómo puedes ayudarme” CTA, and practical-needs section immediately after the hero. The live stylesheet includes the illustrative-image label styling and mobile (≤680px), tablet (681–980px), and desktop (≥981px) breakpoint rules.
 - Source and live-content checks are complete. Rendered screenshot inspection at narrow mobile, tablet and desktop viewport sizes has not been completed with the available non-metered tooling, and physical Android acceptance remains with the owner. Do not claim either visual step is complete until actually inspected and confirmed.
+
+
+## 15. Conversion, audience uncertainty and real-world learning — owner-approved
+
+This section refines distribution strategy without creating another demographic/persona taxonomy or reopening the completed W0–W7 website pass.
+
+### Audience reasoning: keep hypotheses separate
+
+The owner has clarified two important distinctions:
+
+1. People connected with Cuba may understand the practical mechanics and constraints of helping—sending money, buying goods, shipping and last-mile delivery to Isla de la Juventud. That can make relevant contexts promising to test. It does not mean Paintcoder should be presented as a Cuba-only campaign, nor that Cuban identity predicts willingness or ability to help.
+2. People who are starting to learn software or build projects may be inspired by Rainer's example. The story can demonstrate that meaningful work is possible with very limited resources and may encourage them through their own frustrations. But inspiration is not the same as practical capacity or willingness to help. Do not rely on beginners as a primary source of contributions.
+
+These are hypotheses, not audience facts. Do not expand them into a fixed list of target demographics, infer wealth or generosity, or exclude people who do not fit them. The real audience may surprise us. Keep the personal story and invitation consistent; test relevant contexts and let actual responses determine where to invest effort.
+
+### Ask clearly, without apologizing or applying pressure
+
+Paintcoder must not confuse dignity with reluctance to ask. The invitation should be direct and confident while remaining voluntary.
+
+A first-time visitor should understand:
+- Rainer is sharing his real situation because he is looking for practical help and opportunities to improve his life and working conditions.
+- There are several useful forms of participation; a modest contribution or practical offer can matter today and is not inferior to funding equipment.
+- Help can include a contribution, an appropriate item or purchase, useful advice, an introduction, an opportunity, practical assistance or sharing the story.
+- The visitor can ask questions, decide freely or leave. There is no guilt, urgency, debt, investment return or promised outcome.
+
+Do not frame the invitation as a transaction where a supporter receives a financial or material benefit. The meaningful value is the voluntary opportunity to make a tangible difference and, where appropriate, follow honest updates about what happened.
+
+### Keep the story hook and the help hierarchy distinct
+
+The distinctive opening remains the true combination of painting houses in Cuba and developing software from an Android phone. It is the human hook, not a claim that every visitor must be interested in technology.
+
+The help experience must still make room for immediate everyday needs, work-enabling tools and longer-term possibilities. Do not make a laptop or the 10,000 USDT aspiration the only meaningful form of help. Conversely, do not turn the homepage into a list of basic necessities or erase the technology/work story. The story attracts attention; the help page explains the range of practical choices.
+
+### Measure the path, not vanity metrics
+
+Use privacy-conscious, zero-cost measurement where possible. Separate:
+- **Attention:** impressions and reach.
+- **Discovery:** visits, source/referrer and aggregate country/device where available.
+- **Interest:** story engagement and visits to Ways to Help.
+- **Intent:** contact, payment-route and practical-help clicks.
+- **Conversation:** genuine replies, questions, introductions and offers.
+- **Realized help:** confirmed contributions, goods, services, opportunities and completed outcomes.
+
+Never describe impressions as people, clicks as donations, messages as confirmed support or offers as received goods. Connector reporting can lag or omit recent posts; record the reporting window and coverage limitations before drawing conclusions. Do not collect unnecessary personal data.
+
+### Bounded next stage: conversion and distribution validation
+
+The next work is not another redesign or another large generic posting batch. Complete the operational checks and learn from a small number of experiments:
+
+1. Verify the contact form end-to-end, including receipt and ability to respond.
+2. Verify each publicly presented payment route and its instructions without making a transfer or exposing credentials.
+3. Add or confirm measurement for page visits, referral sources, help-page visits and meaningful action clicks, using existing free infrastructure where possible.
+4. Align social profiles with the already approved Paintcoder identity only after explicit owner approval for profile edits. Do not silently rename accounts or change security settings.
+5. Run a small number of distinct, truthful distribution experiments. Each should have a clear context, message, destination and measurable action. No paid reach, unsolicited DMs, mass outreach or rule-breaking group posts.
+6. Review actual responses and update channel assumptions. A channel may be valuable for inspiration, practical logistics, advice, opportunities or direct help; it need not produce every outcome.
+
+**Completion standard:** the page communicates a clear ask; contact and payment instructions have been tested; meaningful actions can be measured; profile identity is coherent where approved; and at least one real-world distribution experiment has been evaluated using actual responses rather than assumed audience behavior.
+
+This stage does not reopen W0–W7 or require a broad redesign. Keep the 10,000 USDT goal secondary and unverified until the wallet history is reconciled. Keep all work within the zero-cost/no-card constraint.
