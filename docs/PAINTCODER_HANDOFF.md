@@ -2,6 +2,10 @@
 
 Read [`AGENTS.md`](../AGENTS.md) first. It is the binding mission, audience, ethical and operating contract. This file is a short continuation note, not a second strategy.
 
+## Active implementation status
+
+The current website changes are being implemented on the existing experience-realignment branch and PR #88. Do not begin another audit. The first bilingual pass is committed: home copy removes Bvelt sales language and the unsupported US$2,000 target; mobile need excludes headphones; the power station and solar panels are presented as one integrated system; the transport need is described as motorina; the real photo paths and approved Leonardo website art are retained; help-page introductions explain immediate, work-enabling and long-term needs; and /updates forwards to /wall. Remaining work is limited to transparency/update behavior, final tests and diff review, production verification after merge, one bounded Texas-persona comprehension review, then the first distribution experiment. See the execution-status section in PAINTCODER_EXPERIENCE_PLAN.md.
+
 ## Mission in one paragraph
 
 Paintcoder tells Rainer's real story and invites people who are willing and able to help him live better. It is not selling Bvelt, software services or an imagined startup success. Rainer is working, learning and building, but cannot promise that Bvelt or any future project will succeed. He wants a more stable, dignified life and is exploring several realistic routes. The page must be honest without pity, exaggeration or claims of extreme poverty. Help is voluntary; nobody is pressured.
