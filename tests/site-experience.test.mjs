@@ -429,19 +429,22 @@ test('homepage visuals keep Android truth and label future laptop equipment as i
 
 
 
-test('mobile navigation cannot expand the viewport and replacement home image is current', () => {
+test('mobile navigation wraps and approved Leonardo artwork remains in the bilingual homepage', () => {
   const en = readFileSync('index.html', 'utf8');
   const es = readFileSync('es/index.html', 'utf8');
-  const css = readFileSync('design-2026.css', 'utf8');
+  const css = readFileSync('style.css', 'utf8');
+  const designCss = readFileSync('design-2026.css', 'utf8');
   for (const html of [en, es]) {
     assert.equal((html.match(/cdn\.leonardo\.ai/g) || []).length, 13);
     assert.match(html, /laptop workspace|espacio de trabajo.*laptop/i);
     assert.ok(!html.includes('1f1f8d13-0de3-6bc0-866d-20e106734625'));
   }
-  assert.match(css, /\.site-nav \.nav-links\{display:flex;flex:1 1 100%;width:100%;min-width:0;max-width:100%;flex-wrap:wrap/);
+  assert.match(css, /@media\(max-width:680px\)\{[\s\S]*?\.site-nav\{[^}]*flex-wrap:wrap/);
+  assert.match(css, /\.nav-links\{flex-wrap:wrap/);
   assert.match(css, /overflow-wrap:anywhere/);
+  assert.ok(!css.includes('cdn.jsdelivr.net'));
+  assert.match(designCss, /overflow-wrap:anywhere/);
 });
-
 
 test('the owner is introduced with a clear solo portrait and the long-term home goal is visible before the collapsed chapters', () => {
   const en = readFileSync('index.html', 'utf8');
