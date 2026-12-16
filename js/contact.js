@@ -51,7 +51,7 @@
         return;
       }
 
-      box.textContent=isSpanish?'Mensaje enviado. Gracias por escribirme. Te responderé personalmente en cuanto las condiciones lo permitan.':'Message sent. Thanks for writing. I will reply personally as soon as conditions allow.';
+      box.textContent=isSpanish?'Mensaje recibido. Leo los mensajes personalmente y puedo responder cuando las condiciones lo permitan; los apagones y la conexión pueden retrasar o impedir una respuesta.':'Message received. I read messages personally and may reply when conditions allow; power cuts and connectivity can delay or prevent a response.';
       box.className='card success';
       box.hidden=false;
       if(typeof window.paintcoderTrack==='function')window.paintcoderTrack('contact_form_success');
