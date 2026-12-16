@@ -90,3 +90,17 @@ html{scroll-behavior:smooth;scroll-padding-top:20px}body{background:var(--paper)
  .support-first img.story-chapter-visual,
  .support-first .story-chapter-visual:not(.visual-note):not(.phone-reality-visual){max-height:280px;aspect-ratio:5/4;object-position:center 38%}
 }
+
+
+/* Paintcoder: discreet long-term support goal, kept secondary to everyday help. */
+.long-term-goal{margin:24px 0 8px;padding:18px 20px;border:1px solid var(--line);border-radius:16px;background:var(--surface,rgba(255,255,255,.025))}
+.long-term-goal>summary{font-size:1rem;font-weight:650;line-height:1.5}
+.long-term-goal[open]>summary{padding-bottom:10px;border-bottom:1px solid var(--line)}
+.long-term-goal-copy{padding-top:4px}
+.long-term-goal-copy p{max-width:760px}
+.long-term-goal-progress{display:grid;gap:9px;max-width:560px;margin-top:18px;padding:14px;border-radius:12px;background:var(--surface-soft,rgba(127,127,127,.08))}
+.long-term-goal-progress p{margin:0}
+.long-term-goal-progress strong{font-size:1.05rem;font-variant-numeric:tabular-nums}
+.long-term-goal-progress progress{display:block;width:100%;height:12px;accent-color:var(--terra)}
+.long-term-goal-progress [hidden]{display:none!important}
+@media(max-width:680px){.long-term-goal{padding:15px;border-radius:13px}.long-term-goal>summary{font-size:.96rem}}
