@@ -30,15 +30,17 @@ The page should leave a visitor free to help, ask a question, share the story or
 
 **Decision test:** does a proposed change help a visitor understand the real person, his situation, the possible ways forward and the voluntary choices available—without exaggeration or manipulation? If not, do not add it.
 
-## 2. Audience and reference persona
+## 2. Audience and primary markets
 
-The first reference persona for evaluating clarity is a financially comfortable retired person living in Texas, approximately 65–75, with a paid-off home, savings and stable retirement income. This is a design lens, not a claim that all visitors are wealthy, not the only target audience and not permission to profile or target people by inferred wealth.
+Paintcoder's primary international discovery markets are the **United States, Canada, the United Kingdom and Australia**. English is the primary language for discovery and distribution; Spanish remains a complete, natural equivalent for the owner and Spanish-speaking visitors.
 
-Imagine this visitor is generous but careful. They do not want to be treated as an ATM, sold a dream or made responsible for another person's life. They want to know who this person is, where he lives, why he is sharing his story, what is real today, what is difficult, what he is doing himself, what help would support, what is current versus long-term, whether the information is honest, and how to help without pressure.
+This is a market/channel priority, not a demographic claim. Do not assume that people in these countries are wealthy, comfortable, generous or able to help. The intended emotional connection is with people who may have had more reliable access to electricity, internet, education, equipment, international payment services and consumer choices than Rainer currently has. The story should let visitors recognize that contrast through concrete facts, without accusing them of having trivial problems or making them feel guilty.
 
-Other relevant audience contexts include people who support individuals directly, people interested in Cuba and practical solidarity, the Cuban diaspora, technology/self-learning communities, and professionals who may offer advice, introductions, equipment or opportunities. Do not assume nationality, age, income, loneliness or any personal trait implies willingness to help.
+The Cuban diaspora and Latino communities are not the centre of the acquisition strategy. Some people in those communities may already have relatives or friends in Cuba and their own commitments; shared identity does not create an obligation or guarantee willingness to help. They remain welcome and may surprise us, but the strategy must not depend on them.
 
-English is the primary international discovery language. Spanish must remain a complete, natural equivalent.
+People who are beginning to learn software or build projects may be inspired by Rainer's example. Treat that as an inspiration and encouragement outcome, not as a reliable source of donations or material help. Do not invalidate their own frustrations or tell them that their problems do not matter.
+
+Keep the door open to unexpected visitors, creators, professionals, organizations and companies. Do not create a fixed donor persona or infer generosity from nationality, income, age or occupation. Let real conversations and outcomes—not stereotypes—change channel priorities.
 
 ## 2A. Cuba's economic access gap and the Shopify experience
 
@@ -160,9 +162,32 @@ Bvelt is part of Rainer's story because he has spent time building it under diff
 
 ## 10. Audience discovery and distribution
 
-Do not pursue traffic indiscriminately or target people based on presumed wealth. Research relevant communities, publications and channels where an honest personal story and voluntary practical support are allowed. Potential contexts include direct-help communities, Cuba-related communities, diaspora spaces, self-learning/technology communities and professional networks.
+### Primary market focus
+- Prioritize organic discovery in the United States, Canada, the United Kingdom and Australia.
+- Use natural English as the primary international copy. Keep Spanish fully available and accurate.
+- Adapt examples and distribution context for these markets without suggesting that visitors' lives are easy, their problems are unimportant or that they owe help.
+- Do not make Cuban diaspora or Latino audiences the centre of acquisition. They remain welcome secondary audiences; never presume that shared identity means capacity or obligation.
+- Technology beginners can be encouraged by the story, but are not the assumed source of financial/material help.
+- Keep all other audiences open; do not hard-code wealth, nationality or occupation as a donor proxy.
 
-For each distribution test, record audience rationale, channel rules, truthful message/asset, meaningful response (questions, offers, introductions, opportunities, confirmed help) and what to change or stop. No spam, mass unsolicited DMs, scraping private member data, paid ads or paid tools. Do not make a post sound like a Bvelt pitch. Social posts and Pins must not depict Rainer with a tablet or as a graphic designer. Do not delete or replace a published asset without identifying the exact asset and confirming the correction. Keep social creative decisions separate from approved website illustrations.
+### Experiments and channel learning
+- Test a small number of organic posts or placements in relevant, rules-compliant spaces in the four primary markets. No paid reach, spam, mass DMs or unsolicited mass outreach.
+- Use the actual story: house painting in Cuba + software development from Android + real access constraints + a direct invitation to practical help.
+- Separate inspiration content from direct support requests. A post can motivate someone without asking that person to donate.
+- Track attention, site discovery, help-page interest, contact/payment intent, real conversations and realized support separately.
+- Do not publish another large generic batch merely to create activity. Use evidence from existing posts and small controlled tests to decide what to publish next.
+
+### Future company and product collaborations
+If genuine reach and trust develop, companies in technology, electricity/solar/power, food, clothing/footwear, connectivity, logistics and useful equipment may be relevant. Potential collaborations could include a product contribution, a loaned device, a sample, a service, delivery support or an honest review. This is exploratory and must not be presented as an existing partnership or a near-term forecast.
+
+Editorial and trust rules:
+- Never claim a partnership, sponsorship, product receipt or endorsement until confirmed.
+- Disclose clearly when an item was gifted, loaned, discounted or sponsored, including any material connection relevant to the review.
+- Reviews must reflect actual use and independent judgment. Never guarantee positive coverage, a star rating, sales, reach or a predetermined opinion.
+- Do not claim to be a large creator or promise audience metrics that do not exist.
+- Do not solicit companies with inflated analytics. A future media/partner kit must use current, dated, verified metrics and honest reach limitations.
+- Do not accept unsafe, incompatible, legally restricted or impractical products just because they are offered. Confirm shipping, customs, batteries, warranty, service and last-mile delivery to Nueva Gerona before acceptance.
+- A brand collaboration is secondary to Paintcoder's personal story and practical needs; it must not turn the site into a review channel or commercial agency.
 
 ## 11. Accessibility, performance and language
 
