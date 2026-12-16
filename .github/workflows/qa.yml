@@ -6,6 +6,11 @@ on:
   push:
     branches: [main]
 
+# Keep only the newest validation run for each PR (or branch push).
+concurrency:
+  group: paintcoder-qa-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
 permissions:
   contents: read
 
