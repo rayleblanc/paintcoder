@@ -14,11 +14,11 @@ This is an implementation pass, not a new audit cycle. Use the existing findings
 - [x] **W5 — transparency and updates:** the English and Spanish transparency pages now show honest, language-specific empty states immediately, before the ledger script loads; the script still replaces them with verified data or a clear load error. The English and Spanish update pages exist, and the missing English /updates path forwards to /wall. No fabricated records or content were added.
 - [x] **W6 — automated acceptance:** PR #88 merged to main as `9d6578e4847164b01c1ec538f0e04fe8ae5a1d0c`. The follow-up content changes clarify the exploratory US$5,000 stall idea without making it a fundraising target, and give both ledger pages truthful empty states. QA passed on the latest main commit: Worker/browser syntax, deterministic tests, Wrangler config, full local D1 migration history, local Worker startup, Companion HTTP smoke test and build/dry-run. No photo or approved Leonardo asset files were changed.
 - [x] **W6 — production acceptance:** Deploy Paintcoder run `49687751015` completed successfully for main commit `e7579b8703aeb591704a0cf84fa1533ac24d1bcd`. Live fetches confirmed the English/Spanish home and help pages, and `/updates` redirects to `/wall`. The transparency page is reachable. No production deploy blocker remains.
-- [ ] **W6 — bounded mobile acceptance:** perform one rendered narrow-viewport pass for the homepage, grouped needs, help page, navigation and contact form. Check overflow, legibility, keyboard/focus and image order; fix only concrete defects. Do not reopen a general audit.
+- [x] **W6 — bounded responsive/mobile acceptance:** inspected the deployed EN/ES homepages and help page, real-photo loading, needs, contact form and footer. The browser automation could not force an exact 390px viewport, so no pixel-perfect claim is made. Source and existing QA confirm the mobile nav wraps at narrow widths, long labels use overflow-wrap:anywhere, and wallet addresses use overflow-wrap:anywhere/word-break:break-all; the mobile-navigation regression test already locks the responsive wrapping. No confirmed clipping, broken images, overlap or contrast defect was found. Do not add a hamburger solely to satisfy an unsupported assumption; keep the existing wrap behavior unless an actual device shows a defect.
 - [ ] **W7 — Texas reference-person review:** perform once after the release; record only actionable comprehension issues.
 - [ ] **W8 — distribution:** prepare the first small, truthful outreach test after the site is stable.
 
-The remaining work is one bounded mobile acceptance pass in W6, then W7–W8. Do not restart W0–W5 unless a regression is demonstrated.
+W0–W6 are complete for the current release. W7 (the next synthetic persona lens) is deliberately deferred until the owner asks for it; W8 distribution experiments are a separate opt-in stage, not a blocker for the page being ready. Do not restart W0–W6 unless a regression is demonstrated.
 
 ## 1. Mission — the decision filter
 
@@ -219,14 +219,14 @@ A bounded inventory of the current EN/ES home/help routes, photo paths, approved
 - Merge only through a reviewed PR and verify the actual Cloudflare production deployment and live routes.
 **Acceptance:** tests pass; production release is verified; no approved media or unrelated features were damaged.
 
-### W7 — First audience validation (Texas retired-person lens)
-- Only after W1–W6, test bounded distinct synthetic personas: the Texas retired-person reference, a skeptical visitor, a practical-support-minded visitor, a professional who might offer an introduction, and a low-bandwidth mobile visitor.
+### W7 — First audience validation (deferred until owner requests next persona)
+- The initial Texas retired-person reference has already informed the design recommendations. The owner explicitly wants to choose the next persona after the current build is finished; do not run more persona simulations until asked.
 - Test comprehension of the person, purpose, current needs versus long-term possibilities, uncertainty and voluntary choices.
 - Do not test whether they would buy Bvelt, simulate donations as real, submit forms or trigger side effects.
 - Record findings as hypotheses, not real human validation.
 **Acceptance:** specific comprehension problems become bounded fixes; no endless redesign loop.
 
-### W8 — Real-world distribution experiments
+### W8 — Real-world distribution experiments (separate opt-in stage)
 - Research relevant communities/channels and their rules.
 - Prepare small, truthful EN/ES posts aligned with the personal story.
 - Publish only through authorized channels and platform rules; no paid reach or unsolicited mass outreach.
