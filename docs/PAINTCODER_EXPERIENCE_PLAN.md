@@ -304,6 +304,13 @@ The emotional design should let both motivations coexist without competition: a 
 - [x] Clarify that small contributions for food and immediate needs remain valuable and independent of the long-term goal.
 - [x] Set 10,000 USDT as an aspirational secondary goal, not a verified cost or guarantee.
 - [x] Define transaction-hash attribution and verification rules before publishing a running total.
+- [x] Add a small JSON source of truth and a dependency-free renderer so a verified aggregate can update the progress display without changing page markup.
+- [x] Initialize the data source with a null verified total; the page explicitly says no running total has been published and does not display a false zero.
 - [ ] Reconcile the existing USDT wallet history with the owner before publishing any starting balance or progress bar.
 - [ ] Verify bilingual rendering and responsive behavior on the owner's Android device.
 - [ ] Complete the full-assets Cloudflare deployment through a supported path and verify production.
+
+
+### Progress data maintenance
+
+The public aggregate lives in `data/long-term-goal.json`; `js/long-term-goal.js` reads it on the English and Spanish help pages. Keep `verifiedTotal: null` until the wallet history is reconciled. After the owner confirms an incoming transfer's transaction hash and explicitly designates it for the long-term goal, verify the transfer on BNB Smart Chain, update the aggregate and `updatedAt`, and commit the JSON change. Do not expose donor identity or transaction details on the public page. The script will display the aggregate and progress meter only when `verifiedTotal` is a valid number.
