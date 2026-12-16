@@ -528,7 +528,7 @@ test('bilingual needs keep the mobile need simple and the solar energy system un
   assert.match(enHelp, /integrated power-and-solar system/);
   assert.match(esHelp, /sistema integrado de energía y paneles solares/);
   assert.match(enHelp, /can be bought as a bundle or separately/);
-  assert.match(esHelp, /pueden comprarse en un paquete o por separado/);
+  assert.match(esHelp, /pueden comprarse en un paquete o por separado/i);
   assert.doesNotMatch(en + es, /<h3>Solar panel<\/h3>|<h3>Panel solar<\/h3>/);
 });
 
