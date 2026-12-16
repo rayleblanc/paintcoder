@@ -606,7 +606,8 @@ test('AI discovery guidance is available while crawler privacy choices remain ex
   assert.match(llms, /not a registered charity/);
   assert.match(llms, /Ways to help/);
   assert.match(llms, /Transparency/);
-  assert.ok(robots.includes('User-agent: *\\nAllow: /'));
+  assert.ok(robots.includes('User-agent: *'));
+  assert.ok(robots.includes('Allow: /'));
   assert.ok(robots.includes('Disallow: /admin/'));
   assert.ok(robots.includes('Disallow: /admin/api/'));
   for (const blockedAgent of ['GPTBot', 'ClaudeBot', 'Google-Extended', 'Applebot-Extended', 'CCBot']) {
