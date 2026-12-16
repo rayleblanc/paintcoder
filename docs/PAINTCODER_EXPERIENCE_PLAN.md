@@ -13,11 +13,12 @@ This is an implementation pass, not a new audit cycle. Use the existing findings
 - [x] **W4 — help-page first pass:** English and Spanish help introductions explain the three need horizons; the detailed energy section now treats the power station and compatible solar panels as one system while allowing bundled or separate purchases after compatibility checks.
 - [x] **W5 — transparency and updates:** existing ledger code already distinguishes empty data from fetch failure in English and Spanish; the English and Spanish update pages exist, and the missing English /updates path now forwards to /wall. No fabricated records or content were added.
 - [x] **W6 — automated acceptance:** PR #88 merged to main as `9d6578e4847164b01c1ec538f0e04fe8ae5a1d0c`. Paintcoder QA passed: Worker syntax, browser JavaScript syntax, 70 deterministic tests, Wrangler config, full local D1 migration history, local Worker startup, Companion HTTP smoke test and Wrangler deploy dry-run. The merged diff changes no photo or Leonardo asset files.
-- [ ] **W6 — production and mobile acceptance:** Cloudflare deployment was skipped because the GitHub Actions repository secret `CLOUDFLARE_API_TOKEN` and repository variable `CLOUDFLARE_ACCOUNT_ID` are absent. After these are configured in GitHub Settings → Secrets and variables → Actions, rerun the Deploy Paintcoder workflow. Then verify the live EN/ES routes and do one bounded Android/mobile pass. Do not claim production release until that succeeds.
+- [x] **W6 — production acceptance:** Deploy Paintcoder run `49687751015` completed successfully for main commit `e7579b8703aeb591704a0cf84fa1533ac24d1bcd`. Live fetches confirmed the English/Spanish home and help pages, and `/updates` redirects to `/wall`. The transparency page is reachable. No production deploy blocker remains.
+- [ ] **W6 — bounded mobile acceptance:** perform one rendered narrow-viewport pass for the homepage, grouped needs, help page, navigation and contact form. Check overflow, legibility, keyboard/focus and image order; fix only concrete defects. Do not reopen a general audit.
 - [ ] **W7 — Texas reference-person review:** perform once after the release; record only actionable comprehension issues.
 - [ ] **W8 — distribution:** prepare the first small, truthful outreach test after the site is stable.
 
-The remaining work is production/mobile acceptance in W6, then W7–W8. Do not restart W0–W5 unless a regression is demonstrated.
+The remaining work is one bounded mobile acceptance pass in W6, then W7–W8. Do not restart W0–W5 unless a regression is demonstrated.
 
 ## 1. Mission — the decision filter
 
