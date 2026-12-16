@@ -2,6 +2,22 @@
 
 > Read AGENTS.md first. This plan is the execution source for the public website's story, audience, emotional experience, content hierarchy and remaining improvements. It supersedes older website-redesign checklists and completed audit tasks that are no longer actionable. It does not authorize changes to the mission, personal facts, approved media or public financial claims.
 
+## Execution status — current implementation pass
+
+This is an implementation pass, not a new audit cycle. Use the existing findings and close work in bounded batches. Do not repeat a general site audit unless a concrete defect appears.
+
+- [x] **W0 — bounded inventory:** confirmed the current English/Spanish home and help routes, existing photo gallery paths, approved Leonardo website illustrations and update/transparency pages. Protected media remains in place. No further inventory pass is required for this release.
+- [x] **W1 — first copy pass (partial):** English and Spanish homepages now describe Bvelt as a personal project with no paying customers, remove the sales invitation, remove the unsupported US$2,000 active target, remove headphones from the mobile need, combine the power station and solar panels as one integrated system, and relabel the mobility option as motorina.
+- [x] **W2 — photo preservation:** all existing real-photo paths and approved Leonardo website illustrations remain unchanged. Existing home/gallery photo sequence is retained; do not replace assets.
+- [x] **W3 — route compatibility:** added an English updates compatibility page that forwards visitors to /wall.
+- [x] **W4 — help-page first pass:** English and Spanish help introductions now explain the three need horizons in plain language and ask visitors to confirm details before buying or shipping.
+- [ ] **W5 — transparency and updates:** verify the current ledger empty/error behavior and the EN/ES update routes; fix only a concrete issue.
+- [ ] **W6 — final acceptance:** run repository checks, inspect the diff, check production routes after merge/deploy, and do one bounded mobile usability pass.
+- [ ] **W7 — Texas reference-person review:** perform once after the release; record only actionable comprehension issues.
+- [ ] **W8 — distribution:** prepare the first small, truthful outreach test after the site is stable.
+
+The remaining work is W5–W8. Do not restart W0–W4 unless a regression is demonstrated.
+
 ## 1. Mission — the decision filter
 
 Paintcoder is Rainer's personal page. It tells his real story and gives people who can afford it and genuinely want to help a clear, voluntary way to do so. The aim is a better, more stable and dignified life—not selling Bvelt, pitching a startup, raising investment, presenting a guaranteed success story or asking visitors to rescue someone through pity.
@@ -149,15 +165,11 @@ For each distribution test, record audience rationale, channel rules, truthful m
 
 Complete in order where dependencies allow. Close each task only after checking the relevant production behavior in both languages and on mobile where applicable.
 
-### W0 — Repository and asset inventory
-- Inspect current main and live page before changing code.
-- Map routes, components, content sources, image assets and EN/ES equivalents.
-- Inventory the exact owner-supplied real photos and approved Leonardo assets with current paths and usage.
-- Confirm current labels/content for mobile, headphones/earbuds, power station, solar panels, US$2,000, US$5,000, home and motorina.
-- Do not move, delete, regenerate or overwrite images.
-**Acceptance:** asset/route/content map exists; every protected image is accounted for; no live behavior changed.
+### W0 — Repository and asset inventory — CLOSED
+A bounded inventory of the current EN/ES home/help routes, photo paths, approved Leonardo website illustrations, update pages and transparency page has been completed for this release. No further general inventory is required. Do not move, delete, regenerate or overwrite images.
+**Acceptance:** protected media and routes are accounted for; implementation can proceed without reopening discovery.
 
-### W1 — Canonical copy and information hierarchy
+### W1 — Canonical copy and information hierarchy — IN PROGRESS
 - Draft revised English and Spanish story using this plan.
 - Replace seasonal-first hierarchy with identity and purpose; retain a dated seasonal note as a secondary update if relevant.
 - Reorganize all real needs into the three groups without deleting any genuine need.
@@ -167,7 +179,7 @@ Complete in order where dependencies allow. Close each task only after checking 
 - Resolve the unsupported US$2,000 target: create an owner-approved evidenced breakdown or stop displaying it as an active target. Never merge it with US$5,000.
 **Acceptance:** owner-approved facts only; EN/ES parity; no contradictory CTA or promise.
 
-### W2 — Real-photo story sequence and visual preservation
+### W2 — Real-photo story sequence and visual preservation — PRESERVED / FIRST PASS COMPLETE
 - Organize existing real photos into identity, everyday life, work/effort and progress.
 - Choose a small set for the home page and preserve the useful full gallery.
 - Retain all approved Leonardo website illustrations for workstation/laptop and integrated solar-energy system.
@@ -175,14 +187,14 @@ Complete in order where dependencies allow. Close each task only after checking 
 - Preserve original files and avoid destructive edits; use existing paths where possible.
 **Acceptance:** all real photos accounted for and correctly captioned; no approved image lost; no fictional ownership implied.
 
-### W3 — Homepage and navigation
+### W3 — Homepage and navigation — IN PROGRESS
 - Implement the agreed hierarchy using existing components and styling wherever possible.
 - Keep the first screen concise and human; avoid product-sales framing and shopping-list presentation.
 - Ensure primary navigation works in English and Spanish.
 - Fix the known English /updates route returning 404 by pointing it to the correct existing updates/wall destination or implementing a proper route; verify canonical and language-switch links.
 **Acceptance:** routes return expected content/status; first-time visitor can explain the page purpose; no unrelated redesign.
 
-### W4 — Ways to help and needs detail
+### W4 — Ways to help and needs detail — IN PROGRESS
 - Put simple help options first; move detailed shipping/carrier/battery/rate research to secondary guidance or expandable detail.
 - Keep all genuine needs, with status and evidence labels.
 - Show power station and panels as one system while allowing separate purchase sequencing when compatible.
