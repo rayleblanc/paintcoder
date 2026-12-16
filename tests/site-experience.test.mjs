@@ -540,6 +540,28 @@ test('housing story uses a local estimate rather than unrelated US and Canada ma
   assert.doesNotMatch(en + es, /November 2026|noviembre de 2026|409,400|662,124|409\.400|662\.124/);
 });
 
+test('the small local business idea is framed as a long-term possibility, not an active fundraising target', () => {
+  const en = readFileSync('index.html', 'utf8');
+  const es = readFileSync('es/index.html', 'utf8');
+  for (const html of [en, es]) {
+    assert.match(html, /US\$5,000/);
+    assert.match(html, /not a verified budget|no es un presupuesto verificado/i);
+    assert.match(html, /transport|transporte/i);
+    assert.match(html, /working capital|capital de trabajo/i);
+  }
+  assert.doesNotMatch(en + es, /US\$5,000 goal|objetivo de US\$5,000|fundraising target of US\$5,000/i);
+});
+
+test('bilingual transparency pages show honest empty states before the ledger script loads', () => {
+  const en = readFileSync('log.html', 'utf8');
+  const es = readFileSync('es/transparencia.html', 'utf8');
+  assert.match(en, /No verified support has been published yet/);
+  assert.match(en, /No verified expenses have been published yet/);
+  assert.match(es, /Todavía no hay apoyo recibido verificado publicado/);
+  assert.match(es, /Todavía no hay gastos verificados publicados/);
+  assert.doesNotMatch(en + es, /Loading verified entries|Cargando entradas verificadas/);
+});
+
 test('contact form confirmation does not promise an immediate reply', () => {
   const script = readFileSync('js/contact.js', 'utf8');
   assert.match(script, /Te responderé personalmente en cuanto las condiciones lo permitan/);
