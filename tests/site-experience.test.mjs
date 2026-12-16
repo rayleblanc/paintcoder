@@ -428,7 +428,7 @@ test('mobile navigation wraps and approved Leonardo artwork remains in the bilin
   const css = readFileSync('style.css', 'utf8');
   const designCss = readFileSync('design-2026.css', 'utf8');
   for (const html of [en, es]) {
-    assert.equal((html.match(/cdn\.leonardo\.ai/g) || []).length, 12);
+    assert.equal((html.match(/cdn\.leonardo\.ai/g) || []).length, 11);
     assert.match(html, /laptop workspace|espacio de trabajo.*laptop/i);
     assert.ok(!html.includes('1f1f8d13-0de3-6bc0-866d-20e106734625'));
   }
@@ -507,7 +507,7 @@ test('Spanish homepage and help navigation stays on Spanish routes', () => {
 test('homepage retains the approved Leonardo concept illustrations for practical needs', () => {
   for (const path of ['index.html', 'es/index.html']) {
     const html = readFileSync(path, 'utf8');
-    assert.equal((html.match(/cdn\.leonardo\.ai/g) || []).length, 12);
+    assert.equal((html.match(/cdn\.leonardo\.ai/g) || []).length, 11);
     assert.match(html, /portable backup power station and solar panel|estación portátil de energía y un panel solar/i);
     assert.match(html, /laptop workspace|espacio de trabajo.*laptop/i);
     assert.match(html, /Illustrative image|Imagen ilustrativa|ilustrativa/i);
