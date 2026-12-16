@@ -51,13 +51,13 @@ Bvelt is a separate software product Rainer built under difficult conditions. It
 
 ## 5. Audience, markets and discovery
 
-Paintcoder's primary international discovery markets are the **United States, Canada, the United Kingdom and Australia**. The public story should be written primarily for English-speaking visitors in these markets, with a complete, natural Spanish version retained. This is a channel and language priority, not a claim that everyone in those countries is affluent, generous or able to help.
+Paintcoder's international discovery is open across **the United States, Canada, the United Kingdom, Australia and Europe as a whole**, while also welcoming discovery from **Asian countries and other regions**. The four English-speaking countries remain useful initial distribution anchors, not an exclusive market boundary. Europe is an explicit broad target; Asia is open for exploration rather than reduced to a single assumed audience. Use English as the primary international discovery language for now and keep Spanish a complete, natural equivalent. Add localized language or channel experiments only where evidence, translation quality and practical reach justify them. This is a distribution scope, not a claim that residents of any region are affluent, generous or able to help.
 
 The intended connection is with people who may have had reliable access to electricity, internet, education, payment services, equipment and consumer choices for most of their lives, and who may understand the contrast when they see Rainer's actual circumstances. Never tell visitors that their problems are trivial, call their lives easy, shame them for having comfort, or compare suffering competitively. Let concrete facts and the story create perspective; do not judge the visitor.
 
 - Do not make Cuban diaspora or Latino audiences the centre of the strategy. They may already have relatives, friends or other commitments in Cuba and may not be able or willing to help. Some may surprise us, and relevant communities can still be approached respectfully, but Paintcoder must not depend on them or assume shared identity creates an obligation.
 - People beginning in software development may find Rainer's story motivating. Treat them primarily as an inspiration/learning audience, not a dependable source of financial or material support. Do not imply that their own frustrations are invalid.
-- Do not exclude people outside the four primary markets. Unexpected supporters, creators, professionals, communities and companies may discover the story organically.
+- Do not exclude people based on country or region. Welcome discovery across Europe, Asia and elsewhere; adapt distribution to language, platform availability, payment compatibility and practical delivery rather than stereotypes.
 - Keep the story universal and personal: a house painter in Cuba who also builds software from Android and is trying to improve his life and working conditions. Do not make nationality or presumed wealth the identity of the project.
 - Measure actual qualified conversations, useful introductions, opportunities, practical offers and confirmed support. Impressions, likes, geography and assumed purchasing power are not proof of willingness to help.
 - Do not target individuals by inferred wealth or vulnerabilities. No mass DMs, scraped private contacts, spam or rule-breaking group posts.
@@ -213,12 +213,7 @@ This clarification supplements the completed W0–W7 implementation pass. It doe
 
 The public homepage and Spanish homepage are readable by an external web-reading service, and the production Worker code contains no user-agent-specific denial, challenge or bot-blocking branch. The homepage has no noindex directive. The general robots.txt group allows the site.
 
-The crawler policy is intentionally selective:
-- OAI-SearchBot and ChatGPT-User are allowed.
-- Claude-SearchBot and Claude-User are allowed.
-- PerplexityBot and Perplexity-User are allowed.
-- GPTBot and ClaudeBot are disallowed because they are training crawlers, not the user-directed fetch agents.
-- Google-Extended is disallowed. Google's official documentation says this also prevents non-Search grounding in Gemini Apps and Vertex AI, not merely model training. This may explain a Gemini grounding/access failure. Enabling it permits both training-related use and non-Search grounding; do not change this choice without the owner's informed approval.
+That earlier selective crawler policy is superseded by the current public policy recorded below. Do not rely on the historical allow/deny list in this section.
 
 A web-reader extraction returned an indexed snapshot marked as crawled two days before this check. Treat it as stale evidence, not a fresh HTTP status or proof of current production HTML. A reader can successfully extract a cached page while another AI's browsing provider may fail due to its own fetcher, cache, robots interpretation or network policy. The exact three AI products and their exact error messages are needed to isolate provider-specific failures. Do not claim the website is universally accessible or universally blocked.
 
@@ -251,10 +246,10 @@ Cloudflare Web Analytics still handles page views and performance reporting; its
 Privacy and abuse controls: same-origin validation, strict event/path allowlists, a 1 KB request cap and HMAC-IP-based rate limiting using the existing rate-limit table. The event table does not store raw IP addresses, email addresses, cookies, user-agent strings or full referrer URLs. No user identity or donation amount is collected. Query D1 aggregates for reporting; do not expose raw event rows publicly. The production D1 table has been created; verify the endpoint after the matching Worker deployment before treating events as live.
 
 
-## AI assistant page access — 2026-12-16
+## AI assistant page access — current verified state, 2026-12-16
 
-- The robots.txt policy now permits all crawlers by default, including AI search and user-requested page-fetch agents (Google/Gemini, Microsoft/Bing/Copilot, OpenAI, Anthropic/Claude, Perplexity and xAI/Grok where their agents follow robots.txt).
-- Only private/admin routes remain disallowed: /admin/ and /admin/api/.
-- AI access to public website content does not grant repository access or write permissions. GitHub authentication and explicit owner approval remain required for repository changes.
-- This removes the robots.txt opt-outs previously applied to GPTBot, ClaudeBot, Google-Extended, Applebot-Extended and CCBot. In particular, Google's Google-Extended directive covers Gemini grounding and training-related use, so allowing it may permit both uses under Google's published policy; this is broader than page viewing alone.
-- robots.txt is a voluntary crawler policy, not an access-control or firewall rule. If an assistant still cannot fetch the URL, diagnose HTTP status, Cloudflare security/bot challenges, TLS/redirect handling and the assistant's own fetch capability separately. Do not claim this change guarantees every AI product can open the page.
+- Live `robots.txt` returns `User-agent: *`, `Allow: /`, and disallows only `/admin/` and `/admin/api/`.
+- Live `llms.txt` is fetchable and supplies canonical public routes and factual context.
+- This is a voluntary crawler policy, not a firewall or guarantee that every AI product can fetch the site. Provider-specific errors may still arise from Cloudflare security, caching, redirects, TLS, network policy or the assistant's own fetch capability.
+- Public page access does not grant repository access or write permission. GitHub authentication and explicit owner approval remain required for repository changes.
+- The broad default policy also permits crawlers that may use content under their providers' own search, grounding or training policies. Do not describe this as view-only access.
