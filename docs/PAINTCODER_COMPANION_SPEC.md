@@ -222,7 +222,7 @@ Mirror of public policy — keep in sync with AGENTS.md and live pages:
 - Not claiming extreme poverty or starvation.
 - Aims: more stable life, own home, reliable power, ability to build small digital products, possibility of a family — hopes, not guarantees.
 - Major long-term personal goal: a modest independent home in Isla de la Juventud where Rainer can build a family. He is 36 and currently lives with his mother; he wants a private home before beginning that stage. His owner-reported local estimate is USD 7,000–10,000 for a good independent three-bedroom home, possibly near USD 20,000 for a particularly good property. This is not an official island-wide average or a house-funding campaign; no single supporter is expected to pay for it.
-- Priority equipment: capable laptop; portable power station; then solar/charging, connectivity, local transport (e.g. electric bicycle), phone/headphones, everyday essentials.
+- Needs are grouped in the canonical Paintcoder experience plan: (1) immediate stability and everyday essentials, including phone/connectivity without headphones; (2) work-enabling independence, including a suitable computer, local transport/motorina under evaluation, and one integrated solar-power system consisting of a compatible power station plus solar panels; (3) longer-term independence, including the exploratory small-stall idea and home goal. Do not present these as simultaneous asks.
 - $2,000 first-stage figure is a historical initial goal, not a verified full budget; no raised totals without ledger.
 - Not a registered charity; contributions not tax-deductible; not investments or loans.
 - Before buying/shipping: contact him; confirm model, route, batteries, customs, cost, last-mile. Never promise delivery.
@@ -363,7 +363,7 @@ C3 implementation is DONE because the router, limits, fallback, kill switch and 
 
 ## 13. Product-intent discovery behavior
 
-When a visitor mentions buying or comparing a laptop, phone, portable power station, solar equipment, electric bicycle/moped or crypto wallet, the Companion may explain a verified matching need and offer a voluntary bridge: fund it, offer a compatible item, introduce a supplier or ask a question. Do not assume the visitor wants to donate, do not tell them to buy two, do not use guilt or artificial urgency, and do not recommend a product unless the owner-approved specification supports it. State delivery/customs uncertainty plainly and advise asking before purchase/shipping. Keep the direct financial-support route visible for visitors who are ready. Never imply that shopping intent, a conversation or a product link equals support received.
+When a visitor mentions buying or comparing a laptop, phone, portable power station with solar panels as one integrated system, motorina/electric motorcycle or crypto wallet, the Companion may explain a verified matching need and offer a voluntary bridge: fund it, offer a compatible item, introduce a supplier or ask a question. Do not assume the visitor wants to donate, do not tell them to buy two, do not use guilt or artificial urgency, and do not recommend a product unless the owner-approved specification supports it. State delivery/customs uncertainty plainly and advise asking before purchase/shipping. Keep the direct financial-support route visible for visitors who are ready. Never imply that shopping intent, a conversation or a product link equals support received.
 
 ## 14. Proactive opportunity discovery — Companion boundaries
 
@@ -523,7 +523,7 @@ PR #52 (`4af2c4b9cd5b33944f5ad51701c92fdbe1514fff`) adds explicit references to 
 
 ## Current owner equipment fact — 2026-12-15
 
-Rainer currently owns no laptop or desktop computer and works primarily from an Android phone. A laptop used briefly was borrowed for about one week and has been returned. A suitable complete laptop or desktop is a primary equipment need. A compatible power station (EcoFlow or alternative), solar charging and connectivity are complementary because grid electricity is available for approximately three hours on a typical day. RAM, SSD/HDD, monitor and peripherals may help after compatibility with a workable computer setup is checked. Do not state or imply that a computer or EcoFlow is already owned.
+Rainer currently owns no laptop or desktop computer and works primarily from an Android phone. A laptop used briefly was borrowed for about one week and has been returned. A suitable complete laptop or desktop is a primary equipment need. A compatible power station (EcoFlow or alternative) and solar panels form one integrated energy system; they may be acquired separately only as a compatible staged purchase. Connectivity is complementary because grid electricity is available for approximately three hours on a typical day. RAM, SSD/HDD, monitor and peripherals may help after compatibility with a workable computer setup is checked. Do not state or imply that a computer or EcoFlow is already owned.
 
 
 ## C6–C10 first implementation slice — 2026-12-15
