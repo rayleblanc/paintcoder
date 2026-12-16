@@ -151,7 +151,7 @@ No fixed audience taxonomy, demographic targeting or further synthetic persona e
 
 ## Owner decision — primary markets and future brand collaborations
 
-Primary discovery focus: United States, Canada, United Kingdom and Australia, with English as the primary international language and Spanish maintained as a complete equivalent. Do not centre Cuban diaspora or Latino audiences; some may have existing family/friend commitments in Cuba. They remain welcome and may surprise us, but Paintcoder must not depend on them. People beginning in software may be inspired by Rainer's example, but are not assumed to be likely donors. Keep all other audiences open and let real responses update the strategy. Never shame visitors or tell them their problems are trivial; communicate the contrast in access and circumstances through verified facts and the owner's story.
+Discovery focus now includes the United States, Canada, United Kingdom, Australia and Europe broadly, while keeping Asian countries and all other regions open for discovery and selective testing. The four English-speaking countries remain initial distribution anchors, not an exclusive list. English is the primary international language for now; Spanish remains a complete equivalent. Do not centre Cuban diaspora or Latino audiences; some may have existing family/friend commitments in Cuba. They remain welcome but Paintcoder must not depend on them. People beginning in software may be inspired by Rainer's example, but are not assumed to be likely donors. Let real conversations and outcomes—not stereotypes—update priorities. Never shame visitors or tell them their problems are trivial; communicate the contrast in access and circumstances through verified facts and the owner's story.
 
 Future company/brand collaboration is a long-term possibility if genuine reach and trust develop. Relevant sectors could include technology, electricity/solar/power, food, clothing/footwear, connectivity, logistics and practical equipment. Potential support could be a useful product, loan, sample, service or delivery help, possibly alongside an honest review. No partnership or sponsorship currently exists by virtue of this plan. Never promise positive coverage or inflated reach; disclose gifted, loaned, discounted or sponsored items and preserve editorial independence. Confirm product suitability and lawful/practical delivery to Nueva Gerona before accepting.
 
@@ -160,9 +160,8 @@ The current release work is documentation/strategy alignment. The website's late
 
 ## AI link-access and operational check — 2026-12-16
 
-- An external web-reading service extracted the homepage and /es/; this was an indexed snapshot crawled two days earlier, so it does not prove fresh HTTP status or current rendering.
-- No user-agent block or bot challenge was found in the Worker fetch handler, and the homepage has no noindex.
-- robots.txt allows OAI-SearchBot, ChatGPT-User, Claude-SearchBot, Claude-User, PerplexityBot and Perplexity-User. It blocks GPTBot and ClaudeBot (training crawlers) and Google-Extended. Google's official guidance confirms Google-Extended disallow also prevents non-Search grounding in Gemini Apps/Vertex AI. Keep that opt-out unless the owner explicitly chooses to allow both grounding and training-related use.
+- The earlier selective crawler policy described in this historical note has been superseded. The live robots.txt now permits all crawlers by default and disallows only `/admin/` and `/admin/api/`.
+- The public `llms.txt` was fetched successfully. This confirms those public text endpoints are reachable from the tested fetch service, not that every AI product will fetch them.
 - Added root llms.txt with canonical routes and a concise factual summary. This may help compatible readers but does not force access. Ask for the exact three AI names and error messages before making provider-specific claims.
 - Forminit Paintcoder Contact is active/public, unrestricted by referrer domain, and reported zero issues in the last 30 days. One submission on 2026-12-14 produced a successful notification email; the short Hola inquiry carried a ChatGPT referrer. This is a successful form/notification smoke test, not proof of a real supporter lead or a sent reply.
 - BTC/USDT payment instructions were source-checked: BTC/Bitcoin and USDT/BNB Smart Chain (BEP-20) only. No transaction or wallet ownership/balance verification was performed. Zelle/Cash App/remittance are inquiry-only, not confirmed payment integrations.
@@ -177,7 +176,7 @@ The current release work is documentation/strategy alignment. The website's late
 - The deployed release updates crawler-policy comments and extends the existing llms.txt with the approved primary-market and future-company-collaboration context. Existing canonical llms facts were preserved. No crawler allow/deny behavior was changed.
 - The GitHub deploy workflow's Wrangler step was skipped because repository Cloudflare credentials are not configured; the actual active deployment is verified independently through Cloudflare.
 - Important remaining limitation: Cloudflare Web Analytics does not support custom events or UTM query-string reporting according to its official FAQ. The current beacon therefore does not prove CTA/payment click conversions. Forminit's one successful email notification confirms one form-to-notification path, not an external supporter lead or reply. A privacy-conscious first-party event capture remains a separate task if conversion clicks must be measured.
-- Exact AI products and error messages are still needed to distinguish provider-specific fetch failures. Google-Extended remains disallowed pending informed approval because Google's documentation says it controls both training-related use and non-Search Gemini grounding.
+- Exact AI products and error messages are still useful to diagnose provider-specific failures. The current broad crawler policy may permit search, grounding or training use according to each provider's own rules; it is not view-only.
 
 ### First-party conversion measurement — implemented
 
@@ -186,10 +185,9 @@ Cloudflare Web Analytics still handles page views and performance reporting; its
 Privacy and abuse controls: same-origin validation, strict event/path allowlists, a 1 KB request cap and HMAC-IP-based rate limiting using the existing rate-limit table. The event table does not store raw IP addresses, email addresses, cookies, user-agent strings or full referrer URLs. No user identity or donation amount is collected. Query D1 aggregates for reporting; do not expose raw event rows publicly. The production D1 table has been created; verify the endpoint after the matching Worker deployment before treating events as live.
 
 
-## AI assistant page access — 2026-12-16
+## AI assistant page access — current verified state, 2026-12-16
 
-- The robots.txt policy now permits all crawlers by default, including AI search and user-requested page-fetch agents (Google/Gemini, Microsoft/Bing/Copilot, OpenAI, Anthropic/Claude, Perplexity and xAI/Grok where their agents follow robots.txt).
-- Only private/admin routes remain disallowed: /admin/ and /admin/api/.
-- AI access to public website content does not grant repository access or write permissions. GitHub authentication and explicit owner approval remain required for repository changes.
-- This removes the robots.txt opt-outs previously applied to GPTBot, ClaudeBot, Google-Extended, Applebot-Extended and CCBot. In particular, Google's Google-Extended directive covers Gemini grounding and training-related use, so allowing it may permit both uses under Google's published policy; this is broader than page viewing alone.
-- robots.txt is a voluntary crawler policy, not an access-control or firewall rule. If an assistant still cannot fetch the URL, diagnose HTTP status, Cloudflare security/bot challenges, TLS/redirect handling and the assistant's own fetch capability separately. Do not claim this change guarantees every AI product can open the page.
+- Live `robots.txt` permits all crawlers by default and disallows only `/admin/` and `/admin/api/`.
+- Live `llms.txt` is reachable from the tested fetch service.
+- Public page access does not grant repository write permission. GitHub authentication and owner approval remain required for repository changes.
+- The broad crawler policy may permit provider-defined search, grounding or training use; it is not view-only. It does not bypass Cloudflare security or guarantee universal AI access.
