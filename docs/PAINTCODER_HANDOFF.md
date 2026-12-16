@@ -90,3 +90,24 @@ The long-term goal's public progress is now driven by `data/long-term-goal.json`
 - The earlier bilingual long-term-goal and recurring-support changes are also live. The shared USDT address attribution rules remain in place; `verifiedTotal` and `updatedAt` are null, so no unverified progress is shown.
 - No new deploy is needed for this release. Do not upload a partial manifest or alter the asset bundle unnecessarily.
 - Remaining owner task: physical Android acceptance. Wallet reconciliation remains a separate requirement before publishing any goal balance.
+
+
+## Newly approved direction — homepage clarity and responsive release
+
+The owner has asked to begin implementing the clearer, more direct Paintcoder experience. The goal is to make the invitation to help visible without turning the page into a pity appeal or a sales funnel.
+
+- Lead with the real identity: painting houses in Cuba and developing software from an Android phone.
+- Make the primary CTA explicitly about ways to help; remove defensive wording from the hero.
+- Move the practical needs closer to the top and remove duplicate navigation cards only. Preserve all real photos, approved Leonardo illustrations, full story chapters, and substantive facts.
+- Add visible “Illustrative image” / “Imagen ilustrativa” labels to Leonardo concepts; do not replace, regenerate, crop or shift their focal points.
+- Keep the year-end note in its current lower position while it is relevant. It is temporary, not the site's permanent purpose.
+- Respect varied, legitimate visitor motivations without judging or exploiting them.
+- Check mobile, tablet and desktop layouts, bilingual parity, contrast, overflow, image behavior, CTA visibility and floating Companion clearance.
+
+### Active release checklist
+- [ ] Hero and CTA updated in EN/ES.
+- [ ] Needs section moved closer to the hero; redundant navigation cards removed without deleting story content.
+- [ ] Leonardo illustration labels visible in EN/ES.
+- [ ] Responsive and link QA passed.
+- [ ] Changes committed to main and production deployment independently verified through Cloudflare.
+- [ ] Owner confirms physical Android appearance; remote verification alone is not device acceptance.
