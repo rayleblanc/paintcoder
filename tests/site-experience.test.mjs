@@ -399,13 +399,13 @@ test('homepage visuals keep Android truth and label future laptop equipment as i
   const es = readFileSync('es/index.html', 'utf8');
   const css = readFileSync('design-2026.css', 'utf8');
   for (const html of [en, es]) {
-    assert.equal((html.match(/class="need-visual(?:\s[^"]*)?"/g) || []).length, 7);
+    assert.equal((html.match(/class="need-visual(?:\s[^"]*)?"/g) || []).length, 6);
     assert.equal((html.match(/class="story-chapter-visual(?:\s[^"]*)?"/g) || []).length, 6);
     assert.equal((html.match(/phone-reality-visual/g) || []).length, 0);
     assert.equal(html.split('class="life-card').length - 1, 6);
     const generated = html.split('<img').slice(1).map(tag => tag.slice(0, tag.indexOf('>'))).filter(tag => tag.includes('cdn.leonardo.ai'));
-    assert.equal(generated.length, 12);
-    assert.equal((html.match(/cdn\.leonardo\.ai/g) || []).length, 12);
+    assert.equal(generated.length, 11);
+    assert.equal((html.match(/cdn\.leonardo\.ai/g) || []).length, 11);
     for (const image of generated) assert.ok(/illustrative|ilustrativ/i.test(image), 'Approved concept visuals must be labelled illustrative');
     const imageTags = [...html.matchAll(/<img\b[^>]*>/gi)].map((match) => match[0]);
     const laptopConcepts = imageTags.filter((image) => /laptop workspace|espacio de trabajo.*laptop/i.test(image));
@@ -462,10 +462,10 @@ test('approved Leonardo concept images have visible illustrative labels in both 
   const en = readFileSync('index.html', 'utf8');
   const es = readFileSync('es/index.html', 'utf8');
   const css = readFileSync('design-2026.css', 'utf8');
-  assert.equal((en.match(/class="illustrative-image-label"/g) || []).length, 12);
-  assert.equal((es.match(/class="illustrative-image-label"/g) || []).length, 12);
-  assert.equal((en.match(/<figcaption class="illustrative-image-label">Illustrative image<\/figcaption>/g) || []).length, 12);
-  assert.equal((es.match(/<figcaption class="illustrative-image-label">Imagen ilustrativa<\/figcaption>/g) || []).length, 12);
+  assert.equal((en.match(/class="illustrative-image-label"/g) || []).length, 11);
+  assert.equal((es.match(/class="illustrative-image-label"/g) || []).length, 11);
+  assert.equal((en.match(/<figcaption class="illustrative-image-label">Illustrative image<\/figcaption>/g) || []).length, 11);
+  assert.equal((es.match(/<figcaption class="illustrative-image-label">Imagen ilustrativa<\/figcaption>/g) || []).length, 11);
   assert.match(css, /\.illustrative-image-label\{[^}]*background:#edf2ff[^}]*color:#1742a5/);
 });
 
@@ -514,7 +514,7 @@ test('homepage retains the approved Leonardo concept illustrations for practical
 });
 
 
-test('bilingual needs keep the mobile need simple and the solar energy system unified', () => {
+test('bilingual needs keep everyday essentials clear and the solar energy system unified', () => {
   const en = readFileSync('index.html', 'utf8');
   const es = readFileSync('es/index.html', 'utf8');
   const enHelp = readFileSync('ways-to-help.html', 'utf8');
