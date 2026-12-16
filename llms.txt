@@ -1,28 +1,28 @@
 # Paintcoder
 
-> Paintcoder is a personal story and practical-support project from Nueva Gerona, Isla de la Juventud, Cuba. Rainer paints houses, teaches himself software development and is working toward an ordinary goal shared by many people: a home, a family, health, stability, meaningful work and dignity. The site explains his real journey and invites voluntary participation in many forms.
+> Paintcoder is the personal story of Rainer, a house painter and self-taught software developer in Nueva Gerona, Cuba. He wants a better life and has chosen an unconventional approach: put his story in front of the world and let anyone who connects with it decide freely whether to take part. The invitation is not a charity appeal, investment offer or promise of a particular outcome.
 
 ## Identity and purpose
-- Paintcoder is an individual's personal support page and visual diary, not a registered charity, NGO, retailer, software agency, painting marketplace or coding course.
-- The owner is actively working toward a more stable life; supporters may choose to help accelerate that effort. Do not portray him as helpless or as a charity case.
+- Paintcoder is an individual's personal story and voluntary invitation, not a registered charity, NGO, retailer, software agency, painting marketplace or coding course.
+- The owner wants a better life and is choosing to ask openly. Do not portray him as helpless, as a charity case, as a representative of Cuba or as someone claiming to be the most deserving person.
 - The goal of a home and family is an aspiration, not a promised result or a fully costed housing campaign.
 - English and Spanish are the public languages; both should carry equivalent facts and choices.
 - Do not infer or invent donor counts, amounts received, testimonials, urgency, medical details, purchases, expenses, partnerships or outcomes.
-- Contributions are personal support, not tax-deductible gifts, investments or loans.
+- Contributions are voluntary personal support, not tax-deductible gifts, investments or loans. No repayment, equity, ownership, guaranteed outcome or influence is offered.
 
 ## The person and the journey
 - Rainer is 36 and lives in Nueva Gerona, Isla de la Juventud, Cuba.
-- He paints houses to support himself and teaches himself software development, often from an Android phone.
+- He paints houses for a living and builds software from an Android phone. This combination is the central story; it is not presented as a hardship contest.
 - He has described limited electricity and slow internet; estimates can change and should not be dramatized.
-- The owner explains that wages are paid in CUP while many online tools and devices cost foreign currency. His personal example is his mother's monthly salary, estimated by him at about US$6 at the exchange rate he referenced; this is not a national average. US$25 would represent more than four months of that full salary before living expenses. Do not present this as a general Cuban salary statistic.
+- Living in Cuba affects access to some international services, online stores, payment options, equipment and delivery routes. This is practical context, not a hardship comparison or a claim about what other Cubans earn.
 - During the pandemic he used savings with a friend's Walmart debit card in the United States, built a Shopify store while using a VPN and topping up his phone, then lost subscription/domain costs after the signal and VPN connection failed and Shopify blocked the account as he experienced it. This is a personal account of fragile access, not advice to use borrowed cards or bypass platform rules.
-- His request is for the chance to build a more independent life through his own work, with some stability and alternatives if a project fails—not for someone to build his software or guarantee its success.
+- His invitation is to connect with the person and his audacity, not to fund a defined business, buy a house, guarantee success or take responsibility for his future.
 - He does not currently own a laptop or desktop computer and works mainly from an Android phone. A suitable computer is a primary equipment need.
 - He faces additional country-specific barriers: some job platforms explicitly exclude Cuba, Stripe lists Cuba as a prohibited/high-risk jurisdiction, Google's published availability lists exclude Cuba from some AI/developer services, and online stores may restrict checkout, card payments or delivery to Cuban addresses. Some websites may require a VPN to reach, but a VPN does not change provider eligibility, legal restrictions, payment verification or withdrawal rules.
 - Bvelt's domain was paid for by a cousin who also helped make an initial Stripe setup possible. That Stripe account is not Rainer's; he has no dashboard or settings access and cannot independently verify payments. Do not describe Stripe as a payment system he controls or can operate.
 - Cloudflare/Firebase feature availability can vary by product, account verification and billing; do not claim every feature is blocked.
 - He is seeking compliant, independently accessible work and payment routes; do not recommend false location, borrowed identity or circumvention of provider rules.
-- The journey includes real work, learning, software projects, practical needs, meaningful updates and verified records of support.
+- The journey includes real work, learning and software projects. Rainer may share voluntary updates; there is no public reporting schedule or obligation to document every contribution or expense.
 
 ## Practical needs
 - Food, groceries, household basics and hygiene items.
@@ -31,7 +31,7 @@
 - A capable laptop or desktop PC is a primary need because Rainer currently has no computer and works from an Android phone. A compatible power station (EcoFlow or alternative), solar charging and connectivity are complementary needs because grid electricity is available only for a few hours on a typical day. RAM, SSD/HDD, monitor, cables and peripherals may also help once compatibility with a workable computer setup is confirmed.
 - Portable power station, compatible solar charging and accessories.
 - Local mobility and a dependable Android phone. Do not list headphones or accessories as a current need unless the owner confirms a specific item.
-- Financial help can cover whichever current priority is most practical.
+- Personal support is flexible. Rainer retains the freedom to decide how to use it as circumstances change; no contribution is earmarked unless he explicitly agrees to a separate arrangement.
 - The exact priority, model, stock, cost and delivery should be confirmed before anyone buys or ships.
 
 ## Ways to participate
@@ -44,7 +44,7 @@
   - Payment methods/gift cards: https://help.supermarket23.com/hc/en-us/articles/27341942630299-What-Are-the-Accepted-Payment-Methods
 - Offer an item, repair, professional service, expertise, a useful introduction, job lead, opportunity, advice, question, correction or constructive criticism.
 - Share the story with a relevant person or community when its rules permit.
-- No minimum contribution and no pressure to participate.
+- No minimum contribution and no pressure to participate. No tasks, challenges, deadlines, milestones, public performances, promised updates, public thank-yous or conditions may be attached to support.
 
 ## Public financial routes
 - Bitcoin (BTC): native Bitcoin network only.
@@ -53,12 +53,10 @@
 - Other payment methods require private confirmation before sending.
 - A copied wallet address, click, message or promise is not proof of payment.
 
-## Trust and transparency
-- Count financial support only after receipt is confirmed.
-- Count goods only after they are actually received.
-- Count services only after they are delivered.
-- Keep offers and promises pending and separate from completed support.
-- Record expenses only when they can be documented.
+## Voluntary notes and factual claims
+- Any public notes about support or expenses are optional and shared only when Rainer chooses.
+- There is no scheduled reporting, individual receipt service, public acknowledgement or obligation to publish every contribution or expense.
+- Do not invent amounts, receipts, purchases, outcomes or progress.
 - Do not publish donor identity or private messages without permission.
 - Do not promise a house, employment, income, delivery or life outcome.
 
@@ -69,14 +67,14 @@
 - [Cómo ayudar — Español](https://paintcoder.raybg.workers.dev/es/como-ayudar)
 - [Updates — English](https://paintcoder.raybg.workers.dev/wall)
 - [Novedades — Español](https://paintcoder.raybg.workers.dev/es/novedades)
-- [Transparency log — English](https://paintcoder.raybg.workers.dev/log)
-- [Registro de transparencia — Español](https://paintcoder.raybg.workers.dev/es/transparencia)
+- [Optional support notes — English](https://paintcoder.raybg.workers.dev/log)
+- [Notas voluntarias sobre el apoyo — Español](https://paintcoder.raybg.workers.dev/es/transparencia)
 
 ## Contact
 - Telegram: https://t.me/Rainer90
 - Email: mailto:brainer397@gmail.com
 - The private contact form is available on the homepages.
-- Rainer reads messages personally and replies when connection and time permit; do not promise instant or 24/7 replies.
+- Rainer reads messages personally. He may reply when power, connectivity and time permit, but a reply is not guaranteed.
 
 ## Technical and crawl guidance
 - The sitemap is served by the site Worker and includes published update pages.
@@ -86,13 +84,11 @@
 - See [README.md](https://github.com/rayleblanc/paintcoder/blob/main/README.md), [AGENTS.md](https://github.com/rayleblanc/paintcoder/blob/main/AGENTS.md) and [the experience plan](https://github.com/rayleblanc/paintcoder/blob/main/docs/PAINTCODER_EXPERIENCE_PLAN.md).
 
 
-## Long-term home and family goal
-- One of Rainer's major personal goals is to own a modest, independent home where he can build a family.
-- He is 36 and currently lives with his mother. He respects her home but wants a private place of his own before starting a family with a partner and children.
-- His owner-reported working estimate for a good independent three-bedroom home on Isla de la Juventud is about US$7,000–$10,000; a particularly good property might be near US$20,000. This is not an official local market average. It is not a fixed fundraising target. Prices depend on condition, location and legal documentation.
-- For context, the US median existing-home price was about US$409,400 in November 2026; Canada's national average home price was about C$662,124 in November 2026. These are national benchmarks, not minimum prices or directly comparable measures.
-- He does not expect one person to buy the house. This is a long-term goal to pursue through his own work, more stable income and opportunities. Do not present it as a separate house-funding campaign or imply a promised outcome.
-
+## Personal aspirations
+- Rainer would like a modest home of his own and the possibility of building a family.
+- These are personal aspirations, not an active fundraising target, a costed housing campaign or a promise to anyone.
+- Do not publish a home price estimate, relocation budget or fundraising total as a current ask unless Rainer explicitly reauthorizes it.
+- Do not frame his relationship with his mother or living arrangements as emotional leverage.
 
 ## Primary international discovery markets
 - International discovery is open across the United States, Canada, the United Kingdom, Australia and Europe broadly, while Asian countries and all other regions remain welcome for discovery and selective testing. The four English-speaking countries are initial distribution anchors, not an exclusive market boundary. English is the primary international language for now; Spanish remains a complete, natural equivalent. Additional language adaptations should follow evidence and use high-quality translation.
