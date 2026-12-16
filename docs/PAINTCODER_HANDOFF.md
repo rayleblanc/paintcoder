@@ -284,3 +284,11 @@ Privacy and abuse controls: same-origin validation, strict event/path allowlists
 - Cloudflare independently confirms deployment `d43521bf-d4d8-4018-863d-694fed131e86`, Worker version `015c6e4a-b6a8-4095-ab44-9435c4b66ef3` (#324), at 100% traffic, created 2026-12-16 20:15:15 UTC — about 12 seconds after that main commit. This confirms the existing main-to-Cloudflare automatic deployment path is working. No token or owner-side credential setup is required.
 - The redundant credential-gated GitHub `Deploy Paintcoder` workflow has been removed. Its prior failure is not a production deployment failure and must not be used as the release status signal.
 - The web reader's latest homepage extraction still reports a crawl from two days earlier and contains superseded copy. Do not treat that cached extraction as live verification; the Cloudflare deployment/version API is the current production evidence. A fresh browser-level content check can be done separately if needed.
+
+
+## CI notification noise reduction — 2026-12-16
+
+- Confirmed the prior handoff/documentation commit `ba42eaf12bd4876b7f6d4975841b2c6ee43cc2eb` passed Paintcoder QA run `49825688410` (success).
+- Added a GitHub Actions concurrency group to `.github/workflows/qa.yml`: `paintcoder-qa-${{ github.event.pull_request.number || github.ref }}`, with `cancel-in-progress: true`.
+- Effect: a newer QA run for the same PR supersedes its older in-progress run; pushes to the same branch also supersede earlier runs. Different PRs remain independent. This reduces stale work and duplicate failure notifications; it does not disable QA or change deployment conditions.
+- Workflow change commit: `437708dd28c8209e83039ae710dee3c5e5831a7e`. At the time of this note, the GitHub connector had not yet returned a workflow run for that SHA. Do not mark the concurrency change validated until the next main QA run completes successfully.
