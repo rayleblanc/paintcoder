@@ -1,0 +1,63 @@
+# Paintcoder — social distribution decision and operating note
+
+## Owner decision
+
+The owner confirmed that the existing Facebook Page **“Things I Think”** should be retained and used for Paintcoder. It was previously used to advertise Bvelt, but its general name is considered suitable for the broader personal Paintcoder story.
+
+This resolves the earlier Facebook identity blocker. Do not rename the Page. Do not delete or edit old Bvelt posts, existing posts, profile details, or historical content without separate explicit approval. The decision authorizes future Paintcoder publishing to this Page; it does not authorize rewriting its history.
+
+## Channel status
+
+- **Facebook — Things I Think:** approved destination for new Paintcoder content under its existing name.
+- **Instagram — @paint_coder:** approved destination for future Paintcoder content. Profile/bio edits remain separate and require approval of the exact change.
+- **Pinterest — rainerblanco:** not ready for a new Paintcoder batch while its website still points to tutieasy.com and the profile mixes unrelated legacy pins. Do not delete or edit old pins without approval.
+- **LinkedIn:** no connected company page was returned. Do not claim it is connected or publish there until an account is connected and the destination is confirmed.
+- **Threads:** no connected account was returned.
+- **YouTube:** connected, but not a current priority due to the lack of a reliable, low-friction video workflow.
+
+## Editorial rules
+
+Paintcoder is a personal story and a direct, voluntary invitation to participate in practical ways. The central factual hook is that the owner paints houses in Cuba and develops software from an Android phone.
+
+Content may cover:
+1. Real painting work and ordinary daily life.
+2. Building software from Android, learning, experiments and genuine progress.
+3. Practical needs and ways people can participate: advice, introductions, opportunities, suitable equipment, connectivity, power, everyday essentials, sharing, or voluntary financial help.
+
+Avoid:
+- portraying Paintcoder as an art/design brand, agency, charity or Bvelt sales funnel;
+- pity, guilt, false urgency, guaranteed outcomes or claims that support produces a financial return;
+- inventing income, contributions, testimonials, equipment ownership or progress;
+- depicting AI-generated images as documentary photographs;
+- treating any country, diaspora or professional group as inherently wealthy or obliged to help;
+- mass DMs, unsolicited outreach, paid ads or purchases.
+
+AI-generated images are illustrative and must be described as such where needed. Use real owner-supplied photographs for documentary claims.
+
+## Publishing workflow
+
+Use the connected Windsor.ai social publishing actions directly, not Metricool. For each new post:
+1. Confirm the destination account and supported post format.
+2. Prepare the complete caption/text, link, media and relevant metadata.
+3. Show the exact final draft and target account to the owner.
+4. Publish only after explicit approval of that draft.
+5. Report the actual platform result and status. Never claim publication before the connector confirms it.
+
+One confirmed post at a time is the default. A clearly approved multi-post batch may be handled as a batch, but do not create filler or repeat near-identical messages merely to hit a count.
+
+## First distribution tests
+
+Run small, differentiated organic tests rather than another generic bulk batch:
+- **Workday evidence:** real painting work plus the reality of developing software from Android.
+- **Practical collaboration:** a clear invitation for experienced people to offer advice, introductions, suitable equipment or opportunities, without assuming anyone can contribute money.
+- **Learning and building:** a separate story for early-career/self-taught developers, focused on honest progress and sharing rather than asking beginners for financial help.
+
+Measure relevant replies, genuine introductions, useful offers, external website visits, qualified inquiries and verified support. Impressions and likes are diagnostic signals, not proof of meaningful conversion.
+
+## Outstanding decisions and checks
+
+- Instagram bio/profile correction: prepare exact wording and request approval before applying.
+- Pinterest identity/link cleanup: requires owner review and approval before any profile or historical-pin changes.
+- Facebook Page name remains “Things I Think”; no rename is planned.
+- LinkedIn: only revisit after a connected destination exists.
+- Do not change website code or add features merely to support this distribution stage; the current constraint is audience validation and channel clarity.
