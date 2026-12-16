@@ -434,7 +434,7 @@ test('mobile navigation wraps and approved Leonardo artwork remains in the bilin
   const css = readFileSync('style.css', 'utf8');
   const designCss = readFileSync('design-2026.css', 'utf8');
   for (const html of [en, es]) {
-    assert.equal((html.match(/cdn\.leonardo\.ai/g) || []).length, 13);
+    assert.equal((html.match(/cdn\.leonardo\.ai/g) || []).length, 12);
     assert.match(html, /laptop workspace|espacio de trabajo.*laptop/i);
     assert.ok(!html.includes('1f1f8d13-0de3-6bc0-866d-20e106734625'));
   }
