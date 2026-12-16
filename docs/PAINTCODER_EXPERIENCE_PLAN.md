@@ -517,3 +517,12 @@ The final four owner-side checks are not reasons to invent evidence or make risk
 - Do not attempt a partial Cloudflare static-asset upload; it risks replacing the full asset manifest. Keep the full build-and-deploy pipeline.
 
 The evidence review and code changes are complete. Production release is **blocked only by missing deployment credentials**, not by QA.
+
+
+## Homepage needs hierarchy correction — 2026-12-16
+
+The bilingual homepage now follows the approved three-horizon order: **living better now** (everyday essentials, phone and flexible help), **work and practical independence** (computer, integrated solar-power system and connectivity), then **longer-term independence** (motorina under evaluation). The first group is open by default so everyday stability is visible without extra taps. The numbered cards follow display order only; an explicit note says these groups are not a fixed priority ranking or simultaneous fundraising campaigns. This reconciles the public homepage with the research and the canonical need framework without deleting any confirmed need or inventing a target.
+
+## Production deployment note — 2026-12-16
+
+Cloudflare's Workers API independently confirms Paintcoder deployment `88556694-26dd-429f-bd1f-efb680e2d9f4`, version `35caa56e-bc8e-4bc9-b1e9-aa65b138ab95` (#323), at 100% traffic, created 2026-12-16 20:00:53 UTC. It followed main commit `278d18d3488c4420cec0b0d738f9db7e4a71954e` by about 68 seconds. The Cloudflare version metadata does not expose a Git commit SHA, so record the production version and timing rather than claiming an exact commit-to-version mapping. The separate GitHub `Deploy Paintcoder` wrapper failed its unused credential gate and did not perform this deployment; that redundant workflow has been removed. Do not ask the owner for Cloudflare tokens or reintroduce that credential gate. Continue verifying the active Cloudflare version after main changes.
