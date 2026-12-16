@@ -56,7 +56,7 @@
 - Other payment methods require private confirmation before sending.
 - A copied wallet address, click, message or promise is not proof of payment.
 
-## Voluntary notes and factual claims
+## Transparency and voluntary notes
 - Any public notes about support or expenses are optional and shared only when Rainer chooses.
 - There is no scheduled reporting, individual receipt service, public acknowledgement or obligation to publish every contribution or expense.
 - Do not invent amounts, receipts, purchases, outcomes or progress.
