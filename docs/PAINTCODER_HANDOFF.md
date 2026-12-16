@@ -76,3 +76,13 @@ Remaining before release: reconcile the wallet history with the owner before sho
 
 
 The long-term goal's public progress is now driven by `data/long-term-goal.json` and rendered by `js/long-term-goal.js` on both help pages. Its initial `verifiedTotal` is null, so no false zero or percentage is shown. After the existing wallet history is reconciled, future updates require a confirmed BNB Smart Chain transaction plus the contributor's explicit private designation; update the aggregate and verification date only after checking the transfer.
+
+
+## Release status — 2026-12-16
+
+- Current main commit: `b539c2e70978d04a0442384d48ee6a6b7bb365da` (includes the bilingual long-term-goal copy, voluntary recurring-support explanation, verified-progress renderer/data source and responsive styling).
+- QA run `49698511386`: passed, including Worker/browser syntax, Companion deterministic tests, Wrangler validation, isolated D1 migrations, local Worker smoke tests and Worker + Static Assets build.
+- Automatic deploy runs `49698549740`, `49698558966` and `49698563378`: workflow completed successfully, but the actual deploy step was skipped because the repository's `CLOUDFLARE_API_TOKEN` secret and `CLOUDFLARE_ACCOUNT_ID` variable are not configured. Therefore this commit is in `main`, QA-passed, but not confirmed in production.
+- Owner preference: do not ask for or introduce GitHub secrets/tokens. Do not attempt a partial Worker upload or replace the Static Assets manifest. The connected Cloudflare API session can inspect the deployed Worker, but a safe no-secret full-assets deployment path has not been established in this session. Keep the release marked ready/blocked rather than claiming deployment.
+- The latest known active Cloudflare deployment predates these content commits. Verify the full Worker + Static Assets deployment and fetch both public language routes before marking this batch released.
+- The long-term goal remains secondary and collapsed. `data/long-term-goal.json` starts with `verifiedTotal: null`; no amount or progress bar is shown until the wallet history is reconciled and explicit transaction-hash designations are verified.
