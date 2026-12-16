@@ -27,8 +27,6 @@ Paintcoder tells Rainer's real story and invites people who are willing and able
 
 Use truthful, specific storytelling that lets the visitor understand the person and choose freely. It is acceptable to appeal to empathy, kindness, purpose, values, pride, agency, reciprocity, belonging and the satisfaction of making a tangible difference. Supporters may have mixed motives; no need to judge them. Make helping feel positive, not obligatory. No guilt, pity theatre, shame, fake urgency, fabricated social proof, false promises, emotional blackmail or targeting of individual vulnerabilities.
 
-The exact meaning/source of the term “minpahima” was not found in the retrievable project notes. Do not invent a definition; request clarification if it becomes necessary to implement that named concept.
-
 ## Audience and outreach
 
 Seek relevant people and communities who may resonate with the story and may be willing and able to help. Contexts include direct individual support, Cuba/international solidarity, self-taught technology and work stories, practical support networks, and professionals who may offer contacts or opportunities. English is primary for international discovery; Spanish must be equivalent. Do not assume wealth or willingness from nationality, age, group membership or profession. Respect group rules; no scraping private contacts, mass DMs, spam or unsolicited pitches.
