@@ -314,3 +314,8 @@ The emotional design should let both motivations coexist without competition: a 
 ### Progress data maintenance
 
 The public aggregate lives in `data/long-term-goal.json`; `js/long-term-goal.js` reads it on the English and Spanish help pages. Keep `verifiedTotal: null` until the wallet history is reconciled. After the owner confirms an incoming transfer's transaction hash and explicitly designates it for the long-term goal, verify the transfer on BNB Smart Chain, update the aggregate and `updatedAt`, and commit the JSON change. Do not expose donor identity or transaction details on the public page. The script will display the aggregate and progress meter only when `verifiedTotal` is a valid number.
+
+
+### Recurring personal support (not a subscription)
+
+The English and Spanish help pages now explain that occasional repeat contributions can provide breathing room to continue software development or pursue another workable path while building stability. This is voluntary, not a subscription, membership, investment or obligation. Do not imply Bvelt will succeed or that a recurring contribution buys a guaranteed outcome. Keep this explanation alongside immediate support, not as a competing campaign or separate payment product.
