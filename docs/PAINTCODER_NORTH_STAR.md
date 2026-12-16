@@ -145,3 +145,6 @@ The public story is not an aid appeal or a hardship competition. Lead with the c
 
 No contribution may create tasks, challenges, deadlines, milestones, public performance, promises, repayment, equity, ownership, public thank-yous, scheduled reporting or influence over the owner's decisions. Updates are voluntary. The small-business idea is exploratory and uncosted; the home/family aspiration is personal, not an active fundraising target. Do not use the former salary comparison, fried-egg anecdote, house-price estimate, US$5,000 figure or 10,000 USDT figure as public persuasion.
 
+## Owner refinement — real needs belong in the story
+
+Do not hide or remove the owner's practical needs in an attempt to avoid a poverty narrative. Electricity, a laptop for work, internet, food, clothes, shoes, flexible money for daily expenses, small electric transport, a modest home and a possible starter fund for a small business are all legitimate parts of the personal story. Tell them with dignity, humour where natural and audacity — not apology, pity or inflated promises. A home is an ordinary human aspiration; a small business fund is a chance to test an idea, not a guaranteed investment.
