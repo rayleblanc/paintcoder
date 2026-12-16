@@ -406,3 +406,22 @@ The target is individual people, not institutional programmes: wealthy individua
 Do not default to Cuba NGOs, charities, grant programmes, aid platforms or diaspora gatekeepers. The owner has rejected making them the strategy. Most importantly, no contribution creates an obligation: no challenge, task, deadline, condition, milestone, promised result, reward, public performance, fixed purchase, repayment or donor control. The website must state this plainly and visibly. Updates remain voluntary. This is not a charity, investment, institutional grant application or poverty competition.
 
 Canonical details are in [docs/PAINTCODER_DIRECT_OUTREACH_STRATEGY.md](PAINTCODER_DIRECT_OUTREACH_STRATEGY.md). The owner has corrected the strategic direction; do not ask him to repeat it. Future research should identify specific individual prospects and public contact routes, explain why each might resonate, and tailor each approach. Do not return generic lists of NGOs or generic social-media advice.
+## Current owner correction and website alignment — 2026-12-16
+
+The owner clarified that Paintcoder must not be presented as a Cuba aid campaign, charity case, poverty comparison, or fundraising pitch. The story is an unconventional personal invitation: a house painter who builds software from an Android phone wants a better life and is willing to put that story in front of the world. Visitors decide freely whether to connect.
+
+The public site was updated in English and Spanish:
+- index.html, es/index.html
+- ways-to-help.html, es/como-ayudar.html
+- log.html, es/transparencia.html
+- js/contact.js
+- llms.txt
+- data/companion-knowledge.json
+- tests/site-experience.test.mjs
+
+The 10,000 USDT relocation target was removed from the public Ways to Help page. The local business idea remains uncosted and exploratory. No contribution buys a particular purchase, result, repayment, public acknowledgement, scheduled report or influence over Rainer's choices. Public support notes and updates are voluntary.
+
+The new prospect research is in docs/PAINTCODER_PROSPECT_RESEARCH.md. It identifies real public routes to Brandon Stanton and Simon Squibb's HelpBnk team, plus optional written mentoring and a possible Sydney human connection. It explicitly distinguishes story channels from donors and records routes that are not suitable. No one has been contacted.
+
+Latest content commit recorded at the time of this handoff: 668163de133e69783dfa61799f371dcf72e46902 (prospect research). QA/production verification remains pending until the latest workflow and Cloudflare deployment are checked.
+
