@@ -615,3 +615,24 @@ test('AI discovery guidance is available while crawler privacy choices remain ex
   assert.match(robots, /User-agent: ClaudeBot\s+Disallow: \//);
   assert.match(robots, /User-agent: Google-Extended\s+Disallow: \//);
 });
+
+
+test('privacy-conscious conversion tracking is wired only to approved actions and routes', () => {
+  const worker = readFileSync('src/index.js', 'utf8');
+  const script = readFileSync('js/analytics-events.js', 'utf8');
+  const migration = readFileSync('migrations/0005_conversion_events.sql', 'utf8');
+  for (const path of ['index.html', 'es/index.html', 'ways-to-help.html', 'es/como-ayudar.html']) {
+    assert.match(readFileSync(path, 'utf8'), /\/js\/analytics-events\.js/);
+  }
+  for (const event of ['help_cta', 'contact_click', 'payment_options_click', 'wallet_copy', 'contact_form_success']) {
+    assert.ok(script.includes(event));
+    assert.ok(worker.includes(event));
+    assert.ok(migration.includes(event));
+  }
+  assert.match(worker, /sameOrigin\(request\)/);
+  assert.match(worker, /rateLimit\(env, request, 'comment_rate_limits', 60, 600, 'analytics-events'\)/);
+  assert.match(migration, /source_host/);
+  assert.match(migration, /country_code/);
+  assert.doesNotMatch(script, /document\.cookie|navigator\.userAgent/);
+  assert.doesNotMatch(migration, /email|ip_address|user_agent/i);
+});

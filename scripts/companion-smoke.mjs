@@ -92,4 +92,28 @@ for (let i = 0; i < 8; i++) {
 const rateLimited = await request("bitcoin", { ip: limitedIp });
 assert(rateLimited.status === 429, "Ninth request in the rate window must return HTTP 429; got " + rateLimited.status);
 
+
+const analyticsHeaders = { "Content-Type": "application/json", Origin: BASE, "CF-Connecting-IP": "198.51.100.70" };
+const tracked = await fetch(BASE + "/api/analytics/event", {
+  method: "POST",
+  headers: analyticsHeaders,
+  body: JSON.stringify({ event: "help_cta", pagePath: "/", sourceHost: "chatgpt.com" })
+});
+assert(tracked.status === 202, "Valid first-party analytics event should return HTTP 202; got " + tracked.status);
+assert((await tracked.json()).ok === true, "Analytics event should be accepted");
+const invalidEvent = await fetch(BASE + "/api/analytics/event", {
+  method: "POST",
+  headers: { ...analyticsHeaders, "CF-Connecting-IP": "198.51.100.71" },
+  body: JSON.stringify({ event: "donation_amount", pagePath: "/", sourceHost: "" })
+});
+assert(invalidEvent.status === 400, "Unapproved analytics events must be rejected; got " + invalidEvent.status);
+const crossOriginEvent = await fetch(BASE + "/api/analytics/event", {
+  method: "POST",
+  headers: { ...analyticsHeaders, Origin: "https://attacker.example", "CF-Connecting-IP": "198.51.100.72" },
+  body: JSON.stringify({ event: "help_cta", pagePath: "/", sourceHost: "" })
+});
+assert(crossOriginEvent.status === 403, "Cross-origin analytics events must be rejected; got " + crossOriginEvent.status);
+const analyticsGet = await fetch(BASE + "/api/analytics/event");
+assert(analyticsGet.status === 405, "Analytics endpoint must reject non-POST requests; got " + analyticsGet.status);
+
 console.log("Public route and Companion HTTP smoke tests passed: EN, ES, unknown fallback, origin, content type, JSON, size, message length, rate limit, opportunity handoff, private owner evidence/outcomes and journal archives.");
