@@ -51,17 +51,18 @@ Bvelt is a separate software product Rainer built under difficult conditions. It
 
 ## 5. Audience and discovery
 
-Seek people and communities who may genuinely resonate with an honest personal story and who may be willing and able to offer voluntary support. Relevant audience contexts can include:
-- people interested in helping individuals directly and making a tangible difference;
-- people interested in Cuba, international solidarity and practical support;
-- people who value self-directed learning, technology and stories of building under constraints;
-- professionals, independent builders and business people who may offer a useful contact, advice, opportunity or practical help;
-- Cuban diaspora and international communities, without assuming that nationality implies wealth or willingness.
+Do not assume that one demographic, profession, nationality or community is the natural or exclusive audience for Paintcoder. The audience is not yet validated. Treat ideas about who may understand the story, who can practically help, who may be inspired by it, and who may share it as separate hypotheses—not as interchangeable evidence.
 
-The primary language for international reach is English; Spanish must remain a complete, natural equivalent. Research communities and channels by their rules and demonstrated relevance. Do not target individuals based on inferred wealth, age, health, loneliness, grief, nationality stereotypes or other sensitive traits. Do not scrape private contacts, spam groups, send unsolicited DMs or assume group membership means a person wants to donate. Respect each community's self-promotion and fundraising rules.
+- People connected with Cuba may understand practical realities such as sending money, buying items, transport and delivery to Isla de la Juventud with less explanation. This makes those contexts worth testing, but they must not become the exclusive identity or the only distribution route. Never assume that being Cuban means someone has the means or desire to help.
+- People who are beginning to learn software or build projects may find Rainer's experience motivating. His story can show what he has managed to build with limited resources and encourage them to keep going. However, inspiration does not make them a likely source of financial or practical help; do not design the strategy around expecting them to contribute.
+- Established professionals, people outside those contexts and unexpected audiences must not be ruled out in advance. Do not infer their willingness from income, status, nationality, age or occupation.
+- Keep Paintcoder's public identity broader than any single audience or channel. The story remains about Rainer, his work, his real needs and his effort to build a more independent life.
+- Test channels and messages in small, ethical, zero-cost experiments. Judge them by qualified conversations, useful introductions, practical offers, opportunities and confirmed support—not by impressions, likes or assumptions about who ought to respond.
+- Do not target individuals based on inferred wealth, age, health, loneliness, grief, nationality stereotypes or other sensitive traits. Do not scrape private contacts, spam groups, send unsolicited DMs or assume group membership means a person wants to donate. Respect each community's self-promotion and fundraising rules.
 
-The goal is not maximum traffic at any cost. Seek the right people, contexts and conversations: people who understand the story, can make their own decision and may genuinely want to help. Measure useful replies, introductions, opportunities, practical offers and confirmed support—not likes alone.
+English is the primary international discovery language. Spanish must remain a complete, natural equivalent.
 
+The goal is not maximum traffic at any cost. Seek people and contexts where the story is understood and the invitation can be considered freely. Be willing to discover that the actual audience differs from current expectations.
 ## 6. Human motivation — ethical framework
 
 Use the human-motivation principles in docs/PAINTCODER_EXPERIENCE_PLAN.md: emotional clarity, empathy, values, purpose, satisfaction in helping, agency, reciprocity, belonging and the wish to make a tangible difference. Keep every invitation voluntary and truthful. Never exploit vulnerability, manufacture urgency, use guilt or promise a return. 
@@ -184,3 +185,20 @@ The owner-approved first implementation batch is committed to `main`.
 - Latest GitHub Actions QA run `49709985437` completed successfully after the documentation and test alignment. The earlier stale run `49709409617` failed because it executed before the updated assertions landed; it is superseded by the successful latest run.
 - A fresh production extraction of both `/` and `/es/` confirms the updated bilingual hero, primary “See ways to help” / “Mira cómo puedes ayudarme” CTA, and practical-needs section immediately after the hero. The live stylesheet includes the illustrative-image label styling and mobile (≤680px), tablet (681–980px), and desktop (≥981px) breakpoint rules.
 - Source and live-content checks are complete. Rendered screenshot inspection at narrow mobile, tablet and desktop viewport sizes has not been completed with the available non-metered tooling, and physical Android acceptance remains with the owner. Do not claim either visual step is complete until actually inspected and confirmed.
+
+
+## 14. Audience hypotheses and conversion learning — owner-approved clarification
+
+Do not turn the latest audience discussion into a fixed persona list, a demographic targeting plan or a new round of synthetic persona exercises. The owner has clarified that likely understanding and likely ability to help are different things.
+
+- A connection with Cuba may reduce the practical explanation needed around money, purchases, shipping and island delivery. Treat this as a promising channel hypothesis, not the central identity of Paintcoder or an assumption about any Cuban individual's willingness or ability to contribute.
+- The owner's story may encourage people who are starting to learn or build with technology. That inspirational value is real, but it should not be mistaken for a reliable source of material help. Do not make their participation the acquisition strategy.
+- Do not exclude other people or opportunities in advance. Current assumptions are statistical hypotheses to test, not facts about future visitors.
+- Preserve one consistent personal story and invitation across channels. Adapt examples and emphasis to context without changing the mission or manufacturing different identities.
+- Separate outcomes in measurement: attention (reach/impressions), interest (site visits and story engagement), intent (help-page visits, payment/contact clicks), conversation (real replies and inquiries), and realized help (confirmed money, goods, services, introductions or opportunities). Never treat an earlier stage as proof of a later one.
+- Optimize for clear, confident asking—not apologetic or evasive copy. State what Rainer is trying to improve, what forms of help are genuinely useful, and how someone can participate. Make it explicit that a modest contribution or practical offer can matter; do not imply that only expensive equipment or a large long-term goal is useful.
+- The emotional value offered to a visitor is the opportunity to make a real, voluntary difference and to follow honest progress—not a financial return, guaranteed result, public recognition or obligation.
+- Do not rebuild the website or publish another batch of generic posts just to create activity. First verify contact and payment routes, implement privacy-conscious measurement, align the social profiles with the approved identity after explicit approval, and run a small number of distinct content/distribution experiments.
+- Use evidence to update channel priorities. A channel can be useful for inspiration, sharing, logistics, practical help or financial support; it does not need to deliver every kind of outcome to be valuable.
+
+This clarification supplements the completed W0–W7 implementation pass. It does not reopen completed design phases or authorize profile-name, biography, payment-route or public-identity changes without the owner's explicit approval.
