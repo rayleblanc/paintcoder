@@ -264,3 +264,16 @@ Cloudflare independently reports Paintcoder deployment `d43521bf-d4d8-4018-863d-
 ## Active strategic reference
 
 For the concise current objective, audience, message, support routes, distribution strategy, channel constraints and completion discipline, read `docs/PAINTCODER_NORTH_STAR.md`. This document supplements the detailed rules above; it does not override the ethical, privacy, factual or technical constraints in this file. The website experience specification remains `docs/PAINTCODER_EXPERIENCE_PLAN.md`.
+
+
+## Owner correction — direct individual outreach is the core strategy (2026-12-16)
+
+The owner explicitly clarified that Cuba is personal context, not the audience-selection criterion, moral argument, or campaign product. Paintcoder does not represent Cubans or claim to be the most needy person. The owner wants to live better and is openly testing an audacious, voluntary personal invitation. Do not reframe this as a Cuba aid/NGO/grant campaign.
+
+The primary prospecting target is individual people who may freely choose to help: wealthy individuals, public figures, entrepreneurs, retired people (including in the US, Australia, Europe and elsewhere), established professionals, and ordinary people with the means and inclination. A retired person in the US or an older individual in Sydney may be as relevant as a famous billionaire. Search for public signals of generosity, mentoring, direct personal support and interest in unconventional stories; do not infer wealth or willingness from protected/private data or stereotypes. The owner's Elon Musk/Bill Gates/Mark Zuckerberg examples mean high-net-worth people are genuinely in scope; use public professional channels, representatives or warm introductions, never fabricated private emails or harassment.
+
+**Do not default to Cuban NGOs, Cuba charities, grant programmes, aid platforms, diaspora gatekeepers or institutional eligibility pathways.** The owner has explicitly rejected them as the central approach. Do not repeat such lists unless he specifically asks for that route.
+
+No contribution may impose a challenge, task, deadline, condition, milestone, deliverable, public performance, promised purchase, lifestyle choice or guaranteed result. There is no return, reward, repayment, equity or donor control. Updates are voluntary. This principle must be visible on the site, not hidden in fine print. The invitation is bold by design: someone may like the story, honesty or audacity and help, or may not. Neither outcome is owed.
+
+The detailed prospecting, messaging, exclusions and website requirements are canonical in [docs/PAINTCODER_DIRECT_OUTREACH_STRATEGY.md](docs/PAINTCODER_DIRECT_OUTREACH_STRATEGY.md). If older audience text in this file appears to prioritize Cuba-specific need, aid programmes or institutional gatekeepers, this owner correction takes precedence and that older text must be reconciled in future edits.
