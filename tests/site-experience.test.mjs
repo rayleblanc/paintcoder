@@ -606,11 +606,15 @@ test('AI discovery guidance is available while crawler privacy choices remain ex
   assert.match(llms, /not a registered charity/);
   assert.match(llms, /Ways to help/);
   assert.match(llms, /Transparency/);
-  assert.match(robots, /User-agent: \\*\\s+Allow: \\//);
-  assert.match(robots, /Disallow: \\/admin\\//);
-  assert.match(robots, /Disallow: \\/admin\\/api\\//);
-  assert.doesNotMatch(robots, /User-agent: (?:GPTBot|ClaudeBot|Google-Extended|Applebot-Extended|CCBot)\\s+Disallow: \\//);
-  assert.doesNotMatch(robots, /User-agent: (?:OAI-SearchBot|ChatGPT-User|Claude-SearchBot|Claude-User|PerplexityBot|Perplexity-User)\\s+Disallow: \\//);
+  assert.ok(robots.includes('User-agent: *\\nAllow: /'));
+  assert.ok(robots.includes('Disallow: /admin/'));
+  assert.ok(robots.includes('Disallow: /admin/api/'));
+  for (const blockedAgent of ['GPTBot', 'ClaudeBot', 'Google-Extended', 'Applebot-Extended', 'CCBot']) {
+    assert.ok(!robots.includes('User-agent: ' + blockedAgent), blockedAgent + ' must not be blocked');
+  }
+  for (const allowedAgent of ['OAI-SearchBot', 'ChatGPT-User', 'Claude-SearchBot', 'Claude-User', 'PerplexityBot', 'Perplexity-User']) {
+    assert.ok(!robots.includes('User-agent: ' + allowedAgent), allowedAgent + ' must inherit the public allow policy');
+  }
 });
 
 
