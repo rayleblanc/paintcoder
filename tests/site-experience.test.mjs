@@ -628,3 +628,15 @@ test('privacy-conscious conversion tracking is wired only to approved actions an
   assert.doesNotMatch(script, /document\.cookie|navigator\.userAgent/);
   assert.doesNotMatch(migration, /\\b(?:email|ip_address|user_agent)\\s+(?:TEXT|INTEGER)\\b/i);
 });
+
+test('bilingual payment guidance does not imply every crypto remittance to Cuba is authorized', () => {
+  const en = readFileSync('ways-to-help.html', 'utf8');
+  const es = readFileSync('es/como-ayudar.html', 'utf8');
+  const knowledge = JSON.parse(readFileSync('data/companion-knowledge.json', 'utf8'));
+  assert.match(en, /do not assume a direct wallet transfer to Cuba is automatically authorized/i);
+  assert.match(es, /no des por hecho que una transferencia directa a una billetera en Cuba está automáticamente autorizada/i);
+  assert.match(en, /ofac\.treasury\.gov\/faqs\/1090/);
+  assert.match(es, /ofac\.treasury\.gov\/faqs\/732/);
+  assert.match(knowledge.answers.en.crypto, /Check current OFAC guidance/i);
+  assert.match(knowledge.answers.es.crypto, /Consulta la guía vigente de OFAC/i);
+});
