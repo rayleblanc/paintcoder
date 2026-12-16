@@ -185,18 +185,18 @@ test('bilingual practical explainers are interactive without JavaScript and avoi
 test('bilingual homepage hero communicates independent work, small-business intent and voluntary participation', () => {
   const en = readFileSync('index.html', 'utf8');
   const es = readFileSync('es/index.html', 'utf8');
-  assert.match(en, /I'm building software and working toward a more independent life/i);
+  assert.match(en, /<h1>I paint houses in Cuba\. I also build software from my Android phone\.<\/h1>/);
+  assert.match(en, /See ways to help/);
+  assert.match(en, /I paint houses to earn a living/);
+  assert.doesNotMatch(en.slice(en.indexOf('<header class="help-hero">'), en.indexOf('</header>')), /No one is expected to fix my life/);
+  assert.match(es, /<h1>Pinto casas en Cuba\. También desarrollo software desde mi móvil Android\.<\/h1>/);
+  assert.match(es, /Mira cómo puedes ayudarme/);
+  assert.match(es, /Pinto casas para ganarme la vida/);
+  assert.doesNotMatch(es.slice(es.indexOf('<header class="help-hero">'), es.indexOf('</header>')), /Nadie tiene la obligación de resolverme la vida/);
   assert.match(en, /small business/i);
-  assert.match(en, /possibility of building a family/i);
-  assert.match(en, /only if you choose/i);
-  assert.match(en, /No one is expected to fix my life/i);
-  assert.match(es, /Desarrollo software y trabajo por una vida más independiente/i);
   assert.match(es, /pequeño negocio/i);
+  assert.match(en, /possibility of building a family/i);
   assert.match(es, /posibilidad de formar una familia/i);
-  assert.match(es, /siempre de forma voluntaria/i);
-  assert.match(es, /Nadie tiene la obligación de resolverme la vida/i);
-  assert.match(en, /self-taught software developer/i);
-  assert.match(es, /herramientas de IA/);
   const knowledge = JSON.parse(readFileSync('data/companion-knowledge.json', 'utf8'));
   assert.doesNotMatch(knowledge.answers.en.story, /vibecoder/i);
   assert.doesNotMatch(knowledge.answers.es.story, /vibecoder/i);
