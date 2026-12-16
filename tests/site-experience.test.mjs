@@ -51,13 +51,13 @@ for (const page of pages) {
     assert.equal((html.match(/class="need-impact"/g) || []).length, 7);
     assert.equal((html.match(/class="need-impact"><strong>/g) || []).length, 7);
     assert.equal((html.match(/class="need-group"/g) || []).length, 3);
-    assert.equal((html.match(/class="need-card/g) || []).length, 7);
-    assert.doesNotMatch(html, /<details class="need-group" open>/);
+    assert.equal((html.match(/class="need-card/g) || []).length, 9);
+    assert.equal((html.match(/<details class="need-group" open>/g) || []).length, 3);
     const groups = [...html.matchAll(/<details class="need-group"(?: open)?>([\s\S]*?)<\/details>/g)];
     assert.equal(groups.length, 3);
     assert.equal((groups[0][1].match(/class="need-card/g) || []).length, 3);
     assert.equal((groups[1][1].match(/class="need-card/g) || []).length, 3);
-    assert.equal((groups[2][1].match(/class="need-card/g) || []).length, 1);
+    assert.equal((groups[2][1].match(/class="need-card/g) || []).length, 3);
     assert.match(groups[0][1], page.language === 'es' ? /<h3>Necesidades cotidianas<\/h3>/ : /<h3>Everyday essentials<\/h3>/);
     assert.match(groups[1][1], page.language === 'es' ? /<h3>Laptop o computadora de escritorio<\/h3>/ : /<h3>Laptop or desktop computer<\/h3>/);
     assert.match(html, page.language === 'es' ? /no representan un orden fijo de prioridad/ : /not a fixed ranking/);
