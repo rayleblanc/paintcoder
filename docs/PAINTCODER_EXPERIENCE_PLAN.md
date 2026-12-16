@@ -480,3 +480,29 @@ Privacy and abuse controls: same-origin validation, strict event/path allowlists
 - Live `llms.txt` is fetchable and supplies canonical public routes and factual context.
 - Public page access does not grant repository access or write permission. GitHub authentication and explicit owner approval remain required for repository changes.
 - This broad policy may allow use under provider-specific search, grounding or training rules; it is not view-only access. `robots.txt` remains voluntary and does not bypass Cloudflare security or guarantee every assistant can fetch the site.
+
+
+## Evidence-based motivation and release pass — 2026-12-16
+
+The owner requested a final online review of comparable personal-support pages, human motivation and emotional decision-making, followed by implementation and deployment.
+
+- Research is recorded in `docs/PAINTCODER_MOTIVATION_RESEARCH.md`, including GoFundMe's current individual-fundraiser guidance and peer-reviewed findings on trust, warm-glow motivation, emotional framing, identifiable beneficiaries and the limits of behavioural evidence.
+- The conclusion is to improve clarity and confidence, not intensify hardship: preserve the painter + Android developer hook, real portrait, direct help CTA, practical options, honest updates and visible accountability.
+- Updated EN/ES homepage meta descriptions and Open Graph descriptions so link previews communicate the distinctive personal story and voluntary practical invitation.
+- Updated EN/ES Ways to Help page titles and descriptions to refer to helping Rainer directly rather than an impersonal “someone in Cuba”.
+- Corrected `llms.txt`: removed stale headphones and unapproved health-needs references.
+- No fixed goal, donor tiers, invented progress, donor rankings, urgency, guilt, social proof or further generic posting batch was added.
+- No social profile name, biography, security setting or Facebook Page identity was changed. The connected Facebook Page remains “Things I Think”; it is not safe to publish Paintcoder campaign material through that identity until the owner resolves it.
+
+### Final release gate
+- [x] Bilingual homepage and help-page metadata updated.
+- [x] AI-readable facts aligned with approved current needs.
+- [x] Evidence review and actionable strategy documented.
+- [ ] GitHub QA for the final content/documentation commit.
+- [ ] Cloudflare deployment and live metadata verification for that commit.
+- [ ] Physical Android visual/tap acceptance (owner-side).
+- [ ] First real same-origin analytics POST (requires a natural interaction).
+- [ ] USDT wallet-history reconciliation (owner-side; do not publish progress before verification).
+- [ ] Social profile identity decisions (owner-side approval).
+
+The final four owner-side checks are not reasons to invent evidence or make risky account changes. The metadata/content release can be deployed independently once automated QA passes.
