@@ -128,3 +128,22 @@ The owner-approved first implementation batch is committed to `main`.
 - Latest GitHub Actions QA run `49709985437` completed successfully after the documentation and test alignment. The earlier stale run `49709409617` failed because it executed before the updated assertions landed; it is superseded by the successful latest run.
 - A fresh production extraction of both `/` and `/es/` confirms the updated bilingual hero, primary “See ways to help” / “Mira cómo puedes ayudarme” CTA, and practical-needs section immediately after the hero. The live stylesheet includes the illustrative-image label styling and mobile (≤680px), tablet (681–980px), and desktop (≥981px) breakpoint rules.
 - Source and live-content checks are complete. Rendered screenshot inspection at narrow mobile, tablet and desktop viewport sizes has not been completed with the available non-metered tooling, and physical Android acceptance remains with the owner. Do not claim either visual step is complete until actually inspected and confirmed.
+
+
+## Owner clarification — audience assumptions and next operating stage
+
+The owner has clarified that likely understanding and likely ability to help must not be confused. People connected with Cuba may better understand money transfers, purchases and shipping to Isla de la Juventud, making those contexts worth testing; this does not make them the exclusive audience or imply that any individual can or wants to help. People beginning in software/technology may find the story motivating, but inspiration should not be mistaken for likely financial or practical support. Do not turn either observation into a fixed demographic strategy. Keep the door open to unexpected audiences and let real responses update assumptions.
+
+The public story should ask directly and confidently, without apologizing for needing help. It should explain that practical contributions, useful items, introductions, advice, opportunities and sharing can all matter. The emotional value is the chance to make a voluntary, tangible difference and follow truthful progress—not a financial return, guaranteed outcome, public recognition or obligation. Keep the painter + Android developer story as the distinctive hook, while preserving immediate needs, work-enabling tools and longer-term possibilities as different ways life could improve.
+
+### Next operating stage — conversion and distribution validation
+
+Do not redesign the site or publish another generic batch just to create activity. The next bounded work is:
+1. End-to-end test the contact form and confirm receipt/response.
+2. Verify the payment routes and public instructions without initiating a transfer.
+3. Instrument meaningful, privacy-conscious events using free existing infrastructure: visits/referrers, help-page visits, contact/payment clicks and successful form submissions where technically possible.
+4. Align social profile descriptions with the approved Paintcoder identity only after explicit owner approval for profile edits.
+5. Run a small number of distinct, truthful, zero-cost distribution experiments; respect community rules and avoid mass outreach or unsolicited DMs.
+6. Evaluate actual conversations, useful offers, introductions, opportunities and confirmed help—not impressions alone.
+
+No fixed audience taxonomy, demographic targeting or further synthetic persona exercise is required. The assumptions remain testable. The 10,000 USDT goal remains secondary and unpublished as progress until wallet reconciliation is complete. This work supplements W0–W7 and does not reopen completed implementation phases.
