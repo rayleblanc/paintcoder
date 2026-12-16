@@ -309,3 +309,43 @@ Privacy and abuse controls: same-origin validation, strict event/path allowlists
 - Deployment workflow history: `.github/workflows/deploy.yml` was removed in commit `2546a009fe68cafced28fa3dd4a0d817f077a76b` (“Remove redundant credential-gated deploy workflow”). Its prior version required repository secret `CLOUDFLARE_API_TOKEN` and variable `CLOUDFLARE_ACCOUNT_ID`, and exited with failure when either was absent. Do not re-add without a verified deployment credential path. Documentation-only commits do not need a production deployment.
 - Forminit activity log for “Paintcoder Contact” records a successful email notification to the configured Gmail address for the internal QA submission `DwIYbVmiDAgGKIgK` at 2026-12-14 03:56:26 UTC. The corresponding Forminit notification email was independently found in Gmail Inbox (sender `notifications@forminit-mail.com`, subject “New Submission for Paintcoder Contact DwIYbVmiDAgGKIgK”). Thus Forminit-to-Gmail notification delivery is verified for the test submission. The submission remains a cancelled internal QA record, not a real visitor lead.
 - Still unverified: an external visitor's genuine submission, the owner reply path back to that visitor, and a real conversion event written by the public site's browser script into production D1.
+
+
+## Current live acceptance and audience baseline
+
+### Production and website
+
+- Latest main commit at this review: `08571f091447695c2fb452349579815fa723d68d`.
+- GitHub Paintcoder QA run #692 completed successfully; all 13 job steps passed.
+- Cloudflare Worker version #332 (`fbaf88b0-8219-4a02-9f3b-c45988cf137f`) is assigned 100% of production traffic. Its deployment was recorded at 2026-12-16 21:33 UTC.
+- A fresh live fetch with cache disabled verified the English homepage, Spanish homepage, English Ways to Help page and Spanish Ways to Help page. All returned HTTP 200. The earlier web-reader result was a two-day-old cached snapshot and is not current production evidence.
+- Current live pages show the approved painter + Android identity, three need horizons, everyday essentials, the integrated power-and-solar system, and the exploratory US$5,000 small-business idea. The superseded US$2,000 headline and TRON payment route are absent.
+- The English and Spanish help pages contain the same two public wallet addresses. BTC is native Bitcoin only; USDT is BNB Smart Chain (BEP-20) only. This verifies page consistency, not wallet ownership, balance or receipt of funds.
+- The long-term goal data remains `target: 10000`, `verifiedTotal: null`, `updatedAt: null`; no verified running total or public wallet address is being fabricated.
+
+### Contact and measurement
+
+- Forminit “Paintcoder Contact” remains active, V1 and public. Its last 30-day health check found no delivery or workflow issues. The only inbox submission is the known internal “Hola” QA test, marked cancelled; the email notification for that test was delivered to Gmail. No genuine external visitor inquiry or reply path has been verified.
+- The form currently has no allowed-domain restriction. Do not change this live setting without owner approval; it could affect previews or submissions that lack a matching Referer.
+- Production D1 contains `pc_conversion_events`, but all event counts are still zero. The event code is present on the English/Spanish home and help pages; a real same-origin browser event has not yet been observed.
+- GA4's connected Paintcoder property returns no rows, and the current homepage source has no GA4/GTM tag. Cloudflare Web Analytics is the existing page-view layer; the first-party event table is intended to capture help/contact/payment intent. Do not add a third-party analytics tag just to make a dashboard non-empty.
+- Next real-world verification remains one genuine visitor-side CTA click and one clearly identified external contact test, followed by a reply-path check. Do not insert synthetic events or fake leads into production.
+
+### Distribution evidence from connected accounts
+
+- **Facebook:** the connected Page is still named “Things I Think”, not Paintcoder. Over the last 30 days the connector reports 437 organic impressions and 18 post engagements, but zero daily follows and zero Page views. The Page identity must be resolved before more Paintcoder posts are published there.
+- **Instagram (@paint_coder):** the profile website points to Paintcoder, but its bio describes only an independent developer and omits house painting and the personal-support purpose. The connector reports 215 account views, 181 reach and 2 interactions on the latest completed day; its strongest recent Reel reported 256 views, 221 reach and 1 engagement. The connector reports 0 followers, which may differ from the native app and should not be treated as a verified account-wide fact.
+- Some recent Instagram/Facebook captions describe Paintcoder as a creative/art project or refer to sketchbooks and digital art; one Facebook caption also directs local businesses to Bvelt. These conflict with the canonical Paintcoder mission and the owner's correction that Paintcoder is not an art/design project. Do not repeat those angles. Existing posts should be corrected or removed only with explicit owner approval.
+- **Pinterest (rainerblanco):** the connected account reports 1 follower, 104 pins and 9 boards; the profile description is empty and its website still points to `tutieasy.com`. Its pins include unrelated legacy product/affiliate listings alongside Paintcoder content. It is not currently a coherent Paintcoder acquisition channel; pause new Paintcoder pins until the owner approves profile/link cleanup. No old pins were deleted or edited.
+- **YouTube:** the connected channel reports 1 subscriber, 2 public videos and 8 total views. Do not prioritize it until there is a reliable MP4 workflow and evidence that video distribution is useful.
+- **Google Search Console:** the last 28-day pull returned 1 impression and 0 clicks, for a generic `site:workers.dev` query. **GA4:** no rows. There is not yet evidence that organic search is delivering the intended audience.
+
+### Decision and next bounded actions
+
+The website and technical foundation are ready enough for an audience test. The intended audience has **not** yet been validated: reach exists in small pockets, but there are no meaningful website clicks, qualified conversations, external inquiries, introductions or confirmed support in the available evidence.
+
+1. Resolve the Facebook Page identity and approve/correct the Instagram and Pinterest profile information before publishing another batch. Profile renames/bio changes and edits/deletions of existing posts remain owner-controlled.
+2. After those identity decisions, run only three small organic tests: (a) the authentic painter + Android workday for broad discovery; (b) an established-professional angle for practical introductions, equipment and collaboration; (c) an early-career developer angle for inspiration and sharing, without asking beginners for money.
+3. Use real photographs/video as documentary evidence. AI images must be labeled illustrative; do not present Paintcoder as an art/design brand, and do not turn Bvelt into a sales CTA.
+4. Judge tests by relevant replies, introductions, offers, external site visits and confirmed support—not impressions, likes, assumed country wealth or follower counts alone.
+5. Do not rebuild the site, add more features, buy a domain, run ads or publish another generic bulk batch. The next constraint is distribution quality and trust, not missing website functionality.
