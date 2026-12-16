@@ -59,3 +59,17 @@ The sixth story chapter on both / and /es/ now explains the CUP/international-co
 1. Obtain a supported full-static-assets deployment path without exposing or adding GitHub secrets and without risking the existing assets/bindings.
 2. Verify Cloudflare's active Worker version/traffic and fetch the live English and Spanish story text before describing this content as published.
 3. Keep the physical Android acceptance outstanding until the owner checks it on the actual device.
+
+## Newly authorized direction — immediate support plus a discreet long-term goal
+
+The owner clarified that small contributions must remain meaningful in their own right: a modest USDT contribution may help with food or another immediate need today. Do not make help conditional on buying equipment, reaching a large target or funding a future plan. Keep the existing homepage and wallet options as the main entry points.
+
+A secondary, collapsed section on the English and Spanish Ways to Help pages may present an aspirational **10,000 USDT** goal to explore leaving Cuba and establishing himself somewhere with reliable electricity, internet and normal access to international payment services. It is not a verified migration budget or a guarantee of legal eligibility, visa, employment or successful relocation. Research destination, lawful route, documents, travel, initial housing and living costs before making concrete claims. The goal must not become the homepage headline or central identity.
+
+The existing USDT wallet is shared by general support and long-term-designated contributions. A transfer counts toward the long-term goal only after the contributor privately supplies its transaction hash and explicitly designates it for that goal. Unspecified transfers remain general support. Use USDT on BNB Smart Chain (BEP-20) only for the goal. Do not publish a zero, percentage or progress bar until the wallet history is reconciled and a verified baseline exists. Publish only confirmed, explicitly designated aggregate contributions; protect supporter privacy. Never imply separate custody while the same address is used.
+
+## Current implementation batch
+
+The bilingual Ways to Help pages now explain that small contributions can help with food or other immediate needs and include a discreet expandable section for the 10,000 USDT long-term possibility. The section explains the uncertainty of relocation, the USDT BEP-20 requirement, transaction-hash attribution and the rule against publishing an unverified starting balance. Existing BTC/USDT wallet addresses, approved photos, Leonardo website illustrations, homepages, needs catalogue, payment alternatives and transparency ledger are to remain intact.
+
+Remaining before release: reconcile the wallet history with the owner before showing any progress figure; run repository QA and review the full diff; deploy the complete Static Assets bundle through an authorized Cloudflare path; verify the live EN/ES pages and active Worker version; physical Android acceptance remains with the owner. A green GitHub workflow wrapper alone is not deployment proof.
