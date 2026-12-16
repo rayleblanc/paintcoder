@@ -418,7 +418,7 @@ test('homepage visuals keep Android truth and label future laptop equipment as i
     assert.equal((html.match(/class="need-visual(?:\s[^"]*)?"/g) || []).length, 7);
     assert.equal((html.match(/class="story-chapter-visual(?:\s[^"]*)?"/g) || []).length, 6);
     assert.equal((html.match(/phone-reality-visual/g) || []).length, 0);
-    assert.equal(html.split('class="life-card').length - 1, 4);
+    assert.equal(html.split('class="life-card').length - 1, 6);
     const generated = html.split('<img').slice(1).map(tag => tag.slice(0, tag.indexOf('>'))).filter(tag => tag.includes('cdn.leonardo.ai'));
     assert.equal(generated.length, 12);
     assert.equal((html.match(/cdn\.leonardo\.ai/g) || []).length, 12);
