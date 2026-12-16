@@ -11,12 +11,12 @@ This is an implementation pass, not a new audit cycle. Use the existing findings
 - [x] **W2 — photo preservation:** all existing real-photo paths and approved Leonardo website illustrations remain unchanged. Existing home/gallery photo sequence is retained; do not replace assets.
 - [x] **W3 — route compatibility:** added an English updates compatibility page that forwards visitors to /wall.
 - [x] **W4 — help-page first pass:** English and Spanish help introductions now explain the three need horizons in plain language and ask visitors to confirm details before buying or shipping.
-- [ ] **W5 — transparency and updates:** verify the current ledger empty/error behavior and the EN/ES update routes; fix only a concrete issue.
+- [x] **W5 — transparency and updates:** existing ledger code already distinguishes empty data from fetch failure in English and Spanish; the English and Spanish update pages exist, and the missing English /updates path now forwards to /wall. No fabricated records or content were added.
 - [ ] **W6 — final acceptance:** run repository checks, inspect the diff, check production routes after merge/deploy, and do one bounded mobile usability pass.
 - [ ] **W7 — Texas reference-person review:** perform once after the release; record only actionable comprehension issues.
 - [ ] **W8 — distribution:** prepare the first small, truthful outreach test after the site is stable.
 
-The remaining work is W5–W8. Do not restart W0–W4 unless a regression is demonstrated.
+The remaining work is W6–W8. Do not restart W0–W5 unless a regression is demonstrated.
 
 ## 1. Mission — the decision filter
 
