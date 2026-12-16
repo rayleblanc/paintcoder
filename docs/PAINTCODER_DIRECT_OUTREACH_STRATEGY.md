@@ -102,3 +102,21 @@ Decision rule: **Does this put Rainer in direct contact with a person who may fr
 The project may look audacious or like a cheeky act of nerve. That is intentional. Rainer is not deceiving anyone and is not asking to be judged against people who have less. He is choosing not to accept a life he considers unsatisfactory when he sees no conventional route of his own to improve it. Paintcoder gives people the freedom to respond to that choice.
 
 **Do not make this strategy smaller, more apologetic, more institutional or more dependent on Cuba-specific aid.**
+## Website copy audit and prospect research — 2026-12-16
+
+The public English and Spanish pages were revised to reflect the owner's clarification:
+
+- The homepage now opens with the house-painter/software-builder identity and an invitation to take part only if the story resonates.
+- The no-conditions/no-promises rule is visible on both homepages and both Ways to Help pages.
+- The practical-needs groups are collapsed by default and described as possibilities, not a shopping list or a promise to buy specific items.
+- The salary comparison, the fried-egg holiday appeal, the local house-price estimate and the US$5,000 business budget were removed from public persuasion.
+- The 10,000 USDT relocation target was removed from the public Ways to Help section. Relocation remains only a possible personal direction with no budget, timeline or request for funding.
+- Public support notes are now explicitly voluntary, with no scheduled reporting or obligation to publish every contribution or expense.
+- Contact confirmation and contact copy no longer promise a reply.
+- llms.txt and data/companion-knowledge.json were aligned so search/AI answers do not revive the older hardship framing or reporting promises.
+- Website acceptance tests were updated to assert the new approach.
+
+The evidence-based individual prospect shortlist and public contact routes are documented in docs/PAINTCODER_PROSPECT_RESEARCH.md. The strongest story-first contact found is Brandon Stanton (Humans of New York); Simon Squibb/HelpBnk is a secondary thematic contact. Neither is a guaranteed donor or a promise of publication. No outreach has been sent.
+
+Do not claim production deployment or QA success until the latest GitHub Actions and Cloudflare production state are verified.
+
