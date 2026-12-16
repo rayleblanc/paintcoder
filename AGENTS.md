@@ -27,6 +27,11 @@ Paintcoder should communicate agency and truth at the same time: Rainer is tryin
 - It is acceptable to speak to ordinary human motivations: empathy, kindness, personal values, purpose, satisfaction in helping, pride, agency, reciprocity, belonging and the wish to make a real difference. People may have mixed motives. Do not judge them, and do not exploit individual vulnerabilities.
 - Make helping feel like a positive choice, not a debt or moral obligation. Optional recognition only; anonymity remains valid.
 
+
+- **Cuba's economic and digital-access reality (owner-confirmed personal account):** wages are paid in CUP while many digital tools and equipment are priced in foreign currency. The owner's example is his mother's monthly salary, estimated by him at about US$6 at the exchange rate he referenced; this is an individual family example, never a national average. US$25 represents more than four months of that full salary before any living expenses. Do not reduce this to a simple savings calculation: food, hygiene, clothing and ordinary needs continue. Savings also do not create an international card, platform eligibility, supported checkout or independent payment access.
+- **Shopify pandemic experience (owner's account):** he had savings; a friend in the United States lent him a Walmart debit card; he loaded his savings onto it and gave the equivalent cash in Cuba to the friend's father. Using that arrangement and a VPN, he opened and built a Shopify store, installed plugins and topped up his phone for internet access. After the signal and VPN connection failed, Shopify blocked his account as he experienced it, and he lost money invested in subscriptions and domain names. Tell this as a lived example of fragile access, not as a recommended workaround or a claim that VPN use makes a platform eligible. Do not infer the exact cause of the block beyond his account of events.
+- The central request is not for someone to build his software or guarantee success. It is for a genuine chance to build a more independent life through his own work, with some stability and alternatives if an attempt fails. Preserve the distinction: starting from zero can be possible while the starting conditions are unequal.
+
 ## 3. Real-life goals and possible routes
 
 Paintcoder's goal is a better life, not a single predetermined business outcome. Keep all of these paths visible as possibilities, not guarantees or simultaneous fundraising promises:
@@ -91,6 +96,7 @@ The Story, The Journey and Make It Happen remain useful navigation areas, but th
 - Location: Nueva Gerona, Isla de la Juventud, Cuba.
 - Main device: Android phone. Rainer currently owns no laptop or desktop computer.
 - Electricity and internet are limited and variable; use owner-confirmed approximate figures only, and re-check before publishing precise numbers.
+- The salary/CUP comparison and Shopify experience are personal examples supplied by the owner. Never present the mother's salary as a Cuban average or treat the exchange-rate estimate as timeless.
 - Rainer paints houses and teaches himself software development.
 - Bvelt has launched but has no paying customers; do not imply revenue or proven results.
 - Paintcoder is an individual personal-support project, not a registered charity or NGO. Do not imply tax deductibility.
@@ -107,21 +113,15 @@ The Story, The Journey and Make It Happen remain useful navigation areas, but th
 - Current continuation summary: [`docs/PAINTCODER_HANDOFF.md`](docs/PAINTCODER_HANDOFF.md).
 - README is an overview only. If any document conflicts with this file, follow this file and correct the conflict.
 
-## 11. Active work only — do not repeat completed work
+## 11. Current implementation and release state
 
-The last verified web release in the current handoff is PR #86, merged as `2fbf4a7d40ac68dcbf343d59886ba11518bc9b8a`. It bundles the approved stylesheets locally, preserves responsive rules and approved Leonardo website illustrations, and fixes mobile-navigation QA. GitHub QA run `49679484846` passed. Cloudflare build `4cf2547c-815f-4dc5-87a0-9b6f971d7a97` succeeded; Worker `paintcoder` version `130f9269-874b-4c48-a0c8-0108f917265a` was confirmed at 100% traffic. This is a verified deployment record, not a claim that every external acceptance task is complete.
+The previously completed W0–W6 website work remains closed: bilingual structure, real-photo preservation, approved Leonardo website illustrations, integrated solar-power presentation, motorina wording, needs hierarchy, honest transparency states and the existing production routes are not being redesigned in this pass.
 
-### Remaining work, ordered
+The current owner-authorized content update adds the Cuba CUP/international-cost gap and the real pandemic-era Shopify experience to the existing sixth story chapter in English and Spanish. It preserves the chapter's approved Leonardo illustration and does not change photos, needs, payment routes, Companion behavior or page structure. The canonical plan and handoff document the exact facts and ethical boundaries.
 
-The current implementation pass is already underway on the website branch. Do not restart discovery or repeat completed work.
+The owner has also explicitly requested a single perspective review from the viewpoint of a financially stable, high-income Google software developer. This is a heuristic comprehension/trust review only, not real-user research, a donor prediction or permission to target people based on presumed wealth. Fix only material, evidence-based comprehension problems; do not create an endless redesign cycle.
 
-1. **Finish website implementation (W1–W5).** Follow docs/PAINTCODER_EXPERIENCE_PLAN.md. The first English/Spanish homepage and help-page changes are already committed on the active branch: Bvelt is factual and non-commercial; the unsupported US$2,000 active target is removed; mobile no longer includes headphones; power station and solar panels are one integrated system; the mobility need is described as motorina; real photos and approved Leonardo website illustrations are preserved; and /updates now forwards to /wall. Complete only remaining content, transparency and route checks.
-2. **Final acceptance (W6).** Main commit `461dff4becd915d32d4dd9fcb1016924548be2bd` passed Paintcoder QA run `49688229493` with 74 deterministic tests, Worker/browser syntax, Wrangler config, full D1 migrations, local Worker startup, Companion HTTP smoke test and build/dry-run. The GitHub Actions Deploy Paintcoder wrapper may report success while its deploy step is skipped; do not treat that wrapper alone as proof. Cloudflare's live deployment API independently confirms Worker `paintcoder` deployment `247e6f21-f88a-46e6-939d-2ac5698048d5`, version `b8696473-f756-470f-bc5b-b1c807e2b174` (#265) at 100% traffic. Live checks confirm EN/ES homepage and help content, `/updates` → `/wall`, and truthful empty states on `/log` and `/es/transparencia` backed by an empty `ledger.json`. A bounded responsive source/content pass found no confirmed mobile defect; exact 390px viewport emulation was unavailable, while CSS/tests confirm wrapping navigation and breakable wallet addresses. W0–W6 are closed. Defer the next persona review until the owner asks; distribution is a separate opt-in stage.
-3. **Next persona review (W7).** The Texas retired-person perspective already informed the current recommendations. Do not run another synthetic persona review until the owner explicitly chooses the next persona type. Record only actionable comprehension issues; no redesign loop.
-4. **First distribution test (W8).** Prepare a small, truthful outreach test for an appropriate audience after the site is stable. Follow channel rules; no spam, paid promotion or unsupported claims.
-5. **Social-image verification and correction.** This is a separate task. Inspect the exact affected Facebook/Instagram/Pinterest posts and Pins before any edit. One Reel/Pin's frames were not visually verified. Do not delete, replace, duplicate or republish anything until the exact image and intended correction are confirmed. Preserve approved website illustrations.
-6. **Physical Android acceptance.** The owner should confirm the final experience on the actual Android device when practical. Remote checks cannot claim physical-device acceptance.
-
+After changes, run the repository QA workflow and inspect actual job steps. Verify Cloudflare's real active Worker version and traffic and fetch the live EN/ES pages. A green GitHub deploy wrapper is not proof of deployment. The owner must still perform physical Android acceptance; remote checks cannot claim that on-device step is complete.
 
 ## 12. Execution and consent rules
 
@@ -129,5 +129,5 @@ The current implementation pass is already underway on the website branch. Do no
 - Routine truthful content creation and organic publishing on already authorized channels may proceed under the owner's standing authorization, within platform rules and zero-cost limits. Verify the destination and post result.
 - Do not send unsolicited personal messages, mass outreach, applications, organization pitches, purchase requests or financial commitments without specific approval.
 - No paid plans, paid APIs, subscriptions, advertising, add-ons or purchases without explicit approval. Never bypass country eligibility, KYC, sanctions, payment or platform rules using false location or another person's credentials.
-- Use short-lived feature branches and PRs. Do not deploy feature branches directly. Run QA, merge only after passing checks, then verify Cloudflare's active 100% production deployment. Keep documentation aligned with reality.
+- For owner-approved Paintcoder changes, work directly on main as explicitly requested; do not ask for tokens/secrets or introduce a PR/branch workflow. Run relevant QA and verify Cloudflare's actual active deployment and live content. A green GitHub wrapper is not deployment proof. Keep documentation aligned with reality.
 - When the owner corrects a fact or direction, treat the correction as authoritative immediately and remove contradictory instructions from all canonical docs.

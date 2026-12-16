@@ -7,7 +7,7 @@
 This is an implementation pass, not a new audit cycle. Use the existing findings and close work in bounded batches. Do not repeat a general site audit unless a concrete defect appears.
 
 - [x] **W0 — bounded inventory:** confirmed the current English/Spanish home and help routes, existing photo gallery paths, approved Leonardo website illustrations and update/transparency pages. Protected media remains in place. No further inventory pass is required for this release.
-- [x] **W1 — first copy pass (partial):** English and Spanish homepages now describe Bvelt as a personal project with no paying customers, remove the sales invitation, remove the unsupported US$2,000 active target, remove headphones from the mobile need, combine the power station and solar panels as one integrated system, relabel the mobility option as motorina, move the temporary holiday note below the core needs, and replace unrelated US/Canada home-price comparisons with the owner-reported local estimate and a clear verification caveat.
+- [x] **W1 — bilingual story update (including Cuba access and Shopify experience):** English and Spanish homepages now describe Bvelt as a personal project with no paying customers, remove the sales invitation, remove the unsupported US$2,000 active target, remove headphones from the mobile need, combine the power station and solar panels as one integrated system, relabel the mobility option as motorina, move the temporary holiday note below the core needs, and replace unrelated US/Canada home-price comparisons with the owner-reported local estimate and a clear verification caveat.
 - [x] **W2 — photo preservation:** all existing real-photo paths and approved Leonardo website illustrations remain unchanged. Existing home/gallery photo sequence is retained; do not replace assets.
 - [x] **W3 — route compatibility:** added an English updates compatibility page that forwards visitors to /wall.
 - [x] **W4 — help-page first pass:** English and Spanish help introductions explain the three need horizons; the detailed energy section now treats the power station and compatible solar panels as one system while allowing bundled or separate purchases after compatibility checks.
@@ -39,6 +39,17 @@ Imagine this visitor is generous but careful. They do not want to be treated as 
 Other relevant audience contexts include people who support individuals directly, people interested in Cuba and practical solidarity, the Cuban diaspora, technology/self-learning communities, and professionals who may offer advice, introductions, equipment or opportunities. Do not assume nationality, age, income, loneliness or any personal trait implies willingness to help.
 
 English is the primary international discovery language. Spanish must remain a complete, natural equivalent.
+
+## 2A. Cuba's economic access gap and the Shopify experience
+
+The public story must explain that the barrier is not only having too little money. It is also the ability to convert CUP savings into usable international purchasing power, access a supported card/payment method, satisfy platform eligibility rules, and receive or ship goods to the island. Keep the distinction between personal experience and national statistics explicit.
+
+- The owner's family example: his mother's monthly salary was estimated by him at approximately US$6 using the exchange rate he referenced. This is one household example, not a national salary average. US$25 would represent more than four months of that full monthly salary before food, hygiene, clothing or any other expense. Do not frame saving as easy or purely mathematical.
+- The pandemic-era Shopify experience is part of the owner's actual story: personal savings, a friend's Walmart debit card in the United States, the equivalent amount handed in cash in Cuba to the friend's father, a Shopify store built with a VPN and plugins, phone top-ups to maintain internet access, then a failed signal/VPN connection, an account block as experienced by the owner, and lost subscription/domain costs. Do not invent further details or assert a confirmed technical reason for the block.
+- Describe this as a fragile dependency, never as a recommended workaround. A VPN does not confer country eligibility or a compliant payment method. Do not encourage borrowed identities, false location, KYC evasion or platform circumvention.
+- The conclusion is unequal starting conditions, not lack of effort. The owner seeks a chance to build a more independent life himself, plus some stability and alternatives if a project fails—not a guarantee, a software buildout by a benefactor, or an investment in Bvelt.
+
+The chapter belongs in the existing sixth story chapter in both languages. Preserve its approved Leonardo illustration and all other imagery. Keep the story concise enough to scan, with the economic example and Shopify episode as the concrete evidence; do not create a new campaign target or imply that a specific amount solves the access problem.
 
 ## 3. Emotional and motivational framework
 
@@ -171,7 +182,7 @@ Complete in order where dependencies allow. Close each task only after checking 
 A bounded inventory of the current EN/ES home/help routes, photo paths, approved Leonardo website illustrations, update pages and transparency page has been completed for this release. No further general inventory is required. Do not move, delete, regenerate or overwrite images.
 **Acceptance:** protected media and routes are accounted for; implementation can proceed without reopening discovery.
 
-### W1 — Canonical copy and information hierarchy — IN PROGRESS
+### W1 — Canonical copy and information hierarchy — CLOSED (including Cuba access and Shopify story in EN/ES)
 - Draft revised English and Spanish story using this plan.
 - Replace seasonal-first hierarchy with identity and purpose; retain a dated seasonal note as a secondary update if relevant.
 - Reorganize all real needs into the three groups without deleting any genuine need.
@@ -189,14 +200,14 @@ A bounded inventory of the current EN/ES home/help routes, photo paths, approved
 - Preserve original files and avoid destructive edits; use existing paths where possible.
 **Acceptance:** all real photos accounted for and correctly captioned; no approved image lost; no fictional ownership implied.
 
-### W3 — Homepage and navigation — IN PROGRESS
+### W3 — Homepage and navigation — CLOSED
 - Implement the agreed hierarchy using existing components and styling wherever possible.
 - Keep the first screen concise and human; avoid product-sales framing and shopping-list presentation.
 - Ensure primary navigation works in English and Spanish.
 - Fix the known English /updates route returning 404 by pointing it to the correct existing updates/wall destination or implementing a proper route; verify canonical and language-switch links.
 **Acceptance:** routes return expected content/status; first-time visitor can explain the page purpose; no unrelated redesign.
 
-### W4 — Ways to help and needs detail — IN PROGRESS
+### W4 — Ways to help and needs detail — CLOSED
 - Put simple help options first; move detailed shipping/carrier/battery/rate research to secondary guidance or expandable detail.
 - Keep all genuine needs, with status and evidence labels.
 - Show power station and panels as one system while allowing separate purchase sequencing when compatible.
@@ -219,8 +230,8 @@ A bounded inventory of the current EN/ES home/help routes, photo paths, approved
 - Merge only through a reviewed PR and verify the actual Cloudflare production deployment and live routes.
 **Acceptance:** tests pass; production release is verified; no approved media or unrelated features were damaged.
 
-### W7 — First audience validation (deferred until owner requests next persona)
-- The initial Texas retired-person reference has already informed the design recommendations. The owner explicitly wants to choose the next persona after the current build is finished; do not run more persona simulations until asked.
+### W7 — First audience validation (owner-authorized now; synthetic review follows implementation)
+- The initial Texas retired-person reference has already informed the design recommendations. The owner has now explicitly authorized a review from the perspective of a financially stable, high-income Google software developer. Run only this requested lens after the bilingual story update; do not infer that the reviewer represents all visitors.
 - Test comprehension of the person, purpose, current needs versus long-term possibilities, uncertainty and voluntary choices.
 - Do not test whether they would buy Bvelt, simulate donations as real, submit forms or trigger side effects.
 - Record findings as hypotheses, not real human validation.
