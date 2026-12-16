@@ -191,3 +191,21 @@ Privacy and abuse controls: same-origin validation, strict event/path allowlists
 - Live `llms.txt` is reachable from the tested fetch service.
 - Public page access does not grant repository write permission. GitHub authentication and owner approval remain required for repository changes.
 - The broad crawler policy may permit provider-defined search, grounding or training use; it is not view-only. It does not bypass Cloudflare security or guarantee universal AI access.
+## Owner-approved audience expansion and strategy alignment — 2026-12-16
+
+- Discovery scope is now the United States, Canada, the United Kingdom, Australia and Europe broadly, with Asian countries and all other regions open to discovery and selective testing. The four English-speaking countries are initial distribution anchors, not an exclusive boundary. English remains the primary international language for now; Spanish remains a complete equivalent. Do not treat Europe or Asia as homogeneous audiences or infer ability/willingness to help from nationality, income or geography.
+- Audience/channel decisions must follow actual reach, qualified conversations, useful introductions, practical offers, payment feasibility and confirmed support. Cuban diaspora/Latino communities remain welcome but are not the centre or dependency. Early-stage developers may be inspired, but are not assumed to be likely material supporters.
+- The ask must be direct and confident, not apologetic: who Rainer is and what he does; what practical improvement he is trying to make; concrete ways to participate (small immediate support, suitable goods/local purchases, work-enabling tools, advice, introductions, opportunities or sharing); verified ways to contact/help; then an entirely voluntary choice. Never imply small help is worthless or promise a result.
+- Canonical AGENTS.md, docs/PAINTCODER_EXPERIENCE_PLAN.md, this handoff and llms.txt were aligned to the expanded geographic scope. Historical selective-crawler descriptions were marked superseded where found; live robots.txt was fetched and confirms public crawling is allowed except /admin/ and /admin/api/. Live llms.txt is fetchable. This is not view-only permission under provider policies and does not grant repository write access.
+- Latest code QA run for the crawler-policy change, run 49823803913, passed all steps. The live Worker deployment history subsequently showed Wrangler deployments at 100% traffic, and the live crawler files were fetched successfully. Documentation-only commits after that QA still need their own latest workflow/deployment state checked; do not assume a doc commit automatically deployed.
+- No homepage copy, social profile identity, payment route, wallet, financial target or personal disclosure was changed in this documentation pass.
+
+### Remaining execution work
+
+1. Confirm the latest main commit's QA result and independently confirm whether Cloudflare has deployed it; fetch the live English/Spanish home and help pages if a public-content change is made.
+2. Verify the first-party /api/analytics/event endpoint and inspect privacy-safe aggregate counts in D1 before using conversion metrics.
+3. Re-test the contact form end-to-end, confirm notification receipt and verify a real reply path; the previously recorded single notification is only a smoke test.
+4. Re-check the public BTC/Bitcoin and USDT/BNB Smart Chain (BEP-20) instructions and inquiry-only alternatives without initiating a transfer or claiming wallet ownership/balance verification.
+5. Keep social profile name/bio edits pending explicit owner approval. Use the existing authorized channels for a small number of differentiated, truthful distribution tests; no generic bulk posting, mass DMs or paid reach.
+6. Evaluate actual conversations, offers, introductions and confirmed help by source/region where available. Do not infer success from reach, likes or country alone.
+7. Owner-side physical Android acceptance remains outstanding; remote extraction cannot substitute for it.
