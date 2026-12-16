@@ -120,3 +120,22 @@ The evidence-based individual prospect shortlist and public contact routes are d
 
 Do not claim production deployment or QA success until the latest GitHub Actions and Cloudflare production state are verified.
 
+## Owner refinement: keep the needs visible; make the storytelling bolder — 2026-12-16
+
+The owner clarified that removing practical needs from the story was the wrong interpretation. The needs are part of the honest human picture and should remain visible. They are not automatically "poverty marketing".
+
+The public story may state, without apology:
+- Electricity / dependable power, a suitable laptop as a working tool, internet and mobile data.
+- Food and flexible money for daily expenses.
+- Ordinary clothing, work clothes and shoes.
+- A small electric motorbike / practical local transport.
+- A modest home of his own.
+- A modest, flexible starter fund to test a realistic small business idea and work toward more independent income.
+
+The narrative should connect these as one person's real life: everyday needs, tools for work, mobility and bigger ambitions. Do not pretend he only wants advice or exposure. Do not make ordinary needs sound shameful. A home is a normal human ambition; food, clothes and shoes are normal needs. A starter fund is a possible way to test an idea, not a guaranteed investment return.
+
+**Tone:** unusual, self-aware, audacious, playful when natural, direct and human. A little cheeky is welcome. The owner is deliberately willing to put an unconventional personal request in front of the world and let people decide. The story may make someone smile, raise an eyebrow, admire the nerve or decide it is not for them. Do not make it apologetic, institutional, solemn, manipulative or artificially polished. Avoid melodrama and "look how poor I am" framing.
+
+**Current website implementation:** English and Spanish homepages now use the "house painter + Android software builder + taking my shot" hook. The story openly names the everyday wish list and the larger dreams. The long-term needs group includes the electric motorbike, a modest home and a small business starter fund. The Ways to Help pages explain that flexible money can support daily expenses and that help may be direct goods, cash, advice, introductions or opportunities. The business idea remains exploratory: no operating business, verified budget or promised return.
+
+Do not remove these needs in future edits. Improve how they are told, not whether they are allowed to be told.
