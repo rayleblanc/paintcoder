@@ -12,11 +12,12 @@ This is an implementation pass, not a new audit cycle. Use the existing findings
 - [x] **W3 — route compatibility:** added an English updates compatibility page that forwards visitors to /wall.
 - [x] **W4 — help-page first pass:** English and Spanish help introductions now explain the three need horizons in plain language and ask visitors to confirm details before buying or shipping.
 - [x] **W5 — transparency and updates:** existing ledger code already distinguishes empty data from fetch failure in English and Spanish; the English and Spanish update pages exist, and the missing English /updates path now forwards to /wall. No fabricated records or content were added.
-- [ ] **W6 — final acceptance:** run repository checks, inspect the diff, check production routes after merge/deploy, and do one bounded mobile usability pass.
+- [x] **W6 — automated acceptance:** PR #88 merged to main as `9d6578e4847164b01c1ec538f0e04fe8ae5a1d0c`. Paintcoder QA passed: Worker syntax, browser JavaScript syntax, 70 deterministic tests, Wrangler config, full local D1 migration history, local Worker startup, Companion HTTP smoke test and Wrangler deploy dry-run. The merged diff changes no photo or Leonardo asset files.
+- [ ] **W6 — production and mobile acceptance:** Cloudflare deployment was skipped because the GitHub Actions repository secret `CLOUDFLARE_API_TOKEN` and repository variable `CLOUDFLARE_ACCOUNT_ID` are absent. After these are configured in GitHub Settings → Secrets and variables → Actions, rerun the Deploy Paintcoder workflow. Then verify the live EN/ES routes and do one bounded Android/mobile pass. Do not claim production release until that succeeds.
 - [ ] **W7 — Texas reference-person review:** perform once after the release; record only actionable comprehension issues.
 - [ ] **W8 — distribution:** prepare the first small, truthful outreach test after the site is stable.
 
-The remaining work is W6–W8. Do not restart W0–W5 unless a regression is demonstrated.
+The remaining work is production/mobile acceptance in W6, then W7–W8. Do not restart W0–W5 unless a regression is demonstrated.
 
 ## 1. Mission — the decision filter
 
