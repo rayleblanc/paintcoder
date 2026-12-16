@@ -42,33 +42,32 @@ test('homepage updates target remains unique for the existing site script', () =
 });
 
 for (const page of pages) {
-  test(`${page.language} homepage explains the practical impact of all eight needs`, () => {
+  test(`${page.language} homepage explains the practical impact of all seven grouped needs`, () => {
     const html = readFileSync(page.path, 'utf8');
-    assert.equal((html.match(/class="need-impact"/g) || []).length, 8);
-    assert.equal((html.match(/class="need-impact"><strong>/g) || []).length, 8);
+    assert.equal((html.match(/class="need-impact"/g) || []).length, 7);
+    assert.equal((html.match(/class="need-impact"><strong>/g) || []).length, 7);
     assert.equal((html.match(/class="need-group"/g) || []).length, 2);
-    assert.equal((html.match(/class="need-card/g) || []).length, 8);
+    assert.equal((html.match(/class="need-card/g) || []).length, 7);
     assert.match(html, /<details class="need-group" open>/);
     const groups = [...html.matchAll(/<details class="need-group"(?: open)?>([\s\S]*?)<\/details>/g)];
     assert.equal(groups.length, 2);
-    assert.equal((groups[0][1].match(/class="need-card/g) || []).length, 4);
+    assert.equal((groups[0][1].match(/class="need-card/g) || []).length, 3);
     assert.equal((groups[1][1].match(/class="need-card/g) || []).length, 4);
   });
 }
 
 for (const page of pages) {
-  test(`${page.language} homepage presents Bvelt as a separate product in production`, () => {
+  test(`${page.language} homepage mentions Bvelt as a personal project, not a sales offer`, () => {
     const html = readFileSync(page.path, 'utf8');
     assert.match(html, /id="bvelt"/);
     assert.match(html, /href="https:\/\/bvelt\.app\//);
     assert.match(html, /target="_blank" rel="noopener noreferrer"/);
-    assert.match(html, page.language === 'es' ? /EN PRODUCCIÓN/ : /IN PRODUCTION/);
-    assert.match(html, page.language === 'es' ? /producto independiente de Paintcoder/ : /separate product from Paintcoder/);
-    assert.match(html, page.language === 'es' ? /Hablar conmigo sobre Bvelt/ : /Talk with me about Bvelt/);
-    assert.match(html, page.language === 'es' ? /Si tienes un negocio de servicios locales/ : /If you run a contracting or local service business/);
+    assert.match(html, page.language === 'es' ? /PROYECTO PERSONAL/ : /A PERSONAL PROJECT/);
+    assert.match(html, page.language === 'es' ? /Todavía no tiene clientes que paguen/ : /no paying customers so far/);
+    assert.doesNotMatch(html, page.language === 'es' ? /Hablar conmigo sobre Bvelt/ : /Talk with me about Bvelt/);
+    assert.match(html, page.language === 'es' ? /No estoy pidiendo que nadie invierta/ : /I am not asking anyone to invest/);
   });
 }
-
 
 test('homepage payment guidance matches the only published crypto routes', () => {
   const en = readFileSync('index.html', 'utf8');
@@ -94,11 +93,11 @@ test('bilingual help pages expose clearly labeled BTC and USDT wallets at a stab
 });
 
 
-test('contact form separates Bvelt business inquiries from personal support messages', () => {
+test('contact form keeps the visitor focused on personal conversation, not Bvelt sales', () => {
   const en = readFileSync('index.html', 'utf8');
   const es = readFileSync('es/index.html', 'utf8');
-  assert.ok(en.includes('<option value="Bvelt business inquiry">Bvelt — business inquiry</option>'));
-  assert.ok(es.includes('<option value="Consulta sobre Bvelt">Consulta sobre Bvelt / negocio</option>'));
+  assert.ok(en.includes('<option value="Software work question">A question about my software work</option>'));
+  assert.ok(es.includes('<option value="Pregunta sobre mi trabajo de software">Una pregunta sobre mi trabajo de software</option>'));
   assert.equal((en.match(/id="contact-form"/g) || []).length, 1);
   assert.equal((es.match(/id="contact-form"/g) || []).length, 1);
   assert.ok(en.includes('action="https://forminit.com/f/ujh1gi1e8xa"'));
@@ -408,13 +407,13 @@ test('homepage visuals keep Android truth and label future laptop equipment as i
   const es = readFileSync('es/index.html', 'utf8');
   const css = readFileSync('design-2026.css', 'utf8');
   for (const html of [en, es]) {
-    assert.equal((html.match(/class="need-visual(?:\s[^"]*)?"/g) || []).length, 8);
+    assert.equal((html.match(/class="need-visual(?:\s[^"]*)?"/g) || []).length, 7);
     assert.equal((html.match(/class="story-chapter-visual(?:\s[^"]*)?"/g) || []).length, 6);
     assert.equal((html.match(/phone-reality-visual/g) || []).length, 0);
     assert.equal(html.split('class="life-card').length - 1, 4);
     const generated = html.split('<img').slice(1).map(tag => tag.slice(0, tag.indexOf('>'))).filter(tag => tag.includes('cdn.leonardo.ai'));
-    assert.equal(generated.length, 13);
-    assert.equal((html.match(/cdn\.leonardo\.ai/g) || []).length, 13);
+    assert.equal(generated.length, 12);
+    assert.equal((html.match(/cdn\.leonardo\.ai/g) || []).length, 12);
     for (const image of generated) assert.ok(/illustrative|ilustrativ/i.test(image), 'Approved concept visuals must be labelled illustrative');
     const imageTags = [...html.matchAll(/<img\b[^>]*>/gi)].map((match) => match[0]);
     const laptopConcepts = imageTags.filter((image) => /laptop workspace|espacio de trabajo.*laptop/i.test(image));
@@ -435,7 +434,7 @@ test('mobile navigation wraps and approved Leonardo artwork remains in the bilin
   const css = readFileSync('style.css', 'utf8');
   const designCss = readFileSync('design-2026.css', 'utf8');
   for (const html of [en, es]) {
-    assert.equal((html.match(/cdn\.leonardo\.ai/g) || []).length, 13);
+    assert.equal((html.match(/cdn\.leonardo\.ai/g) || []).length, 12);
     assert.match(html, /laptop workspace|espacio de trabajo.*laptop/i);
     assert.ok(!html.includes('1f1f8d13-0de3-6bc0-866d-20e106734625'));
   }
@@ -509,7 +508,7 @@ test('Spanish homepage and help navigation stays on Spanish routes', () => {
 test('homepage retains the approved Leonardo concept illustrations for practical needs', () => {
   for (const path of ['index.html', 'es/index.html']) {
     const html = readFileSync(path, 'utf8');
-    assert.equal((html.match(/cdn\.leonardo\.ai/g) || []).length, 13);
+    assert.equal((html.match(/cdn\.leonardo\.ai/g) || []).length, 12);
     assert.match(html, /portable backup power station and solar panel|estación portátil de energía y un panel solar/i);
     assert.match(html, /laptop workspace|espacio de trabajo.*laptop/i);
     assert.match(html, /Illustrative image|Imagen ilustrativa|ilustrativa/i);

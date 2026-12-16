@@ -57,11 +57,12 @@ The primary language for international reach is English; Spanish must remain a c
 
 The goal is not maximum traffic at any cost. Seek the right people, contexts and conversations: people who understand the story, can make their own decision and may genuinely want to help. Measure useful replies, introductions, opportunities, practical offers and confirmed support—not likes alone.
 
-## 6. Human motivation and the Minpahima reference
+## 6. Human motivation — ethical framework
 
-Use the previously discussed human-motivation approach as an ethical creative framework: make the invitation emotionally understandable and positive; show how a voluntary action could have practical meaning; let people feel useful and free to choose. Do not turn psychology into manipulation.
+Use the human-motivation principles in docs/PAINTCODER_EXPERIENCE_PLAN.md: emotional clarity, empathy, values, purpose, satisfaction in helping, agency, reciprocity, belonging and the wish to make a tangible difference. Keep every invitation voluntary and truthful. Never exploit vulnerability, manufacture urgency, use guilt or promise a return. The term “minpahima” was a transcription error for “mi página”; it is not a concept, framework or project requirement. Do not use or reintroduce it.
 
-The exact term **“minpahima”** is not defined in the currently retrievable project notes. Do not invent its meaning or silently substitute another concept. If the owner supplies the intended spelling or source, add the precise definition and source here and to the experience plan. Until then, keep the documented motivation principles above as the operative guidance.
+The canonical experience plan now defines the reference audience, three need groups, real-photo organization, integrated solar-power system, bilingual website hierarchy, Bvelt boundary, help-page simplification, transparency states and bounded implementation sequence. Follow that plan for website work; do not invent a parallel strategy in another document.
+
 
 ## 7. Visual identity and media truth
 
@@ -112,19 +113,15 @@ The last verified web release in the current handoff is PR #86, merged as `2fbf4
 
 ### Remaining work, ordered
 
-1. **Social-image verification and correction.** Inspect the actual media for the affected Facebook/Instagram/Pinterest posts and Pins. One Reel/Pin's frames were not visually verified. Do not delete, replace, duplicate or republish anything until the exact image and intended replacement are confirmed. Preserve all approved website illustrations.
-2. **Physical Android acceptance.** Check the live English and Spanish site on the owner's actual Android device: first-screen clarity, image loading, contrast, navigation, keyboard/focus, forms, slow connection and power-resilient use. Remote browser checks do not count as physical-device acceptance.
-3. **Targeted synthetic-user research.** Continue only distinct, bounded tests with TinyFish and the available no-cost Phanera tests. Personas should include: first-time visitor from social media; person considering practical support; professional who may offer an introduction/opportunity; skeptical visitor checking honesty; low-bandwidth mobile visitor. Test whether they understand the purpose—not whether they think this is a software sales page. Synthetic findings are hypotheses, not real human validation. Never submit a real form, make a payment, create accounts or trigger side effects during a test.
-4. **Companion operational proof.** C0–C3 implementation and the C6–C10 first slice are already shipped; do not rebuild them. The controlled successful production AI inference/provider evidence remains unverified. C4 acceptance and a genuine independent visitor form submission remain open. See Companion spec for exact safe checks.
-5. **Discovery and audience fit.** Identify relevant communities, publications, groups and people-contexts whose rules allow an honest personal-support story. Prioritize free, compliant routes and small experiments. No mass DMs, scraping private members, paid reach or applications without explicit approval.
-6. **Practical options and budget clarity.** Build evidence-based, separate estimates for the electricity need, motorina/delivery option, US$5,000 wholesale/stall idea and long-term home goal. Do not present them as simultaneous verified targets. Validate legal, logistics and local availability before public promises.
-7. **Publishing assets.** The owner-approved Canva H3 Max video remains unreviewed/unpublished until a viewable render and usable public media URL/export are verified. Do not generate a replacement or spend image/video credits without fresh authorization. Verify the scheduled/corrected Pin and the actual frames of the published Reel before claiming social visual cleanup.
-8. **Measurement and reach.** Verify current Search Console/indexing, privacy-safe analytics, social link clicks and meaningful outcomes. Zero Search Console rows are not proof of de-indexing. Do not claim unique human visitors from Worker request logs.
-9. **Channels.** Threads and LinkedIn remain unconnected in the last recorded connector inventory; recheck only if a concrete distribution opportunity warrants it.
+The current implementation pass is already underway on the website branch. Do not restart discovery or repeat completed work.
 
-### Reopen policy
+1. **Finish website implementation (W1–W5).** Follow docs/PAINTCODER_EXPERIENCE_PLAN.md. The first English/Spanish homepage and help-page changes are already committed on the active branch: Bvelt is factual and non-commercial; the unsupported US$2,000 active target is removed; mobile no longer includes headphones; power station and solar panels are one integrated system; the mobility need is described as motorina; real photos and approved Leonardo website illustrations are preserved; and /updates now forwards to /wall. Complete only remaining content, transparency and route checks.
+2. **Final acceptance (W6).** Run the repository's relevant checks, inspect the final diff, verify EN/ES links and production behavior after merge/deploy, and do one bounded mobile/accessibility pass. Fix concrete defects; do not open a new general audit.
+3. **Texas reference-person review (W7).** Perform one bounded comprehension review after the site release. Record only actionable issues; no redesign loop.
+4. **First distribution test (W8).** Prepare a small, truthful outreach test for an appropriate audience after the site is stable. Follow channel rules; no spam, paid promotion or unsupported claims.
+5. **Social-image verification and correction.** This is a separate task. Inspect the exact affected Facebook/Instagram/Pinterest posts and Pins before any edit. One Reel/Pin's frames were not visually verified. Do not delete, replace, duplicate or republish anything until the exact image and intended correction are confirmed. Preserve approved website illustrations.
+6. **Physical Android acceptance.** The owner should confirm the final experience on the actual Android device when practical. Remote checks cannot claim physical-device acceptance.
 
-A completed item stays closed. Reopen only for a reproducible defect, new contradictory evidence, changed owner fact or explicit owner request. Do not repeat broad audits or cosmetic redesigns. Work one bounded item at a time, run relevant QA, inspect the production effect, and update the active list. Do not claim success without tool evidence.
 
 ## 12. Execution and consent rules
 
