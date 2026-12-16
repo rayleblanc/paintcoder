@@ -115,15 +115,18 @@ The Story, The Journey and Make It Happen remain useful navigation areas, but th
 
 ## 11. Current implementation and release state
 
-The previously completed W0–W6 website work remains closed: bilingual structure, real-photo preservation, approved Leonardo website illustrations, integrated solar-power presentation, motorina wording, needs hierarchy, honest transparency states and existing production routes are not being redesigned.
+The previously completed W0–W7 website work remains closed. The latest responsive/contrast patch is also deployed. Preserve the bilingual structure, real-photo assets and focal points, approved Leonardo website illustrations, integrated solar-power presentation, motorina wording, needs hierarchy, transparency states and existing routes.
 
-The owner-authorized content update is committed on main. It adds the CUP/international-cost gap and the real pandemic-era Shopify experience to the existing sixth story chapter in English and Spanish, with a short preview in the story introduction so first-time visitors can see why access is part of the story. The English and Spanish hero metadata no longer foregrounds a small-business idea. The existing approved Leonardo illustration and all real-photo paths are preserved; no needs, payment routes or Companion behavior were removed or changed.
+The latest main commit is `8d4af2381f66ad477e28a5af957907bf0613ed28` (“Fix mobile contrast and responsive layout safeguards”). QA run `49701498561` passed. Cloudflare's live Worker API confirms deployment `865a4689-7b06-4709-8931-566c3717cd79`, version `21082e76-5823-4ee4-8d50-6e71a3389c86` (#282), at 100% traffic, created 2026-12-16 02:26:57 UTC — 46 seconds after the CSS commit. The deployment source is Wrangler. The GitHub Actions deploy wrapper's deploy step was skipped because GitHub repository secrets were not configured; that did not block the separate Cloudflare deployment.
 
-The requested high-income Google software developer perspective review is complete as a heuristic comprehension/trust exercise, not real-user research or a donor prediction. It found the story credible and understandable, with no need for a broad redesign. The preview link was added to make the access barrier easier to discover. The review's limits and findings are recorded in the canonical experience plan and handoff.
+Live production checks confirm:
+- `design-2026.css` contains the mobile contrast override, proportional hero-portrait sizing and shared narrow-screen overflow/wrapping safeguards from the latest commit.
+- Existing image `object-position`/focal-point rules were not changed by that patch.
+- `js/long-term-goal.js` and `data/long-term-goal.json` are served; the data remains `verifiedTotal: null` and `updatedAt: null`, so no unverified balance or progress is displayed.
+- The English and Spanish Ways to Help pages contain the secondary 10,000 USDT section and the explanation that small and occasional support can help with immediate needs and continued work.
+- The live English/Spanish home, updates/wall and transparency routes were fetched successfully; the bilingual Shopify/access story and the previously approved content are present.
 
-The final content commit at this point is `19a05aa58ca190f829b8c04466d9cd03a9f79504`. Paintcoder QA run `49692604344` passed all steps, including deterministic tests, Wrangler validation, D1 migrations, local Worker/Companion smoke tests and build/dry-run. The associated Deploy Paintcoder wrapper `49692678799` completed successfully but skipped its actual deploy step because Cloudflare deployment credentials are not configured in GitHub Actions. Cloudflare's latest observed production deployment is `215a9458-e36a-46bf-b17f-1f6b7adc5772`, version `339ccbd7-0a6e-45c2-9007-d51dae251870`, at 100% traffic, created at 2026-12-16 01:28:12 UTC. It predates the current content/documentation commits on main. **Do not claim the new story or long-term-goal section is live yet.** **Do not claim the new story is live yet.**
-
-A direct production deployment still needs a supported authorized path that preserves the complete existing Static Assets manifest and bindings. Do not upload a partial manifest or risk replacing the existing site's assets. The owner must still perform physical Android acceptance; remote checks cannot claim that on-device step is complete.
+Do not claim the GitHub Actions deploy step published production. The verified production release is the Cloudflare deployment above. No additional deployment is required for the current main commit. The owner must still perform physical Android acceptance; remote checks cannot claim that on-device step is complete.
 
 ## 12. Execution and consent rules
 
