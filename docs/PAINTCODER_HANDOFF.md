@@ -439,3 +439,5 @@ Latest story-copy commits:
 - Site tests: bfb8213fc22b9dc249e2f570a49eea5a613fdda9
 
 These commits require workflow/production verification; do not claim tests or deployment passed until checked.
+
+The current need cards do not ask for a replacement phone: the Android phone is the device Rainer currently uses. The visible list now has eight cards: everyday essentials, flexible financial help, laptop/desktop, integrated solar power, internet/data, electric motorbike, modest home and small-business starter fund. All three groups are expanded by default. Open Graph/Twitter metadata was aligned with the new wording. Live verification and the latest QA run still need final confirmation.
