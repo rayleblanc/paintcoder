@@ -153,3 +153,17 @@ The page must preserve both truths at once: a small contribution can make a diff
 ### Verified progress implementation
 
 The expandable long-term-goal section reads its public aggregate from `/data/long-term-goal.json` through `/js/long-term-goal.js`. The initial `verifiedTotal: null` intentionally displays “not yet published”; it is not zero. After reconciling wallet history and receiving explicit transaction-hash designations, update only `verifiedTotal` and `updatedAt` with the verified aggregate/date. Keep the target at 10000 unless the owner approves a change. Never add unconfirmed or ambiguous transfers. The script renders a progress bar only when the total is a verified number.
+
+
+## Latest owner-approved direction — clear invitation and human motivation
+
+The owner has clarified that Paintcoder must be persuasive as well as honest. Do not confuse ethical communication with timid communication. The page should make a clear, confident invitation to participate, without apology, guilt, pity theatre, false urgency or promises.
+
+- The core hook should identify both real roles immediately: Rainer paints houses in Cuba and also develops software using his Android phone. Do not imply he works at night unless confirmed.
+- The main call to action must clearly communicate how to help. Do not bury the ask beneath navigation cards, a long biography or repeated disclaimers.
+- Remove defensive/apologetic phrasing such as “no one is expected to fix my life” when it weakens the invitation. Do not repeatedly explain what the page is not. State what Rainer does, what he is trying to improve, what would help and how someone can participate.
+- Human motivations are legitimate and varied: empathy, curiosity, satisfaction, identity, purpose, recognition, belonging, interest or simply wanting to make a tangible difference. Do not judge motives or write as if only altruism counts. Never exploit vulnerabilities or manufacture emotional pressure.
+- Shorten the homepage by removing duplicated navigation and prioritizing the ask. Do not delete the full story, owner-confirmed facts, real photographs, approved Leonardo product/concept illustrations, or useful details. Keep deeper history accessible in its existing chapters or a clearly linked story route.
+- Keep all approved Leonardo illustrations. Label them visibly as illustrative/product-reference images; never present them as photos of owned equipment or completed purchases.
+- Keep the temporary year-end note in its existing lower-page position while relevant. It must remain a temporary module and must not become the permanent hero or define the site's overall purpose. Remove or update it after its stated expiry.
+- Evaluate the real rendered experience at narrow mobile, tablet and desktop widths. Check text contrast, image crop/focal points, CTA visibility, overlap, overflow, spacing and bilingual parity. Remote checks do not replace the owner's physical Android acceptance.
