@@ -606,14 +606,11 @@ test('AI discovery guidance is available while crawler privacy choices remain ex
   assert.match(llms, /not a registered charity/);
   assert.match(llms, /Ways to help/);
   assert.match(llms, /Transparency/);
-  assert.match(robots, /User-agent: OAI-SearchBot\s+Allow: \//);
-  assert.match(robots, /User-agent: ChatGPT-User\s+Allow: \//);
-  assert.match(robots, /User-agent: Claude-SearchBot\s+Allow: \//);
-  assert.match(robots, /User-agent: Claude-User\s+Allow: \//);
-  assert.match(robots, /User-agent: PerplexityBot\s+Allow: \//);
-  assert.match(robots, /User-agent: GPTBot\s+Disallow: \//);
-  assert.match(robots, /User-agent: ClaudeBot\s+Disallow: \//);
-  assert.match(robots, /User-agent: Google-Extended\s+Disallow: \//);
+  assert.match(robots, /User-agent: \\*\\s+Allow: \\//);
+  assert.match(robots, /Disallow: \\/admin\\//);
+  assert.match(robots, /Disallow: \\/admin\\/api\\//);
+  assert.doesNotMatch(robots, /User-agent: (?:GPTBot|ClaudeBot|Google-Extended|Applebot-Extended|CCBot)\\s+Disallow: \\//);
+  assert.doesNotMatch(robots, /User-agent: (?:OAI-SearchBot|ChatGPT-User|Claude-SearchBot|Claude-User|PerplexityBot|Perplexity-User)\\s+Disallow: \\//);
 });
 
 
