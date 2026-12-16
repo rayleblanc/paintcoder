@@ -433,7 +433,37 @@ async function companionApi(request, env) {
   }
 }
 
+
+async function analyticsEvent(request, env) {
+  if (request.method !== 'POST') return json({ error: 'Method not allowed' }, 405, { Allow: 'POST' });
+  if (!sameOrigin(request)) return json({ error: 'Origin rejected' }, 403);
+  if (!(request.headers.get('Content-Type') || '').toLowerCase().includes('application/json')) return json({ error: 'JSON required' }, 415);
+  var raw = await request.text();
+  if (raw.length > 1024) return json({ error: 'Request too large' }, 413);
+  var body;
+  try { body = JSON.parse(raw); } catch (_) { return json({ error: 'Invalid request' }, 400); }
+  var eventType = String(body.event || '');
+  var allowedEvents = ['help_cta', 'contact_click', 'payment_options_click', 'wallet_copy', 'contact_form_success'];
+  if (allowedEvents.indexOf(eventType) === -1) return json({ error: 'Unknown event' }, 400);
+  var pagePath = String(body.pagePath || '');
+  if (pagePath === '/es') pagePath = '/es/';
+  var allowedPaths = ['/', '/es/', '/ways-to-help', '/es/como-ayudar', '/wall', '/es/novedades', '/log', '/es/transparencia'];
+  if (allowedPaths.indexOf(pagePath) === -1) return json({ error: 'Unknown page' }, 400);
+  var sourceHost = typeof body.sourceHost === 'string' ? body.sourceHost.trim().toLowerCase().slice(0, 253) : '';
+  if (!/^[a-z0-9.-]*$/.test(sourceHost)) sourceHost = '';
+  var countryCode = request.cf && typeof request.cf.country === 'string' && /^[A-Z]{2}$/.test(request.cf.country) ? request.cf.country : '';
+  try {
+    if (!await rateLimit(env, request, 'comment_rate_limits', 60, 600, 'analytics-events')) return json({ error: 'Rate limit exceeded' }, 429);
+  } catch (_) {
+    return json({ error: 'Tracking temporarily unavailable' }, 503);
+  }
+  await env.DB.prepare('INSERT INTO pc_conversion_events (id,event_type,page_path,source_host,country_code,created_at) VALUES (?,?,?,?,?,?)')
+    .bind(randomId(), eventType, pagePath, sourceHost, countryCode, new Date().toISOString()).run();
+  return json({ ok: true }, 202);
+}
+
 async function publicApi(request, env, url) {
+  if (url.pathname === '/api/analytics/event') return await analyticsEvent(request, env);
   if (url.pathname === '/api/companion') return await companionApi(request, env);
   if (url.pathname === '/api/posts' && request.method === 'GET') return json({ posts: await postList(env, 50) }, 200, { 'Cache-Control': 'public, max-age=60' });
   if (url.pathname === '/api/settings' && request.method === 'GET') return json(await publicSettings(env), 200, { 'Cache-Control': 'public, max-age=300' });
