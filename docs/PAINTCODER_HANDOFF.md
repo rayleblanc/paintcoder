@@ -33,12 +33,14 @@ The sixth story chapter on both / and /es/ now explains the CUP/international-co
 
 ## QA and production status
 
-- Latest content commit: 19a05aa58ca190f829b8c04466d9cd03a9f79504.
-- Paintcoder QA run 49692604344 passed all steps: Worker/browser syntax, deterministic tests, Wrangler configuration, full D1 migrations, local Worker/Companion smoke test and build/dry-run.
-- Deploy wrapper run 49692678799 completed but skipped the actual Cloudflare deployment because GitHub Actions does not have the Cloudflare deployment credentials configured. A green wrapper is not proof of deployment.
-- Latest observed Cloudflare production deployment is 215a9458-e36a-46bf-b17f-1f6b7adc5772, Worker version 339ccbd7-0a6e-45c2-9007-d51dae251870 at 100% traffic, created at 2026-12-16 01:28:12 UTC. It predates the current content/documentation commits on main. The new story and the secondary long-term-goal section are committed, but **not yet verified live**.
-- Do not attempt a partial static-assets manifest or a deployment that could replace existing photos, illustrations, routes or assets. Use a supported full-assets deployment path.
-- Physical Android acceptance remains for the owner; remote checks cannot claim it.
+- Latest main commit: `8d4af2381f66ad477e28a5af957907bf0613ed28` (“Fix mobile contrast and responsive layout safeguards”).
+- QA run `49701498561` passed.
+- Cloudflare's live Worker API confirms deployment `865a4689-7b06-4709-8931-566c3717cd79`, Worker version `21082e76-5823-4ee4-8d50-6e71a3389c86` (#282), at 100% traffic, created 2026-12-16 02:26:57 UTC. It was created 46 seconds after the latest CSS commit and is the active production deployment.
+- The GitHub Actions deploy wrapper completed with its deploy step skipped because GitHub secrets were not configured. This was a limitation of that workflow only; it did not prevent the separate Wrangler/Cloudflare production deployment.
+- Live production confirms the latest CSS contrast and mobile safeguards, the proportional hero portrait rule, and the existing long-term-goal JS/JSON. The JSON still has `verifiedTotal: null`; no false zero or progress meter is shown.
+- Live English and Spanish help pages contain the long-term-goal copy and immediate/occasional-support explanation. The English/Spanish home, wall/updates and transparency routes were also fetched successfully; the bilingual access/Shopify story is present.
+- The CSS patch did not alter the existing photo focal-point declarations. Do not replace or regenerate approved real photographs or illustrations.
+- No further deployment is required for the current main commit. Physical Android acceptance remains for the owner; remote checks cannot claim that on-device step is complete.
 
 ## Protected work and boundaries
 
@@ -56,9 +58,9 @@ The sixth story chapter on both / and /es/ now explains the CUP/international-co
 
 ## Next actions
 
-1. Obtain a supported full-static-assets deployment path without exposing or adding GitHub secrets and without risking the existing assets/bindings.
-2. Verify Cloudflare's active Worker version/traffic and fetch the live English and Spanish story text before describing this content as published.
-3. Keep the physical Android acceptance outstanding until the owner checks it on the actual device.
+1. Owner performs final physical Android acceptance of the deployed mobile layout.
+2. Keep the long-term-goal total unpublished until the existing wallet history is reconciled and explicitly designated transfers are verified.
+3. For future releases, verify Cloudflare's active Worker version and fetch the affected live assets; do not treat a skipped GitHub Actions deploy step as proof that Cloudflare was not updated.
 
 ## Newly authorized direction — immediate support plus a discreet long-term goal
 
@@ -78,11 +80,13 @@ Remaining before release: reconcile the wallet history with the owner before sho
 The long-term goal's public progress is now driven by `data/long-term-goal.json` and rendered by `js/long-term-goal.js` on both help pages. Its initial `verifiedTotal` is null, so no false zero or percentage is shown. After the existing wallet history is reconciled, future updates require a confirmed BNB Smart Chain transaction plus the contributor's explicit private designation; update the aggregate and verification date only after checking the transfer.
 
 
-## Release status — 2026-12-16
+## Release status — 2026-12-16 (verified)
 
-- Current main commit: `b539c2e70978d04a0442384d48ee6a6b7bb365da` (includes the bilingual long-term-goal copy, voluntary recurring-support explanation, verified-progress renderer/data source and responsive styling).
-- QA run `49698511386`: passed, including Worker/browser syntax, Companion deterministic tests, Wrangler validation, isolated D1 migrations, local Worker smoke tests and Worker + Static Assets build.
-- Automatic deploy runs `49698549740`, `49698558966` and `49698563378`: workflow completed successfully, but the actual deploy step was skipped because the repository's `CLOUDFLARE_API_TOKEN` secret and `CLOUDFLARE_ACCOUNT_ID` variable are not configured. Therefore this commit is in `main`, QA-passed, but not confirmed in production.
-- Owner preference: do not ask for or introduce GitHub secrets/tokens. Do not attempt a partial Worker upload or replace the Static Assets manifest. The connected Cloudflare API session can inspect the deployed Worker, but a safe no-secret full-assets deployment path has not been established in this session. Keep the release marked ready/blocked rather than claiming deployment.
-- The latest known active Cloudflare deployment predates these content commits. Verify the full Worker + Static Assets deployment and fetch both public language routes before marking this batch released.
-- The long-term goal remains secondary and collapsed. `data/long-term-goal.json` starts with `verifiedTotal: null`; no amount or progress bar is shown until the wallet history is reconciled and explicit transaction-hash designations are verified.
+- Current main commit: `8d4af2381f66ad477e28a5af957907bf0613ed28`.
+- Latest QA run: `49701498561` — passed.
+- Active Cloudflare production deployment: `865a4689-7b06-4709-8931-566c3717cd79`; Worker version `21082e76-5823-4ee4-8d50-6e71a3389c86` (#282), 100% traffic, created 2026-12-16 02:26:57 UTC.
+- The active deployment followed the latest CSS commit by 46 seconds. Live fetches confirm the mobile contrast/responsive patch, long-term-goal renderer and JSON, bilingual help pages, home/story, wall/updates and transparency routes.
+- GitHub Actions' deploy step was skipped because its repository secrets were not configured. This does not describe the actual Cloudflare state: the separate Wrangler deployment is live and verified.
+- The earlier bilingual long-term-goal and recurring-support changes are also live. The shared USDT address attribution rules remain in place; `verifiedTotal` and `updatedAt` are null, so no unverified progress is shown.
+- No new deploy is needed for this release. Do not upload a partial manifest or alter the asset bundle unnecessarily.
+- Remaining owner task: physical Android acceptance. Wallet reconciliation remains a separate requirement before publishing any goal balance.
