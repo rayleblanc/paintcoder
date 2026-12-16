@@ -3,39 +3,6 @@ Allow: /
 Disallow: /admin/
 Disallow: /admin/api/
 
-# Search and user-requested retrieval crawlers are allowed where supported.
-# Training-only crawlers remain opted out; Google-Extended also controls Gemini non-Search grounding.
-User-agent: GPTBot
-Disallow: /
-
-User-agent: OAI-SearchBot
-Allow: /
-
-User-agent: ChatGPT-User
-Allow: /
-
-User-agent: ClaudeBot
-Disallow: /
-
-User-agent: Claude-SearchBot
-Allow: /
-
-User-agent: Claude-User
-Allow: /
-
-User-agent: PerplexityBot
-Allow: /
-
-User-agent: Perplexity-User
-Allow: /
-
-User-agent: Google-Extended
-Disallow: /
-
-User-agent: Applebot-Extended
-Disallow: /
-
-User-agent: CCBot
-Disallow: /
-
+# Public pages are available to search engines and AI assistants that fetch pages for user-requested answers.
+# No AI-specific crawler is blocked here. Repository access and write permissions are controlled separately by GitHub.
 Sitemap: https://paintcoder.raybg.workers.dev/sitemap.xml

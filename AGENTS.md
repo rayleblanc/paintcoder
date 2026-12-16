@@ -249,3 +249,12 @@ The source changes for AI discovery and documentation must pass the full existin
 Cloudflare Web Analytics still handles page views and performance reporting; its official FAQ says it does not support custom events or UTM query-string reporting. Paintcoder now has a first-party POST endpoint at /api/analytics/event. It records only an allowlisted event type, canonical page path, referrer hostname, Cloudflare country code and timestamp. Events cover help CTA clicks, contact clicks, payment-options section visits, wallet-copy clicks and successful contact-form submissions.
 
 Privacy and abuse controls: same-origin validation, strict event/path allowlists, a 1 KB request cap and HMAC-IP-based rate limiting using the existing rate-limit table. The event table does not store raw IP addresses, email addresses, cookies, user-agent strings or full referrer URLs. No user identity or donation amount is collected. Query D1 aggregates for reporting; do not expose raw event rows publicly. The production D1 table has been created; verify the endpoint after the matching Worker deployment before treating events as live.
+
+
+## AI assistant page access — 2026-12-16
+
+- The robots.txt policy now permits all crawlers by default, including AI search and user-requested page-fetch agents (Google/Gemini, Microsoft/Bing/Copilot, OpenAI, Anthropic/Claude, Perplexity and xAI/Grok where their agents follow robots.txt).
+- Only private/admin routes remain disallowed: /admin/ and /admin/api/.
+- AI access to public website content does not grant repository access or write permissions. GitHub authentication and explicit owner approval remain required for repository changes.
+- This removes the robots.txt opt-outs previously applied to GPTBot, ClaudeBot, Google-Extended, Applebot-Extended and CCBot. In particular, Google's Google-Extended directive covers Gemini grounding and training-related use, so allowing it may permit both uses under Google's published policy; this is broader than page viewing alone.
+- robots.txt is a voluntary crawler policy, not an access-control or firewall rule. If an assistant still cannot fetch the URL, diagnose HTTP status, Cloudflare security/bot challenges, TLS/redirect handling and the assistant's own fetch capability separately. Do not claim this change guarantees every AI product can open the page.
