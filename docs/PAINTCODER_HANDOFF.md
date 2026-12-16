@@ -4,7 +4,7 @@ Read [`AGENTS.md`](../AGENTS.md) first. It is the binding mission, audience, eth
 
 ## Release status
 
-PR #88 has been merged into main as `9d6578e4847164b01c1ec538f0e04fe8ae5a1d0c`. Paintcoder QA passed, including 70 tests, D1 migration application, local Worker/Companion smoke test and Wrangler dry-run. The production deployment workflow ran but skipped its deploy step because `CLOUDFLARE_API_TOKEN` (GitHub Actions secret) and `CLOUDFLARE_ACCOUNT_ID` (GitHub Actions repository variable) are not configured. Next action: owner adds those values under GitHub repository Settings → Secrets and variables → Actions, then reruns Deploy Paintcoder. Do not claim the live site has changed until the deployment and EN/ES production routes are verified.
+PR #88 is merged into main. Latest QA run `49687654497` passed, including 70 tests, D1 migration application, local Worker/Companion smoke test and Wrangler build/dry-run. Deploy Paintcoder run `49687751015` completed successfully for main commit `e7579b8703aeb591704a0cf84fa1533ac24d1bcd`. Live checks confirmed the English and Spanish home/help pages and `/updates` redirect to `/wall`. The transparency route is reachable. Remaining W6 item: one bounded rendered mobile viewport/accessibility pass; do not reopen completed work without a demonstrated defect.
 
 ## Active implementation status
 
