@@ -57,11 +57,12 @@ The primary language for international reach is English; Spanish must remain a c
 
 The goal is not maximum traffic at any cost. Seek the right people, contexts and conversations: people who understand the story, can make their own decision and may genuinely want to help. Measure useful replies, introductions, opportunities, practical offers and confirmed support—not likes alone.
 
-## 6. Human motivation and the Minpahima reference
+## 6. Human motivation — ethical framework
 
-Use the previously discussed human-motivation approach as an ethical creative framework: make the invitation emotionally understandable and positive; show how a voluntary action could have practical meaning; let people feel useful and free to choose. Do not turn psychology into manipulation.
+Use the human-motivation principles in docs/PAINTCODER_EXPERIENCE_PLAN.md: emotional clarity, empathy, values, purpose, satisfaction in helping, agency, reciprocity, belonging and the wish to make a tangible difference. Keep every invitation voluntary and truthful. Never exploit vulnerability, manufacture urgency, use guilt or promise a return. The term “minpahima” was a transcription error for “mi página”; it is not a concept, framework or project requirement. Do not use or reintroduce it.
 
-The exact term **“minpahima”** is not defined in the currently retrievable project notes. Do not invent its meaning or silently substitute another concept. If the owner supplies the intended spelling or source, add the precise definition and source here and to the experience plan. Until then, keep the documented motivation principles above as the operative guidance.
+The canonical experience plan now defines the reference audience, three need groups, real-photo organization, integrated solar-power system, bilingual website hierarchy, Bvelt boundary, help-page simplification, transparency states and bounded implementation sequence. Follow that plan for website work; do not invent a parallel strategy in another document.
+
 
 ## 7. Visual identity and media truth
 
