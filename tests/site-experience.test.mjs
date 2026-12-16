@@ -371,9 +371,9 @@ test('home, everyday needs and a possible business remain honest personal ambiti
   assert.match(en, /A small starter fund to try a business/i);
   assert.match(es, /Un pequeño fondo para probar un negocio/i);
   assert.doesNotMatch(en + es + llms + JSON.stringify(knowledge), /US\$7,000|7\.000–10\.000 USD|US\$20,000|20\.000 USD/);
-  assert.match(knowledge.answers.en.story, /personal aspirations/i);
-  assert.match(knowledge.answers.es.story, /aspiraciones personales/i);
-  assert.match(llms, /not an active fundraising target/i);
+  assert.match(knowledge.answers.en.story, /wants a better life/i);
+  assert.match(knowledge.answers.es.story, /quiere vivir mejor/i);
+  assert.match(llms, /not a fixed-cost campaign/i);
 });
 
 test('Paintcoder 2026 design system removes orange across legacy, Companion and new styles', () => {
