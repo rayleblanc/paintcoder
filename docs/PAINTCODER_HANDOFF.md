@@ -425,3 +425,17 @@ The new prospect research is in docs/PAINTCODER_PROSPECT_RESEARCH.md. It identif
 
 Latest content commit recorded at the time of this handoff: 668163de133e69783dfa61799f371dcf72e46902 (prospect research). QA/production verification remains pending until the latest workflow and Cloudflare deployment are checked.
 
+## Storytelling refinement — 2026-12-16
+
+The owner explicitly corrected the earlier over-removal of needs: practical needs must remain visible. The strategy is to tell them better, not hide them. Current English and Spanish homepages and Ways to Help pages now include electricity, a suitable laptop, internet, food, clothes, shoes, flexible money for daily expenses, a small electric motorbike, a modest home and a modest starter fund to test a business idea. The tone is more self-aware, cheeky and audacious, without selling hardship or promising outcomes.
+
+The longer-term needs group on both homepages now has three cards: electric transport, a modest home and a small business starter fund. The business remains exploratory, uncosted and without promised returns. No conditions, tasks, deadlines, repayments, equity, public performance, scheduled reports or control over the owner's decisions are offered in exchange.
+
+Latest story-copy commits:
+- English homepage: 7262c11bf39a2b68f82f6bbbf29957ea13dcdf39
+- Spanish homepage: 346ba081f9029d38488e67d4f3f2b248f2871272
+- English Ways to Help: 71f9d07226d4a1f32e923e3ecc1b3c43d20396a6
+- Spanish Ways to Help: 1a42dbfa713f48656ea4af8ad37669d25f918cef
+- Site tests: bfb8213fc22b9dc249e2f570a49eea5a613fdda9
+
+These commits require workflow/production verification; do not claim tests or deployment passed until checked.
