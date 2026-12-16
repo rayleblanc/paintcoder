@@ -349,3 +349,49 @@ The website and technical foundation are ready enough for an audience test. The 
 3. Use real photographs/video as documentary evidence. AI images must be labeled illustrative; do not present Paintcoder as an art/design brand, and do not turn Bvelt into a sales CTA.
 4. Judge tests by relevant replies, introductions, offers, external site visits and confirmed support—not impressions, likes, assumed country wealth or follower counts alone.
 5. Do not rebuild the site, add more features, buy a domain, run ads or publish another generic bulk batch. The next constraint is distribution quality and trust, not missing website functionality.
+
+
+## Final closeout record — gallery, QA, deployment and strategic handoff (2026-12-16)
+
+### Repository and release evidence
+
+- Main commit at closeout: `11cd39dccfa924faad640f72d2789a837f7f906c` (`Fix remaining gallery card count in QA`).
+- Paintcoder QA run `49924485539` completed with conclusion `success` after the six-photo gallery assertion was corrected.
+- Cloudflare Workers API confirms the latest deployment after that QA run: deployment `75ca74b4-1024-4a16-8a06-27a42a1939c3`, created 2026-12-16 22:47:48 UTC, serving Worker version `eaa9d257-531d-4c20-b97f-e68e60f375d2` at 100% traffic. This is independent production deployment evidence; the QA run itself is not deployment proof.
+
+### Gallery source — verified in repository
+
+The English homepage `index.html` now contains six real-photo gallery cards:
+
+1. `assets/photos/01-stone-floor.jpg`
+2. `assets/photos/02-interior-scaffold.jpg`
+3. `assets/photos/06-brigade-lunch.jpg` (replaces the roof-by-the-water gallery image)
+4. `assets/photos/07-family.jpg`
+5. `assets/photos/08-portrait-gallery.jpg`
+6. `assets/photos/05-phone.jpg`
+
+The hero/profile photograph `assets/photos/03-paint-shirt.jpg` remains unchanged and is not one of the six gallery cards. The three newly uploaded assets are present in the repository. The source has descriptive alt text and captions for the new photos. The Spanish homepage and public production rendering still require a fresh explicit verification; do not infer those from the English source or a green build.
+
+### Social distribution — completed and paused at the correct boundary
+
+- Five AI-generated illustrative photo posts were published on 2026-12-16: three to Facebook Page `Things I Think` and two to Instagram `paint_coder`. Captions included disclosure that images were illustrative.
+- No TikTok Reel or Pinterest Pin was published as part of that batch.
+- Do not repeat a bulk batch automatically. Resolve the Facebook Page identity mismatch and review Instagram positioning before scaling. Pinterest cleanup (including the legacy tutieasy.com link and unrelated pins) requires explicit owner approval. Do not edit profiles, old posts or old Pins without that approval.
+- Do not use Metricool. Do not spend more Leonardo credits until the available balance is verified or the owner explicitly approves another generation batch.
+
+### Canonical objective and strategy
+
+The concise active strategy is now documented in `docs/PAINTCODER_NORTH_STAR.md`. Read it together with `AGENTS.md` and `docs/PAINTCODER_EXPERIENCE_PLAN.md`. The project objective is to help Rainer improve real living and working conditions through honest storytelling and voluntary practical support, useful goods, opportunities, advice and introductions. Paintcoder is not a charity, software sales funnel, art/design brand or promise of a tech-business breakthrough. The North Star document records the audience, editorial tests, account constraints, support routes, ethical boundaries and next-step priorities.
+
+### Remaining acceptance/evidence items — not code blockers
+
+1. Owner-side Android visual and tap acceptance of the live bilingual site.
+2. Fresh verification that the six-photo gallery renders in both production languages and that all three new public image URLs return successfully.
+3. One genuine external visitor contact inquiry and verification of the owner reply path. Existing internal QA submissions are not leads.
+4. One genuine same-origin browser interaction to verify the first-party conversion event in production D1. Do not insert synthetic production events.
+5. Owner reconciliation of wallet history before publishing any running total or progress percentage. Current verified total remains null.
+6. Owner-controlled decisions about Facebook Page identity, Instagram profile positioning and whether to clean Pinterest profile/link/legacy pins. These are not authorization to change account settings or historical content.
+
+### Closeout decision
+
+The six-photo gallery source, repository QA and latest Cloudflare deployment are complete. Do not reopen implementation or add features without a specific defect or new evidence. The remaining items are real-world acceptance, verification or owner decisions; record them as such rather than presenting them as unfinished coding. Keep the website stable, focus on trust and distribution quality, and measure qualified conversations, useful introductions, practical offers, opportunities and confirmed support—not impressions or likes alone.
