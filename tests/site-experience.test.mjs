@@ -52,7 +52,7 @@ for (const page of pages) {
     assert.equal((html.match(/class="need-impact"><strong>/g) || []).length, 7);
     assert.equal((html.match(/class="need-group"/g) || []).length, 3);
     assert.equal((html.match(/class="need-card/g) || []).length, 7);
-    assert.match(html, /<details class="need-group" open>/);
+    assert.doesNotMatch(html, /<details class="need-group" open>/);
     const groups = [...html.matchAll(/<details class="need-group"(?: open)?>([\s\S]*?)<\/details>/g)];
     assert.equal(groups.length, 3);
     assert.equal((groups[0][1].match(/class="need-card/g) || []).length, 3);
@@ -77,13 +77,16 @@ for (const page of pages) {
   });
 }
 
-test('homepage payment guidance matches the only published crypto routes', () => {
+test('homepage keeps payment details secondary and help pages expose only the approved crypto routes', () => {
   const en = readFileSync('index.html', 'utf8');
   const es = readFileSync('es/index.html', 'utf8');
-  assert.match(en, /Bitcoin \(BTC\) on the Bitcoin network or USDT on BNB Smart Chain \(BEP-20\)/);
-  assert.match(es, /Bitcoin \(BTC\) por la red Bitcoin o USDT por BNB Smart Chain \(BEP-20\)/);
-  assert.doesNotMatch(en, /USDC/);
-  assert.doesNotMatch(es, /USDC/);
+  const enHelp = readFileSync('ways-to-help.html', 'utf8');
+  const esHelp = readFileSync('es/como-ayudar.html', 'utf8');
+  assert.doesNotMatch(en + es, /USDC|TRON|TRC20|Zelle|Cash App/);
+  assert.match(enHelp, /Bitcoin \(BTC\)/);
+  assert.match(enHelp, /USDT on BNB Smart Chain \(BEP-20\)/);
+  assert.match(esHelp, /Bitcoin \(BTC\)/);
+  assert.match(esHelp, /USDT.*BNB Smart Chain \(BEP-20\)/);
   assert.match(en, /href="\/ways-to-help#money-options"/);
   assert.match(es, /href="\/es\/como-ayudar#money-options"/);
 });
@@ -249,26 +252,14 @@ test('Companion offers a deterministic ways-to-participate path in both language
 });
 
 
-test('temporary holiday support note is bilingual and Worker removes it after the local expiry', () => {
+test('temporary holiday food appeal is absent from both public homepages', () => {
   const en = readFileSync('index.html', 'utf8');
   const es = readFileSync('es/index.html', 'utf8');
-  const worker = readFileSync('src/index.js', 'utf8');
   for (const html of [en, es]) {
-    assert.equal((html.match(/data-seasonal-campaign="holiday-2026"/g) || []).length, 1);
-    assert.match(html, /clothes|ropa/i);
-    assert.match(html, /shoes|zapatos/i);
-    assert.match(html, /Christmas Eve|Nochebuena/);
+    assert.doesNotMatch(html, /data-seasonal-campaign="holiday-2026"/);
+    assert.doesNotMatch(html, /fried egg|huevo frito|Christmas Eve|Nochebuena/i);
   }
-  assert.match(en, /roast pork, yuca and congrí/);
-  assert.match(en, /fried egg/);
-  assert.match(es, /cerdo asado, yuca y congrí/);
-  assert.match(es, /huevo frito/);
-  assert.match(worker, /SEASONAL_CAMPAIGN_EXPIRES_AT = Date\.parse\('2027-01-01T00:00:00-05:00'\)/);
-  assert.match(worker, /Date\.now\(\) >= SEASONAL_CAMPAIGN_EXPIRES_AT/);
-  assert.match(worker, /data-seasonal-campaign=/);
-  assert.ok(worker.includes("assetBody = assetBody.replace(/<section\\b"));
 });
-
 
 test('bilingual public pages accurately state that no computer is currently owned', () => {
   const en = readFileSync('index.html', 'utf8');
@@ -376,20 +367,17 @@ test('C6 and C10 private append-only records are tested and owner-only controls 
 });
 
 
-test('home and family goal is explicit, bilingual and not a house-funding campaign', () => {
+test('home and family remain personal aspirations, not a public funding target', () => {
   const en = readFileSync('index.html', 'utf8');
   const es = readFileSync('es/index.html', 'utf8');
   const llms = readFileSync('llms.txt', 'utf8');
   const knowledge = JSON.parse(readFileSync('data/companion-knowledge.json', 'utf8'));
-  assert.match(en, /36 and currently live with my mother/i);
-  assert.match(es, /Tengo 36 años y actualmente vivo con mi madre/i);
-  assert.match(en, /US\$7,000–\$10,000/);
-  assert.match(es, /7\.000–10\.000 USD/);
-  assert.match(en, /I don't expect one person to buy a house for me/i);
-  assert.match(es, /No espero que una sola persona me compre una casa/i);
-  assert.match(knowledge.answers.en.story, /does not expect one person to buy it/i);
-  assert.match(knowledge.answers.es.story, /No espera que una sola persona se la compre/i);
-  assert.match(llms, /not a fixed fundraising target/i);
+  assert.match(en, /a home where I can build a family/i);
+  assert.match(es, /una vivienda donde pueda formar una familia/i);
+  assert.doesNotMatch(en + es + llms + JSON.stringify(knowledge), /US\$7,000|7\.000–10\.000 USD|US\$20,000|20\.000 USD/);
+  assert.match(knowledge.answers.en.story, /personal aspirations/i);
+  assert.match(knowledge.answers.es.story, /aspiraciones personales/i);
+  assert.match(llms, /not an active fundraising target/i);
 });
 
 test('Paintcoder 2026 design system removes orange across legacy, Companion and new styles', () => {
@@ -427,7 +415,7 @@ test('homepage visuals keep Android truth and label future laptop equipment as i
     const laptopConcepts = imageTags.filter((image) => /laptop workspace|espacio de trabajo.*laptop/i.test(image));
     assert.equal(laptopConcepts.length, 2);
     assert.ok(laptopConcepts.every((image) => /illustrative|ilustrativa/i.test(image)));
-    assert.match(html, /Android phone|Móvil Android/);
+    assert.match(html, /Android phone|móvil Android/i);
   }
   assert.ok(css.includes('.need-visual'));
   assert.ok(css.includes('.story-chapter-visual'));
@@ -545,52 +533,48 @@ test('bilingual needs keep the mobile need simple and the solar energy system un
   assert.doesNotMatch(en + es, /<h3>Solar panel<\/h3>|<h3>Panel solar<\/h3>/);
 });
 
-test('housing story uses a local estimate rather than unrelated US and Canada market comparisons', () => {
+test('public housing story does not publish unverified price estimates or market comparisons', () => {
   const en = readFileSync('index.html', 'utf8');
   const es = readFileSync('es/index.html', 'utf8');
-  assert.match(en, /US\$7,000–\$10,000/);
-  assert.match(es, /7\.000–10\.000 USD/);
-  assert.doesNotMatch(en + es, /November 2026|noviembre de 2026|409,400|662,124|409\.400|662\.124/);
+  const llms = readFileSync('llms.txt', 'utf8');
+  assert.doesNotMatch(en + es + llms, /US\$7,000–\$10,000|7\.000–10\.000 USD|US\$20,000|20\.000 USD/);
+  assert.doesNotMatch(en + es + llms, /November 2026|noviembre de 2026|409,400|662,124|409\.400|662\.124/);
 });
 
-test('the small local business idea is framed as a long-term possibility, not an active fundraising target', () => {
+test('small local business remains an uncosted idea, not an active fundraising target', () => {
   const en = readFileSync('index.html', 'utf8');
   const es = readFileSync('es/index.html', 'utf8');
-  for (const html of [en, es]) {
-    assert.match(html, /US\$5,000/);
-    assert.match(html, /not a verified budget|no es un presupuesto verificado|no un presupuesto verificado/i);
-    assert.match(html, /transport|transporte/i);
-    assert.match(html, /working capital|capital de trabajo/i);
-  }
-  assert.doesNotMatch(en + es, /US\$5,000 goal|objetivo de US\$5,000|fundraising target of US\$5,000/i);
+  assert.match(en, /not an operating business, a verified budget or a request to finance a defined plan/i);
+  assert.match(es, /no un negocio en funcionamiento, un presupuesto verificado ni una petición para financiar un plan definido/i);
+  assert.doesNotMatch(en + es, /US\$5,000|5\.000 USD|working capital|capital de trabajo/i);
 });
 
-test('bilingual transparency pages show honest empty states before the ledger script loads', () => {
+test('bilingual support-note pages explain that entries are optional', () => {
   const en = readFileSync('log.html', 'utf8');
   const es = readFileSync('es/transparencia.html', 'utf8');
-  assert.match(en, /No verified support has been published yet/);
-  assert.match(en, /No verified expenses have been published yet/);
-  assert.match(es, /Todavía no hay apoyo recibido verificado publicado/);
-  assert.match(es, /Todavía no hay gastos verificados publicados/);
-  assert.doesNotMatch(en + es, /Loading verified entries|Cargando entradas verificadas/);
+  assert.match(en, /No optional support note has been published/);
+  assert.match(en, /No optional expense note has been published/);
+  assert.match(es, /Todavía no hay notas voluntarias de apoyo publicadas/);
+  assert.match(es, /Todavía no hay notas voluntarias de gastos publicadas/);
+  assert.match(en, /no fixed schedule/i);
+  assert.match(es, /no tienen un calendario fijo/i);
 });
 
-test('contact form confirmation does not promise an immediate reply', () => {
+test('contact form confirmation does not promise a reply', () => {
   const script = readFileSync('js/contact.js', 'utf8');
-  assert.match(script, /Te responderé personalmente en cuanto las condiciones lo permitan/);
-  assert.match(script, /I will reply personally as soon as conditions allow/);
+  assert.match(script, /may reply when conditions allow/i);
+  assert.match(script, /puedo responder cuando las condiciones lo permitan/i);
+  assert.doesNotMatch(script, /I will reply personally|Te responderé personalmente/i);
 });
 
-
-test('contact copy explains response delays caused by power and connectivity in both languages', () => {
+test('contact copy explains that a reply may be delayed or may not arrive', () => {
   const en = readFileSync('index.html', 'utf8');
   const es = readFileSync('es/index.html', 'utf8');
   assert.match(en, /Power cuts, intermittent internet and limited mobile data/);
-  assert.match(en, /reply as soon as conditions allow/);
+  assert.match(en, /I may reply when I can/);
   assert.match(es, /apagones, la conexión intermitente y los datos móviles limitados/);
-  assert.match(es, /Te responderé en cuanto las condiciones lo permitan/);
+  assert.match(es, /Puedo responder cuando me sea posible/);
 });
-
 
 test('all static public pages have unique IDs and every same-page anchor resolves', () => {
   for (const path of ['index.html', 'es/index.html', 'ways-to-help.html', 'es/como-ayudar.html', 'wall.html', 'es/novedades.html', 'log.html', 'es/transparencia.html']) {
