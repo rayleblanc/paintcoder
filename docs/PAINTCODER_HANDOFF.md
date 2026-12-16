@@ -147,3 +147,12 @@ Do not redesign the site or publish another generic batch just to create activit
 6. Evaluate actual conversations, useful offers, introductions, opportunities and confirmed help—not impressions alone.
 
 No fixed audience taxonomy, demographic targeting or further synthetic persona exercise is required. The assumptions remain testable. The 10,000 USDT goal remains secondary and unpublished as progress until wallet reconciliation is complete. This work supplements W0–W7 and does not reopen completed implementation phases.
+
+
+## Owner decision — primary markets and future brand collaborations
+
+Primary discovery focus: United States, Canada, United Kingdom and Australia, with English as the primary international language and Spanish maintained as a complete equivalent. Do not centre Cuban diaspora or Latino audiences; some may have existing family/friend commitments in Cuba. They remain welcome and may surprise us, but Paintcoder must not depend on them. People beginning in software may be inspired by Rainer's example, but are not assumed to be likely donors. Keep all other audiences open and let real responses update the strategy. Never shame visitors or tell them their problems are trivial; communicate the contrast in access and circumstances through verified facts and the owner's story.
+
+Future company/brand collaboration is a long-term possibility if genuine reach and trust develop. Relevant sectors could include technology, electricity/solar/power, food, clothing/footwear, connectivity, logistics and practical equipment. Potential support could be a useful product, loan, sample, service or delivery help, possibly alongside an honest review. No partnership or sponsorship currently exists by virtue of this plan. Never promise positive coverage or inflated reach; disclose gifted, loaned, discounted or sponsored items and preserve editorial independence. Confirm product suitability and lawful/practical delivery to Nueva Gerona before accepting.
+
+The current release work is documentation/strategy alignment. The website's latest production build and the QA/deploy automation status must be checked independently; a green GitHub deploy workflow can still mean the actual Cloudflare deploy step was skipped when repository credentials are absent. Do not describe a release as deployed unless Cloudflare confirms a new active version and live routes are checked.
