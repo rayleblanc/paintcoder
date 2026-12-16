@@ -220,3 +220,37 @@ Privacy and abuse controls: same-origin validation, strict event/path allowlists
 - Radar's older 2026-11-29 failures had two independent causes: the Python sidecar dependency install tried to compile `lxml` from source and lacked `libxml2`/`libxslt` development packages; the TypeScript suite also had one failing assertion, `Founder manual email remains selectable for an explicit owner decision` (test 103), while the surrounding tests passed. Subsequent PRs #94 and #95 were merged on 2026-12-06 and their Radar CI runs passed. Radar has no open PRs in the current check.
 - Notification pattern: each push/commit to an actively tested PR branch can generate another failed Actions email. Repeated rapid branch/PR iterations amplified the volume; the stale Paintcoder assertion explains a cluster but not every historic notification. Avoid repeated commits to `main` for documentation-only edits; batch coherent changes, validate the exact diff once, and let one QA/deploy chain finish before another change.
 - This investigation was read-only for Gmail. No notification settings, filters, labels, inbox messages, PR states, or old runs were changed. The only repository correction was the stale Paintcoder test assertion; latest QA and deployment passed.
+
+
+## Operational verification follow-up — 2026-12-16
+
+### AI-readable public pages
+- Latest crawler-policy QA run `49823803913` completed successfully for commit `dc5367e63b055d4b3c6f91536903cebe16bbd462`. All steps passed: Worker/browser syntax, deterministic tests, Wrangler validation, full D1 migrations, local Worker HTTP smoke test and static-assets build/dry-run.
+- Cloudflare's Worker deployment history shows Wrangler version `8daae6fe-116a-4e93-997b-874140f87d75` (#316) at 100% traffic, created 2026-12-16 14:55:49 UTC. The live public content was then fetched independently.
+- Live `/robots.txt` returns `User-agent: *`, `Allow: /`, and disallows only `/admin/` and `/admin/api/`. Live homepage extraction succeeds and returns the full public page. This proves access for the tested fetch service, not for every AI assistant. Keep repository permissions separate; no write access was granted.
+- The broad crawler policy is not view-only. In particular, allowing Google-Extended may permit Google-defined grounding and training-related uses. Do not narrow or broaden it again without a new owner decision and provider-specific evidence.
+
+### Contact form — verified test, not a real lead
+- Forminit form `Paintcoder Contact` is active, public and accepts submissions from any referrer domain. Its issue check returned zero errors/warnings over the last 30 days.
+- The only visible submission in the reviewed period was the owner's internal QA message (“Hola”), submitted 2026-12-14. It is explicitly annotated as a ChatGPT test and marked `cancelled`; it is not an external inquiry or qualified lead.
+- Forminit activity records a successful notification email for that submission. No reply to an external supporter was sent or verified. The submission contains a sender email field, so a direct reply is possible when a genuine inquiry arrives; protect that address and do not publish it.
+- Do not submit another synthetic inquiry just to inflate counts. A real-world end-to-end test should be performed only when useful and clearly labelled as a test.
+
+### First-party conversion analytics — implemented, not yet producing data
+- Production D1 table `pc_conversion_events` exists and the aggregate query completed successfully. It currently contains no recorded events.
+- A GET request to `/api/analytics/event` returns HTTP 405, as expected for the POST-only endpoint. This confirms route/method handling, not successful event insertion.
+- A valid POST was not simulated because the available browser automation is metered and the project remains zero-budget. Do not claim the POST path is end-to-end verified until a real same-origin interaction records an event.
+- Until then, do not use conversion-event counts to judge CTA performance. Cloudflare Web Analytics page views and Forminit submissions remain separate signals.
+
+### Public payment and transparency copy
+- Live English and Spanish Ways to Help pages were fetched. Both show the same BTC address labelled Bitcoin network/native BTC and the same USDT address labelled BNB Smart Chain (BEP-20), with explicit warnings not to send either asset over a different network.
+- Zelle, Cash App and remittance alternatives are described as private inquiry-only options, not active integrations. No transfer was initiated and neither wallet ownership nor balances were verified.
+- Live English and Spanish transparency pages both state that no verified support or expense has been published yet. This is an honest empty state, not a claim that funds are pending or that no off-site support exists.
+- The help page remains detailed and contains third-party logistics leads with caveats. Do not represent any seller or carrier as a Paintcoder partner, guarantee a route, or encourage purchase/shipping before confirming the exact item, destination, battery rules and total landed cost.
+
+### Remaining bounded work
+1. Obtain owner-side physical Android acceptance; remote extraction cannot verify rendered appearance, tap targets or keyboard behavior.
+2. Wait for a real same-origin page interaction to populate the first-party event table before using conversion metrics. Do not spend on metered browser automation.
+3. Treat future Forminit messages as potential inquiries only after reading their content and checking whether they are genuine; no outreach or reply should be sent without the owner's direction.
+4. Continue only differentiated, truthful, zero-cost distribution experiments on correctly identified authorized profiles. The Facebook connection still identifies as “Things I Think”, so do not publish Paintcoder-specific posts there until that identity mismatch is resolved. Keep profile name/bio edits pending explicit approval.
+5. Ask for the exact current Gemini/Perplexity/Copilot error only if the owner wants provider-specific troubleshooting; the site policy and independent fetch are already verified.
