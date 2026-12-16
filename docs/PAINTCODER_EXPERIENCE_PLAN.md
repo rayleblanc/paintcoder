@@ -506,3 +506,14 @@ The owner requested a final online review of comparable personal-support pages, 
 - [ ] Social profile identity decisions (owner-side approval).
 
 The final four owner-side checks are not reasons to invent evidence or make risky account changes. The metadata/content release can be deployed independently once automated QA passes.
+
+
+### Deployment status correction — 2026-12-16
+- The final content and documentation commits passed automated QA (run `49890900041`, all steps successful).
+- GitHub's Deploy Paintcoder workflow (run `49890918713`) did not publish them: the deploy job found both `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` missing and skipped the Wrangler deploy step. Its overall green status was misleading; do not treat it as a production release.
+- The deploy workflow has now been corrected to fail visibly when those credentials are missing and to avoid shell backtick substitution in its instructions.
+- The latest confirmed production Worker remains version #319 at 100% traffic. The final Ways to Help Open Graph/Twitter metadata changes are committed but await a successful full Wrangler deployment.
+- Required release action: add the `CLOUDFLARE_API_TOKEN` repository secret and `CLOUDFLARE_ACCOUNT_ID` repository variable in GitHub, then rerun Deploy Paintcoder. Never put the token in chat or source control.
+- Do not attempt a partial Cloudflare static-asset upload; it risks replacing the full asset manifest. Keep the full build-and-deploy pipeline.
+
+The evidence review and code changes are complete. Production release is **blocked only by missing deployment credentials**, not by QA.
