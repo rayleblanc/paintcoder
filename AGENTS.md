@@ -145,3 +145,8 @@ The existing public USDT address is shared by general personal support and any e
 Do not publish a zero balance or a progress percentage until the incoming wallet history has been reconciled and a verified baseline established. Publish only the aggregate of confirmed, explicitly designated contributions; update it after verification; protect supporter identity; never count pledges, unconfirmed transfers or ambiguous incoming funds. If the total cannot be reconciled, show that progress is not yet verified rather than inventing a number. General support and long-term-goal funds must be described separately. Do not claim the two are legally or technically segregated when they use the same wallet address.
 
 The page must preserve both truths at once: a small contribution can make a difference today, and people who prefer to participate in a larger shared goal can help build a longer-term possibility. No guilt, pressure, fake urgency, donor leaderboard, reward, investment return or guaranteed outcome.
+
+
+### Verified progress implementation
+
+The expandable long-term-goal section reads its public aggregate from `/data/long-term-goal.json` through `/js/long-term-goal.js`. The initial `verifiedTotal: null` intentionally displays “not yet published”; it is not zero. After reconciling wallet history and receiving explicit transaction-hash designations, update only `verifiedTotal` and `updatedAt` with the verified aggregate/date. Keep the target at 10000 unless the owner approves a change. Never add unconfirmed or ambiguous transfers. The script renders a progress bar only when the total is a verified number.
