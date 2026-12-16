@@ -11,14 +11,34 @@ Paintcoder is a personal story and a voluntary invitation to help Rainer live be
 - Rainer is 36, lives in Nueva Gerona, Isla de la Juventud, Cuba, paints houses and teaches himself software development, mainly from an Android phone. He currently owns no laptop or desktop computer.
 - In Cuba, salaries are received in CUP while many digital services and devices are priced in foreign currency. His personal family example is that his mother's monthly salary works out to approximately US$6 at the exchange rate he referenced. This is not a national average. US$25 would represent more than four months of that entire salary before any living expenses. Do not imply that saving is a simple or painless choice.
 - The gap does not end when someone saves money: international cards, supported payment methods, platform eligibility, billing, withdrawals and delivery can still be inaccessible or unreliable. A VPN does not change provider eligibility or make an unsafe payment arrangement compliant.
-- During the pandemic, Rainer used his savings with a friend's Walmart debit card from the United States; he loaded the savings onto the card and gave the equivalent cash in Cuba to the friend's father. With a VPN he created a Shopify store, installed plugins and topped up his phone for internet. After the signal and VPN connection failed, Shopify blocked the account as he experienced it; he lost money spent on subscriptions and domain names. Do not add unconfirmed causes or portray this as a recommended workaround.
+- During the pandemic, Rainer used his savings with a friend's Walmart debit card from the United States; he loaded the savings onto the card and gave the equivalent cash in Cuba to the friend's father. With a VPN he created a Shopify store, installed plugins and topped up his phone for internet. After the signal and VPN connection failed, Shopify blocked the account; he lost money spent on subscriptions and domain names. Do not add unconfirmed causes or portray this as a recommended workaround.
 - Isla de la Juventud adds transport and last-mile delivery steps, costs and uncertainty; do not claim travel or delivery is impossible.
 - Bvelt has no paying customers. Its initial domain/Stripe setup depended on help from a cousin; the Stripe account is not Rainer's and he cannot access its dashboard or independently verify its payment records. Do not present Bvelt as a proven business or a guaranteed route out.
 - The central request: a chance to build a more independent life through his own work, with some stability and alternatives if an attempt does not work out. He is not asking someone to build his software or guarantee success.
 
 ## Story implementation in this pass
 
-The sixth story chapter on both / and /es/ now explains the CUP/international-cost gap, the personal salary example, why savings alone do not solve card/platform access, the pandemic Shopify experience and the owner's actual request. The existing chapter structure and approved Leonardo illustration are preserved. No photos, equipment illustrations, needs, payment routes or site layout were removed or replaced.
+The sixth story chapter on both / and /es/ now explains the CUP/international-cost gap, the personal salary example, why savings alone do not solve card/platform access, the pandemic Shopify experience and the owner's actual request. A short preview under the story introduction surfaces the access barrier before the visitor opens the sixth chapter. English and Spanish hero metadata no longer foregrounds the exploratory small-business idea. The existing chapter structure and approved Leonardo illustration are preserved. No photos, equipment illustrations, needs, payment routes or site layout were removed or replaced.
+
+## Requested perspective review — completed
+
+**Lens:** a financially stable, high-income software developer at Google, with savings and reliable access to international banking and digital services. This is a heuristic design review, not real-user research or a donor prediction.
+
+- The visitor understands that this is a personal story about work, unequal digital/economic access and a voluntary request for a chance to build a more independent life—not a Bvelt pitch.
+- Trust is supported by authentic work photos, the specific Shopify account, the salary comparison clearly labeled as one family example, the explicit absence of Bvelt paying customers, no invented financial totals, and honest empty transparency states.
+- The access barrier was initially too deep in a collapsed chapter. The bilingual preview and link were added to make the context easier to discover.
+- The visitor has clear routes to ask a question, offer an item or expertise, share the page, or ask about a verified payment route. The instruction to contact Rainer before buying or shipping is appropriate while logistics remain uncertain.
+- The lack of a single funding total and private confirmation for some payment routes are intentional honesty trade-offs, not reasons to invent a budget or claim an unverified route.
+- No broad redesign is recommended. Do not run another persona simulation unless the owner asks.
+
+## QA and production status
+
+- Latest content commit: 19a05aa58ca190f829b8c04466d9cd03a9f79504.
+- Paintcoder QA run 49692604344 passed all steps: Worker/browser syntax, deterministic tests, Wrangler configuration, full D1 migrations, local Worker/Companion smoke test and build/dry-run.
+- Deploy wrapper run 49692678799 completed but skipped the actual Cloudflare deployment because GitHub Actions does not have the Cloudflare deployment credentials configured. A green wrapper is not proof of deployment.
+- Latest observed Cloudflare production deployment remains 6f65a6ae-f461-4498-8eea-e7c17f49cb69, Worker version 6933638e-4f11-4e3c-94b7-28ac953a2a1f (#269) at 100% traffic, created before the new story commit. The new story is committed and QA-tested, but **not yet verified live**.
+- Do not attempt a partial static-assets manifest or a deployment that could replace existing photos, illustrations, routes or assets. Use a supported full-assets deployment path.
+- Physical Android acceptance remains for the owner; remote checks cannot claim it.
 
 ## Protected work and boundaries
 
@@ -34,16 +54,8 @@ The sixth story chapter on both / and /es/ now explains the CUP/international-co
 - [docs/PAINTCODER_EXPERIENCE_PLAN.md](PAINTCODER_EXPERIENCE_PLAN.md): experience, audience, motivation and implementation plan.
 - [docs/PAINTCODER_COMPANION_SPEC.md](PAINTCODER_COMPANION_SPEC.md): Companion behavior and implementation.
 
-## Next action and verification
+## Next actions
 
-1. Complete the authorized review from the perspective of a financially stable, high-income software developer at Google. Treat it as a heuristic comprehension/trust review, not real-user research or evidence of willingness to donate.
-2. Fix only concrete, material comprehension or trust issues found in that review. Do not redesign the site or reopen completed work without evidence.
-3. Run the repository QA workflow and inspect the actual job steps/results. A green deploy wrapper is not proof that Cloudflare deployed the change.
-4. Verify Cloudflare's active Worker version/traffic and fetch the live English and Spanish chapter text before calling the release complete.
-5. Keep the physical Android acceptance outstanding until the owner checks it on the actual device.
-
-## Repository and production
-
-- Repository: rayleblanc/paintcoder, default branch main.
-- Public site: https://paintcoder.raybg.workers.dev/ and https://paintcoder.raybg.workers.dev/es/.
-- Work directly on main as the owner explicitly requested; do not introduce token/secret setup or a new PR workflow for this content-only pass. Verify the real production deployment independently.
+1. Obtain a supported full-static-assets deployment path without exposing or adding GitHub secrets and without risking the existing assets/bindings.
+2. Verify Cloudflare's active Worker version/traffic and fetch the live English and Spanish story text before describing this content as published.
+3. Keep the physical Android acceptance outstanding until the owner checks it on the actual device.
