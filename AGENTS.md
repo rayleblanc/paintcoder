@@ -259,3 +259,8 @@ Privacy and abuse controls: same-origin validation, strict event/path allowlists
 ## Current production deployment clarification — 2026-12-16
 
 Cloudflare independently reports Paintcoder deployment `d43521bf-d4d8-4018-863d-694fed131e86`, version `015c6e4a-b6a8-4095-ab44-9435c4b66ef3` (#324), at 100% traffic. It was created 2026-12-16 20:15:15 UTC, about 12 seconds after main commit `feb56fe18377258f70f52ecca2c6f54ebc02aa2a`; QA run `49894497678` passed all 13 steps. This confirms that the existing main-to-Cloudflare automatic deployment path works. Cloudflare's version metadata does not include a source Git SHA. The old GitHub deploy wrapper was removed because it was redundant and produced a misleading credential failure; do not request or add deployment tokens as a prerequisite.
+
+
+## Active strategic reference
+
+For the concise current objective, audience, message, support routes, distribution strategy, channel constraints and completion discipline, read `docs/PAINTCODER_NORTH_STAR.md`. This document supplements the detailed rules above; it does not override the ethical, privacy, factual or technical constraints in this file. The website experience specification remains `docs/PAINTCODER_EXPERIENCE_PLAN.md`.
