@@ -602,7 +602,8 @@ test('all static public pages have unique IDs and every same-page anchor resolve
 test('AI discovery guidance is available while crawler privacy choices remain explicit', () => {
   const llms = readFileSync('llms.txt', 'utf8');
   const robots = readFileSync('robots.txt', 'utf8');
-  assert.match(llms, /United States, Canada, the United Kingdom and Australia/);
+  assert.match(llms, /United States, Canada, the United Kingdom, Australia and Europe broadly/);
+  assert.match(llms, /Asian countries and all other regions remain welcome/);
   assert.match(llms, /not a registered charity/);
   assert.match(llms, /Ways to help/);
   assert.match(llms, /Transparency/);
