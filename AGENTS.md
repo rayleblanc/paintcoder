@@ -228,7 +228,7 @@ A root llms.txt now provides a concise explanation and canonical links for compa
 
 ### Release and QA discipline
 
-The source changes for AI discovery and documentation must pass the full existing QA workflow. The GitHub deploy workflow currently reports success even when its actual Wrangler deploy step is skipped because CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID are not configured as repository credentials. A green wrapper is not production deployment proof. The active Cloudflare deployment must be checked independently after any deployment, followed by live route checks. Physical Android acceptance remains a separate owner-side check.
+The source changes for AI discovery and documentation must pass the full existing QA workflow. The redundant GitHub `Deploy Paintcoder` workflow was removed after its credential gate failed while Cloudflare independently recorded production Worker version #323 at 100% traffic. Do not ask the owner for `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`, repository secrets or account variables, and do not reintroduce a second credential-gated deploy path. Changes merged to `main` use the existing main-to-Cloudflare production path; verify the active Worker version and deployment timestamp through Cloudflare after each release. Physical Android acceptance remains a separate owner-side check.
 
 
 ## Latest AI-discovery release — 2026-12-16
@@ -254,3 +254,8 @@ Privacy and abuse controls: same-origin validation, strict event/path allowlists
 - This is a voluntary crawler policy, not a firewall or guarantee that every AI product can fetch the site. Provider-specific errors may still arise from Cloudflare security, caching, redirects, TLS, network policy or the assistant's own fetch capability.
 - Public page access does not grant repository access or write permission. GitHub authentication and explicit owner approval remain required for repository changes.
 - The broad default policy also permits crawlers that may use content under their providers' own search, grounding or training policies. Do not describe this as view-only access.
+
+
+## Current production deployment clarification — 2026-12-16
+
+Cloudflare independently reports Paintcoder deployment `88556694-26dd-429f-bd1f-efb680e2d9f4`, version `35caa56e-bc8e-4bc9-b1e9-aa65b138ab95` (#323), at 100% traffic. It was created 2026-12-16 20:00:53 UTC, shortly after main commit `278d18d3488c4420cec0b0d738f9db7e4a71954e`. Cloudflare's version metadata does not include a source Git SHA. The old GitHub deploy wrapper was removed because it was redundant and produced a misleading credential failure; do not request or add deployment tokens as a prerequisite.
