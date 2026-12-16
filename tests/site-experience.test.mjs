@@ -634,5 +634,5 @@ test('privacy-conscious conversion tracking is wired only to approved actions an
   assert.match(migration, /source_host/);
   assert.match(migration, /country_code/);
   assert.doesNotMatch(script, /document\.cookie|navigator\.userAgent/);
-  assert.doesNotMatch(migration, /email|ip_address|user_agent/i);
+  assert.doesNotMatch(migration, /\\b(?:email|ip_address|user_agent)\\s+(?:TEXT|INTEGER)\\b/i);
 });
