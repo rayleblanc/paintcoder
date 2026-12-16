@@ -49,20 +49,23 @@ Do not make the house, US$5,000, motorina or electricity bill compete as if each
 
 Bvelt is a separate software product Rainer built under difficult conditions. It is launched and currently has no paying customers. It may be mentioned briefly as evidence of what he has been trying to build and learn. Do not make it the central story, sell subscriptions on Paintcoder, recruit customers as the main CTA, describe it as a proven business, or imply that support is an investment in Bvelt. Do not promise it will work. Keep Bvelt's product and customer records separate from Paintcoder support and visitor records.
 
-## 5. Audience and discovery
+## 5. Audience, markets and discovery
 
-Do not assume that one demographic, profession, nationality or community is the natural or exclusive audience for Paintcoder. The audience is not yet validated. Treat ideas about who may understand the story, who can practically help, who may be inspired by it, and who may share it as separate hypotheses—not as interchangeable evidence.
+Paintcoder's primary international discovery markets are the **United States, Canada, the United Kingdom and Australia**. The public story should be written primarily for English-speaking visitors in these markets, with a complete, natural Spanish version retained. This is a channel and language priority, not a claim that everyone in those countries is affluent, generous or able to help.
 
-- People connected with Cuba may understand practical realities such as sending money, buying items, transport and delivery to Isla de la Juventud with less explanation. This makes those contexts worth testing, but they must not become the exclusive identity or the only distribution route. Never assume that being Cuban means someone has the means or desire to help.
-- People who are beginning to learn software or build projects may find Rainer's experience motivating. His story can show what he has managed to build with limited resources and encourage them to keep going. However, inspiration does not make them a likely source of financial or practical help; do not design the strategy around expecting them to contribute.
-- Established professionals, people outside those contexts and unexpected audiences must not be ruled out in advance. Do not infer their willingness from income, status, nationality, age or occupation.
-- Keep Paintcoder's public identity broader than any single audience or channel. The story remains about Rainer, his work, his real needs and his effort to build a more independent life.
-- Test channels and messages in small, ethical, zero-cost experiments. Judge them by qualified conversations, useful introductions, practical offers, opportunities and confirmed support—not by impressions, likes or assumptions about who ought to respond.
-- Do not target individuals based on inferred wealth, age, health, loneliness, grief, nationality stereotypes or other sensitive traits. Do not scrape private contacts, spam groups, send unsolicited DMs or assume group membership means a person wants to donate. Respect each community's self-promotion and fundraising rules.
+The intended connection is with people who may have had reliable access to electricity, internet, education, payment services, equipment and consumer choices for most of their lives, and who may understand the contrast when they see Rainer's actual circumstances. Never tell visitors that their problems are trivial, call their lives easy, shame them for having comfort, or compare suffering competitively. Let concrete facts and the story create perspective; do not judge the visitor.
 
-English is the primary international discovery language. Spanish must remain a complete, natural equivalent.
+- Do not make Cuban diaspora or Latino audiences the centre of the strategy. They may already have relatives, friends or other commitments in Cuba and may not be able or willing to help. Some may surprise us, and relevant communities can still be approached respectfully, but Paintcoder must not depend on them or assume shared identity creates an obligation.
+- People beginning in software development may find Rainer's story motivating. Treat them primarily as an inspiration/learning audience, not a dependable source of financial or material support. Do not imply that their own frustrations are invalid.
+- Do not exclude people outside the four primary markets. Unexpected supporters, creators, professionals, communities and companies may discover the story organically.
+- Keep the story universal and personal: a house painter in Cuba who also builds software from Android and is trying to improve his life and working conditions. Do not make nationality or presumed wealth the identity of the project.
+- Measure actual qualified conversations, useful introductions, opportunities, practical offers and confirmed support. Impressions, likes, geography and assumed purchasing power are not proof of willingness to help.
+- Do not target individuals by inferred wealth or vulnerabilities. No mass DMs, scraped private contacts, spam or rule-breaking group posts.
 
-The goal is not maximum traffic at any cost. Seek people and contexts where the story is understood and the invitation can be considered freely. Be willing to discover that the actual audience differs from current expectations.
+**Secondary opportunity — companies and brands:** if the story develops genuine reach and trust, technology, power/energy, food, clothing, footwear, connectivity and practical-equipment companies may become relevant collaboration prospects. Possible forms include a useful product contribution, equipment loan, sample, service, shipping support or an honest editorial review. This is a long-term possibility, not a current partnership, sponsorship claim or guaranteed source of goods. Never imply an endorsement or partnership before it exists. Any received, loaned, discounted or sponsored product must be disclosed clearly; opinions must remain independent and honest, including the possibility of a negative or mixed review. Do not promise positive coverage, reach, sales or a fixed number of posts in exchange for a product.
+
+English is the primary international discovery language. Spanish remains a complete, natural equivalent.
+
 ## 6. Human motivation — ethical framework
 
 Use the human-motivation principles in docs/PAINTCODER_EXPERIENCE_PLAN.md: emotional clarity, empathy, values, purpose, satisfaction in helping, agency, reciprocity, belonging and the wish to make a tangible difference. Keep every invitation voluntary and truthful. Never exploit vulnerability, manufacture urgency, use guilt or promise a return. 
