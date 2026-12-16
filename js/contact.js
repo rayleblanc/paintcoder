@@ -54,6 +54,7 @@
       box.textContent=isSpanish?'Mensaje enviado. Gracias por escribirme. Te responderé personalmente en cuanto las condiciones lo permitan.':'Message sent. Thanks for writing. I will reply personally as soon as conditions allow.';
       box.className='card success';
       box.hidden=false;
+      if(typeof window.paintcoderTrack==='function')window.paintcoderTrack('contact_form_success');
       form.reset();
     }catch(error){
       console.error('Forminit submission:',error);
