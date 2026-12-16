@@ -36,7 +36,7 @@ The sixth story chapter on both / and /es/ now explains the CUP/international-co
 - Latest content commit: 19a05aa58ca190f829b8c04466d9cd03a9f79504.
 - Paintcoder QA run 49692604344 passed all steps: Worker/browser syntax, deterministic tests, Wrangler configuration, full D1 migrations, local Worker/Companion smoke test and build/dry-run.
 - Deploy wrapper run 49692678799 completed but skipped the actual Cloudflare deployment because GitHub Actions does not have the Cloudflare deployment credentials configured. A green wrapper is not proof of deployment.
-- Latest observed Cloudflare production deployment remains 6f65a6ae-f461-4498-8eea-e7c17f49cb69, Worker version 6933638e-4f11-4e3c-94b7-28ac953a2a1f (#269) at 100% traffic, created before the new story commit. The new story is committed and QA-tested, but **not yet verified live**.
+- Latest observed Cloudflare production deployment is 215a9458-e36a-46bf-b17f-1f6b7adc5772, Worker version 339ccbd7-0a6e-45c2-9007-d51dae251870 at 100% traffic, created at 2026-12-16 01:28:12 UTC. It predates the current content/documentation commits on main. The new story and the secondary long-term-goal section are committed, but **not yet verified live**.
 - Do not attempt a partial static-assets manifest or a deployment that could replace existing photos, illustrations, routes or assets. Use a supported full-assets deployment path.
 - Physical Android acceptance remains for the owner; remote checks cannot claim it.
 
