@@ -132,3 +132,10 @@ Do not treat impressions, likes, follower counts, country demographics or assume
 - Five illustrative social posts were published to Facebook and Instagram on 2026-12-16. No Pinterest Pin or TikTok Reel was part of that batch.
 - Remaining real-world evidence: owner-side Android visual/tap acceptance; a genuine external contact inquiry and reply-path check; a real browser conversion event; wallet-history reconciliation before publishing any balance; and owner-controlled social profile identity decisions.
 - These are explicit acceptance/evidence items, not permission to fabricate test events, change account profiles, edit old posts, publish more content or expose private data.
+
+
+## Owner-confirmed strategic correction — 2026-12-16
+
+The core acquisition strategy is direct outreach to individual people, not Cuba-focused NGOs, charities, grant programmes or institutional aid platforms. Cuba is context, not an audience filter, excuse or claim to represent a population. The target includes wealthy individuals, public figures, entrepreneurs, retired people in the US/Australia/UK/Europe and elsewhere, and ordinary people who may have the means and inclination to help. The ambition includes very high-net-worth people, but outreach must use public professional channels and respect privacy.
+
+The invitation is intentionally audacious and unconditional: Rainer wants to live better and gives people the freedom to respond if the story resonates. Contributors cannot impose challenges, tasks, conditions, deadlines, milestones, public performances, promised purchases, results, rewards, repayment or control over his choices. Updates are voluntary. This is not a charity, investment, grant application or poverty competition. Full strategy: [PAINTCODER_DIRECT_OUTREACH_STRATEGY.md](PAINTCODER_DIRECT_OUTREACH_STRATEGY.md).
