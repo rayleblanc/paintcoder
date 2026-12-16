@@ -597,3 +597,21 @@ test('all static public pages have unique IDs and every same-page anchor resolve
     for (const anchor of anchors) assert.ok(allIds.includes(anchor), path + ' has a broken #' + anchor + ' link');
   }
 });
+
+
+test('AI discovery guidance is available while crawler privacy choices remain explicit', () => {
+  const llms = readFileSync('llms.txt', 'utf8');
+  const robots = readFileSync('robots.txt', 'utf8');
+  assert.match(llms, /United States, Canada, the United Kingdom and Australia/);
+  assert.match(llms, /not a registered charity/);
+  assert.match(llms, /Ways to help/);
+  assert.match(llms, /Transparency/);
+  assert.match(robots, /User-agent: OAI-SearchBot\s+Allow: \//);
+  assert.match(robots, /User-agent: ChatGPT-User\s+Allow: \//);
+  assert.match(robots, /User-agent: Claude-SearchBot\s+Allow: \//);
+  assert.match(robots, /User-agent: Claude-User\s+Allow: \//);
+  assert.match(robots, /User-agent: PerplexityBot\s+Allow: \//);
+  assert.match(robots, /User-agent: GPTBot\s+Disallow: \//);
+  assert.match(robots, /User-agent: ClaudeBot\s+Disallow: \//);
+  assert.match(robots, /User-agent: Google-Extended\s+Disallow: \//);
+});

@@ -205,3 +205,31 @@ Do not turn the latest audience discussion into a fixed persona list, a demograp
 - Use evidence to update channel priorities. A channel can be useful for inspiration, sharing, logistics, practical help or financial support; it does not need to deliver every kind of outcome to be valuable.
 
 This clarification supplements the completed W0–W7 implementation pass. It does not reopen completed design phases or authorize profile-name, biography, payment-route or public-identity changes without the owner's explicit approval.
+
+
+## 15. AI access, link retrieval and current operational checks — 2026-12-16
+
+### AI link-access diagnosis
+
+The public homepage and Spanish homepage are readable by an external web-reading service, and the production Worker code contains no user-agent-specific denial, challenge or bot-blocking branch. The homepage has no noindex directive. The general robots.txt group allows the site.
+
+The crawler policy is intentionally selective:
+- OAI-SearchBot and ChatGPT-User are allowed.
+- Claude-SearchBot and Claude-User are allowed.
+- PerplexityBot and Perplexity-User are allowed.
+- GPTBot and ClaudeBot are disallowed because they are training crawlers, not the user-directed fetch agents.
+- Google-Extended is disallowed. Google's official documentation says this also prevents non-Search grounding in Gemini Apps and Vertex AI, not merely model training. This may explain a Gemini grounding/access failure. Enabling it permits both training-related use and non-Search grounding; do not change this choice without the owner's informed approval.
+
+A web-reader extraction returned an indexed snapshot marked as crawled two days before this check. Treat it as stale evidence, not a fresh HTTP status or proof of current production HTML. A reader can successfully extract a cached page while another AI's browsing provider may fail due to its own fetcher, cache, robots interpretation or network policy. The exact three AI products and their exact error messages are needed to isolate provider-specific failures. Do not claim the website is universally accessible or universally blocked.
+
+A root llms.txt now provides a concise explanation and canonical links for compatible AI readers. This improves discoverability where supported; it does not override robots policy or guarantee that any AI will fetch the page.
+
+### Contact and payment checks
+
+- Forminit form Paintcoder Contact (ujh1gi1e8xa) is active, public and uses the expected endpoint. No allowed-domain restriction is configured.
+- Forminit's last-30-day health check returned no issues. Its activity log contains one successful submission notification email on 2026-12-14. The submission preview was a short Hola question with a ChatGPT referrer. This demonstrates that the form-to-notification path has worked at least once; it is not evidence of an external supporter lead or of a reply being sent.
+- Published wallet instructions in source specify BTC on Bitcoin and USDT on BNB Smart Chain (BEP-20) only. No transfer was initiated; address ownership, incoming balance and a live receiving test were not independently verified. Zelle, Cash App and remittance arrangements are inquiry-only and must be confirmed privately; do not describe them as configured checkout methods.
+
+### Release and QA discipline
+
+The source changes for AI discovery and documentation must pass the full existing QA workflow. The GitHub deploy workflow currently reports success even when its actual Wrangler deploy step is skipped because CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID are not configured as repository credentials. A green wrapper is not production deployment proof. The active Cloudflare deployment must be checked independently after any deployment, followed by live route checks. Physical Android acceptance remains a separate owner-side check.

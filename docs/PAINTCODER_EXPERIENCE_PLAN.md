@@ -447,3 +447,16 @@ The next work is not another redesign or another large generic posting batch. Co
 **Completion standard:** the page communicates a clear ask; contact and payment instructions have been tested; meaningful actions can be measured; profile identity is coherent where approved; and at least one real-world distribution experiment has been evaluated using actual responses rather than assumed audience behavior.
 
 This stage does not reopen W0–W7 or require a broad redesign. Keep the 10,000 USDT goal secondary and unverified until the wallet history is reconciled. Keep all work within the zero-cost/no-card constraint.
+
+
+## 16. AI accessibility and conversion readiness — 2026-12-16
+
+The homepage and Spanish homepage were extractable by an external web-reading service. The Worker does not branch on user-agent or block bots, and the homepage has no noindex. The robots.txt policy allows OAI-SearchBot/ChatGPT-User, Claude-SearchBot/Claude-User and PerplexityBot/Perplexity-User. It intentionally blocks GPTBot and ClaudeBot (training crawlers) and Google-Extended. Google's official guidance confirms Google-Extended disallow also excludes pages from non-Search grounding in Gemini Apps and Vertex AI. Do not enable it without understanding that this permits both Gemini grounding and training-related use. Exact AI product names and error messages are required before making provider-specific claims. A web-reader result was an indexed snapshot two days old, not a fresh production HTTP check.
+
+A root llms.txt has been added with canonical EN/ES routes, a factual project summary, the approved primary markets, help options, accountability boundaries and payment-network warnings. It is an optional discovery aid, not a universal crawler standard and not a bypass for robots rules.
+
+Forminit's live status check: Paintcoder Contact is active/public, no domain restriction, zero issues in the last 30 days. One successful submission notification was recorded on 2026-12-14 (short Hola inquiry with ChatGPT referrer). This confirms that one notification path worked, not that a real supporter lead arrived or that a reply was sent.
+
+Payment instructions were checked in repository source: BTC uses Bitcoin; USDT uses BNB Smart Chain (BEP-20) only. No transfer or ownership verification was performed. Zelle, Cash App and remittance are private inquiry options, not configured payment buttons.
+
+The next stage is narrowed: preserve current audience focus (US, Canada, UK, Australia), finish AI discoverability checks, measure meaningful conversions, review the social profile mismatch only with explicit owner approval, and run controlled distribution experiments. Do not redesign the site or create another generic batch. The 10,000 USDT goal remains secondary and unpublished until reconciliation.

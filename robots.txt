@@ -3,7 +3,8 @@ Allow: /
 Disallow: /admin/
 Disallow: /admin/api/
 
-# AI search and answer crawlers are explicitly welcome
+# Search and user-requested retrieval crawlers are allowed where supported.
+# Training-only crawlers remain opted out; Google-Extended also controls Gemini non-Search grounding.
 User-agent: GPTBot
 Disallow: /
 
