@@ -289,12 +289,12 @@ test('bilingual public pages accurately state that no computer is currently owne
   assert.match(llms, /does not currently own a laptop or desktop computer/);
 });
 
-test('bilingual story chapters are scannable, illustrated and preserve the five real documentary photos', () => {
+test('bilingual story chapters are scannable, illustrated and preserve the real documentary photo gallery', () => {
   const en = readFileSync('index.html', 'utf8');
   const es = readFileSync('es/index.html', 'utf8');
   const css = readFileSync('design-2026.css', 'utf8');
   for (const [html, prefix] of [[en, 'story'], [es, 'historia']]) {
-    assert.equal(html.split('class="life-card').length - 1, 4);
+    assert.equal(html.split('class="life-card').length - 1, 6);
     assert.equal(html.split('class="story-chapter story-chapter-fold').length - 1, 6);
     assert.equal((html.match(/class="story-chapter-visual(?:\s[^"]*)?"/g) || []).length, 6);
     assert.ok(html.includes('<details class="story-chapter story-chapter-fold" id="' + prefix + '-chapter-1" open>'));
@@ -307,7 +307,7 @@ test('bilingual story chapters are scannable, illustrated and preserve the five 
     const hero = html.slice(hs, he);
     assert.ok(hero.includes('/assets/photos/03-paint-shirt.jpg'));
     assert.match(hero, /Portrait of Rainer alone|Retrato de Rainer solo/i);
-    for (const photo of ['01-stone-floor.jpg','02-interior-scaffold.jpg','03-paint-shirt.jpg','04-roof-by-the-water.jpg','05-phone.jpg']) {
+    for (const photo of ['01-stone-floor.jpg','02-interior-scaffold.jpg','05-phone.jpg','06-brigade-lunch.jpg','07-family.jpg','08-portrait-gallery.jpg']) {
       assert.ok(html.includes('/assets/photos/' + photo));
     }
   }
@@ -462,7 +462,7 @@ test('the owner is introduced with a clear solo portrait and the long-term home 
     assert.match(html, /Portrait of Rainer alone|Retrato de Rainer solo/i);
     assert.ok(html.includes(phrase));
     assert.equal((html.match(/assets\/photos\/03-paint-shirt\.jpg/g) || []).length, 1);
-    assert.equal((html.match(/class="life-card/g) || []).length, 4);
+    assert.equal((html.match(/class="life-card/g) || []).length, 6);
   }
 });
 
