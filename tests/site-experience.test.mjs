@@ -52,7 +52,7 @@ for (const page of pages) {
     assert.equal((html.match(/class="need-impact"><strong>/g) || []).length, 6);
     assert.equal((html.match(/class="need-group"/g) || []).length, 3);
     assert.equal((html.match(/class="need-card/g) || []).length, 8);
-    const needNumbers = [...html.matchAll(/<span class="need-number">(\\d{2})<\\/span>/g)].map((match) => match[1]);
+    const needNumbers = [...html.matchAll(/<span class="need-number">(\d{2})<\/span>/g)].map((match) => match[1]);
     assert.deepEqual(needNumbers, Array.from({ length: 8 }, (_, index) => String(index + 1).padStart(2, "0")));
     assert.equal((html.match(/<details class="need-group" open>/g) || []).length, 3);
     const groups = [...html.matchAll(/<details class="need-group"(?: open)?>([\s\S]*?)<\/details>/g)];
