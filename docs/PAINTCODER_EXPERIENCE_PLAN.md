@@ -1,123 +1,235 @@
-# Paintcoder — experience, audience and motivation strategy
+# Paintcoder — canonical experience and website improvement plan
 
-> Read [`AGENTS.md`](../AGENTS.md) first. This file explains how the public experience should communicate the owner's personal story and invite voluntary support. It is not a Bvelt marketing plan or a startup growth funnel.
+> Read AGENTS.md first. This plan is the execution source for the public website's story, audience, emotional experience, content hierarchy and remaining improvements. It supersedes older website-redesign checklists and completed audit tasks that are no longer actionable. It does not authorize changes to the mission, personal facts, approved media or public financial claims.
 
-## 1. The real purpose
+## 1. Mission — the decision filter
 
-Paintcoder is a personal story and an honest invitation: Rainer is trying to live better, with dignity and greater stability, and welcomes help from people who can afford it and genuinely want to help.
+Paintcoder is Rainer's personal page. It tells his real story and gives people who can afford it and genuinely want to help a clear, voluntary way to do so. The aim is a better, more stable and dignified life—not selling Bvelt, pitching a startup, raising investment, presenting a guaranteed success story or asking visitors to rescue someone through pity.
 
-The page must not make visitors think they are being asked to invest in a startup, buy software, fund a guaranteed business, or rescue someone through a dramatic poverty narrative. Rainer is not promising to build the next Facebook or become the next Elon Musk. He is not claiming that a donation will produce a specific outcome.
+Rainer works, paints houses, teaches himself software development and tries different ways to improve his circumstances. He has built and launched Bvelt, but it has no paying customers; its future is uncertain. He does not know which path will work. That uncertainty is part of the truth and must not be hidden behind promises.
 
-The story is grounded in real effort and real uncertainty:
-- He paints houses and teaches himself software development, mainly from an Android phone.
-- He built and launched Bvelt, but it currently has no paying customers. Its commercial future is unknown. Mention it only as one example of what he has worked to create; do not sell it here.
-- He is considering several paths toward a better life: continuing software development; eventually having a modest independent home and family; meeting practical needs such as electricity, food, clothes, shoes and connectivity; obtaining a motorina/electric motorcycle for local deliveries; and exploring a roughly US$5,000 wholesale/small-stall idea involving Havana and Nueva Gerona.
-- These are possible routes at different stages, not promises, approved supplier plans, or simultaneous funding targets. Explain status and evidence before making a specific request.
+The page should leave a visitor free to help, ask a question, share the story or leave. No guilt, pressure, false urgency or implied obligation.
 
-The tone is truthful, first-person, calm, direct and dignified. It can be emotionally engaging without pity, melodrama or exaggerated hardship. Do not describe the owner as living in extreme poverty. It is acceptable to say that money and resources are very limited, provided the wording is factual and not sensational.
+**Decision test:** does a proposed change help a visitor understand the real person, his situation, the possible ways forward and the voluntary choices available—without exaggeration or manipulation? If not, do not add it.
 
-## 2. The visitor's emotional experience
+## 2. Audience and reference persona
 
-A visitor should be able to think:
-> I understand who this person is, what he is trying to do, what is difficult, and what he cannot promise. He is not selling me a dream or asking me to believe in a guaranteed success. If I can and want to help him live a little better, I can see how. If I cannot, I can leave without guilt.
+The first reference persona for evaluating clarity is a financially comfortable retired person living in Texas, approximately 65–75, with a paid-off home, savings and stable retirement income. This is a design lens, not a claim that all visitors are wealthy, not the only target audience and not permission to profile or target people by inferred wealth.
 
-Design for:
-1. **Recognition:** understand the person and the real situation quickly.
-2. **Respect:** see effort, agency, practical thinking and uncertainty—not a spectacle of hardship.
-3. **Meaning:** understand how a voluntary contribution or useful contact could make a concrete difference.
-4. **Choice:** offer clear ways to help, ask, share or leave. No pressure and no obligation.
-5. **Trust:** distinguish what exists, what is planned, what is only an idea, what has been offered and what has actually been received.
-6. **Continuity:** return to genuine updates when something meaningful changes; do not manufacture emotional cliff-hangers or a daily on-site posting quota.
+Imagine this visitor is generous but careful. They do not want to be treated as an ATM, sold a dream or made responsible for another person's life. They want to know who this person is, where he lives, why he is sharing his story, what is real today, what is difficult, what he is doing himself, what help would support, what is current versus long-term, whether the information is honest, and how to help without pressure.
 
-## 3. Human motivation — positive, ethical and realistic
+Other relevant audience contexts include people who support individuals directly, people interested in Cuba and practical solidarity, the Cuban diaspora, technology/self-learning communities, and professionals who may offer advice, introductions, equipment or opportunities. Do not assume nationality, age, income, loneliness or any personal trait implies willingness to help.
 
-Supporters may have mixed motives. They may be moved by empathy, kindness, compassion, personal values, moral identity, purpose, reciprocity, karma, pride, ego, status, recognition, curiosity, belonging, the satisfaction of being useful, or the wish to make a visible difference. We do not need to judge those motives if the choice is informed, voluntary and genuinely useful.
+English is the primary international discovery language. Spanish must remain a complete, natural equivalent.
 
-Use these motivations in public storytelling:
-- “You can make someone's day a little better.”
-- “A small practical action can help someone take a real next step.”
-- “Be part of a genuine story without being promised an outcome.”
-- “Help because you can and because you want to.”
-- “Your advice, introduction or practical support may matter as much as money.”
+## 3. Emotional and motivational framework
 
-Make the invitation positive and emotionally clear. Optional, truthful acknowledgement is acceptable; anonymity is equally welcome.
+Use positive, ethical human motivations: empathy, kindness, values, purpose, the satisfaction of being useful, pride in making a tangible difference, reciprocity, belonging, curiosity and the wish to support someone's effort. A visitor may have several motives. Do not judge them or exploit them.
 
-Never use guilt, shame, fear, emotional blackmail, pity theatre, fake urgency, fake scarcity, invented donor counts, fabricated testimonials, false matching, false authority, deceptive images, or promises of karma/returns. Never diagnose or target an individual's vulnerabilities, loneliness, grief, health, age, financial insecurity or inferred psychological weakness. Do not assume that a visitor is wealthy or willing to contribute.
+The emotional sequence is: human recognition; respect for effort and agency; meaningful understanding of how practical help could matter; freedom to choose; trust through clear evidence; and continuity through genuine updates. No manufactured cliff-hangers or daily posting quota.
 
-## 4. Audience — find the people who are genuinely a fit
+Never use pity theatre, shame, fear, emotional blackmail, false scarcity, fabricated testimonials, invented supporter counts, false matching, guaranteed outcomes, deceptive images or promises of karma/returns. Do not target a person's vulnerabilities or presumed psychological state.
 
-The aim is not indiscriminate traffic or a campaign built around one hypothetical wealthy benefactor. Seek contexts where a voluntary personal-support story is welcome and people can decide for themselves whether they want to help.
+## 4. Real needs — retain and organize them
 
-Potential audience contexts:
-- individuals who already support people directly and prefer tangible, transparent help;
-- people interested in Cuba, international solidarity and practical support;
-- people interested in self-directed learning, technology and personal stories of building under difficult constraints;
-- professionals, independent builders and business owners who may offer an introduction, advice, equipment, an opportunity or practical help;
-- Cuban diaspora and international communities, without assuming that nationality means wealth or willingness.
+The needs are real and must not be deleted merely because there are several. The issue is presentation: they must not look like an unprioritized shopping list or simultaneous demands. Group them by the role they play in improving life, and state readiness/status honestly.
 
-Use English for primary international discovery and maintain full Spanish parity. Research each group's rules before posting. No spam, unsolicited DMs, scraping private member data, mass outreach or misleading posts. A group is relevant only when its rules permit this type of story and its members have a plausible interest; membership is not consent.
+### A. Living better now — immediate stability
 
-## 5. The visitor path
+Include food and basic daily necessities; clothing and footwear; electricity costs and reliable access to power; mobile phone/device needs and connectivity/mobile data; and other owner-confirmed essentials that are current at publication.
 
-The Story, The Journey and Make It Happen remain the three main areas, but all serve the personal-support purpose.
+**Remove headphones/earbuds from the mobile need.** Do not imply the request is for a phone plus accessories unless the owner confirms a specific device and cost.
 
-1. **Discover:** who Rainer is, where he lives and why he is sharing his story.
-2. **Understand:** what he is doing, what is difficult, what he needs and what remains uncertain.
-3. **Explore:** the realistic possible paths toward a better life, clearly separated by readiness and evidence.
-4. **Participate:** voluntary financial help, practical goods, contacts, advice, opportunities, conversation or sharing.
-5. **See what happened:** verified updates that distinguish offers from received support and actual outcomes.
+Show this category first. Do not invent a monthly total or imply every item is urgently needed at once. Reconfirm current priorities before making a focused ask.
 
-The page is not a software sales funnel, a public social network, an art shop, a course or a generic portfolio. Keep navigation simple, bilingual, mobile-first and light enough for slow connections. The Companion is a calm information host and bridge to the real owner, not a conversion bot.
+### B. Enabling work and practical independence
 
-## 6. Bvelt boundary
+Include:
+- A suitable laptop or desktop computer and genuinely required compatible components/peripherals, after checking the actual configuration. Rainer currently works mainly from Android and owns no laptop or desktop.
+- **One integrated solar-power system: power station/energy storage together with solar panels.** Present them as one coordinated solution because they work together, even though each component may be purchased separately. Explain a compatible staged purchase only as a sequence, not as two unrelated needs. Verify compatibility, capacity, solar input, safety, warranty, shipping and total cost before naming a model or target.
+- Internet/connectivity improvements where practical and available.
+- A motorina/electric motorcycle as a possible way to improve local mobility and enable deliveries or other work. Treat it as an option under evaluation, not guaranteed income. Check legal status, local availability, charging, battery replacement, maintenance, safety and total cost before publishing a price.
 
-Bvelt is a separate product and not what Paintcoder is asking visitors to buy. It can be described in one short factual passage as a software product Rainer has built and launched. State clearly that it currently has no paying customers and that success is uncertain. Do not put Bvelt pricing, trial offers, sales CTAs, customer acquisition funnels or unsupported product claims into Paintcoder. Do not describe support to Rainer as an investment in Bvelt.
+Keep approved Leonardo illustrations of the workstation/laptop and power system on the website. They are conceptual representations of possible needs, not proof of current ownership.
 
-## 7. Story and practical options
+### C. Building longer-term independence
 
-Keep a clear distinction between:
-- **Current needs:** owner-confirmed essentials such as electricity, food, clothing, footwear, connectivity and other immediate practical needs. Reconfirm which one is current before publishing a focused ask.
-- **Work-enabling options:** transport/motorina for local deliveries, appropriate tools/equipment and resources that may widen work options. Verify specifications, legal status, charging, maintenance and total cost.
-- **Exploratory business idea:** approximately US$5,000 to investigate wholesale purchases in Havana and a small stall in Nueva Gerona. This is not an operating business, verified investment, supplier arrangement or profit forecast. Research permits, sourcing, transport, payment, customs/tax rules, inventory and margins before asking for funds specifically for it.
-- **Long-term life goal:** a modest independent home and the possibility of building a family. Do not frame the home as a guaranteed outcome or imply one person is expected to buy it.
+Include:
+- Exploring the approximately **US$5,000** idea: investigate wholesale purchases in Havana and a small stall/shop in Nueva Gerona. This is exploratory, not an operating business, verified supplier agreement, inventory purchase or profit forecast. Research permits, sourcing, transport, payment, customs/tax rules, inventory and margins before asking for funds specifically for it.
+- A modest independent home in the longer term and the possibility of building a family. This is a life goal, not a request for a visitor to buy a house and not a near-term guaranteed outcome.
 
-A resource can make an option more possible; it does not guarantee success. Do not combine all these possibilities into one opaque budget. Publish exact targets only when the owner confirms the scope, cost evidence, priority and route for handling support.
+Keep these possibilities visible but clearly label them exploratory/long-term. Do not combine them into one opaque funding target.
 
-## 8. Trust and evidence
+### Priority and evidence rules
 
-- Label information as confirmed, owner-reported, planned, exploratory, pending or unknown.
-- A displayed wallet address, click, message, offer or promise is not proof of money received.
-- Separate money received, goods received, services delivered, opportunities pending and outcomes verified.
-- Do not invent donor totals, percentages, receipts, testimonials, prices, suppliers, delivery routes, customer counts or revenue.
-- Paintcoder is an individual personal-support project, not a registered charity or NGO; do not imply tax deductibility.
-- Protect supporter privacy and the owner's personal information.
-- Use authentic owner-approved photos for documentary evidence. Conceptual/generated art is allowed for storytelling if it is not presented as a real event, possession or result.
+- The categories organize the story; they do not automatically establish a ranked funding campaign.
+- For an item-specific request, record exact scope, owner-confirmed priority, cost evidence, delivery/logistics, what is already owned, what is missing, and what happens if only part is funded.
+- Do not publish unsupported prices, totals, supplier claims, delivery promises or currency conversions.
+- The earlier **US$2,000** headline was not supported by a verified itemized budget in the last review. Do not reuse it as a current target unless a transparent, owner-approved breakdown is assembled. Do not conflate it with the separate US$5,000 exploratory stall idea.
+- Offers, pledges, clicks and messages are not received funds or completed outcomes.
 
-## 9. Visual and identity rules
+## 5. Photo and visual direction — preserve the real evidence
 
-- Keep the approved Leonardo illustrations on the website: workstation/laptop, power station and solar panels. They represent future needs or possibilities, not current possessions.
-- The tablet/graphic-designer objection applied to social posts and Pins, not the approved website illustrations. Do not remove those website illustrations.
-- Rainer's real device is Android. Do not portray him as a tablet owner or graphic designer.
-- Preserve the owner's real photographs. Use generated creative only as illustrative, not as documentary proof.
-- “Vibecoder” may appear occasionally in social copy but must not become the public site's central identity. Lead with software/application building and the human story.
+**The owner's real photographs are essential and must be kept.** Do not remove them, replace them with AI imagery, crop them destructively or treat them as disposable decoration. Organize them deliberately so the page tells a coherent human story.
 
-## 10. Active validation and improvement work
+Recommended sequence and roles:
+1. **Opening / identity:** choose the strongest authentic, approachable portrait or real-life photo that helps a first-time visitor connect with Rainer. Do not use a stock-person substitute.
+2. **Everyday reality:** group real photos that show the place, daily environment and actual circumstances, without manufacturing hardship.
+3. **Work and effort:** organize real photos of painting, building, learning and software work as evidence of initiative and persistence.
+4. **Projects and progress:** show authentic project/work-in-progress photos, with concise captions explaining what is actually happening.
+5. **Life and goals:** use approved conceptual illustrations only where a real photograph cannot exist yet; label them clearly as illustrative/future possibilities.
 
-Completed implementation should stay closed. Do not re-run broad audits or reopen fixed work without a reproducible defect.
+Do not force every photo onto the home page. Use a small, purposeful selection near the story and retain a fuller gallery/wall. Captions should identify what the image actually shows, approximate date/context where known, and whether it is documentary or illustrative. Never invent dates or context.
 
-1. Inspect the actual image files/frames of the affected social posts and Pins. Correct only the confirmed wrong social asset; preserve post copy and destination where possible. Do not alter approved website illustrations.
-2. Perform physical Android acceptance of the live English/Spanish site, including first-screen comprehension, contrast, navigation, forms, keyboard/focus and low-bandwidth behavior.
-3. Run distinct synthetic-user sessions to test whether visitors understand the page's real purpose and feel free to choose. Include first-time mobile, practical-support-minded, professional/opportunity-minded, skeptical and low-patience personas. Do not test whether they want to buy Bvelt. Do not submit forms or cause side effects. Synthetic results are hypotheses, not actual user research.
-4. Verify one safe, no-cost production Companion inference and finish the remaining C4 operational checks. C0–C3 and the first C6–C10 implementation slice are shipped; do not rebuild them.
-5. Research relevant, rule-compliant communities, publications and channels; test small free distribution experiments and track useful replies, introductions, opportunities and confirmed support.
-6. Prepare evidence-based separate estimates and readiness checks for electricity, motorina/delivery, the US$5,000 stall idea and the home goal.
-7. Review the already approved Canva video only when a viewable render and usable public export URL are available. Do not regenerate or spend credits without approval.
-8. Verify search/indexing and privacy-safe measurement; distinguish no data from proof of no indexing. Recheck unconnected channels only when there is a practical reason.
+### Approved conceptual imagery
 
-## 11. Anti-loop rule
+Preserve the existing approved Leonardo website illustrations, including workstation/laptop, power station and solar panels. The power station and solar panels must be presented as one integrated energy solution, not two competing or unrelated campaign asks. Their images may remain separate if that is how the assets are designed, but text, category, card and budget presentation must explain the coordinated system.
 
-A shipped item is closed. Reopen only for a reproducible defect, contradictory evidence, a changed owner fact or an explicit owner request. Work one bounded item at a time. Keep the site truthful, useful, emotionally clear and easy to understand; do not change its purpose to satisfy a synthetic agent's commercial expectations.
+The earlier objection to tablet/graphic-designer imagery applied to social posts and Pinterest Pins, **not** to approved website illustrations. Do not remove the website art. Do not portray Rainer as a tablet owner, graphic designer or current laptop owner. Generated imagery must never masquerade as documentary proof.
 
-## 12. Reference note: “minpahima”
+## 6. Website content architecture and visitor journey
 
-The exact spelling, source and meaning of “minpahima” were not found in the retrievable project documentation. Do not guess or substitute a different psychological theory. The human-motivation principles in section 3 remain the operative guidance until the owner provides the intended reference.
+Reuse and reorganize the existing site rather than rebuilding it wholesale. Keep the existing Story / Journey / Make It Happen structure where useful, but make the purpose immediately clear.
+
+Recommended order:
+1. **Who I am and why I am sharing this.** First-person, concise, human, grounded in Nueva Gerona, Cuba. The first screen establishes the person and purpose before a temporary update or list of objects.
+2. **My life and reality.** Real photos, work, learning, constraints and ordinary life. Explain difficulties plainly without calling the situation extreme poverty or staging deprivation.
+3. **What I have been trying to build.** A brief factual mention of Bvelt: launched, no paying customers so far, uncertain future. Keep an optional link, but remove sales language, product pricing, trial offers, customer-acquisition CTAs and investor framing from Paintcoder.
+4. **Ways life could improve.** Present the three need groups in order: living better now; enabling work and practical independence; longer-term independence. State which items are current, under evaluation or exploratory.
+5. **How someone may help.** Clear voluntary options: practical purchase, appropriate goods, contribution through verified routes, useful contacts/advice/opportunities, sharing or asking a question. No pressure.
+6. **Real updates and progress.** Genuine updates that distinguish offers from received support and actual outcomes.
+7. **Transparency.** Explain what is received and how it is recorded, while protecting supporter privacy.
+8. **Contact / conversation.** Make human contact easy to find and explain response delays only when relevant.
+
+### First-screen treatment
+
+Lead with identity, story and purpose—not a seasonal message, equipment catalogue or Bvelt. A seasonal/holiday note may appear as a small dated update when relevant, not as the permanent main headline. Keep the first-screen copy concise enough for a mobile visitor to understand within seconds. A true detail can still be framed with restraint so the visitor understands and respects Rainer rather than being pushed toward pity.
+
+## 7. Ways to help — simple first, detail second
+
+The main help page should explain choices in plain language before logistics:
+- Help with a current practical need.
+- Purchase or send a specific item after confirming compatibility, availability and delivery.
+- Offer advice, a useful introduction, a work opportunity or practical assistance.
+- Share the story with someone who may genuinely care.
+- Make a voluntary contribution through a verified route, if available and lawful.
+
+Keep detailed carrier names, shipping restrictions, battery rules, rates, store links and technical instructions in a secondary guide or expandable section. Do not delete useful research; move it out of the primary decision path. Never imply shipping or payment is available until checked for the specific route and current rules.
+
+## 8. Bvelt — truthful mention, not a sales funnel
+
+Bvelt is part of Rainer's story because he has spent time building it under difficult conditions. Keep a short, honest explanation and optional link as evidence of effort. State that it has no paying customers so far and that the future is uncertain. Do not put product pricing, free-trial promotion, sales CTAs, “contact me to discuss your business” customer-acquisition language, investor framing or unsupported claims about revenue/traction/impact on Paintcoder. Do not imply support is an investment in Bvelt.
+
+## 9. Updates and transparency
+
+- Maintain a chronological log when there is a real development: work completed, a challenge, a decision, an opportunity, support received or a verified result.
+- No required daily/weekly schedule. Publish when there is something meaningful and true.
+- If the public ledger has no verified entries, show an explicit empty state such as: “I don't have any verified contributions to record yet. If that changes, I'll document it here.” Add a short privacy explanation.
+- Never leave a permanent “Loading verified entries…” state when the ledger is empty or unavailable. Distinguish empty, loading and error states.
+- Separate money received, goods received, services delivered, opportunities pending and outcomes verified. Protect contributor identity unless they explicitly consent to recognition.
+- Paintcoder is an individual personal-support project, not a registered charity or NGO. Do not imply tax deductibility.
+
+## 10. Audience discovery and distribution
+
+Do not pursue traffic indiscriminately or target people based on presumed wealth. Research relevant communities, publications and channels where an honest personal story and voluntary practical support are allowed. Potential contexts include direct-help communities, Cuba-related communities, diaspora spaces, self-learning/technology communities and professional networks.
+
+For each distribution test, record audience rationale, channel rules, truthful message/asset, meaningful response (questions, offers, introductions, opportunities, confirmed help) and what to change or stop. No spam, mass unsolicited DMs, scraping private member data, paid ads or paid tools. Do not make a post sound like a Bvelt pitch. Social posts and Pins must not depict Rainer with a tablet or as a graphic designer. Do not delete or replace a published asset without identifying the exact asset and confirming the correction. Keep social creative decisions separate from approved website illustrations.
+
+## 11. Accessibility, performance and language
+
+- Mobile-first, especially Android.
+- Fast and resilient on slow, intermittent internet; avoid heavy assets and unnecessary scripts.
+- Readable contrast, clear focus states, keyboard navigation and accessible labels.
+- English and Spanish must be meaningfully equivalent, including needs, transparency, status labels and contact routes.
+- Do not rely on color alone to convey status.
+- Preserve the existing zero-cost/no-card technical approach.
+- No paid services, APIs, advertising, card-required storage or subscriptions without explicit approval.
+
+## 12. Bounded implementation plan
+
+Complete in order where dependencies allow. Close each task only after checking the relevant production behavior in both languages and on mobile where applicable.
+
+### W0 — Repository and asset inventory
+- Inspect current main and live page before changing code.
+- Map routes, components, content sources, image assets and EN/ES equivalents.
+- Inventory the exact owner-supplied real photos and approved Leonardo assets with current paths and usage.
+- Confirm current labels/content for mobile, headphones/earbuds, power station, solar panels, US$2,000, US$5,000, home and motorina.
+- Do not move, delete, regenerate or overwrite images.
+**Acceptance:** asset/route/content map exists; every protected image is accounted for; no live behavior changed.
+
+### W1 — Canonical copy and information hierarchy
+- Draft revised English and Spanish story using this plan.
+- Replace seasonal-first hierarchy with identity and purpose; retain a dated seasonal note as a secondary update if relevant.
+- Reorganize all real needs into the three groups without deleting any genuine need.
+- Remove headphones/earbuds from the mobile need.
+- Combine power station and solar panels into one integrated solar-energy system in headings, cards, text and budget presentation.
+- Recast Bvelt as a brief factual part of the story and remove sales intent.
+- Resolve the unsupported US$2,000 target: create an owner-approved evidenced breakdown or stop displaying it as an active target. Never merge it with US$5,000.
+**Acceptance:** owner-approved facts only; EN/ES parity; no contradictory CTA or promise.
+
+### W2 — Real-photo story sequence and visual preservation
+- Organize existing real photos into identity, everyday life, work/effort and progress.
+- Choose a small set for the home page and preserve the useful full gallery.
+- Retain all approved Leonardo website illustrations for workstation/laptop and integrated solar-energy system.
+- Add illustrative labels where future equipment could be mistaken for current possessions.
+- Preserve original files and avoid destructive edits; use existing paths where possible.
+**Acceptance:** all real photos accounted for and correctly captioned; no approved image lost; no fictional ownership implied.
+
+### W3 — Homepage and navigation
+- Implement the agreed hierarchy using existing components and styling wherever possible.
+- Keep the first screen concise and human; avoid product-sales framing and shopping-list presentation.
+- Ensure primary navigation works in English and Spanish.
+- Fix the known English /updates route returning 404 by pointing it to the correct existing updates/wall destination or implementing a proper route; verify canonical and language-switch links.
+**Acceptance:** routes return expected content/status; first-time visitor can explain the page purpose; no unrelated redesign.
+
+### W4 — Ways to help and needs detail
+- Put simple help options first; move detailed shipping/carrier/battery/rate research to secondary guidance or expandable detail.
+- Keep all genuine needs, with status and evidence labels.
+- Show power station and panels as one system while allowing separate purchase sequencing when compatible.
+- Clarify mobile need without headphones.
+- Confirm every product, route, price, local availability or shipping statement before publication.
+**Acceptance:** visitor can distinguish current need, work-enabling option and long-term idea; no unsupported logistics promise.
+
+### W5 — Transparency and updates
+- Verify ledger data source and empty/error/loading states.
+- Add a clear empty state when there are no verified records; never fabricate receipts or totals.
+- Make update pages show genuine dated entries when available and an honest empty state otherwise.
+- Correct broken /updates links and EN/ES parity.
+**Acceptance:** no indefinite loading; empty and error states are distinct; only evidence-backed records appear.
+
+### W6 — Mobile, accessibility and production acceptance
+- Inspect live site at Android-sized viewports and, where possible, on the owner's physical Android device.
+- Check contrast, text hierarchy, image order/loading, navigation, links, forms, focus, keyboard and Spanish parity.
+- Test slow-network behavior; essential content must remain understandable if images load slowly.
+- Run relevant repository tests/build and inspect final diff.
+- Merge only through a reviewed PR and verify the actual Cloudflare production deployment and live routes.
+**Acceptance:** tests pass; production release is verified; no approved media or unrelated features were damaged.
+
+### W7 — First audience validation (Texas retired-person lens)
+- Only after W1–W6, test bounded distinct synthetic personas: the Texas retired-person reference, a skeptical visitor, a practical-support-minded visitor, a professional who might offer an introduction, and a low-bandwidth mobile visitor.
+- Test comprehension of the person, purpose, current needs versus long-term possibilities, uncertainty and voluntary choices.
+- Do not test whether they would buy Bvelt, simulate donations as real, submit forms or trigger side effects.
+- Record findings as hypotheses, not real human validation.
+**Acceptance:** specific comprehension problems become bounded fixes; no endless redesign loop.
+
+### W8 — Real-world distribution experiments
+- Research relevant communities/channels and their rules.
+- Prepare small, truthful EN/ES posts aligned with the personal story.
+- Publish only through authorized channels and platform rules; no paid reach or unsolicited mass outreach.
+- Review actual responses and opportunities; adjust based on evidence.
+**Acceptance:** every experiment has audience rationale, verified publication result and outcome note.
+
+## 13. Protected work and non-goals
+
+Do not redo or undo approved Leonardo website illustrations, authentic owner-supplied photos, existing working Companion/contact infrastructure, completed deployment/styles/mobile navigation, or completed Companion phases C0–C3 and the first shipped C6–C10 slice. Consult the Companion specification for genuine remaining operational checks.
+
+Do not make Bvelt the center of Paintcoder; make “vibecoder” the public identity; delete authentic needs because there are many; split the solar power station and panels into competing needs; add headphones/earbuds to the mobile need; claim ownership of equipment or achievements without verification; create a daily posting schedule; replace real photos with generated people/scenes; or reopen completed audits without a reproducible defect or new evidence.
+
+## 14. Completion and change control
+
+- One bounded work item at a time; update this plan when an item is genuinely complete.
+- A completed item stays closed. Reopen only for a reproducible defect, new contradictory evidence, changed owner fact or explicit owner request.
+- Keep canonical facts synchronized with AGENTS.md, the handoff and Companion knowledge where relevant.
+- Do not claim an image was preserved, a page fixed, a post published, a form tested or a deployment completed without checking it.
+- Do not materially change the owner's story or financial targets in public copy without owner approval.
+- The next persona review requested by the owner is a separate later exercise, after implementation and the Texas-retired-person evaluation. Do not mix persona lenses into this first build.
