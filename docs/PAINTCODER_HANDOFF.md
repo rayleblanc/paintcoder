@@ -2,6 +2,10 @@
 
 Read [`AGENTS.md`](../AGENTS.md) first. It is the binding mission, audience, ethical and operating contract. This file is a short continuation note, not a second strategy.
 
+## Release status
+
+PR #88 has been merged into main as `9d6578e4847164b01c1ec538f0e04fe8ae5a1d0c`. Paintcoder QA passed, including 70 tests, D1 migration application, local Worker/Companion smoke test and Wrangler dry-run. The production deployment workflow ran but skipped its deploy step because `CLOUDFLARE_API_TOKEN` (GitHub Actions secret) and `CLOUDFLARE_ACCOUNT_ID` (GitHub Actions repository variable) are not configured. Next action: owner adds those values under GitHub repository Settings → Secrets and variables → Actions, then reruns Deploy Paintcoder. Do not claim the live site has changed until the deployment and EN/ES production routes are verified.
+
 ## Active implementation status
 
 The current website changes are being implemented on the existing experience-realignment branch and PR #88. Do not begin another audit. The first bilingual pass is committed: home copy removes Bvelt sales language and the unsupported US$2,000 target; mobile need excludes headphones; the power station and solar panels are presented as one integrated system; the transport need is described as motorina; the real photo paths and approved Leonardo website art are retained; help-page introductions explain immediate, work-enabling and long-term needs; and /updates forwards to /wall. Remaining work is limited to transparency/update behavior, final tests and diff review, production verification after merge, one bounded Texas-persona comprehension review, then the first distribution experiment. See the execution-status section in PAINTCODER_EXPERIENCE_PLAN.md.
