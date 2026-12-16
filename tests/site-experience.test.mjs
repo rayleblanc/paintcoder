@@ -545,7 +545,7 @@ test('the small local business idea is framed as a long-term possibility, not an
   const es = readFileSync('es/index.html', 'utf8');
   for (const html of [en, es]) {
     assert.match(html, /US\$5,000/);
-    assert.match(html, /not a verified budget|no es un presupuesto verificado/i);
+    assert.match(html, /not a verified budget|no es un presupuesto verificado|no un presupuesto verificado/i);
     assert.match(html, /transport|transporte/i);
     assert.match(html, /working capital|capital de trabajo/i);
   }
