@@ -259,3 +259,29 @@ html{scroll-behavior:smooth;scroll-padding-top:20px}body{background:var(--paper)
     margin:16px 0 28px;
   }
 }
+
+/* Hero QA 2026-12-15: clean portrait + "day-to-day reality" card at every width.
+   Scoped to the hero only. */
+.support-first .help-hero h1{letter-spacing:-.03em}
+.support-first .help-hero .hero-visual{display:flex;flex-direction:column;justify-content:center;gap:16px;min-width:0}
+.support-first .help-hero .hero-portrait{margin:0;min-width:0;max-width:100%;overflow:visible}
+.support-first .help-hero .hero-portrait img{display:block;width:100%;height:auto;max-width:100%;max-height:480px;aspect-ratio:7/8;object-fit:cover;object-position:50% 30%;margin:0;border-radius:20px;background:#101d3a}
+.support-first .help-hero .hero-portrait figcaption{display:flex;flex-direction:column;gap:2px;padding:12px 2px 0;font-size:.88rem;line-height:1.45;color:#d9e5ff;overflow-wrap:normal}
+.support-first .help-hero .hero-portrait figcaption strong{display:block;font-size:1.05rem;font-weight:800;color:#fff}
+.support-first .help-hero .reality-card{display:block;padding:18px 20px;border-radius:20px}
+.support-first .help-hero .reality-card>.eyebrow{margin:0 0 6px}
+.support-first .help-hero .reality-stat{display:block;padding:12px 0;border-radius:0;background:none;border-top:1px solid rgba(255,255,255,.16)}
+.support-first .help-hero .reality-stat strong{display:block;font-size:1.3rem;line-height:1.15}
+.support-first .help-hero .reality-stat span{display:block;margin-top:2px;font-size:.88rem;line-height:1.45}
+.support-first .help-hero .reality-card>.small{display:block;margin:8px 0 0;font-size:.78rem;line-height:1.5}
+@media(min-width:681px) and (max-width:980px){
+  .support-first .help-hero .hero-visual{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:center;gap:20px}
+  .support-first .help-hero .hero-portrait img{max-height:440px}
+}
+@media(max-width:680px){
+  .support-first .help-hero .hero-visual{display:contents}
+  .support-first .help-hero .hero-portrait{order:1}
+  .support-first .help-hero .hero-copy{order:2}
+  .support-first .help-hero .reality-card{order:3}
+  .support-first .help-hero .hero-portrait img{aspect-ratio:1/1;max-height:none;object-position:50% 18%}
+}
