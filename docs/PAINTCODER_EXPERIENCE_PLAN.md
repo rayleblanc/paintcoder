@@ -319,3 +319,30 @@ The public aggregate lives in `data/long-term-goal.json`; `js/long-term-goal.js`
 ### Recurring personal support (not a subscription)
 
 The English and Spanish help pages now explain that occasional repeat contributions can provide breathing room to continue software development or pursue another workable path while building stability. This is voluntary, not a subscription, membership, investment or obligation. Do not imply Bvelt will succeed or that a recurring contribution buys a guaranteed outcome. Keep this explanation alongside immediate support, not as a competing campaign or separate payment product.
+
+
+## Latest owner-approved conversion and content direction
+
+The owner has approved a more direct, emotionally intelligent experience. This supplements the completed W0–W7 content pass; it does not reopen those audits or authorize deleting the story.
+
+### Strategic rules
+- Be persuasive, not apologetic. Honesty is the foundation, but a page can be truthful and still fail if the ask is hidden, the first screen is generic or the next action is unclear.
+- Lead with the distinctive true hook: Rainer paints houses in Cuba and also builds software from his Android phone. Do not add an unverified “at night” claim.
+- The first-screen CTA should clearly lead to ways to help. A secondary link may lead to the full story.
+- Bring the concrete needs/ways-to-help section closer to the hero. Remove duplicate navigation blocks where the main navigation and section anchors already do the job.
+- Shorten the homepage through hierarchy, concise previews and removal of repeated navigation—not by deleting chapters, history, owner-confirmed facts or useful needs.
+- Preserve the five real documentary photographs and their existing focal points. Preserve all approved Leonardo illustrations, including laptop/workstation, phone/connectivity, solar/power, motorina, everyday essentials, home and planning concepts. Give every Leonardo illustration a visible “Illustrative image” / “Imagen ilustrativa” label.
+- Keep the holiday/year-end note lower on the page and temporary. Do not move it into the hero. Remove or revise it after its stated expiry; the evergreen page must stand without it.
+- Treat visitor motivations broadly and respectfully: empathy, curiosity, identity, purpose, satisfaction, recognition, belonging, interest and the wish to make a tangible difference. Never profile presumed wealth or exploit vulnerability.
+- Do not use defensive disclaimers as the emotional center. Clearly state the work, the real needs, the possible ways to participate and the freedom to decide.
+
+### Responsive acceptance criteria
+Check the English and Spanish homepages at narrow mobile (320–390 CSS px), common mobile (390–430 px), tablet and desktop widths. Verify hero and CTA hierarchy, no horizontal overflow, readable contrast, no floating Companion overlap, no image distortion/crop changes, visible illustrative labels, section order, and desktop balance. Verify the actual deployed Worker version and live pages after release. Record physical Android acceptance as pending until the owner confirms it.
+
+### Bounded implementation batch — current
+1. [ ] Update both hero hooks and CTA copy; remove apologetic hero language.
+2. [ ] Move practical needs closer to the hero and remove redundant homepage navigation cards without deleting story content.
+3. [ ] Add visible bilingual labels to all Leonardo illustrations without replacing or editing their source assets.
+4. [ ] Verify EN/ES parity, responsive CSS, accessibility and existing links.
+5. [ ] Run available QA, commit directly to main, deploy through the authorized Cloudflare connection, and verify production at mobile/tablet/desktop viewport sizes where tooling permits.
+6. [ ] Ask the owner for physical Android confirmation; do not mark it complete remotely.
