@@ -277,3 +277,17 @@ The primary prospecting target is individual people who may freely choose to hel
 No contribution may impose a challenge, task, deadline, condition, milestone, deliverable, public performance, promised purchase, lifestyle choice or guaranteed result. There is no return, reward, repayment, equity or donor control. Updates are voluntary. This principle must be visible on the site, not hidden in fine print. The invitation is bold by design: someone may like the story, honesty or audacity and help, or may not. Neither outcome is owed.
 
 The detailed prospecting, messaging, exclusions and website requirements are canonical in [docs/PAINTCODER_DIRECT_OUTREACH_STRATEGY.md](docs/PAINTCODER_DIRECT_OUTREACH_STRATEGY.md). If older audience text in this file appears to prioritize Cuba-specific need, aid programmes or institutional gatekeepers, this owner correction takes precedence and that older text must be reconciled in future edits.
+## Owner-approved public framing — 2026-12-16
+
+The public story must follow the owner's clarified intent, not older fundraising or hardship-oriented drafts.
+
+- Paintcoder is a personal story and an open, voluntary invitation. It is not a charity, aid campaign, investment pitch, business-funding application or poverty narrative.
+- The central identity is a house painter who also builds software from an Android phone. Lead with agency, audacity, work and the unconventional attempt to build a better life.
+- Cuba is factual context affecting access, electricity, connectivity, payments and delivery. It is not the reason anyone owes help, and Rainer does not represent Cubans or claim to be more deserving than anyone else.
+- Do not use the mother's-salary comparison, the US$25 comparison, the fried-egg holiday anecdote, the house-price estimate, the US$5,000 small-business figure or the 10,000 USDT relocation figure as public persuasion. Preserve historical facts only where needed internally; do not turn them into emotional leverage or public targets.
+- The small local-business idea is exploratory only, not an operating business, a verified budget or an active funding request. A home and family are personal aspirations, not a campaign target.
+- No contribution creates any obligation: no tasks, challenges, deadlines, milestones, public performance, promise, repayment, equity, ownership, public thank-you, scheduled update, individual report or influence over Rainer's decisions.
+- Rainer retains full discretion over his life and priorities. Any public update or support note is voluntary and has no schedule.
+- Never promise a reply to a contact message. Rainer may reply when power, connectivity and time allow.
+- Review docs/PAINTCODER_DIRECT_OUTREACH_STRATEGY.md and docs/PAINTCODER_PROSPECT_RESEARCH.md before changing public copy or preparing outreach.
+
