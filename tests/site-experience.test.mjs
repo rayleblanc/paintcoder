@@ -407,12 +407,12 @@ test('homepage visuals keep Android truth and label future laptop equipment as i
   const es = readFileSync('es/index.html', 'utf8');
   const css = readFileSync('design-2026.css', 'utf8');
   for (const html of [en, es]) {
-    assert.equal((html.match(/class="need-visual(?:\s[^"]*)?"/g) || []).length, 8);
+    assert.equal((html.match(/class="need-visual(?:\s[^"]*)?"/g) || []).length, 7);
     assert.equal((html.match(/class="story-chapter-visual(?:\s[^"]*)?"/g) || []).length, 6);
     assert.equal((html.match(/phone-reality-visual/g) || []).length, 0);
     assert.equal(html.split('class="life-card').length - 1, 4);
     const generated = html.split('<img').slice(1).map(tag => tag.slice(0, tag.indexOf('>'))).filter(tag => tag.includes('cdn.leonardo.ai'));
-    assert.equal(generated.length, 13);
+    assert.equal(generated.length, 12);
     assert.equal((html.match(/cdn\.leonardo\.ai/g) || []).length, 12);
     for (const image of generated) assert.ok(/illustrative|ilustrativ/i.test(image), 'Approved concept visuals must be labelled illustrative');
     const imageTags = [...html.matchAll(/<img\b[^>]*>/gi)].map((match) => match[0]);
@@ -508,7 +508,7 @@ test('Spanish homepage and help navigation stays on Spanish routes', () => {
 test('homepage retains the approved Leonardo concept illustrations for practical needs', () => {
   for (const path of ['index.html', 'es/index.html']) {
     const html = readFileSync(path, 'utf8');
-    assert.equal((html.match(/cdn\.leonardo\.ai/g) || []).length, 13);
+    assert.equal((html.match(/cdn\.leonardo\.ai/g) || []).length, 12);
     assert.match(html, /portable backup power station and solar panel|estación portátil de energía y un panel solar/i);
     assert.match(html, /laptop workspace|espacio de trabajo.*laptop/i);
     assert.match(html, /Illustrative image|Imagen ilustrativa|ilustrativa/i);
