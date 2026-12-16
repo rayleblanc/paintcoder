@@ -395,3 +395,14 @@ The concise active strategy is now documented in `docs/PAINTCODER_NORTH_STAR.md`
 ### Closeout decision
 
 The six-photo gallery source, repository QA and latest Cloudflare deployment are complete. Do not reopen implementation or add features without a specific defect or new evidence. The remaining items are real-world acceptance, verification or owner decisions; record them as such rather than presenting them as unfinished coding. Keep the website stable, focus on trust and distribution quality, and measure qualified conversations, useful introductions, practical offers, opportunities and confirmed support—not impressions or likes alone.
+
+
+## Owner correction and strategy lock — 2026-12-16
+
+The previous research over-weighted Cuba-specific NGOs and aid programmes. The owner corrected this explicitly: **being from Cuba must not become a bias or the central reason to seek help.** He is not representing Cuba or claiming to be more deserving than people who live in worse conditions. He wants to improve his own life and is deliberately making an unconventional, audacious public invitation. Someone may connect with his story and nerve and voluntarily help; no one owes him anything.
+
+The target is individual people, not institutional programmes: wealthy individuals and public figures, entrepreneurs, retired people in the US/Australia/UK/Europe and elsewhere, and ordinary people who may have the means and inclination. Even an older person in Sydney or a retired person in the US is a valid prospect. The owner's references to Elon Musk, Bill Gates and Mark Zuckerberg are literal examples of the ambition to reach very wealthy people. Use public/professional channels, representatives, assistants or warm introductions; never invent or seek private personal contact details, spam or harass.
+
+Do not default to Cuba NGOs, charities, grant programmes, aid platforms or diaspora gatekeepers. The owner has rejected making them the strategy. Most importantly, no contribution creates an obligation: no challenge, task, deadline, condition, milestone, promised result, reward, public performance, fixed purchase, repayment or donor control. The website must state this plainly and visibly. Updates remain voluntary. This is not a charity, investment, institutional grant application or poverty competition.
+
+Canonical details are in [docs/PAINTCODER_DIRECT_OUTREACH_STRATEGY.md](PAINTCODER_DIRECT_OUTREACH_STRATEGY.md). The owner has corrected the strategic direction; do not ask him to repeat it. Future research should identify specific individual prospects and public contact routes, explain why each might resonate, and tailor each approach. Do not return generic lists of NGOs or generic social-media advice.
