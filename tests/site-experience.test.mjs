@@ -211,22 +211,20 @@ test('bilingual homepage tells the bold, voluntary story without hiding ordinary
   assert.doesNotMatch(knowledge.answers.es.story, /vibecoder/i);
 });
 
-test('bilingual story explains Cuba-specific work, store and developer access barriers', () => {
+test('bilingual story explains Cuba-specific access barriers without making them the whole story', () => {
   const en = readFileSync('index.html', 'utf8');
   const es = readFileSync('es/index.html', 'utf8');
   assert.match(en, /id="story-chapter-6"/);
-  assert.match(en, /online stores and AI\/developer services/);
-  assert.match(en, /Cloudflare and Firebase/);
-  assert.match(en, /The Stripe account is not mine/);
+  assert.match(en, /online stores and AI\/developer services restrict Cuban residents or addresses/);
+  assert.match(en, /a VPN does not change those eligibility rules/);
   assert.match(es, /id="historia-chapter-6"/);
-  assert.match(es, /tiendas en línea/);
-  assert.match(es, /Cloudflare y Firebase/);
-  assert.match(es, /La cuenta de Stripe no es mía/);
+  assert.match(es, /tiendas en línea y servicios de IA\/desarrollo restringen a residentes o direcciones cubanas/);
+  assert.match(es, /una VPN no cambia esas reglas de elegibilidad/);
 });
 
-test('machine-readable public facts use only the current approved payment routes', () => {
+test('machine-readable public facts include the real needs and only approved payment routes', () => {
   const llms = readFileSync('llms.txt', 'utf8');
-  assert.match(llms, /home, a family, health, stability, meaningful work and dignity/i);
+  assert.match(llms, /reliable electricity, a suitable laptop for work, internet, food, clothes, shoes/i);
   assert.match(llms, /Bitcoin \(BTC\): native Bitcoin network only/);
   assert.match(llms, /USDT\): BNB Smart Chain \(BEP-20\) only/);
   assert.doesNotMatch(llms, /USDC/);
@@ -439,10 +437,10 @@ test('mobile navigation wraps and approved Leonardo artwork remains in the bilin
   assert.match(designCss, /overflow-wrap:anywhere/);
 });
 
-test('the owner is introduced with a clear solo portrait and the long-term home goal is visible before the collapsed chapters', () => {
+test('the owner is introduced with a clear solo portrait and the long-term home goal is visible before the story chapters', () => {
   const en = readFileSync('index.html', 'utf8');
   const es = readFileSync('es/index.html', 'utf8');
-  for (const [html, phrase] of [[en, 'a modest home of my own'], [es, 'una vivienda modesta e independiente']]) {
+  for (const [html, phrase] of [[en, 'a modest home of my own'], [es, 'una vivienda modesta propia']]) {
     assert.ok(html.includes('/assets/photos/03-paint-shirt.jpg'));
     assert.match(html, /class="hero-portrait"/);
     assert.match(html, /Portrait of Rainer alone|Retrato de Rainer solo/i);
