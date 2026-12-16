@@ -516,6 +516,13 @@ export default {
     try {
       if (request.method === 'GET' && url.pathname === '/support.html') return Response.redirect(new URL('/ways-to-help.html', url), 301);
       if (request.method === 'GET' && url.pathname === '/es/apoyar.html') return Response.redirect(new URL('/es/como-ayudar.html', url), 301);
+      if (request.method === 'GET' && (url.pathname === '/llms.txt' || url.pathname === '/robots.txt')) {
+        var crawlerAsset = await env.ASSETS.fetch(request);
+        var crawlerHeaders = new Headers(crawlerAsset.headers);
+        crawlerHeaders.set('Cache-Control', 'no-store, no-cache, must-revalidate, max-age=0');
+        crawlerHeaders.set('Cloudflare-CDN-Cache-Control', 'no-store');
+        return new Response(crawlerAsset.body, { status: crawlerAsset.status, statusText: crawlerAsset.statusText, headers: crawlerHeaders });
+      }
       if (request.method === 'GET' && url.pathname === '/favicon.ico') return env.ASSETS.fetch(new Request(new URL('/assets/favicon.svg', url), request));
       if (url.pathname === '/sitemap.xml' && request.method === 'GET') return await renderSitemap(env);
       if (url.pathname.startsWith('/admin/api/')) return await adminApi(request, env, url);
