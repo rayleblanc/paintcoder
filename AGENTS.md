@@ -59,7 +59,7 @@ The goal is not maximum traffic at any cost. Seek the right people, contexts and
 
 ## 6. Human motivation — ethical framework
 
-Use the human-motivation principles in docs/PAINTCODER_EXPERIENCE_PLAN.md: emotional clarity, empathy, values, purpose, satisfaction in helping, agency, reciprocity, belonging and the wish to make a tangible difference. Keep every invitation voluntary and truthful. Never exploit vulnerability, manufacture urgency, use guilt or promise a return. The term “minpahima” was a transcription error for “mi página”; it is not a concept, framework or project requirement. Do not use or reintroduce it.
+Use the human-motivation principles in docs/PAINTCODER_EXPERIENCE_PLAN.md: emotional clarity, empathy, values, purpose, satisfaction in helping, agency, reciprocity, belonging and the wish to make a tangible difference. Keep every invitation voluntary and truthful. Never exploit vulnerability, manufacture urgency, use guilt or promise a return. 
 
 The canonical experience plan now defines the reference audience, three need groups, real-photo organization, integrated solar-power system, bilingual website hierarchy, Bvelt boundary, help-page simplification, transparency states and bounded implementation sequence. Follow that plan for website work; do not invent a parallel strategy in another document.
 
