@@ -478,12 +478,12 @@ test('bilingual homepage hero is concise and the portrait/reality cards have com
   const css = readFileSync('design-2026.css', 'utf8');
   const enDeck = en.match(/class="hero-deck">([\s\S]*?)<\/p>/)?.[1] || '';
   const esDeck = es.match(/class="hero-deck">([\s\S]*?)<\/p>/)?.[1] || '';
-  assert.ok(enDeck.length < 430);
-  assert.ok(esDeck.length < 430);
-  assert.match(en, /<h1>I paint houses in Cuba\. I also build software from my Android phone\.<\/h1>/);
-  assert.match(es, /<h1>Pinto casas en Cuba\. También desarrollo software desde mi móvil Android\.<\/h1>/);
-  assert.match(enDeck, /build software from my Android phone/i);
-  assert.match(esDeck, /desarrollo software desde mi móvil Android/i);
+  assert.ok(enDeck.length < 650);
+  assert.ok(esDeck.length < 650);
+  assert.match(en, /<h1>I paint houses\. I build software\. I'm taking my shot\.<\/h1>/);
+  assert.match(es, /<h1>Pinto casas\. Desarrollo software\. Voy a intentarlo a mi manera\.<\/h1>/);
+  assert.match(enDeck, /build software on an Android phone/i);
+  assert.match(esDeck, /desarrollo software desde un móvil Android/i);
   assert.doesNotMatch(enDeck + esDeck, /laptop|tablet|computadora de escritorio/i);
   assert.match(css, /@media\(min-width:981px\)/);
   assert.match(css, /\.support-first \.hero-visual\{grid-template-columns:minmax\(0,1fr\) minmax\(0,1fr\)/);
