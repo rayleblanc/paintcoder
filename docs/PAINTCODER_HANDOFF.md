@@ -62,7 +62,7 @@ The sixth story chapter on both / and /es/ now explains the CUP/international-co
 
 ## Newly authorized direction — immediate support plus a discreet long-term goal
 
-The owner clarified that small contributions must remain meaningful in their own right: a modest USDT contribution may help with food or another immediate need today. Do not make help conditional on buying equipment, reaching a large target or funding a future plan. Keep the existing homepage and wallet options as the main entry points.
+The owner clarified that small contributions must remain meaningful in their own right: a modest USDT contribution may help with food or another immediate need today. Recurring support may also give him breathing room to keep developing software or pursuing another workable path, without assuming Bvelt will succeed. Do not make help conditional on buying equipment, reaching a large target or funding a future plan. Keep the existing homepage and wallet options as the main entry points.
 
 A secondary, collapsed section on the English and Spanish Ways to Help pages may present an aspirational **10,000 USDT** goal to explore leaving Cuba and establishing himself somewhere with reliable electricity, internet and normal access to international payment services. It is not a verified migration budget or a guarantee of legal eligibility, visa, employment or successful relocation. Research destination, lawful route, documents, travel, initial housing and living costs before making concrete claims. The goal must not become the homepage headline or central identity.
 
