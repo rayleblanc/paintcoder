@@ -167,3 +167,14 @@ The current release work is documentation/strategy alignment. The website's late
 - Forminit Paintcoder Contact is active/public, unrestricted by referrer domain, and reported zero issues in the last 30 days. One submission on 2026-12-14 produced a successful notification email; the short Hola inquiry carried a ChatGPT referrer. This is a successful form/notification smoke test, not proof of a real supporter lead or a sent reply.
 - BTC/USDT payment instructions were source-checked: BTC/Bitcoin and USDT/BNB Smart Chain (BEP-20) only. No transaction or wallet ownership/balance verification was performed. Zelle/Cash App/remittance are inquiry-only, not confirmed payment integrations.
 - GitHub Actions QA run 49819780467 passed for commit 0e7c2cde05b6ead1308e605930d97e53e9e87fee. The subsequent deploy workflow run completed green but its actual Wrangler deploy step was skipped due missing repository Cloudflare credentials. Cloudflare independently showed deployment #302 at 100% traffic; this is the recorded deployment before the llms.txt/robots/test update in this commit. Do not call the new files live until a new Cloudflare deployment is verified.
+
+
+## Latest production state — AI discovery update — 2026-12-16
+
+- Main: 9dfad93d5b286161e20529ee6e74abae716857b0.
+- QA: 49822146909 passed all steps, including tests, local D1 migrations, Worker smoke test and static-assets dry-run.
+- Cloudflare: deployment 86358b03-7237-4c0e-b800-d32eadd04543, version 48b9a3bf-e6cb-45e2-9c82-5a7ab31e683c (#304), active at 100% traffic.
+- The deployed release updates crawler-policy comments and extends the existing llms.txt with the approved primary-market and future-company-collaboration context. Existing canonical llms facts were preserved. No crawler allow/deny behavior was changed.
+- The GitHub deploy workflow's Wrangler step was skipped because repository Cloudflare credentials are not configured; the actual active deployment is verified independently through Cloudflare.
+- Important remaining limitation: Cloudflare Web Analytics does not support custom events or UTM query-string reporting according to its official FAQ. The current beacon therefore does not prove CTA/payment click conversions. Forminit's one successful email notification confirms one form-to-notification path, not an external supporter lead or reply. A privacy-conscious first-party event capture remains a separate task if conversion clicks must be measured.
+- Exact AI products and error messages are still needed to distinguish provider-specific fetch failures. Google-Extended remains disallowed pending informed approval because Google's documentation says it controls both training-related use and non-Search Gemini grounding.

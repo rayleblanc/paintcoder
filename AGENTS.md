@@ -233,3 +233,13 @@ A root llms.txt now provides a concise explanation and canonical links for compa
 ### Release and QA discipline
 
 The source changes for AI discovery and documentation must pass the full existing QA workflow. The GitHub deploy workflow currently reports success even when its actual Wrangler deploy step is skipped because CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID are not configured as repository credentials. A green wrapper is not production deployment proof. The active Cloudflare deployment must be checked independently after any deployment, followed by live route checks. Physical Android acceptance remains a separate owner-side check.
+
+
+## Latest AI-discovery release — 2026-12-16
+
+- Main commit: 9dfad93d5b286161e20529ee6e74abae716857b0.
+- QA run 49822146909 passed: Worker/browser syntax, deterministic tests, Wrangler validation, complete local D1 migration application, local Worker startup, Companion smoke test and static-assets dry-run.
+- Cloudflare independently confirms active deployment 86358b03-7237-4c0e-b800-d32eadd04543, version 48b9a3bf-e6cb-45e2-9c82-5a7ab31e683c (#304), with 100% traffic, created 2026-12-16 14:39:24 UTC.
+- The release updates the robots.txt policy comments and extends the existing llms.txt while preserving its prior approved factual content, routes, public contact details and need descriptions. The crawler allow/deny behavior itself was not changed.
+- The GitHub Deploy Paintcoder workflow wrapper completed green but its Wrangler deploy step was skipped because repository Cloudflare credentials are absent. Do not confuse that wrapper result with the independently verified active Cloudflare deployment.
+- No visual layout, payment route, profile, wallet or mission changes were made in this release. The external web-reader extraction of the homepages was indexed two days earlier, so it is not a fresh HTTP verification of the new static files.

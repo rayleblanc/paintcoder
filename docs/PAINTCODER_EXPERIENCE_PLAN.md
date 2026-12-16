@@ -460,3 +460,7 @@ Forminit's live status check: Paintcoder Contact is active/public, no domain res
 Payment instructions were checked in repository source: BTC uses Bitcoin; USDT uses BNB Smart Chain (BEP-20) only. No transfer or ownership verification was performed. Zelle, Cash App and remittance are private inquiry options, not configured payment buttons.
 
 The next stage is narrowed: preserve current audience focus (US, Canada, UK, Australia), finish AI discoverability checks, measure meaningful conversions, review the social profile mismatch only with explicit owner approval, and run controlled distribution experiments. Do not redesign the site or create another generic batch. The 10,000 USDT goal remains secondary and unpublished until reconciliation.
+
+### Measurement limitation discovered — 2026-12-16
+
+Cloudflare Web Analytics currently provides page-view/performance reporting, but its official FAQ says it does not support custom events or UTM query-string reporting. Do not claim that the existing beacon measures CTA clicks, payment clicks or successful contact conversions. Forminit can confirm successful form submissions and notification delivery. Meaningful click/conversion events remain an implementation task if they are needed; use a small privacy-conscious first-party event endpoint or another genuinely free option, and do not introduce a paid service or collect unnecessary personal data.
