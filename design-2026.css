@@ -285,3 +285,11 @@ html{scroll-behavior:smooth;scroll-padding-top:20px}body{background:var(--paper)
   .support-first .help-hero .reality-card{order:3}
   .support-first .help-hero .hero-portrait img{aspect-ratio:1/1;max-height:none;object-position:50% 18%}
 }
+
+
+/* Paintcoder — visible labels for approved Leonardo concept/product references. */
+.support-first .illustrative-image-wrap{display:block;min-width:0;max-width:100%;margin:0 0 14px}
+.support-first .illustrative-image-wrap .need-visual,.support-first .illustrative-image-wrap .story-chapter-visual{margin:0}
+.support-first .illustrative-image-label{display:block;width:fit-content;max-width:100%;margin:7px 0 0;padding:4px 9px;border:1px solid rgba(36,91,255,.22);border-radius:999px;background:#edf2ff;color:#1742a5;font-size:.72rem;font-weight:750;line-height:1.35}
+.support-first .story-chapter-fold:nth-of-type(even) .illustrative-image-wrap{order:2}
+@media(max-width:680px){.support-first .story-chapter-fold:nth-of-type(even) .illustrative-image-wrap{order:0}.support-first .illustrative-image-label{font-size:.7rem}}
