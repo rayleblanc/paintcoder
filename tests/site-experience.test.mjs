@@ -148,9 +148,8 @@ test('journal archive routes use native static-asset HTML handling without Worke
   assert.ok(!first.includes('/es/novedades*'));
   assert.ok(!worker.includes("url.pathname === '/wall'"));
   assert.ok(!worker.includes("url.pathname === '/es/novedades'"));
-  assert.ok(worker.includes('var assetResponse = await env.ASSETS.fetch(assetRequest);'));
-  assert.ok(worker.includes("url.pathname === '/the-android-built-project'"));
-  assert.ok(worker.includes("url.pathname === '/es/el-proyecto-construido-en-android'"));
+  assert.ok(worker.includes('var assetResponse = await env.ASSETS.fetch(request);'));
+  assert.ok(worker.includes('Let Workers Static Assets resolve extensionless HTML routes'));
   assert.ok(first.includes('/the-android-built-project'));
   assert.ok(first.includes('/es/el-proyecto-construido-en-android'));
   assert.ok(worker.includes("assetContentType.includes('text/html')"));
