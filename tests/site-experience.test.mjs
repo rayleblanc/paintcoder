@@ -710,3 +710,11 @@ test('public Android-built story does not pitch paid Google Places/Maps APIs', (
   assert.match(en, /free and open data sources/i);
   assert.match(es, /fuentes de datos libres y abiertas/i);
 });
+
+
+test('Android-built story metadata makes the practical support request discoverable', () => {
+  const en = readFileSync('the-android-built-project.html', 'utf8');
+  const es = readFileSync('es/el-proyecto-construido-en-android.html', 'utf8');
+  assert.match(en, /asks directly for practical help to live better/i);
+  assert.match(es, /pide ayuda práctica para vivir mejor/i);
+});
