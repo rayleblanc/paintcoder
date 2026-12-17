@@ -61,3 +61,16 @@ Measure relevant replies, genuine introductions, useful offers, external website
 - Facebook Page name remains “Things I Think”; no rename is planned.
 - LinkedIn: only revisit after a connected destination exists.
 - Do not change website code or add features merely to support this distribution stage; the current constraint is audience validation and channel clarity.
+
+
+## Current status correction — 2026-12-16
+
+This update supersedes older channel readiness notes above where they conflict:
+- Facebook Page “Things I Think” remains approved and was used for 3 Paintcoder posts in the five-post test batch.
+- Instagram @paint_coder remains approved and was used for 2 Paintcoder posts in that batch.
+- The five posts used AI-generated illustrative media with disclosure. This test is complete; it is not a recurring posting quota.
+- Pinterest remains paused until the owner approves the profile/link cleanup. The old Pins must not be deleted or edited without separate approval.
+- LinkedIn and Threads are not confirmed as connected destinations.
+- YouTube remains low priority. TikTok is available through vidIQ but not part of the five-post batch.
+- Use Windsor.ai for supported publishing workflows when the exact provider account and destination are authorized. Do not use Metricool for publishing; the owner has explicitly rejected that workflow.
+- New worldwide search/community/visual-discovery strategy is in `docs/PAINTCODER_WORLDWIDE_VISIBILITY_PLAN.md`.
