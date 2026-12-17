@@ -6,6 +6,8 @@ on:
     paths:
       - "index.html"
       - "es/index.html"
+      - "the-android-built-project.html"
+      - "es/el-proyecto-construido-en-android.html"
       - "ways-to-help.html"
       - "es/como-ayudar.html"
       - "wall.html"
@@ -59,6 +61,8 @@ jobs:
             "urlList": [
               "https://paintcoder.raybg.workers.dev/",
               "https://paintcoder.raybg.workers.dev/es/",
+              "https://paintcoder.raybg.workers.dev/the-android-built-project",
+              "https://paintcoder.raybg.workers.dev/es/el-proyecto-construido-en-android",
               "https://paintcoder.raybg.workers.dev/ways-to-help",
               "https://paintcoder.raybg.workers.dev/es/como-ayudar",
               "https://paintcoder.raybg.workers.dev/wall",

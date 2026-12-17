@@ -149,6 +149,9 @@ test('journal archive routes use native static-asset HTML handling without Worke
   assert.ok(!worker.includes("url.pathname === '/wall'"));
   assert.ok(!worker.includes("url.pathname === '/es/novedades'"));
   assert.ok(worker.includes('var assetResponse = await env.ASSETS.fetch(request);'));
+  assert.ok(worker.includes('Let Workers Static Assets resolve extensionless HTML routes'));
+  assert.ok(first.includes('/the-android-built-project'));
+  assert.ok(first.includes('/es/el-proyecto-construido-en-android'));
   assert.ok(worker.includes("assetContentType.includes('text/html')"));
   assert.ok(worker.includes("assetHeaders.set('Cache-Control', 'no-store, no-cache, must-revalidate, max-age=0')"));
   assert.ok(worker.includes("assetHeaders.set('Cloudflare-CDN-Cache-Control', 'no-store')"));
@@ -159,6 +162,33 @@ test('journal archive routes use native static-asset HTML handling without Worke
   assert.match(icon, /viewBox="0 0 64 64"/);
 });
 
+
+
+test('Android-built project editorial pages are bilingual, indexable and explicit about Bvelt status', () => {
+  const en = readFileSync('the-android-built-project.html', 'utf8');
+  const es = readFileSync('es/el-proyecto-construido-en-android.html', 'utf8');
+  const worker = readFileSync('src/index.js', 'utf8');
+  assert.match(en, /<html lang="en">/);
+  assert.match(es, /<html lang="es">/);
+  assert.match(en, /rel="canonical" href="https:\/\/paintcoder\.raybg\.workers\.dev\/the-android-built-project"/);
+  assert.match(es, /rel="canonical" href="https:\/\/paintcoder\.raybg\.workers\.dev\/es\/el-proyecto-construido-en-android"/);
+  assert.match(en, /hreflang="es"/);
+  assert.match(es, /hreflang="en"/);
+  assert.match(en, /"@type":"Article"/);
+  assert.match(es, /"@type":"Article"/);
+  assert.match(en, /Bvelt has no paying customers yet/);
+  assert.match(es, /Bvelt aún no tiene clientes que paguen/);
+  assert.match(en, /I want the world to help me live better/);
+  assert.match(es, /quiero que el mundo me ayude a vivir mejor/);
+  assert.match(en, /not applause/);
+  assert.match(es, /no aplausos/);
+  assert.match(en, /Help me directly/);
+  assert.match(es, /Ayúdame directamente/);
+  assert.match(en, /\$49\/month/);
+  assert.match(es, /49 dólares al mes/);
+  assert.match(worker, /the-android-built-project/);
+  assert.match(worker, /el-proyecto-construido-en-android/);
+});
 
 test('editing a story preserves, reorders and removes existing photos without replacing the whole gallery', () => {
   const admin = readFileSync('js/admin.js', 'utf8');

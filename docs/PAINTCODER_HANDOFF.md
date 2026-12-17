@@ -467,3 +467,78 @@ The new plan lists installed/connected ChatGPT tools (GitHub, Cloudflare, Windso
 
 ### Safe continuation
 Do not edit production website content, profile identities, historical social posts, Pins or publish new content until the owner has approved the exact changes and destinations. Preserve the current live site and existing assets. Keep work in small batches that can be reviewed from Android and do not require large downloads.
+
+
+## Worldwide visibility execution — 2026-12-16
+
+- Work is isolated in branch `worldwide-visibility-editorial`; it has not been merged into `main` and no production files were changed.
+- Added `docs/THE_ANDROID_BUILT_PROJECT_DRAFT.md` (owner review required; not published) and `docs/PAINTCODER_DISTRIBUTION_STARTER_PACK.md` (platform-specific draft concepts; not published).
+- Updated `docs/PAINTCODER_WORLDWIDE_VISIBILITY_PLAN.md` with live Windsor.ai connector inventory. Verified connected destinations: Facebook Things I Think, Instagram paint_coder, Pinterest rainerblanco, TikTok paintcoder, YouTube account rainerblanco405@gmail.com, Paintcoder GA4, Paintcoder Search Console and Paintcoder Bing Webmaster host.
+- LinkedIn company-page and Threads organic actions exist in Windsor.ai but no account is connected. Reddit connector exposes advertising actions only, not organic publishing. No Medium publishing connector found. Quora has no confirmed organic action/account.
+- Nothing was published or edited on any social profile. Pinterest profile cleanup still requires owner approval.
+- Next gate: owner verifies exact public project names/statuses, tools, chronology, current constraints and selected real images. Then prepare bilingual page implementation and QA; publishing requires separate exact-content approval.
+
+
+### Owner clarification incorporated — 2026-12-16
+- Owner gave full editorial discretion and emphasized not minimizing the real software work achieved under constrained conditions.
+- Public story now distinguishes genuine build progress from commercial validation: Bvelt has no paying customers yet.
+- Public story may explain there is no paid-ad budget and no payment card for card-required services.
+- Planned support uses may include daily needs, Bvelt domain renewal through the owner's cousin, selected API costs, stronger Groq/Gemini capabilities, and evaluating Google Places/Maps for improved business/location data and product capabilities.
+- Do not claim Places/Maps automatically improve organic search rankings. Their proposed benefit is richer data, coverage and product features.
+- English and Spanish draft and distribution copy updated. No website page or social post published.
+
+
+## Bilingual Android-built project page — 2026-12-16
+- Created `the-android-built-project.html` and `es/el-proyecto-construido-en-android.html` on branch `worldwide-visibility-editorial`.
+- Added clean URL routing in `src/index.js`, Wrangler asset routing entries, Worker-generated sitemap alternates, and homepage links in English and Spanish.
+- Page copy explicitly distinguishes completed build work from commercial validation: Bvelt has no paying customers yet. It accurately describes the lack of paid-ad budget/payment card, intended domain/API uses, and clarifies Google Places/Maps are not an automatic organic-ranking lever.
+- Status: implementation committed to the isolated branch; CI and route checks still pending. No merge, production deploy or social publication performed.
+
+
+## QA verification update — 2026-12-17
+- PR #90 run 814 completed successfully on commit `8dcc19fcb89df213b3e221790540254fa8751e4e`. It passed Worker/browser syntax, all deterministic tests, Wrangler configuration, full local D1 migration history, local Worker startup, Companion HTTP smoke test and Wrangler deploy dry-run.
+- Added a separate QA workflow step to request the English/Spanish editorial clean routes and confirm both sitemap entries. Workflow change commit: `106d82daeb9efd90e6bb1429d8fd5973c1947478`; no separate run for that commit has been observed yet.
+- No merge, production deployment, social publication or profile edits performed. Branch remains `worldwide-visibility-editorial`; draft PR #90 remains available for review.
+
+
+## Canonical owner directive — direct support is the objective (2026-12-17)
+
+This directive supersedes any older wording that frames Paintcoder mainly as a story people should admire, a conventional founder profile, an ethical charity appeal, or a Bvelt sales funnel.
+
+**The central proposition is deliberately audacious and direct: the owner is asking the world to help him live better.** He is not asking for applause, sympathy, compliments, or engagement as substitutes for material help. The page must make the ask visible and understandable, not bury it beneath a polished biography or business pitch.
+
+The work already created is the credibility/context for the ask: he has demonstrated that he can learn, build software and create useful things under severe practical constraints. AI makes the possible range of future work unusually broad: with a suitable laptop/computer, reliable electricity and connectivity, he could improve what exists and continue creating other products and experiments as ideas arise. Do not over-promise what any tool will achieve, but do not artificially narrow the future to the current product either.
+
+### Bvelt must not be used as a proxy promise
+- Bvelt currently has **no paying customers** and no validated commercial traction. Say this plainly when relevant.
+- Do not put Bvelt at the centre of the support appeal, describe it as a likely source of personal income, or imply that a $49/month subscription (or any purchase) will resolve the owner's living needs.
+- A visitor seeing a product price could reasonably infer that Bvelt is already a viable business and that sales will finance the listed needs. Avoid that misleading association. Keep product pricing and personal support clearly separated; do not use Bvelt pricing as the support ask.
+- Bvelt may appear as one example of something already built and something that can be improved, alongside the owner's ability to create future projects. It is evidence of capability, not a forecast of income.
+
+### Editorial and conversion rules
+- Put the direct personal request and what it could change near the top, in plain language. The page exists to invite material support, not merely to collect applause for a story.
+- The story supports the ask; it does not replace it. The call to action must lead to an actual voluntary support path, not only to more biography or social engagement.
+- State the real practical priorities: better living conditions and day-to-day flexibility; work computer/laptop; reliable electricity and connectivity; ability to improve current projects and create new ones. Explain that contributions may support both living needs and work capacity, without promising fixed allocations or results.
+- Be candid about no customers, no paid-ad budget and lack of access to card-required services. Do not dramatize these facts into a pity narrative or present a “lucky break” as guaranteed.
+- Keep the owner's audacity and unconventional approach. Do not automatically sanitize the request into conventional startup, charity, nonprofit or institutional fundraising language.
+- Never make the visitor feel that praise, sharing or a product subscription is equivalent to the requested material help. Optional sharing/advice can be secondary, not the main conversion goal.
+- Do not imply a registered charity, tax-deductible donation, investment, equity, repayment, guaranteed outcome or obligation.
+
+Before proposing copy, page structure, SEO, social content or conversion changes, check this directive. If the proposed work makes the story more admirable but the actual support ask less visible or less actionable, it is moving in the wrong direction.
+
+
+## Critical positioning correction — direct support is the objective (2026-12-17)
+- Owner clarified that Paintcoder's central purpose is his deliberate, audacious request for the world to help him live better. He is not asking for applause or admiration as substitutes for practical help.
+- The story is supporting context and evidence of capability: he has already created software from Android under difficult conditions. A suitable laptop/computer, reliable electricity and connectivity, plus AI-enabled tools could let him improve existing work and keep creating new projects as ideas occur.
+- Do not make Bvelt the centre of the appeal or imply it will fund his needs. Bvelt has no paying customers; its US$49/month price is not evidence of product-market fit or a likely personal income stream. Keep personal support separate from product purchases.
+- Revised English and Spanish editorial pages to lead with the direct ask, explicitly say “not applause”, state practical needs, and add a direct support CTA. Added copy clarifying that Bvelt's price is not the support mechanism.
+- Added acceptance assertions for the direct ask, anti-applause framing, CTA and Bvelt pricing separation. The updated test suite still needs a fresh CI run.
+- This owner directive supersedes older language that made the page primarily a conventional founder story, polished biography, or Bvelt-led business pitch.
+
+
+## Deployment preparation — 2026-12-17
+- QA run 829 passed all checks, including actual HTTP responses for both bilingual editorial routes and sitemap entries.
+- Removed the manual .html path rewrite that caused 307 loops; static assets now resolve the extensionless route through `ASSETS.fetch(request)`.
+- Preparing an automated production deployment workflow using the repository Actions secret `CLOUDFLARE_API_TOKEN`, account `919c7a13484c984ae6f8d0c0ee0382b5`, and Wrangler 4. It will deploy on relevant pushes to main and then smoke-test both editorial pages and sitemap.
+- If the Cloudflare token secret is absent or lacks Workers Scripts Write permission, the deployment job will stop with an explicit setup error; no secret value will be exposed or committed.
+- Owner has explicitly authorized completion and production deployment. No merge or deploy has yet occurred at this point in the log.

@@ -233,18 +233,18 @@ The connected tool inventory also includes GitHub, Cloudflare, Gmail and Resend 
 |---|---|---|
 | Facebook Page / Meta Business Suite | [Meta Business Suite](https://business.facebook.com/) | Windsor.ai supports Page publishing/analytics when authorized; Things I Think is the approved Page |
 | Instagram | [Instagram](https://www.instagram.com/) | Windsor.ai supports Business/Creator publishing/analytics when authorized; @paint_coder is approved |
-| Pinterest | [Pinterest](https://www.pinterest.com/) · [Pinterest Business](https://business.pinterest.com/) | No dedicated Pinterest connector confirmed in the available plugin search; Metricool is installed but excluded by owner preference |
-| LinkedIn | [LinkedIn](https://www.linkedin.com/) · [LinkedIn Pages](https://www.linkedin.com/company/setup/new/) | Windsor.ai lists LinkedIn company-page publishing; account/page not confirmed connected |
-| Reddit | [Reddit](https://www.reddit.com/) | No dedicated Reddit publishing connector confirmed; publish manually after checking community rules |
+| Pinterest | [Pinterest](https://www.pinterest.com/) · [Pinterest Business](https://business.pinterest.com/) | **Connected:** Windsor.ai pinterest_organic, account rainerblanco, with create_board and create_pin actions. Verify profile identity and destination before publishing. |
+| LinkedIn | [LinkedIn](https://www.linkedin.com/) · [LinkedIn Pages](https://www.linkedin.com/company/setup/new/) | Windsor.ai linkedin_organic exposes post/image/document/video actions, but no connected account is currently listed. |
+| Reddit | [Reddit](https://www.reddit.com/) | Windsor.ai reddit currently exposes advertising actions only; no organic publishing account/action confirmed. Participate manually. |
 | Medium | [Medium](https://medium.com/) | No dedicated Medium connector confirmed; publish manually |
 | Quora | [Quora](https://www.quora.com/) | No dedicated Quora connector confirmed; answer manually |
-| Threads | [Threads](https://www.threads.net/) | Windsor.ai lists Threads publishing; no connected destination confirmed |
+| Threads | [Threads](https://www.threads.net/) | Windsor.ai threads exposes text/image/reply actions, but no connected account is currently listed. |
 | TikTok | [TikTok](https://www.tiktok.com/) | vidIQ connection available for research/publishing workflows; review each action |
 | YouTube | [YouTube Studio](https://studio.youtube.com/) | Windsor.ai/vidIQ capabilities available; not a priority until the format is sustainable |
 | Google Search Console | [Search Console](https://search.google.com/search-console) | Windsor.ai reporting connector installed; exact Paintcoder property already documented |
 | Google Analytics 4 | [Google Analytics](https://analytics.google.com/) | Windsor.ai can read GA4 after source authorization; property access must be checked |
-| Bing Webmaster Tools | [Bing Webmaster Tools](https://www.bing.com/webmasters/) | No direct ChatGPT connector confirmed; use the free Bing dashboard and IndexNow |
-| Pinterest Analytics | [Pinterest Analytics](https://www.pinterest.com/analytics/) | Native Pinterest business analytics; no direct connector confirmed |
+| Bing Webmaster Tools | [Bing Webmaster Tools](https://www.bing.com/webmasters/) | **Connected:** Windsor.ai bing_webmaster account https://paintcoder.raybg.workers.dev. |
+| Pinterest Analytics | [Pinterest Analytics](https://www.pinterest.com/analytics/) | Pinterest organic account is connected through Windsor.ai; verify available read tables/fields before reporting. |
 
 ### Optional plugins discovered, not yet connected
 
@@ -255,16 +255,39 @@ The connected tool inventory also includes GitHub, Cloudflare, Gmail and Resend 
 
 Do not install or authorize another tool merely because it appears in the directory. Prefer free first-party dashboards and already-connected integrations. Before any write action, confirm the exact destination, content, media, timing and platform settings with the owner.
 
+
+### Live connector verification — 2026-12-16
+
+A fresh Windsor.ai account inventory was read during this execution. This is stronger evidence than the earlier assumption based on installed apps:
+
+| Platform/source | Verified account state | Available organic write actions |
+|---|---|---|
+| Facebook | Connected: **Things I Think** (847820485088678) | Text/photo/video/reel/story posts, scheduling list, update/delete and upload actions |
+| Instagram | Connected: **paint_coder** (17841440840677897) | Image/carousel/video/story and comment/message actions |
+| Pinterest | Connected: **rainerblanco** | Create board and create Pin |
+| TikTok | Connected: **paintcoder** | Video post and comment moderation/reply actions |
+| YouTube | Connected: **rainerblanco405@gmail.com** | Upload video, update details/thumbnail, playlist and comment actions |
+| Google Search Console | Connected: Paintcoder production host plus Bvelt domain | Read/report through Search Console connector |
+| Google Analytics 4 | Connected: **Paintcoder** property (569657026) plus unrelated properties | Read/report; use only the Paintcoder property for this project |
+| Bing Webmaster | Connected: Paintcoder production host | Read/report capability should be checked before first report |
+| LinkedIn company page | No account connected; organic post actions are available | Create text/image/multi-image/document/video post once a page is authorized |
+| Threads | No account connected; organic text/image/reply actions are available | Connect account first |
+| Reddit | No organic account/actions; listed Reddit actions are advertising-only | Manual participation only; no paid ads |
+| Quora | No connected account or organic action confirmed | Manual participation only |
+| Medium | No Medium connector/action found | Manual publishing only |
+
+**Publishing remains gated by the owner's approval of the exact copy, image, destination, link and settings.** The presence of a write action is not permission to publish. No content was published during this verification.
+
 ## 8. Official account setup checklist
 
-- [ ] Confirm Facebook Page access and the correct Things I Think destination in Windsor.ai.
-- [ ] Confirm Instagram Business/Creator authorization for @paint_coder in Windsor.ai.
-- [ ] Review Pinterest account ownership and correct its website link to Paintcoder; approve exact profile wording before editing.
+- [x] Confirm Facebook Page access and the Things I Think destination in Windsor.ai (account verified).
+- [x] Confirm Instagram authorization for @paint_coder in Windsor.ai (account verified).
+- [ ] Review Pinterest account ownership and correct its website link to Paintcoder; account rainerblanco is connected, but profile/link cleanup still requires owner approval.
 - [ ] Decide whether to create/connect a LinkedIn destination; do not create one without owner approval.
 - [ ] Confirm whether Threads is worth connecting; no priority until core channels work.
 - [ ] Confirm TikTok/YouTube account access through vidIQ/Windsor only if a specific content format is approved.
-- [ ] Verify Google Search Console property and Google Analytics 4 property authorization in Windsor.ai.
-- [ ] Create/verify Bing Webmaster Tools access, submit the production sitemap and check IndexNow status.
+- [x] Verify Google Search Console and Google Analytics 4 authorization in Windsor.ai; Paintcoder host/property accounts are present.
+- [x] Verify Bing Webmaster Tools access for the production host in Windsor.ai; check sitemap and indexing reports before marking the work complete.
 - [ ] Do not connect Reddit, Medium or Quora through an unverified third-party app; manual use is sufficient.
 
 ## 9. Execution sequence
@@ -328,3 +351,97 @@ The research baseline and source links are recorded in the 2026-12-16 research r
 - [Pinterest business](https://business.pinterest.com/)
 - [Reddit Content Policy](https://www.redditinc.com/policies/content-policy)
 - [OpenAI — connecting and managing app accounts](https://help.openai.com/en/articles/20001494-connecting-and-managing-app-accounts)
+
+## 13. Execution log — 2026-12-16
+
+### Completed in branch `worldwide-visibility-editorial`
+- [x] Repository and current canonical plan inspected before making changes.
+- [x] Existing completed SEO foundations and the five-post Facebook/Instagram test batch retained; no duplicate implementation scheduled.
+- [x] Created `docs/THE_ANDROID_BUILT_PROJECT_DRAFT.md` as an owner-review editorial draft. It is not a live page and is not approved for publication.
+- [x] Created `docs/PAINTCODER_DISTRIBUTION_STARTER_PACK.md` with Pinterest, Reddit, Medium, LinkedIn and Facebook/Instagram draft concepts, keywords and publishing safeguards. Nothing was published.
+- [x] Created isolated branch `worldwide-visibility-editorial`; no changes were made directly to production or the default branch.
+
+### Current gate
+- [x] Owner granted editorial discretion for the bilingual story and clarified that achievements must not be minimized while Bvelt's lack of paying customers remains explicit.
+- [x] English and Spanish Android-built project pages are implemented in the isolated branch, linked from both homepages and included in the Worker-generated sitemap.
+- [x] Route mapping, Wrangler asset routing, canonical/hreflang/x-default and Article structured data are implemented.
+- [x] The first QA run exposed one stale test assertion tied to the previous static-asset call. The assertion was updated to verify the new route-aware implementation; the next run passed syntax, browser JS, all deterministic tests and Wrangler JSON validation.
+- [ ] Complete the remaining local D1 migration, Worker HTTP smoke test and Wrangler dry-run from QA run 813.
+- [ ] Review the two pages in a mobile preview before merge/release.
+
+### Explicitly not done
+- No changes have been merged into `main` or deployed to production.
+- No social posts, Pins, Reddit threads, Medium articles or LinkedIn updates were published.
+- No social profiles, old Pins or historical posts were edited or deleted.
+- No live Cloudflare settings, secrets, DNS or production data were changed.
+
+
+### Owner-approved editorial facts — 2026-12-16
+- [x] Owner grants editorial discretion for the story and asks that genuine achievements under current constraints are not minimized.
+- [x] Explicitly state Bvelt has no paying customers yet; do not imply traction or validated revenue.
+- [x] Explain that no paid-ad budget and no payment card for card-required services limit promotion and product development.
+- [x] Document intended voluntary-support uses: ordinary living needs; Bvelt domain renewal (funds would be sent to the owner's cousin to complete renewal); selected APIs; stronger Groq/Gemini capabilities; evaluating Google Places/Maps for richer business/location data and additional product capabilities.
+- [x] Correct the technical claim: Google Places/Maps APIs may improve Bvelt's data quality, coverage and service capabilities, but do not automatically improve Google organic ranking.
+- [x] Added an English and Spanish editorial draft plus updated social copy. Still not published.
+- [ ] Before launch, validate payment/support wording against the actual current Ways to Help page and ensure no contradictory claims or implied earmarking/guaranteed results.
+
+
+### Bilingual editorial page implementation — 2026-12-16
+- [x] Created the English page at `/the-android-built-project` and Spanish equivalent at `/es/el-proyecto-construido-en-android` using lightweight static HTML and the existing site styles.
+- [x] Added canonical URLs, reciprocal hreflang links, language navigation, descriptive metadata and Article structured data.
+- [x] Linked both pages from their respective homepage navigation and story introduction.
+- [x] Added Worker path-to-static-file mapping and Wrangler `run_worker_first` entries so the clean routes resolve consistently.
+- [x] Added both language routes to the Worker-generated sitemap with reciprocal alternates.
+- [x] Preserved explicit transparency: Bvelt has no paying customers; no paid-ad budget/card access; support uses are intentions, not guaranteed allocations; Places/Maps improve product data/features, not organic ranking.
+- [x] Branch CI run 814 passed: syntax, all deterministic tests, Wrangler config, full local D1 migration history, local Worker startup, Companion HTTP smoke test and Wrangler deploy dry-run (no deployment).
+- [x] Added explicit HTTP smoke checks for both editorial routes and sitemap entries to the QA workflow; the latest workflow revision has not yet produced a separate run result.
+- [ ] Review the two pages in a mobile preview before merge/release.
+- [ ] Review the two pages on mobile preview and adjust any visual/accessibility defects found.
+
+
+### QA execution note — 2026-12-17
+- PR #90 is a temporary draft PR used only to trigger CI; it remains unmerged and is not a production release.
+- QA run 810 initially failed because an existing test asserted the old Worker asset-fetch expression. Worker syntax and browser JS syntax passed; 75 of 76 tests passed.
+- Updated the existing route test to assert the route-aware asset request and added a bilingual editorial-page test for language, canonical URLs, reciprocal hreflang, Article schema, Bvelt customer-status wording and Worker routing.
+- QA run 814 completed with success on commit `8dcc19fcb89df213b3e221790540254fa8751e4e`: Worker syntax, browser JS syntax, all deterministic tests, Wrangler JSON validation, complete local D1 migrations, local Worker startup, Companion HTTP contract smoke test and Wrangler deploy dry-run all passed. This was a dry-run only; no deployment occurred.
+- Added a dedicated workflow step to HTTP-smoke-test both clean editorial routes and both sitemap entries. This latest workflow-file change is committed as `106d82daeb9efd90e6bb1429d8fd5973c1947478`; a distinct run for that commit has not yet been observed.
+
+
+## Canonical owner directive — direct support is the objective (2026-12-17)
+
+This directive supersedes any older wording that frames Paintcoder mainly as a story people should admire, a conventional founder profile, an ethical charity appeal, or a Bvelt sales funnel.
+
+**The central proposition is deliberately audacious and direct: the owner is asking the world to help him live better.** He is not asking for applause, sympathy, compliments, or engagement as substitutes for material help. The page must make the ask visible and understandable, not bury it beneath a polished biography or business pitch.
+
+The work already created is the credibility/context for the ask: he has demonstrated that he can learn, build software and create useful things under severe practical constraints. AI makes the possible range of future work unusually broad: with a suitable laptop/computer, reliable electricity and connectivity, he could improve what exists and continue creating other products and experiments as ideas arise. Do not over-promise what any tool will achieve, but do not artificially narrow the future to the current product either.
+
+### Bvelt must not be used as a proxy promise
+- Bvelt currently has **no paying customers** and no validated commercial traction. Say this plainly when relevant.
+- Do not put Bvelt at the centre of the support appeal, describe it as a likely source of personal income, or imply that a $49/month subscription (or any purchase) will resolve the owner's living needs.
+- A visitor seeing a product price could reasonably infer that Bvelt is already a viable business and that sales will finance the listed needs. Avoid that misleading association. Keep product pricing and personal support clearly separated; do not use Bvelt pricing as the support ask.
+- Bvelt may appear as one example of something already built and something that can be improved, alongside the owner's ability to create future projects. It is evidence of capability, not a forecast of income.
+
+### Editorial and conversion rules
+- Put the direct personal request and what it could change near the top, in plain language. The page exists to invite material support, not merely to collect applause for a story.
+- The story supports the ask; it does not replace it. The call to action must lead to an actual voluntary support path, not only to more biography or social engagement.
+- State the real practical priorities: better living conditions and day-to-day flexibility; work computer/laptop; reliable electricity and connectivity; ability to improve current projects and create new ones. Explain that contributions may support both living needs and work capacity, without promising fixed allocations or results.
+- Be candid about no customers, no paid-ad budget and lack of access to card-required services. Do not dramatize these facts into a pity narrative or present a “lucky break” as guaranteed.
+- Keep the owner's audacity and unconventional approach. Do not automatically sanitize the request into conventional startup, charity, nonprofit or institutional fundraising language.
+- Never make the visitor feel that praise, sharing or a product subscription is equivalent to the requested material help. Optional sharing/advice can be secondary, not the main conversion goal.
+- Do not imply a registered charity, tax-deductible donation, investment, equity, repayment, guaranteed outcome or obligation.
+
+Before proposing copy, page structure, SEO, social content or conversion changes, check this directive. If the proposed work makes the story more admirable but the actual support ask less visible or less actionable, it is moving in the wrong direction.
+
+
+### Owner correction — support request, not applause — 2026-12-17
+- The owner clarified the primary conversion goal: Paintcoder openly asks the world to help him live better. Admiration, likes and applause are not substitutes for material support.
+- The bilingual story pages now lead with the direct request and describe practical support needs: better day-to-day conditions, computer/laptop, electricity, internet, and the ability to improve existing work and create new things using AI.
+- Bvelt is explicitly decoupled from the personal support ask. It has no paying customers; the US$49/month price must not imply that product sales can be expected to resolve the owner's living needs. Bvelt is an example of demonstrated creation, not a financial promise.
+- Acceptance tests now check the direct ask, no-applause language, CTA and Bvelt pricing distinction. Await fresh CI verification for these latest copy/test changes.
+
+
+### Routing correction and deployment readiness — 2026-12-17
+- Root cause of the local editorial-route smoke failure: the Worker rewrote extensionless paths to `.html`, while Workers Static Assets automatically redirects `.html` back to the extensionless URL under the configured routing. This created a 307 redirect loop.
+- Removed the manual path rewrite. The Worker now passes the original request to `env.ASSETS.fetch(request)`; the existing static asset HTML handling resolves the extensionless route. Both paths remain in `run_worker_first` and the sitemap.
+- QA run 829 passed the bilingual route/sitemap HTTP smoke test, full deterministic tests, Worker/browser syntax, Wrangler configuration, local D1 migrations and Wrangler dry-run.
+- The latest route implementation is in the branch; production deploy still pending merge and deployment workflow.

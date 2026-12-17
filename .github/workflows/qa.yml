@@ -64,6 +64,36 @@ jobs:
       - name: Smoke-test Companion HTTP contract
         run: node scripts/companion-smoke.mjs || { cat /tmp/paintcoder-wrangler.log; exit 1; }
 
+      - name: Smoke-test bilingual editorial routes and sitemap
+        run: |
+          for path in /the-android-built-project /the-android-built-project.html /es/el-proyecto-construido-en-android /es/el-proyecto-construido-en-android.html /index.html; do
+            safe="$(echo "$path" | tr '/' '_')"
+            status="$(curl --silent --show-error -D "/tmp/headers$safe" -o "/tmp/asset$safe" -w '%{http_code}' "http://127.0.0.1:8787$path")"
+            grep -i '^location:' "/tmp/headers$safe" || true
+            echo "ASSET $path status=$status bytes=$(wc -c < "/tmp/asset$safe")"
+            head -c 180 "/tmp/asset$safe" | tr '\n' ' '
+            echo
+          done
+          curl --fail --silent --show-error http://127.0.0.1:8787/the-android-built-project -o /tmp/paintcoder-editorial-en.html
+          curl --fail --silent --show-error http://127.0.0.1:8787/es/el-proyecto-construido-en-android -o /tmp/paintcoder-editorial-es.html
+          curl --fail --silent --show-error http://127.0.0.1:8787/sitemap.xml -o /tmp/paintcoder-sitemap.xml
+          node - <<'NODE'
+          const fs = require('node:fs');
+          const checks = [
+            ['English page content', fs.readFileSync('/tmp/paintcoder-editorial-en.html', 'utf8'), 'A house painter building software from an Android phone'],
+            ['Spanish page content', fs.readFileSync('/tmp/paintcoder-editorial-es.html', 'utf8'), 'Un pintor de casas que desarrolla software desde un móvil Android'],
+            ['English sitemap URL', fs.readFileSync('/tmp/paintcoder-sitemap.xml', 'utf8'), '/the-android-built-project'],
+            ['Spanish sitemap URL', fs.readFileSync('/tmp/paintcoder-sitemap.xml', 'utf8'), '/es/el-proyecto-construido-en-android']
+          ];
+          for (const [label, content, expected] of checks) {
+            if (!content.includes(expected)) {
+              console.error(label + ' missing: ' + expected + ' (response bytes: ' + content.length + ')');
+              console.error('Response prefix: ' + content.slice(0, 500));
+              process.exitCode = 1;
+            } else console.log(label + ': passed');
+          }
+          NODE
+
       - name: Stop local Worker
         if: always()
         run: |
