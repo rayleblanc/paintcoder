@@ -686,3 +686,17 @@ test('English and Spanish homepages lead with the direct practical support reque
   assert.ok(es.includes('No estoy pidiendo aplausos ni admiración'));
   assert.ok(es.includes('Ayúdame directamente'));
 });
+
+
+test('English and Spanish help pages lead with a direct practical support request', () => {
+  const en = readFileSync('ways-to-help.html', 'utf8');
+  const es = readFileSync('es/como-ayudar.html', 'utf8');
+  assert.ok(en.includes('I want the world to help me live better. Here is how.'));
+  assert.ok(en.includes("I'm not asking for applause or admiration."));
+  assert.ok(en.includes('href="#money-options"'));
+  assert.ok(es.includes('Quiero que el mundo me ayude a vivir mejor. Así puedes hacerlo.'));
+  assert.ok(es.includes('No estoy pidiendo aplausos ni admiración.'));
+  assert.ok(es.includes('href="#money-options"'));
+  assert.ok(en.includes('id="money-options"'));
+  assert.ok(es.includes('id="money-options"'));
+});
