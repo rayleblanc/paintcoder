@@ -8,6 +8,32 @@ const SESSION_SECONDS = 12 * 60 * 60;
 const SEASONAL_CAMPAIGN_EXPIRES_AT = Date.parse('2027-01-01T00:00:00-05:00');
 function json(data, status, extra) { return new Response(JSON.stringify(data), { status: status || 200, headers: Object.assign({}, JSON_HEADERS, extra || {}) }); }
 function html(value) { return String(value == null ? '' : value).replace(/[&<>"']/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]; }); }
+
+function shareEnhancement(response, request) {
+  var contentType = response.headers.get('content-type') || '';
+  if (!contentType.toLowerCase().includes('text/html')) return response;
+  return response.text().then(function (body) {
+    var url = new URL(request.url), isEs = url.pathname === '/es' || url.pathname.indexOf('/es/') === 0;
+    var hasShareControls = body.indexOf('data-share-tools') !== -1;
+    if (!hasShareControls) {
+      var shareMarkup = isEs
+        ? '<section class="share-tools pc-share-tools" data-share-tools data-pc-share-new aria-label="Compartir esta página"><span class="share-label">¿Te gustaría que más personas la conocieran?</span><button class="share-primary" type="button" data-share-native>Compartir</button><button type="button" data-share-copy>Copiar enlace</button><a data-share-network="whatsapp">WhatsApp</a><a data-share-network="facebook">Facebook</a><a data-share-network="telegram">Telegram</a><span class="share-status" data-share-status role="status" aria-live="polite"></span></section>'
+        : '<section class="share-tools pc-share-tools" data-share-tools data-pc-share-new aria-label="Share this page"><span class="share-label">Want more people to discover this?</span><button class="share-primary" type="button" data-share-native>Share this project</button><button type="button" data-share-copy>Copy link</button><a data-share-network="whatsapp">WhatsApp</a><a data-share-network="facebook">Facebook</a><a data-share-network="telegram">Telegram</a><span class="share-status" data-share-status role="status" aria-live="polite"></span></section>';
+      if (!/<\/main>/i.test(body)) return response;
+      body = body.replace(/<\/main>/i, shareMarkup + '</main>');
+    }
+    var style = '<style id="pc-share-style">.pc-share-tools{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:28px 0 12px;padding:14px;border:1px solid #cbd6e7;border-radius:16px;background:#f4f7ff;color:#172b4d}.pc-share-tools .share-label{flex:1 1 100%;font-size:.82rem;font-weight:800;color:#172b4d}.pc-share-tools button,.pc-share-tools a{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:9px 14px;border:1px solid #aebfda;border-radius:999px;background:#fff;color:#172b4d;font:700 .8rem/1.2 inherit;text-decoration:none;cursor:pointer}.pc-share-tools .share-primary{background:#172b4d;border-color:#172b4d;color:#fff}.pc-share-tools button:focus-visible,.pc-share-tools a:focus-visible{outline:3px solid #245bff;outline-offset:3px}.pc-share-tools .share-status{flex-basis:100%;min-height:1em;font-size:.76rem;color:#33445f}@media(max-width:600px){.pc-share-tools{gap:7px;padding:12px}.pc-share-tools button,.pc-share-tools a{flex:1 1 calc(50% - 8px);min-width:0}}</style>';
+    if (body.indexOf('id="pc-share-style"') === -1) body = body.replace(/<\/head>/i, style + '</head>');
+    var script = '<script id="pc-share-handler">(function(){if(window.__paintcoderShareHandler)return;window.__paintcoderShareHandler=true;var lang=document.documentElement.lang==="es"?"es":"en";function track(){try{var payload={event:"share_click",pagePath:location.pathname==="/es"?"/es/":location.pathname,sourceHost:document.referrer?new URL(document.referrer).hostname:""};fetch("/api/analytics/event",{method:"POST",credentials:"same-origin",keepalive:true,headers:{"Content-Type":"application/json"},body:JSON.stringify(payload)}).catch(function(){});}catch(_){}}document.addEventListener("click",function(event){var control=event.target.closest("[data-share-tools] button,[data-share-tools] a");if(control)track();});document.querySelectorAll("[data-pc-share-new]").forEach(function(root){var pageUrl=location.href.split("#")[0],pageTitle=document.title,pageText=lang==="es"?"Mira esta historia y compártela si crees que alguien debería conocerla: ":"Take a look at this story and share it if you think someone should know about it: ",encodedUrl=encodeURIComponent(pageUrl),encodedText=encodeURIComponent(pageText+pageTitle+" — "+pageUrl),status=root.querySelector("[data-share-status]");root.querySelectorAll("[data-share-network]").forEach(function(link){var network=link.getAttribute("data-share-network"),urls={whatsapp:"https://wa.me/?text="+encodedText,facebook:"https://www.facebook.com/sharer/sharer.php?u="+encodedUrl,telegram:"https://t.me/share/url?url="+encodedUrl+"&text="+encodeURIComponent(pageText+pageTitle)};if(urls[network]){link.href=urls[network];link.target="_blank";link.rel="noopener noreferrer";}});function copyLink(){var done=function(){if(status)status.textContent=lang==="es"?"Enlace copiado.":"Link copied.";};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(pageUrl).then(done).catch(fallback);}else fallback();function fallback(){var field=document.createElement("textarea");field.value=pageUrl;field.setAttribute("readonly","");field.style.position="fixed";field.style.opacity="0";document.body.appendChild(field);field.select();try{if(document.execCommand("copy"))done();else if(status)status.textContent=lang==="es"?"No se pudo copiar el enlace.":"Could not copy the link.";}catch(_){if(status)status.textContent=lang==="es"?"No se pudo copiar el enlace.":"Could not copy the link.";}field.remove();}}var copy=root.querySelector("[data-share-copy]");if(copy)copy.addEventListener("click",copyLink);var nativeButton=root.querySelector("[data-share-native]");if(nativeButton)nativeButton.addEventListener("click",function(){if(navigator.share){navigator.share({title:pageTitle,text:pageText,url:pageUrl}).then(function(){if(status)status.textContent=lang==="es"?"Gracias por compartir.":"Thanks for sharing.";}).catch(function(error){if(error&&error.name!=="AbortError")copyLink();});}else copyLink();});});})();</script>';
+    if (body.indexOf('id="pc-share-handler"') === -1) body = body.replace(/<\/body>/i, script + '</body>');
+    var headers = new Headers(response.headers);
+    headers.delete('Content-Length');
+    headers.delete('Content-Encoding');
+    headers.delete('ETag');
+    return new Response(body, { status: response.status, statusText: response.statusText, headers: headers });
+  });
+}
+
 function paragraphs(value) { return String(value || '').split(/\n{2,}/).map(function (p) { return '<p>' + html(p).replace(/\n/g, '<br>') + '</p>'; }).join(''); }
 function slugify(value) { return String(value || '').normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 70) || 'story'; }
 function randomId() { return crypto.randomUUID().replace(/-/g, ''); }
@@ -444,12 +470,13 @@ async function analyticsEvent(request, env) {
   var body;
   try { body = JSON.parse(raw); } catch (_) { return json({ error: 'Invalid request' }, 400); }
   var eventType = String(body.event || '');
-  var allowedEvents = ['help_cta', 'contact_click', 'payment_options_click', 'wallet_copy', 'contact_form_success'];
+  var allowedEvents = ['help_cta', 'contact_click', 'payment_options_click', 'wallet_copy', 'contact_form_success', 'share_click'];
   if (allowedEvents.indexOf(eventType) === -1) return json({ error: 'Unknown event' }, 400);
   var pagePath = String(body.pagePath || '');
   if (pagePath === '/es') pagePath = '/es/';
-  var allowedPaths = ['/', '/es/', '/ways-to-help', '/es/como-ayudar', '/wall', '/es/novedades', '/log', '/es/transparencia'];
-  if (allowedPaths.indexOf(pagePath) === -1) return json({ error: 'Unknown page' }, 400);
+  var allowedPaths = ['/', '/es/', '/ways-to-help', '/es/como-ayudar', '/wall', '/es/novedades', '/log', '/es/transparencia', '/the-android-built-project', '/es/el-proyecto-construido-en-android'];
+  var dynamicPostPath = /^\/(?:es\/)?posts\/[a-z0-9-]+\/?$/.test(pagePath);
+  if (allowedPaths.indexOf(pagePath) === -1 && !dynamicPostPath) return json({ error: 'Unknown page' }, 400);
   var sourceHost = typeof body.sourceHost === 'string' ? body.sourceHost.trim().toLowerCase().slice(0, 253) : '';
   if (!/^[a-z0-9.-]*$/.test(sourceHost)) sourceHost = '';
   var countryCode = request.cf && typeof request.cf.country === 'string' && /^[A-Z]{2}$/.test(request.cf.country) ? request.cf.country : '';
@@ -517,10 +544,10 @@ export default {
   async fetch(request, env) {
     var url = new URL(request.url);
     try {
-      if (request.method === 'GET' && url.pathname === '/') return new Response(PAINTCODER_HOME_EN, { headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store, no-cache, must-revalidate, max-age=0', 'Cloudflare-CDN-Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff' } });
-      if (request.method === 'GET' && (url.pathname === '/es' || url.pathname === '/es/')) return new Response(PAINTCODER_HOME_ES, { headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store, no-cache, must-revalidate, max-age=0', 'Cloudflare-CDN-Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff' } });
-      if (request.method === 'GET' && url.pathname === '/the-android-built-project') return new Response(ANDROID_PROJECT_EN, { headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store, no-cache, must-revalidate, max-age=0', 'Cloudflare-CDN-Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff' } });
-      if (request.method === 'GET' && url.pathname === '/es/el-proyecto-construido-en-android') return new Response(ANDROID_PROJECT_ES, { headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store, no-cache, must-revalidate, max-age=0', 'Cloudflare-CDN-Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff' } });
+      if (request.method === 'GET' && url.pathname === '/') return await shareEnhancement(new Response(PAINTCODER_HOME_EN, { headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store, no-cache, must-revalidate, max-age=0', 'Cloudflare-CDN-Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff' } }), request);
+      if (request.method === 'GET' && (url.pathname === '/es' || url.pathname === '/es/')) return await shareEnhancement(new Response(PAINTCODER_HOME_ES, { headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store, no-cache, must-revalidate, max-age=0', 'Cloudflare-CDN-Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff' } }), request);
+      if (request.method === 'GET' && url.pathname === '/the-android-built-project') return await shareEnhancement(new Response(ANDROID_PROJECT_EN, { headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store, no-cache, must-revalidate, max-age=0', 'Cloudflare-CDN-Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff' } }), request);
+      if (request.method === 'GET' && url.pathname === '/es/el-proyecto-construido-en-android') return await shareEnhancement(new Response(ANDROID_PROJECT_ES, { headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store, no-cache, must-revalidate, max-age=0', 'Cloudflare-CDN-Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff' } }), request);
       if (request.method === 'GET' && url.pathname === '/support.html') return Response.redirect(new URL('/ways-to-help.html', url), 301);
       if (request.method === 'GET' && url.pathname === '/es/apoyar.html') return Response.redirect(new URL('/es/como-ayudar.html', url), 301);
       if (request.method === 'GET' && (url.pathname === '/llms.txt' || url.pathname === '/robots.txt')) {
@@ -537,7 +564,7 @@ export default {
       var mediaMatch = url.pathname.match(/^\/media\/([a-f0-9]+)$/);
       if (mediaMatch && request.method === 'GET') return await media(env, mediaMatch[1]);
       var postMatch = url.pathname.match(/^\/(?:es\/)?posts\/([a-z0-9-]+)\/?$/);
-      if (postMatch && request.method === 'GET') return await renderPost(env, postMatch[1], url.pathname.startsWith('/es/') ? 'es' : 'en');
+      if (postMatch && request.method === 'GET') return await shareEnhancement(await renderPost(env, postMatch[1], url.pathname.startsWith('/es/') ? 'es' : 'en'), request);
       // Let Workers Static Assets resolve extensionless HTML routes. Rewriting to .html here
       // would trigger an automatic redirect back to the extensionless path and loop under run_worker_first.
       var assetResponse = await env.ASSETS.fetch(request);
@@ -549,9 +576,9 @@ export default {
         if (Date.now() >= SEASONAL_CAMPAIGN_EXPIRES_AT && (url.pathname === '/' || url.pathname === '/es' || url.pathname === '/es/')) {
           var assetBody = await assetResponse.text();
           assetBody = assetBody.replace(/<section\b(?=[^>]*\bdata-seasonal-campaign=["']holiday-2026["'])[^>]*>[\s\S]*?<\/section>/i, '');
-          return new Response(assetBody, { status: assetResponse.status, statusText: assetResponse.statusText, headers: assetHeaders });
+          return await shareEnhancement(new Response(assetBody, { status: assetResponse.status, statusText: assetResponse.statusText, headers: assetHeaders }), request);
         }
-        return new Response(assetResponse.body, { status: assetResponse.status, statusText: assetResponse.statusText, headers: assetHeaders });
+        return await shareEnhancement(new Response(assetResponse.body, { status: assetResponse.status, statusText: assetResponse.statusText, headers: assetHeaders }), request);
       }
       return assetResponse;
     } catch (error) {
