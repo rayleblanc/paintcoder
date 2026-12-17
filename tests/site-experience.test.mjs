@@ -674,3 +674,15 @@ test('Worker-served home and editorial pages stay synchronized with canonical HT
     assert.ok(worker.includes(exportName), 'Worker must serve ' + exportName);
   }
 });
+
+
+test('English and Spanish homepages lead with the direct practical support request', () => {
+  const en = readFileSync('index.html', 'utf8');
+  const es = readFileSync('es/index.html', 'utf8');
+  assert.ok(en.includes('I want the world to help me live better'));
+  assert.ok(en.includes('I am not asking for applause or admiration'));
+  assert.ok(en.includes('Help me directly'));
+  assert.ok(es.includes('Quiero que el mundo me ayude a vivir mejor'));
+  assert.ok(es.includes('No estoy pidiendo aplausos ni admiración'));
+  assert.ok(es.includes('Ayúdame directamente'));
+});
