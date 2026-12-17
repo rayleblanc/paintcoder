@@ -69,10 +69,24 @@ jobs:
           curl --fail --silent --show-error http://127.0.0.1:8787/the-android-built-project -o /tmp/paintcoder-editorial-en.html
           curl --fail --silent --show-error http://127.0.0.1:8787/es/el-proyecto-construido-en-android -o /tmp/paintcoder-editorial-es.html
           curl --fail --silent --show-error http://127.0.0.1:8787/sitemap.xml -o /tmp/paintcoder-sitemap.xml
-          grep -F 'A house painter building software from an Android phone' /tmp/paintcoder-editorial-en.html >/dev/null
-          grep -F 'Un pintor de casas que desarrolla software desde un móvil Android' /tmp/paintcoder-editorial-es.html >/dev/null
-          grep -F '/the-android-built-project' /tmp/paintcoder-sitemap.xml >/dev/null
-          grep -F '/es/el-proyecto-construido-en-android' /tmp/paintcoder-sitemap.xml >/dev/null
+          node - <<'NODE'
+          const fs = require('node:fs');
+          const checks = [
+            ['English page content', fs.readFileSync('/tmp/paintcoder-editorial-en.html', 'utf8'), 'A house painter building software from an Android phone'],
+            ['Spanish page content', fs.readFileSync('/tmp/paintcoder-editorial-es.html', 'utf8'), 'Un pintor de casas que desarrolla software desde un móvil Android'],
+            ['English sitemap URL', fs.readFileSync('/tmp/paintcoder-sitemap.xml', 'utf8'), '/the-android-built-project'],
+            ['Spanish sitemap URL', fs.readFileSync('/tmp/paintcoder-sitemap.xml', 'utf8'), '/es/el-proyecto-construido-en-android']
+          ];
+          for (const [label, content, expected] of checks) {
+            if (!content.includes(expected)) {
+              console.error(label + ' missing: ' + expected);
+              console.error('Response prefix: ' + content.slice(0, 500));
+              process.exitCode = 1;
+            } else {
+              console.log(label + ': passed');
+            }
+          }
+          NODE
 
 
       - name: Stop local Worker
