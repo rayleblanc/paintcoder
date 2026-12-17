@@ -66,10 +66,13 @@ jobs:
 
       - name: Smoke-test bilingual editorial routes and sitemap
         run: |
-          curl --fail --silent http://127.0.0.1:8787/the-android-built-project | grep -q 'A house painter building software from an Android phone'
-          curl --fail --silent http://127.0.0.1:8787/es/el-proyecto-construido-en-android | grep -q 'Un pintor de casas que desarrolla software desde un móvil Android'
-          curl --fail --silent http://127.0.0.1:8787/sitemap.xml | grep -q '/the-android-built-project'
-          curl --fail --silent http://127.0.0.1:8787/sitemap.xml | grep -q '/es/el-proyecto-construido-en-android'
+          curl --fail --silent --show-error http://127.0.0.1:8787/the-android-built-project -o /tmp/paintcoder-editorial-en.html
+          curl --fail --silent --show-error http://127.0.0.1:8787/es/el-proyecto-construido-en-android -o /tmp/paintcoder-editorial-es.html
+          curl --fail --silent --show-error http://127.0.0.1:8787/sitemap.xml -o /tmp/paintcoder-sitemap.xml
+          grep -F 'A house painter building software from an Android phone' /tmp/paintcoder-editorial-en.html >/dev/null
+          grep -F 'Un pintor de casas que desarrolla software desde un móvil Android' /tmp/paintcoder-editorial-es.html >/dev/null
+          grep -F '/the-android-built-project' /tmp/paintcoder-sitemap.xml >/dev/null
+          grep -F '/es/el-proyecto-construido-en-android' /tmp/paintcoder-sitemap.xml >/dev/null
 
 
       - name: Stop local Worker
