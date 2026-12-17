@@ -525,3 +525,12 @@ The work already created is the credibility/context for the ask: he has demonstr
 - Do not imply a registered charity, tax-deductible donation, investment, equity, repayment, guaranteed outcome or obligation.
 
 Before proposing copy, page structure, SEO, social content or conversion changes, check this directive. If the proposed work makes the story more admirable but the actual support ask less visible or less actionable, it is moving in the wrong direction.
+
+
+## Critical positioning correction — direct support is the objective (2026-12-17)
+- Owner clarified that Paintcoder's central purpose is his deliberate, audacious request for the world to help him live better. He is not asking for applause or admiration as substitutes for practical help.
+- The story is supporting context and evidence of capability: he has already created software from Android under difficult conditions. A suitable laptop/computer, reliable electricity and connectivity, plus AI-enabled tools could let him improve existing work and keep creating new projects as ideas occur.
+- Do not make Bvelt the centre of the appeal or imply it will fund his needs. Bvelt has no paying customers; its US$49/month price is not evidence of product-market fit or a likely personal income stream. Keep personal support separate from product purchases.
+- Revised English and Spanish editorial pages to lead with the direct ask, explicitly say “not applause”, state practical needs, and add a direct support CTA. Added copy clarifying that Bvelt's price is not the support mechanism.
+- Added acceptance assertions for the direct ask, anti-applause framing, CTA and Bvelt pricing separation. The updated test suite still needs a fresh CI run.
+- This owner directive supersedes older language that made the page primarily a conventional founder story, polished biography, or Bvelt-led business pitch.
