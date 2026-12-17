@@ -99,3 +99,26 @@ Natural keyword phrases:
 - Reddit, Medium and Quora require manual platform-native participation and current rules review.
 - Record the published URL and provider confirmation for every post.
 - Use no fake engagement, bulk comments, duplicate spam or fabricated documentary images.
+
+
+## Updated factual framing — owner-authorized 2026-12-16
+
+All platform drafts must preserve both sides of the truth:
+- The owner has built real software projects under severe practical constraints; do not diminish the achievement because there are no paying customers yet.
+- Bvelt currently has **no paying customers**. Never imply traction, revenue, product-market fit or a proven business.
+- The owner currently has no budget for paid advertising and no payment card available for services that require one. Present this as a practical constraint, not as a guarantee that support will create customers.
+- Voluntary support may help with everyday needs and with keeping projects viable. Intended project-related uses include renewing Bvelt's domain (money would be sent to the owner's cousin to complete renewal), selected API costs, stronger Groq/Gemini capabilities and evaluating Google Places/Maps APIs for richer business/location data.
+- Explain API value accurately: they may improve product data, coverage and service capabilities and enable more features. Do not claim they automatically improve Google search rankings.
+- These are intended uses, not guaranteed allocations, an investment, repayment promise, ownership or a contractual result.
+
+### Updated Facebook / Instagram caption
+
+“I paint houses. I also build software, mostly from an Android phone. I've managed to build real projects in conditions that make the work harder — and I'm proud of that. I'm also honest about where things stand: Bvelt has no paying customers yet. I have no budget for ads or a payment card for some services that could help me improve it. If someone freely chooses to support Paintcoder, that could help with everyday needs and with keeping the projects moving: renewing Bvelt's domain, accessing useful APIs and improving the tools behind the product. No miracle story, no guaranteed outcome. Just the real work, the real limitations and a very unconventional attempt.”
+
+### Updated Pinterest description
+
+“I'm a house painter building software from an Android phone. I've built real projects, but Bvelt has no paying customers yet. This is an honest look at the work, the constraints and what better tools and infrastructure could make possible.”
+
+### Editorial guardrail
+
+Never frame “no customers” as proof the product is worthless or that the owner's work is insignificant. Equally, never hide it or imply the product already has commercial validation. Keep achievement, present status and future possibility distinct.
