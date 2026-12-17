@@ -1,8 +1,8 @@
 # The Android-Built Project — editorial draft
 
-**Status:** Draft for owner review. Not published.  
-**Intended canonical route:** `/the-android-built-project` (route not created yet).  
-**Language:** English and Spanish drafts included below; both await final factual/image review.  
+**Status:** Implemented as bilingual static pages in branch `worldwide-visibility-editorial`; not merged or deployed.  
+**Canonical routes:** `/the-android-built-project` and `/es/el-proyecto-construido-en-android`.  
+**Language:** English and Spanish. The live-page implementation is in the two HTML files; this document remains the longer editorial source draft.  
 **Purpose:** A durable first-person source for search, answer engines, journalists and communities.
 
 > **Editorial rule:** This draft uses only facts already documented in Paintcoder's current source of truth. It deliberately avoids a precise chronology, tool inventory, performance claims or promises until the owner confirms them.
