@@ -380,3 +380,14 @@ The research baseline and source links are recorded in the 2026-12-16 research r
 - [x] Correct the technical claim: Google Places/Maps APIs may improve Bvelt's data quality, coverage and service capabilities, but do not automatically improve Google organic ranking.
 - [x] Added an English and Spanish editorial draft plus updated social copy. Still not published.
 - [ ] Before launch, validate payment/support wording against the actual current Ways to Help page and ensure no contradictory claims or implied earmarking/guaranteed results.
+
+
+### Bilingual editorial page implementation — 2026-12-16
+- [x] Created the English page at `/the-android-built-project` and Spanish equivalent at `/es/el-proyecto-construido-en-android` using lightweight static HTML and the existing site styles.
+- [x] Added canonical URLs, reciprocal hreflang links, language navigation, descriptive metadata and Article structured data.
+- [x] Linked both pages from their respective homepage navigation and story introduction.
+- [x] Added Worker path-to-static-file mapping and Wrangler `run_worker_first` entries so the clean routes resolve consistently.
+- [x] Added both language routes to the Worker-generated sitemap with reciprocal alternates.
+- [x] Preserved explicit transparency: Bvelt has no paying customers; no paid-ad budget/card access; support uses are intentions, not guaranteed allocations; Places/Maps improve product data/features, not organic ranking.
+- [ ] Run branch CI through a temporary PR and inspect the route smoke checks. No merge or production deploy until validation and owner review.
+- [ ] Review the two pages on mobile preview and adjust any visual/accessibility defects found.
