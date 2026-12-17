@@ -1,6 +1,7 @@
 import { matchCompanionIntent, buildCompanionResponse } from './companion-core.mjs';
 import { generateCompanionAnswer } from './companion-ai.mjs';
 import { validateEvidenceInput, validateOutcomeInput, publicEvidenceRows } from './companion-evidence.mjs';
+import { PAINTCODER_HOME_EN, PAINTCODER_HOME_ES, ANDROID_PROJECT_EN, ANDROID_PROJECT_ES } from './paintcoder-pages.mjs';
 const JSON_HEADERS = { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' };
 const MAX_IMAGE_BYTES = 1800000;
 const SESSION_SECONDS = 12 * 60 * 60;
@@ -516,6 +517,10 @@ export default {
   async fetch(request, env) {
     var url = new URL(request.url);
     try {
+      if (request.method === 'GET' && url.pathname === '/') return new Response(PAINTCODER_HOME_EN, { headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store, no-cache, must-revalidate, max-age=0', 'Cloudflare-CDN-Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff' } });
+      if (request.method === 'GET' && (url.pathname === '/es' || url.pathname === '/es/')) return new Response(PAINTCODER_HOME_ES, { headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store, no-cache, must-revalidate, max-age=0', 'Cloudflare-CDN-Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff' } });
+      if (request.method === 'GET' && url.pathname === '/the-android-built-project') return new Response(ANDROID_PROJECT_EN, { headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store, no-cache, must-revalidate, max-age=0', 'Cloudflare-CDN-Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff' } });
+      if (request.method === 'GET' && url.pathname === '/es/el-proyecto-construido-en-android') return new Response(ANDROID_PROJECT_ES, { headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store, no-cache, must-revalidate, max-age=0', 'Cloudflare-CDN-Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff' } });
       if (request.method === 'GET' && url.pathname === '/support.html') return Response.redirect(new URL('/ways-to-help.html', url), 301);
       if (request.method === 'GET' && url.pathname === '/es/apoyar.html') return Response.redirect(new URL('/es/como-ayudar.html', url), 301);
       if (request.method === 'GET' && (url.pathname === '/llms.txt' || url.pathname === '/robots.txt')) {
