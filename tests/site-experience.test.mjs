@@ -185,7 +185,7 @@ test('Android-built project editorial pages are bilingual, indexable and explici
   assert.match(es, /no aplausos/);
   assert.match(en, /Help me directly/);
   assert.match(es, /Ayúdame directamente/);
-  assert.match(en, /\\$49\\/month/);
+  assert.match(en, /\$49\/month/);
   assert.match(es, /49 dólares al mes/);
   assert.match(worker, /the-android-built-project/);
   assert.match(worker, /el-proyecto-construido-en-android/);
