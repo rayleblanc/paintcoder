@@ -64,6 +64,14 @@ jobs:
       - name: Smoke-test Companion HTTP contract
         run: node scripts/companion-smoke.mjs || { cat /tmp/paintcoder-wrangler.log; exit 1; }
 
+      - name: Smoke-test bilingual editorial routes and sitemap
+        run: |
+          curl --fail --silent http://127.0.0.1:8787/the-android-built-project | grep -q 'A house painter building software from an Android phone'
+          curl --fail --silent http://127.0.0.1:8787/es/el-proyecto-construido-en-android | grep -q 'Un pintor de casas que desarrolla software desde un móvil Android'
+          curl --fail --silent http://127.0.0.1:8787/sitemap.xml | grep -q '/the-android-built-project'
+          curl --fail --silent http://127.0.0.1:8787/sitemap.xml | grep -q '/es/el-proyecto-construido-en-android'
+
+
       - name: Stop local Worker
         if: always()
         run: |
