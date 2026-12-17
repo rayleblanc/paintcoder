@@ -292,3 +292,12 @@ The public story must follow the owner's clarified intent, not older fundraising
 - Never promise a reply to a contact message. Rainer may reply when power, connectivity and time allow.
 - Review docs/PAINTCODER_DIRECT_OUTREACH_STRATEGY.md and docs/PAINTCODER_PROSPECT_RESEARCH.md before changing public copy or preparing outreach.
 
+
+
+## Owner's explicit positioning instruction — direct material help, not applause
+
+The owner has explicitly clarified the core purpose: Paintcoder is a deliberately audacious, direct request for the world to help him live better. Do not turn it into a conventional founder biography, a startup pitch, a charity/nonprofit appeal, or a story whose main conversion is admiration, likes or applause. The story and existing projects provide context and evidence that he has already created things under difficult conditions; they are not the objective. The objective is practical support that can improve everyday life and give him the conditions to continue creating.
+
+Lead with the request. Make the practical needs and ways to help easy to find. The owner wants people to understand that with a suitable laptop/computer, reliable electricity and connectivity, and AI tools, he could improve existing work and continue creating entirely new projects as ideas arise. Do not artificially narrow his future to Bvelt.
+
+Bvelt is only one example of what he has built. It has no paying customers. Never imply that its US$49/month price is a realistic source of personal support or that buying a subscription is a way to finance his living needs. Keep personal support separate from product purchases. Preserve the owner's audacity and directness; do not repeatedly sanitize it into conventional fundraising or startup language. This instruction takes precedence over older copy that makes the biography or product pitch more prominent than the actual request.
