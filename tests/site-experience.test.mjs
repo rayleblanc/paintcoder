@@ -735,3 +735,18 @@ test('navigation uses accessible labels and the story uses visual reading cards 
   assert.match(css, /mobile horizontal chip rail/);
   assert.match(css, /\.editorial-card/);
 });
+
+test('deployed HTML includes responsive pill navigation and editorial cards', () => {
+  const enHome = readFileSync('index.html', 'utf8');
+  const esHome = readFileSync('es/index.html', 'utf8');
+  const enStory = readFileSync('the-android-built-project.html', 'utf8');
+  const esStory = readFileSync('es/el-proyecto-construido-en-android.html', 'utf8');
+  assert.match(enHome, /id="paintcoder-mobile-navigation-and-editorial"/);
+  assert.match(esHome, /id="paintcoder-mobile-navigation-and-editorial"/);
+  assert.match(enStory, /class="editorial-grid"/);
+  assert.match(esStory, /class="editorial-grid"/);
+  assert.match(enStory, /No paying customers yet/);
+  assert.match(esStory, /Sin clientes de pago todavía/);
+  assert.match(enStory, /id="paintcoder-mobile-navigation-and-editorial"/);
+  assert.match(esStory, /id="paintcoder-mobile-navigation-and-editorial"/);
+});
