@@ -2,7 +2,7 @@
 
 **Status:** Draft for owner review. Not published.  
 **Intended canonical route:** `/the-android-built-project` (route not created yet).  
-**Language:** English master; create a natural Spanish equivalent after the owner approves the facts.  
+**Language:** English and Spanish drafts included below; both await final factual/image review.  
 **Purpose:** A durable first-person source for search, answer engines, journalists and communities.
 
 > **Editorial rule:** This draft uses only facts already documented in Paintcoder's current source of truth. It deliberately avoids a precise chronology, tool inventory, performance claims or promises until the owner confirms them.
@@ -21,9 +21,9 @@ I'm not telling this story because I think it makes me a genius, or because I ca
 
 ## What I'm actually building
 
-I've worked on software projects including Paintcoder and Bvelt. They are real projects, not proof that I've already built a successful company. Bvelt has launched, but it has no paying customers. The future of these projects is uncertain.
+I've worked on software projects including Paintcoder, Bvelt and Bvelt Radar. These are real things I've built under constraints that would make the work considerably easier with a computer, reliable connectivity and access to paid services. I don't want that effort minimized just because the projects haven't yet produced revenue.
 
-I want to be precise about that distinction. Building something and proving that it can support a living are two different things.
+At the same time, I want to be completely honest: Bvelt has no paying customers yet. I have not proven a business model or reached the point where these projects support my living. Building a functioning product and finding customers are two different challenges. The work already done is real; commercial success is not something I can claim.
 
 ## What building from a phone means
 
@@ -33,7 +33,7 @@ It does not make every part of software development equally easy.
 
 A phone is a constrained working environment. Screen space, input, multitasking, long sessions, debugging and handling complex projects can all become harder. Reliable electricity and internet access matter too. When power or connectivity is unavailable, work can slow down or stop.
 
-I don't want to turn those limitations into a heroic myth. They are simply part of the working conditions.
+I don't want those conditions to erase what I've managed to build. They explain why each working feature, integration and improvement has taken effort. I also won't pretend the constraints are advantages: they make the work harder, and access to better tools would make a meaningful difference.
 
 ## Why I keep trying
 
@@ -43,11 +43,21 @@ I want reliable electricity, a computer that can serve as a proper work tool, de
 
 Those are needs and aspirations, not a list of guaranteed outcomes. I am not claiming that a laptop or a contribution will automatically create a successful business.
 
+## What voluntary support could help make possible
+
+I currently have no budget for paid advertising and no payment card available for the services that require one. That limits how quickly I can promote Paintcoder and how far I can take some of the software I'm building. Without a change in those conditions, Bvelt may continue to have no customers for some time. I can't promise that support will produce a sudden breakthrough, but it could remove practical bottlenecks and give these projects a better chance to be seen and improved.
+
+If someone freely chooses to contribute, the money may help with ordinary living needs as well as keeping the work possible. On the project side, planned uses include renewing Bvelt's domain (the renewal payment would be sent to my cousin so he can complete it), paying for selected APIs and improving the capabilities available through services such as Groq and Gemini. I also want to evaluate Google Places or Maps APIs for richer, more reliable location and business data in Bvelt, subject to access, billing and actual costs.
+
+Those APIs would not magically improve Bvelt's Google search ranking. Their value would be in improving product data, coverage and service capabilities, and enabling other useful features. Better infrastructure could let me build more than I can with the current free-only setup.
+
+These are intended uses, not a purchase contract, investment, escrow arrangement or guaranteed budget allocation. I will make practical decisions based on what is available and what is most useful at the time. No contributor receives ownership, repayment, control or a promised result.
+
 ## Why this page exists
 
 I could keep this story to myself. Instead, I'm choosing to put it in public and let people decide what they think.
 
-If the story makes sense to you and you genuinely want to help, Paintcoder explains some voluntary ways to do that. You can also share the page, make an introduction, offer practical advice or simply read and move on.
+If the story makes sense to you and you genuinely want to help, Paintcoder explains some voluntary ways to do that. Support could help me with daily needs, but it could also help maintain and improve the software projects themselves: keeping Bvelt's domain active, accessing useful APIs and strengthening the tools behind the product. You can also share the page, make an introduction, offer practical advice or simply read and move on.
 
 There are no tasks, deadlines, challenges, repayment promises, equity, guaranteed updates or obligations attached to helping. Nobody owes me anything, and nobody gets to control what I do with my life.
 
