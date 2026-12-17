@@ -477,3 +477,12 @@ Do not edit production website content, profile identities, historical social po
 - LinkedIn company-page and Threads organic actions exist in Windsor.ai but no account is connected. Reddit connector exposes advertising actions only, not organic publishing. No Medium publishing connector found. Quora has no confirmed organic action/account.
 - Nothing was published or edited on any social profile. Pinterest profile cleanup still requires owner approval.
 - Next gate: owner verifies exact public project names/statuses, tools, chronology, current constraints and selected real images. Then prepare bilingual page implementation and QA; publishing requires separate exact-content approval.
+
+
+### Owner clarification incorporated — 2026-12-16
+- Owner gave full editorial discretion and emphasized not minimizing the real software work achieved under constrained conditions.
+- Public story now distinguishes genuine build progress from commercial validation: Bvelt has no paying customers yet.
+- Public story may explain there is no paid-ad budget and no payment card for card-required services.
+- Planned support uses may include daily needs, Bvelt domain renewal through the owner's cousin, selected API costs, stronger Groq/Gemini capabilities, and evaluating Google Places/Maps for improved business/location data and product capabilities.
+- Do not claim Places/Maps automatically improve organic search rankings. Their proposed benefit is richer data, coverage and product features.
+- English and Spanish draft and distribution copy updated. No website page or social post published.
