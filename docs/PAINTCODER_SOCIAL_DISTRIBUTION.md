@@ -74,3 +74,17 @@ This update supersedes older channel readiness notes above where they conflict:
 - YouTube remains low priority. TikTok is available through vidIQ but not part of the five-post batch.
 - Use Windsor.ai for supported publishing workflows when the exact provider account and destination are authorized. Do not use Metricool for publishing; the owner has explicitly rejected that workflow.
 - New worldwide search/community/visual-discovery strategy is in `docs/PAINTCODER_WORLDWIDE_VISIBILITY_PLAN.md`.
+
+
+## Owner's direct-support correction — 2026-12-17
+
+The primary purpose is to ask the world directly for practical help to live better. Social content must not stop at the biography, the unusual Android workflow, admiration, likes or applause. Those details establish context; the desired action is voluntary, material support.
+
+- Lead with the direct ask: “I paint houses. I build software. I want the world to help me live better.”
+- Make practical help concrete: flexible support for everyday needs, a suitable computer, reliable electricity and internet, or a direct purchase/shipping route after confirming it can reach Nueva Gerona.
+- Say plainly that this is a request for real practical help, not applause or admiration.
+- Link to the actionable support guide: https://paintcoder.raybg.workers.dev/ways-to-help (Spanish: https://paintcoder.raybg.workers.dev/es/como-ayudar).
+- The Android-built story is supporting context. Bvelt is one example of what has been built, not the centre of the appeal. It has no paying customers; do not imply a product subscription is personal support.
+- Do not use pity, guilt, false urgency, exaggerated claims or engagement bait. Do not hide the ask behind a long founder story.
+- AI-generated imagery must be clearly illustrative, never presented as documentary evidence.
+- These are editorial rules and drafts only. They do not authorize publishing, profile edits, pin deletion, account changes or scheduling. Get approval for the actual content, destination, media, timing and settings before publication.
