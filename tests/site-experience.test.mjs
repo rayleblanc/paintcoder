@@ -512,7 +512,7 @@ test('bilingual homepage hero is concise and the portrait/reality cards have com
   assert.ok(enDeck.length < 650);
   assert.ok(esDeck.length < 650);
   assert.match(en, /<h1>I paint houses. I build software. I want the world to help me live better.<\/h1>/);
-  assert.match(es, /<h1>Pinto casas\. Desarrollo software\. Voy a intentarlo a mi manera\.<\/h1>/);
+  assert.match(es, /<h1>Pinto casas\. Desarrollo software\. Quiero que el mundo me ayude a vivir mejor\.<\/h1>/);
   assert.match(enDeck, /build software on an Android phone/i);
   assert.match(esDeck, /desarrollo software desde un móvil Android/i);
   assert.doesNotMatch(enDeck + esDeck, /laptop|tablet|computadora de escritorio/i);
