@@ -179,6 +179,14 @@ test('Android-built project editorial pages are bilingual, indexable and explici
   assert.match(es, /"@type":"Article"/);
   assert.match(en, /Bvelt has no paying customers yet/);
   assert.match(es, /Bvelt aún no tiene clientes que paguen/);
+  assert.match(en, /I want the world to help me live better/);
+  assert.match(es, /quiero que el mundo me ayude a vivir mejor/);
+  assert.match(en, /not applause/);
+  assert.match(es, /no aplausos/);
+  assert.match(en, /Help me directly/);
+  assert.match(es, /Ayúdame directamente/);
+  assert.match(en, /$49\/month/);
+  assert.match(es, /49 dólares al mes/);
   assert.match(worker, /the-android-built-project/);
   assert.match(worker, /el-proyecto-construido-en-android/);
 });
