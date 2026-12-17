@@ -1,3 +1,4 @@
+// QA rerun marker: validate the final atomic homepage/story bundle on main.
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
