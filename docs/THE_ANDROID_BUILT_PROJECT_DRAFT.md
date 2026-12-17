@@ -1,6 +1,6 @@
 # The Android-Built Project — editorial draft
 
-**Status:** Implemented as bilingual static pages in branch `worldwide-visibility-editorial`; not merged or deployed.  
+**Status:** Implemented as bilingual static pages in branch `worldwide-visibility-editorial`; revised to lead with the direct personal support request; not merged or deployed.  
 **Canonical routes:** `/the-android-built-project` and `/es/el-proyecto-construido-en-android`.  
 **Language:** English and Spanish. The live-page implementation is in the two HTML files; this document remains the longer editorial source draft.  
 **Purpose:** A durable first-person source for search, answer engines, journalists and communities.
@@ -117,3 +117,9 @@ The work already created is the credibility/context for the ask: he has demonstr
 - Do not imply a registered charity, tax-deductible donation, investment, equity, repayment, guaranteed outcome or obligation.
 
 Before proposing copy, page structure, SEO, social content or conversion changes, check this directive. If the proposed work makes the story more admirable but the actual support ask less visible or less actionable, it is moving in the wrong direction.
+
+
+## Owner's direct-support correction — 2026-12-17
+The page is not primarily a story intended to earn admiration. Its central purpose is to make an audacious, explicit request for people to help the owner live better. The story and projects establish what he has already managed to build and what could become possible with a laptop/computer, reliable electricity and connectivity, and AI-enabled tools. The invitation is for practical material support, not applause.
+
+Bvelt is only one example of what has been built. It must not become the implied financial solution: it has no paying customers, and its US$49/month price must never be presented as a likely way to fund the owner's needs. Personal support and product sales are separate. The owner may continue improving Bvelt and creating entirely new things as ideas arise; do not narrow the future to one product.
