@@ -438,3 +438,10 @@ Before proposing copy, page structure, SEO, social content or conversion changes
 - The bilingual story pages now lead with the direct request and describe practical support needs: better day-to-day conditions, computer/laptop, electricity, internet, and the ability to improve existing work and create new things using AI.
 - Bvelt is explicitly decoupled from the personal support ask. It has no paying customers; the US$49/month price must not imply that product sales can be expected to resolve the owner's living needs. Bvelt is an example of demonstrated creation, not a financial promise.
 - Acceptance tests now check the direct ask, no-applause language, CTA and Bvelt pricing distinction. Await fresh CI verification for these latest copy/test changes.
+
+
+### Routing correction and deployment readiness — 2026-12-17
+- Root cause of the local editorial-route smoke failure: the Worker rewrote extensionless paths to `.html`, while Workers Static Assets automatically redirects `.html` back to the extensionless URL under the configured routing. This created a 307 redirect loop.
+- Removed the manual path rewrite. The Worker now passes the original request to `env.ASSETS.fetch(request)`; the existing static asset HTML handling resolves the extensionless route. Both paths remain in `run_worker_first` and the sitemap.
+- QA run 829 passed the bilingual route/sitemap HTTP smoke test, full deterministic tests, Worker/browser syntax, Wrangler configuration, local D1 migrations and Wrangler dry-run.
+- The latest route implementation is in the branch; production deploy still pending merge and deployment workflow.
