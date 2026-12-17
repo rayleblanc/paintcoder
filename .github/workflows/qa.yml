@@ -68,7 +68,8 @@ jobs:
         run: |
           for path in /the-android-built-project /the-android-built-project.html /es/el-proyecto-construido-en-android /es/el-proyecto-construido-en-android.html /index.html; do
             safe="$(echo "$path" | tr '/' '_')"
-            status="$(curl --silent --show-error -o "/tmp/asset$safe" -w '%{http_code}' "http://127.0.0.1:8787$path")"
+            status="$(curl --silent --show-error -D "/tmp/headers$safe" -o "/tmp/asset$safe" -w '%{http_code}' "http://127.0.0.1:8787$path")"
+            grep -i '^location:' "/tmp/headers$safe" || true
             echo "ASSET $path status=$status bytes=$(wc -c < "/tmp/asset$safe")"
             head -c 180 "/tmp/asset$safe" | tr '\n' ' '
             echo
