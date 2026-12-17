@@ -405,3 +405,29 @@ The research baseline and source links are recorded in the 2026-12-16 research r
 - Updated the existing route test to assert the route-aware asset request and added a bilingual editorial-page test for language, canonical URLs, reciprocal hreflang, Article schema, Bvelt customer-status wording and Worker routing.
 - QA run 814 completed with success on commit `8dcc19fcb89df213b3e221790540254fa8751e4e`: Worker syntax, browser JS syntax, all deterministic tests, Wrangler JSON validation, complete local D1 migrations, local Worker startup, Companion HTTP contract smoke test and Wrangler deploy dry-run all passed. This was a dry-run only; no deployment occurred.
 - Added a dedicated workflow step to HTTP-smoke-test both clean editorial routes and both sitemap entries. This latest workflow-file change is committed as `106d82daeb9efd90e6bb1429d8fd5973c1947478`; a distinct run for that commit has not yet been observed.
+
+
+## Canonical owner directive — direct support is the objective (2026-12-17)
+
+This directive supersedes any older wording that frames Paintcoder mainly as a story people should admire, a conventional founder profile, an ethical charity appeal, or a Bvelt sales funnel.
+
+**The central proposition is deliberately audacious and direct: the owner is asking the world to help him live better.** He is not asking for applause, sympathy, compliments, or engagement as substitutes for material help. The page must make the ask visible and understandable, not bury it beneath a polished biography or business pitch.
+
+The work already created is the credibility/context for the ask: he has demonstrated that he can learn, build software and create useful things under severe practical constraints. AI makes the possible range of future work unusually broad: with a suitable laptop/computer, reliable electricity and connectivity, he could improve what exists and continue creating other products and experiments as ideas arise. Do not over-promise what any tool will achieve, but do not artificially narrow the future to the current product either.
+
+### Bvelt must not be used as a proxy promise
+- Bvelt currently has **no paying customers** and no validated commercial traction. Say this plainly when relevant.
+- Do not put Bvelt at the centre of the support appeal, describe it as a likely source of personal income, or imply that a $49/month subscription (or any purchase) will resolve the owner's living needs.
+- A visitor seeing a product price could reasonably infer that Bvelt is already a viable business and that sales will finance the listed needs. Avoid that misleading association. Keep product pricing and personal support clearly separated; do not use Bvelt pricing as the support ask.
+- Bvelt may appear as one example of something already built and something that can be improved, alongside the owner's ability to create future projects. It is evidence of capability, not a forecast of income.
+
+### Editorial and conversion rules
+- Put the direct personal request and what it could change near the top, in plain language. The page exists to invite material support, not merely to collect applause for a story.
+- The story supports the ask; it does not replace it. The call to action must lead to an actual voluntary support path, not only to more biography or social engagement.
+- State the real practical priorities: better living conditions and day-to-day flexibility; work computer/laptop; reliable electricity and connectivity; ability to improve current projects and create new ones. Explain that contributions may support both living needs and work capacity, without promising fixed allocations or results.
+- Be candid about no customers, no paid-ad budget and lack of access to card-required services. Do not dramatize these facts into a pity narrative or present a “lucky break” as guaranteed.
+- Keep the owner's audacity and unconventional approach. Do not automatically sanitize the request into conventional startup, charity, nonprofit or institutional fundraising language.
+- Never make the visitor feel that praise, sharing or a product subscription is equivalent to the requested material help. Optional sharing/advice can be secondary, not the main conversion goal.
+- Do not imply a registered charity, tax-deductible donation, investment, equity, repayment, guaranteed outcome or obligation.
+
+Before proposing copy, page structure, SEO, social content or conversion changes, check this directive. If the proposed work makes the story more admirable but the actual support ask less visible or less actionable, it is moving in the wrong direction.
