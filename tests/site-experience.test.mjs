@@ -700,3 +700,13 @@ test('English and Spanish help pages lead with a direct practical support reques
   assert.ok(en.includes('id="money-options"'));
   assert.ok(es.includes('id="money-options"'));
 });
+
+
+test('public Android-built story does not pitch paid Google Places/Maps APIs', () => {
+  const en = readFileSync('the-android-built-project.html', 'utf8');
+  const es = readFileSync('es/el-proyecto-construido-en-android.html', 'utf8');
+  assert.doesNotMatch(en, /Google Places|Google Maps|my cousin/i);
+  assert.doesNotMatch(es, /Google Places|Google Maps|mi primo/i);
+  assert.match(en, /free and open data sources/i);
+  assert.match(es, /fuentes de datos libres y abiertas/i);
+});
