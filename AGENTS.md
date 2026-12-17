@@ -113,6 +113,7 @@ The Story, The Journey and Make It Happen remain useful navigation areas, but th
 - Production: https://paintcoder.raybg.workers.dev/ and https://paintcoder.raybg.workers.dev/es/
 - Stack: Cloudflare Workers + Static Assets + D1; plain HTML/CSS/JS. Keep zero-cost/no-card defaults.
 - Canonical experience and audience strategy: [`docs/PAINTCODER_EXPERIENCE_PLAN.md`](docs/PAINTCODER_EXPERIENCE_PLAN.md).
+- Canonical worldwide discovery, SEO/GEO, community distribution, Pinterest strategy, connector directory and new execution sequence: [`docs/PAINTCODER_WORLDWIDE_VISIBILITY_PLAN.md`](docs/PAINTCODER_WORLDWIDE_VISIBILITY_PLAN.md). This plan supersedes older unfinished visibility/distribution tasks; use its completed-work register to avoid repeating finished work.
 - Canonical Companion implementation: [`docs/PAINTCODER_COMPANION_SPEC.md`](docs/PAINTCODER_COMPANION_SPEC.md).
 - Current continuation summary: [`docs/PAINTCODER_HANDOFF.md`](docs/PAINTCODER_HANDOFF.md).
 - README is an overview only. If any document conflicts with this file, follow this file and correct the conflict.
