@@ -122,3 +122,35 @@ All platform drafts must preserve both sides of the truth:
 ### Editorial guardrail
 
 Never frame “no customers” as proof the product is worthless or that the owner's work is insignificant. Equally, never hide it or imply the product already has commercial validation. Keep achievement, present status and future possibility distinct.
+
+
+## Direct-support-first revision — 2026-12-17
+
+The owner has clarified that the main goal is practical help, not applause or admiration. The story is context; the request is the conversion.
+
+**Primary line:** “I paint houses. I build software. I want the world to help me live better.”
+
+**Primary destination:** https://paintcoder.raybg.workers.dev/ways-to-help  
+**Spanish destination:** https://paintcoder.raybg.workers.dev/es/como-ayudar
+
+### Platform-native drafts (not approved for publication)
+
+**Facebook**
+“I paint houses. I also build software from an Android phone. I'm making a deliberately audacious request: I want the world to help me live better. Practical help could mean everyday needs, a suitable computer, reliable electricity and internet, or help finding a safe way to get useful equipment to Nueva Gerona. I'm not asking for applause. I'm asking for real help. If you want to help, here's how: https://paintcoder.raybg.workers.dev/ways-to-help”
+
+**Instagram**
+“I paint houses. I build software. I want the world to help me live better. Not applause — practical help: everyday needs, a work computer, reliable power and internet, or a workable equipment route to Nueva Gerona. Details in the link.”
+
+**Pinterest Pin — direct request**
+- Title: Help Me Live Better and Keep Creating
+- Description: A house painter in Cuba is asking directly for practical help: everyday needs, a suitable computer, reliable electricity and internet, and the chance to keep improving existing projects and creating new ones. This is a real request for help, not applause or a product pitch.
+- Destination: https://paintcoder.raybg.workers.dev/ways-to-help
+- Visual: Vertical, clearly illustrative composition showing a phone, code and a practical work setup; do not depict fictional equipment as owned or documentary proof.
+
+**Spanish Pinterest Pin**
+- Title: Ayúdame a vivir mejor y seguir creando
+- Description: Pinto casas y desarrollo software desde un móvil Android. Estoy pidiendo ayuda práctica para la vida diaria y para disponer de una computadora, electricidad e internet fiables. No pido aplausos; pido ayuda real.
+- Destination: https://paintcoder.raybg.workers.dev/es/como-ayudar
+- Visual: Ilustración vertical claramente conceptual, sin presentar equipos ficticios como posesiones reales.
+
+Do not publish these drafts without explicit approval of the actual content, destination, media, timing and settings. Do not use Metricool.
