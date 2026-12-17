@@ -493,3 +493,9 @@ Do not edit production website content, profile identities, historical social po
 - Added clean URL routing in `src/index.js`, Wrangler asset routing entries, Worker-generated sitemap alternates, and homepage links in English and Spanish.
 - Page copy explicitly distinguishes completed build work from commercial validation: Bvelt has no paying customers yet. It accurately describes the lack of paid-ad budget/payment card, intended domain/API uses, and clarifies Google Places/Maps are not an automatic organic-ranking lever.
 - Status: implementation committed to the isolated branch; CI and route checks still pending. No merge, production deploy or social publication performed.
+
+
+## QA verification update — 2026-12-17
+- PR #90 run 814 completed successfully on commit `8dcc19fcb89df213b3e221790540254fa8751e4e`. It passed Worker/browser syntax, all deterministic tests, Wrangler configuration, full local D1 migration history, local Worker startup, Companion HTTP smoke test and Wrangler deploy dry-run.
+- Added a separate QA workflow step to request the English/Spanish editorial clean routes and confirm both sitemap entries. Workflow change commit: `106d82daeb9efd90e6bb1429d8fd5973c1947478`; no separate run for that commit has been observed yet.
+- No merge, production deployment, social publication or profile edits performed. Branch remains `worldwide-visibility-editorial`; draft PR #90 remains available for review.
