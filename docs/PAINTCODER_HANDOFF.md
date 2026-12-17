@@ -486,3 +486,10 @@ Do not edit production website content, profile identities, historical social po
 - Planned support uses may include daily needs, Bvelt domain renewal through the owner's cousin, selected API costs, stronger Groq/Gemini capabilities, and evaluating Google Places/Maps for improved business/location data and product capabilities.
 - Do not claim Places/Maps automatically improve organic search rankings. Their proposed benefit is richer data, coverage and product features.
 - English and Spanish draft and distribution copy updated. No website page or social post published.
+
+
+## Bilingual Android-built project page — 2026-12-16
+- Created `the-android-built-project.html` and `es/el-proyecto-construido-en-android.html` on branch `worldwide-visibility-editorial`.
+- Added clean URL routing in `src/index.js`, Wrangler asset routing entries, Worker-generated sitemap alternates, and homepage links in English and Spanish.
+- Page copy explicitly distinguishes completed build work from commercial validation: Bvelt has no paying customers yet. It accurately describes the lack of paid-ad budget/payment card, intended domain/API uses, and clarifies Google Places/Maps are not an automatic organic-ranking lever.
+- Status: implementation committed to the isolated branch; CI and route checks still pending. No merge, production deploy or social publication performed.
