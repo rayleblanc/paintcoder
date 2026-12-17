@@ -495,6 +495,8 @@ async function renderSitemap(env) {
   var urls = [
     '<url><loc>' + base + '/</loc><xhtml:link rel="alternate" hreflang="en" href="' + base + '/"/><xhtml:link rel="alternate" hreflang="es" href="' + base + '/es/"/></url>',
     '<url><loc>' + base + '/es/</loc><xhtml:link rel="alternate" hreflang="en" href="' + base + '/"/><xhtml:link rel="alternate" hreflang="es" href="' + base + '/es/"/></url>',
+    '<url><loc>' + base + '/the-android-built-project</loc><xhtml:link rel="alternate" hreflang="en" href="' + base + '/the-android-built-project"/><xhtml:link rel="alternate" hreflang="es" href="' + base + '/es/el-proyecto-construido-en-android"/></url>',
+    '<url><loc>' + base + '/es/el-proyecto-construido-en-android</loc><xhtml:link rel="alternate" hreflang="en" href="' + base + '/the-android-built-project"/><xhtml:link rel="alternate" hreflang="es" href="' + base + '/es/el-proyecto-construido-en-android"/></url>',
     '<url><loc>' + base + '/wall</loc><xhtml:link rel="alternate" hreflang="en" href="' + base + '/wall"/><xhtml:link rel="alternate" hreflang="es" href="' + base + '/es/novedades"/></url>',
     '<url><loc>' + base + '/es/novedades</loc><xhtml:link rel="alternate" hreflang="en" href="' + base + '/wall"/><xhtml:link rel="alternate" hreflang="es" href="' + base + '/es/novedades"/></url>',
     '<url><loc>' + base + '/ways-to-help</loc><xhtml:link rel="alternate" hreflang="en" href="' + base + '/ways-to-help"/><xhtml:link rel="alternate" hreflang="es" href="' + base + '/es/como-ayudar"/></url>',
@@ -531,7 +533,9 @@ export default {
       if (mediaMatch && request.method === 'GET') return await media(env, mediaMatch[1]);
       var postMatch = url.pathname.match(/^\/(?:es\/)?posts\/([a-z0-9-]+)\/?$/);
       if (postMatch && request.method === 'GET') return await renderPost(env, postMatch[1], url.pathname.startsWith('/es/') ? 'es' : 'en');
-      var assetResponse = await env.ASSETS.fetch(request);
+      var editorialAssetPath = url.pathname === '/the-android-built-project' ? '/the-android-built-project.html' : (url.pathname === '/es/el-proyecto-construido-en-android' ? '/es/el-proyecto-construido-en-android.html' : null);
+      var assetRequest = editorialAssetPath ? new Request(new URL(editorialAssetPath, url), request) : request;
+      var assetResponse = await env.ASSETS.fetch(assetRequest);
       var assetContentType = assetResponse.headers.get('content-type') || '';
       if (assetContentType.includes('text/html')) {
         var assetHeaders = new Headers(assetResponse.headers);
