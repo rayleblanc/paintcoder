@@ -370,3 +370,13 @@ The research baseline and source links are recorded in the 2026-12-16 research r
 - No website code, production routes, CSS, scripts, images or Cloudflare settings changed.
 - No posts, Pins, Reddit threads, Medium articles or LinkedIn updates published.
 - No existing social profiles, old Pins or historical posts edited or deleted.
+
+
+### Owner-approved editorial facts — 2026-12-16
+- [x] Owner grants editorial discretion for the story and asks that genuine achievements under current constraints are not minimized.
+- [x] Explicitly state Bvelt has no paying customers yet; do not imply traction or validated revenue.
+- [x] Explain that no paid-ad budget and no payment card for card-required services limit promotion and product development.
+- [x] Document intended voluntary-support uses: ordinary living needs; Bvelt domain renewal (funds would be sent to the owner's cousin to complete renewal); selected APIs; stronger Groq/Gemini capabilities; evaluating Google Places/Maps for richer business/location data and additional product capabilities.
+- [x] Correct the technical claim: Google Places/Maps APIs may improve Bvelt's data quality, coverage and service capabilities, but do not automatically improve Google organic ranking.
+- [x] Added an English and Spanish editorial draft plus updated social copy. Still not published.
+- [ ] Before launch, validate payment/support wording against the actual current Ways to Help page and ensure no contradictory claims or implied earmarking/guaranteed results.
