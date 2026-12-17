@@ -393,7 +393,9 @@ The research baseline and source links are recorded in the 2026-12-16 research r
 - [x] Added Worker path-to-static-file mapping and Wrangler `run_worker_first` entries so the clean routes resolve consistently.
 - [x] Added both language routes to the Worker-generated sitemap with reciprocal alternates.
 - [x] Preserved explicit transparency: Bvelt has no paying customers; no paid-ad budget/card access; support uses are intentions, not guaranteed allocations; Places/Maps improve product data/features, not organic ranking.
-- [ ] Run branch CI through a temporary PR and inspect the route smoke checks. No merge or production deploy until validation and owner review.
+- [x] Branch CI run 814 passed: syntax, all deterministic tests, Wrangler config, full local D1 migration history, local Worker startup, Companion HTTP smoke test and Wrangler deploy dry-run (no deployment).
+- [x] Added explicit HTTP smoke checks for both editorial routes and sitemap entries to the QA workflow; the latest workflow revision has not yet produced a separate run result.
+- [ ] Review the two pages in a mobile preview before merge/release.
 - [ ] Review the two pages on mobile preview and adjust any visual/accessibility defects found.
 
 
@@ -401,4 +403,5 @@ The research baseline and source links are recorded in the 2026-12-16 research r
 - PR #90 is a temporary draft PR used only to trigger CI; it remains unmerged and is not a production release.
 - QA run 810 initially failed because an existing test asserted the old Worker asset-fetch expression. Worker syntax and browser JS syntax passed; 75 of 76 tests passed.
 - Updated the existing route test to assert the route-aware asset request and added a bilingual editorial-page test for language, canonical URLs, reciprocal hreflang, Article schema, Bvelt customer-status wording and Worker routing.
-- QA run 813: Worker syntax, browser JS syntax, deterministic test suite and Wrangler JSON validation all passed. Local D1 migrations, HTTP smoke test and Wrangler dry-run were still running at last inspection.
+- QA run 814 completed with success on commit `8dcc19fcb89df213b3e221790540254fa8751e4e`: Worker syntax, browser JS syntax, all deterministic tests, Wrangler JSON validation, complete local D1 migrations, local Worker startup, Companion HTTP contract smoke test and Wrangler deploy dry-run all passed. This was a dry-run only; no deployment occurred.
+- Added a dedicated workflow step to HTTP-smoke-test both clean editorial routes and both sitemap entries. This latest workflow-file change is committed as `106d82daeb9efd90e6bb1429d8fd5973c1947478`; a distinct run for that commit has not yet been observed.
