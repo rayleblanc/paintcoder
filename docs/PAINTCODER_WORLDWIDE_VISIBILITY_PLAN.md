@@ -431,3 +431,10 @@ The work already created is the credibility/context for the ask: he has demonstr
 - Do not imply a registered charity, tax-deductible donation, investment, equity, repayment, guaranteed outcome or obligation.
 
 Before proposing copy, page structure, SEO, social content or conversion changes, check this directive. If the proposed work makes the story more admirable but the actual support ask less visible or less actionable, it is moving in the wrong direction.
+
+
+### Owner correction — support request, not applause — 2026-12-17
+- The owner clarified the primary conversion goal: Paintcoder openly asks the world to help him live better. Admiration, likes and applause are not substitutes for material support.
+- The bilingual story pages now lead with the direct request and describe practical support needs: better day-to-day conditions, computer/laptop, electricity, internet, and the ability to improve existing work and create new things using AI.
+- Bvelt is explicitly decoupled from the personal support ask. It has no paying customers; the US$49/month price must not imply that product sales can be expected to resolve the owner's living needs. Bvelt is an example of demonstrated creation, not a financial promise.
+- Acceptance tests now check the direct ask, no-applause language, CTA and Bvelt pricing distinction. Await fresh CI verification for these latest copy/test changes.
