@@ -534,3 +534,11 @@ Before proposing copy, page structure, SEO, social content or conversion changes
 - Revised English and Spanish editorial pages to lead with the direct ask, explicitly say “not applause”, state practical needs, and add a direct support CTA. Added copy clarifying that Bvelt's price is not the support mechanism.
 - Added acceptance assertions for the direct ask, anti-applause framing, CTA and Bvelt pricing separation. The updated test suite still needs a fresh CI run.
 - This owner directive supersedes older language that made the page primarily a conventional founder story, polished biography, or Bvelt-led business pitch.
+
+
+## Deployment preparation — 2026-12-17
+- QA run 829 passed all checks, including actual HTTP responses for both bilingual editorial routes and sitemap entries.
+- Removed the manual .html path rewrite that caused 307 loops; static assets now resolve the extensionless route through `ASSETS.fetch(request)`.
+- Preparing an automated production deployment workflow using the repository Actions secret `CLOUDFLARE_API_TOKEN`, account `919c7a13484c984ae6f8d0c0ee0382b5`, and Wrangler 4. It will deploy on relevant pushes to main and then smoke-test both editorial pages and sitemap.
+- If the Cloudflare token secret is absent or lacks Workers Scripts Write permission, the deployment job will stop with an explicit setup error; no secret value will be exposed or committed.
+- Owner has explicitly authorized completion and production deployment. No merge or deploy has yet occurred at this point in the log.
