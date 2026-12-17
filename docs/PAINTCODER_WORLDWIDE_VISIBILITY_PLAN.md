@@ -233,18 +233,18 @@ The connected tool inventory also includes GitHub, Cloudflare, Gmail and Resend 
 |---|---|---|
 | Facebook Page / Meta Business Suite | [Meta Business Suite](https://business.facebook.com/) | Windsor.ai supports Page publishing/analytics when authorized; Things I Think is the approved Page |
 | Instagram | [Instagram](https://www.instagram.com/) | Windsor.ai supports Business/Creator publishing/analytics when authorized; @paint_coder is approved |
-| Pinterest | [Pinterest](https://www.pinterest.com/) · [Pinterest Business](https://business.pinterest.com/) | No dedicated Pinterest connector confirmed in the available plugin search; Metricool is installed but excluded by owner preference |
-| LinkedIn | [LinkedIn](https://www.linkedin.com/) · [LinkedIn Pages](https://www.linkedin.com/company/setup/new/) | Windsor.ai lists LinkedIn company-page publishing; account/page not confirmed connected |
-| Reddit | [Reddit](https://www.reddit.com/) | No dedicated Reddit publishing connector confirmed; publish manually after checking community rules |
+| Pinterest | [Pinterest](https://www.pinterest.com/) · [Pinterest Business](https://business.pinterest.com/) | **Connected:** Windsor.ai pinterest_organic, account rainerblanco, with create_board and create_pin actions. Verify profile identity and destination before publishing. |
+| LinkedIn | [LinkedIn](https://www.linkedin.com/) · [LinkedIn Pages](https://www.linkedin.com/company/setup/new/) | Windsor.ai linkedin_organic exposes post/image/document/video actions, but no connected account is currently listed. |
+| Reddit | [Reddit](https://www.reddit.com/) | Windsor.ai reddit currently exposes advertising actions only; no organic publishing account/action confirmed. Participate manually. |
 | Medium | [Medium](https://medium.com/) | No dedicated Medium connector confirmed; publish manually |
 | Quora | [Quora](https://www.quora.com/) | No dedicated Quora connector confirmed; answer manually |
-| Threads | [Threads](https://www.threads.net/) | Windsor.ai lists Threads publishing; no connected destination confirmed |
+| Threads | [Threads](https://www.threads.net/) | Windsor.ai threads exposes text/image/reply actions, but no connected account is currently listed. |
 | TikTok | [TikTok](https://www.tiktok.com/) | vidIQ connection available for research/publishing workflows; review each action |
 | YouTube | [YouTube Studio](https://studio.youtube.com/) | Windsor.ai/vidIQ capabilities available; not a priority until the format is sustainable |
 | Google Search Console | [Search Console](https://search.google.com/search-console) | Windsor.ai reporting connector installed; exact Paintcoder property already documented |
 | Google Analytics 4 | [Google Analytics](https://analytics.google.com/) | Windsor.ai can read GA4 after source authorization; property access must be checked |
-| Bing Webmaster Tools | [Bing Webmaster Tools](https://www.bing.com/webmasters/) | No direct ChatGPT connector confirmed; use the free Bing dashboard and IndexNow |
-| Pinterest Analytics | [Pinterest Analytics](https://www.pinterest.com/analytics/) | Native Pinterest business analytics; no direct connector confirmed |
+| Bing Webmaster Tools | [Bing Webmaster Tools](https://www.bing.com/webmasters/) | **Connected:** Windsor.ai bing_webmaster account https://paintcoder.raybg.workers.dev. |
+| Pinterest Analytics | [Pinterest Analytics](https://www.pinterest.com/analytics/) | Pinterest organic account is connected through Windsor.ai; verify available read tables/fields before reporting. |
 
 ### Optional plugins discovered, not yet connected
 
@@ -255,16 +255,39 @@ The connected tool inventory also includes GitHub, Cloudflare, Gmail and Resend 
 
 Do not install or authorize another tool merely because it appears in the directory. Prefer free first-party dashboards and already-connected integrations. Before any write action, confirm the exact destination, content, media, timing and platform settings with the owner.
 
+
+### Live connector verification — 2026-12-16
+
+A fresh Windsor.ai account inventory was read during this execution. This is stronger evidence than the earlier assumption based on installed apps:
+
+| Platform/source | Verified account state | Available organic write actions |
+|---|---|---|
+| Facebook | Connected: **Things I Think** (847820485088678) | Text/photo/video/reel/story posts, scheduling list, update/delete and upload actions |
+| Instagram | Connected: **paint_coder** (17841440840677897) | Image/carousel/video/story and comment/message actions |
+| Pinterest | Connected: **rainerblanco** | Create board and create Pin |
+| TikTok | Connected: **paintcoder** | Video post and comment moderation/reply actions |
+| YouTube | Connected: **rainerblanco405@gmail.com** | Upload video, update details/thumbnail, playlist and comment actions |
+| Google Search Console | Connected: Paintcoder production host plus Bvelt domain | Read/report through Search Console connector |
+| Google Analytics 4 | Connected: **Paintcoder** property (569657026) plus unrelated properties | Read/report; use only the Paintcoder property for this project |
+| Bing Webmaster | Connected: Paintcoder production host | Read/report capability should be checked before first report |
+| LinkedIn company page | No account connected; organic post actions are available | Create text/image/multi-image/document/video post once a page is authorized |
+| Threads | No account connected; organic text/image/reply actions are available | Connect account first |
+| Reddit | No organic account/actions; listed Reddit actions are advertising-only | Manual participation only; no paid ads |
+| Quora | No connected account or organic action confirmed | Manual participation only |
+| Medium | No Medium connector/action found | Manual publishing only |
+
+**Publishing remains gated by the owner's approval of the exact copy, image, destination, link and settings.** The presence of a write action is not permission to publish. No content was published during this verification.
+
 ## 8. Official account setup checklist
 
-- [ ] Confirm Facebook Page access and the correct Things I Think destination in Windsor.ai.
-- [ ] Confirm Instagram Business/Creator authorization for @paint_coder in Windsor.ai.
-- [ ] Review Pinterest account ownership and correct its website link to Paintcoder; approve exact profile wording before editing.
+- [x] Confirm Facebook Page access and the Things I Think destination in Windsor.ai (account verified).
+- [x] Confirm Instagram authorization for @paint_coder in Windsor.ai (account verified).
+- [ ] Review Pinterest account ownership and correct its website link to Paintcoder; account rainerblanco is connected, but profile/link cleanup still requires owner approval.
 - [ ] Decide whether to create/connect a LinkedIn destination; do not create one without owner approval.
 - [ ] Confirm whether Threads is worth connecting; no priority until core channels work.
 - [ ] Confirm TikTok/YouTube account access through vidIQ/Windsor only if a specific content format is approved.
-- [ ] Verify Google Search Console property and Google Analytics 4 property authorization in Windsor.ai.
-- [ ] Create/verify Bing Webmaster Tools access, submit the production sitemap and check IndexNow status.
+- [x] Verify Google Search Console and Google Analytics 4 authorization in Windsor.ai; Paintcoder host/property accounts are present.
+- [x] Verify Bing Webmaster Tools access for the production host in Windsor.ai; check sitemap and indexing reports before marking the work complete.
 - [ ] Do not connect Reddit, Medium or Quora through an unverified third-party app; manual use is sufficient.
 
 ## 9. Execution sequence
