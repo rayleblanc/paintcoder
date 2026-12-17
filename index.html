@@ -27,6 +27,16 @@
 }
 @media(prefers-reduced-motion:reduce){.nav-links a{transition:none}}
 
+</style><style id="paintcoder-share-tools">
+.share-tools{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:18px 0 26px;padding:12px 14px;border:1px solid #dbe4f2;border-radius:16px;background:#f7f9fd}
+.share-tools .share-label{font-size:.78rem;font-weight:800;color:#263854;margin-right:4px}
+.share-tools button,.share-tools a{display:inline-flex;align-items:center;justify-content:center;min-height:38px;padding:8px 13px;border:1px solid #cbd6e7;border-radius:999px;background:#fff;color:#20334f;font:700 .76rem/1.2 inherit;text-decoration:none;cursor:pointer}
+.share-tools button.share-primary{background:#245bff;border-color:#245bff;color:#fff}
+.share-tools button:hover,.share-tools a:hover{border-color:#245bff;color:#1742a5}
+.share-tools button.share-primary:hover{background:#1742d5;color:#fff}
+.share-tools .share-status{flex-basis:100%;min-height:1em;font-size:.75rem;color:#3d536f}
+.editorial .share-tools{margin:20px 0 30px}
+@media(max-width:600px){.share-tools{gap:7px;padding:11px}.share-tools .share-label{flex-basis:100%}.share-tools button,.share-tools a{flex:1 1 auto}}
 </style></head>
 <body><div class="site-shell support-first">
 <nav class="site-nav" aria-label="Main navigation"><a class="wordmark" href="/">paintcoder<span>.</span></a><div class="nav-links"><a href="#story">The Story</a><a href="/the-android-built-project">The Android-Built Project</a><a href="#journey">The Journey</a><a href="#needs">Ways to take part</a><a href="#bvelt">My software work</a><a href="#contact">Contact</a><a class="language-link" href="/es/" hreflang="es">ES</a></div></nav>
@@ -35,7 +45,7 @@
 <div class="hero-copy"><p class="eyebrow">A PERSONAL STORY · NUEVA GERONA, CUBA</p>
 <h1>I paint houses. I build software. I want the world to help me live better.</h1>
 <p class="hero-deck">That is a deliberately audacious request. I paint houses to cover daily expenses and build software from an Android phone between power cuts. I am not asking for applause or admiration. I am asking for practical help: better day-to-day conditions, a computer, reliable electricity and internet — so I can improve what I have built and create whatever comes next. You decide whether to help, and how.</p>
-<div class="hero-actions"><a class="button" href="/ways-to-help">Help me directly</a><a class="text-link" href="#story">Read my story</a></div>
+<div class="hero-actions"><a class="button" href="/ways-to-help">Help me directly</a><a class="text-link" href="#story">Read my story</a></div><div class="share-tools" data-share-tools aria-label="Share this page"><span class="share-label">Want more people to discover this?</span><button class="share-primary" type="button" data-share-native>Share this project</button><button type="button" data-share-copy>Copy link</button><a data-share-network="whatsapp">WhatsApp</a><a data-share-network="facebook">Facebook</a><a data-share-network="telegram">Telegram</a><span class="share-status" data-share-status role="status" aria-live="polite"></span></div>
 </div>
 <div class="hero-visual"><figure class="hero-portrait"><img src="/assets/photos/03-paint-shirt.jpg" width="745" height="1400" alt="Portrait of Rainer alone in his blue paint-splashed work shirt, with his face clearly visible." fetchpriority="high" decoding="async"><figcaption><strong>Rainer</strong><span>House painting, software development and a direct request for practical help.</span></figcaption></figure><aside class="reality-card"><p class="eyebrow">A BIT OF CONTEXT</p><p>I live in Nueva Gerona, Cuba. Power and connectivity are inconsistent, and I currently build software on an Android phone because I do not own a laptop or desktop computer. That is part of my circumstances, not a claim that my life is worse than anyone else’s.</p></aside></div></header><div class="log-note"><strong>One thing matters before anything else: help comes with no conditions.</strong><p>There are no challenges, tasks, deadlines, milestones or promises to fulfil. A contribution does not buy a particular purchase, result, public thank-you, scheduled report or influence over my decisions. I may share updates when I choose. I remain responsible for my own choices, and anyone is free to help or not.</p></div><section id="needs" class="needs-section section-block"><div class="section-heading"><div><p class="eyebrow">WAYS TO TAKE PART</p><h2>Here is what I would actually welcome.</h2><p class="section-lead">Some are everyday needs. Some could help me work. Some are bigger ambitions. I am putting them here plainly instead of pretending I only want advice or a motivational quote. You choose whether anything resonates.</p></div></div>
 <details class="need-group" open><summary><span class="need-group-title">Living better now</span><span class="need-group-count">2 practical ways</span></summary><div class="needs-grid">
@@ -84,4 +94,36 @@
 </div>
 <script src="/js/site.js" defer></script><script src="https://forminit.com/sdk/v1/forminit.js" defer></script><script src="/js/analytics-events.js" defer></script><script src="/js/contact.js" defer></script>
 <script src="/js/companion.js" defer></script>
-<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"e5ce9297b1714a8cab73292cdc87c9bb"}'></script></body></html>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"e5ce9297b1714a8cab73292cdc87c9bb"}'></script><script>
+(function(){
+ const pageUrl=window.location.href.split("#")[0];
+ const pageTitle=document.title;
+ const pageText=document.documentElement.lang==="es"?"Mira este proyecto y compártelo si crees que alguien debería conocerlo: ":"Take a look at this project and share it if you think someone should know about it: ";
+ const encodedUrl=encodeURIComponent(pageUrl),encodedText=encodeURIComponent(pageText+pageTitle+" — "+pageUrl);
+ document.querySelectorAll("[data-share-tools]").forEach(function(root){
+  const status=root.querySelector("[data-share-status]");
+  root.querySelectorAll("[data-share-network]").forEach(function(link){
+   const network=link.getAttribute("data-share-network");
+   const urls={whatsapp:"https://wa.me/?text="+encodedText,facebook:"https://www.facebook.com/sharer/sharer.php?u="+encodedUrl,telegram:"https://t.me/share/url?url="+encodedUrl+"&text="+encodeURIComponent(pageText+pageTitle)};
+   if(urls[network]){link.href=urls[network];link.target="_blank";link.rel="noopener noreferrer";}
+  });
+  async function copyLink(){
+   try{
+    if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(pageUrl);}
+    else{
+     const field=document.createElement("textarea");field.value=pageUrl;field.setAttribute("readonly","");field.style.position="fixed";field.style.opacity="0";document.body.appendChild(field);field.select();
+     const copied=document.execCommand("copy");field.remove();if(!copied)throw new Error("Copy unavailable");
+    }
+    status.textContent=document.documentElement.lang==="es"?"Enlace copiado. Ya puedes compartirlo.":"Link copied. You can share it now.";
+   }catch(error){status.textContent=document.documentElement.lang==="es"?"No se pudo copiar automáticamente. Copia la dirección desde el navegador.":"Automatic copy failed. Copy the address from your browser.";}
+  }
+  const copy=root.querySelector("[data-share-copy]");if(copy)copy.addEventListener("click",copyLink);
+  const share=root.querySelector("[data-share-native]");if(share)share.addEventListener("click",async function(){
+   if(navigator.share){
+    try{await navigator.share({title:pageTitle,text:pageText,url:pageUrl});status.textContent=document.documentElement.lang==="es"?"Gracias por compartir.":"Thanks for sharing.";}
+    catch(error){if(error&&error.name!=="AbortError")copyLink();}
+   }else{await copyLink();}
+  });
+ });
+})();
+</script></body></html>
