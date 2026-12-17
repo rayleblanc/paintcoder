@@ -228,10 +228,10 @@ test('bilingual homepage tells the bold, voluntary story without hiding ordinary
   const enHero = en.slice(en.indexOf('<header class="help-hero">'), en.indexOf('</header>'));
   const esHero = es.slice(es.indexOf('<header class="help-hero">'), es.indexOf('</header>'));
   assert.match(enHero, /I paint houses. I build software. I want the world to help me live better./);
-  assert.match(enHero, /a little cheeky/i);
+  assert.match(enHero, /deliberately audacious request/i);
   assert.match(enHero, /No sob story/i);
-  assert.match(esHero, /Pinto casas\. Desarrollo software\. Voy a intentarlo a mi manera\./);
-  assert.match(esHero, /un poco descarado/i);
+  assert.match(esHero, /Pinto casas\. Desarrollo software\. Quiero que el mundo me ayude a vivir mejor\./);
+  assert.match(esHero, /petición deliberadamente atrevida/i);
   assert.match(esHero, /Sin historia lacrimógena/i);
   assert.match(en, /electricity that stays on/i);
   assert.match(es, /electricidad que no se vaya/i);
