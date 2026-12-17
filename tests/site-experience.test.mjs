@@ -229,10 +229,10 @@ test('bilingual homepage tells the bold, voluntary story without hiding ordinary
   const esHero = es.slice(es.indexOf('<header class="help-hero">'), es.indexOf('</header>'));
   assert.match(enHero, /I paint houses. I build software. I want the world to help me live better./);
   assert.match(enHero, /deliberately audacious request/i);
-  assert.match(enHero, /No sob story/i);
+  assert.match(enHero, /not asking for applause or admiration/i);
   assert.match(esHero, /Pinto casas\. Desarrollo software\. Quiero que el mundo me ayude a vivir mejor\./);
   assert.match(esHero, /petición deliberadamente atrevida/i);
-  assert.match(esHero, /Sin historia lacrimógena/i);
+  assert.match(esHero, /No estoy pidiendo aplausos ni admiración/i);
   assert.match(en, /electricity that stays on/i);
   assert.match(es, /electricidad que no se vaya/i);
   assert.match(en, /A modest home of my own/i);
@@ -513,7 +513,7 @@ test('bilingual homepage hero is concise and the portrait/reality cards have com
   assert.ok(esDeck.length < 650);
   assert.match(en, /<h1>I paint houses. I build software. I want the world to help me live better.<\/h1>/);
   assert.match(es, /<h1>Pinto casas\. Desarrollo software\. Quiero que el mundo me ayude a vivir mejor\.<\/h1>/);
-  assert.match(enDeck, /build software on an Android phone/i);
+  assert.match(enDeck, /build software from an Android phone/i);
   assert.match(esDeck, /desarrollo software desde un móvil Android/i);
   assert.doesNotMatch(enDeck + esDeck, /laptop|tablet|computadora de escritorio/i);
   assert.match(css, /@media\(min-width:981px\)/);
