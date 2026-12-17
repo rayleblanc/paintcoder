@@ -751,3 +751,19 @@ test('deployed HTML includes responsive pill navigation and editorial cards', ()
   assert.match(enStory, /id="paintcoder-mobile-navigation-and-editorial"/);
   assert.match(esStory, /id="paintcoder-mobile-navigation-and-editorial"/);
 });
+
+test('share controls appear on both homepages and both Android-built story pages', () => {
+  const files = ['index.html', 'es/index.html', 'the-android-built-project.html', 'es/el-proyecto-construido-en-android.html'];
+  for (const file of files) {
+    const html = readFileSync(file, 'utf8');
+    assert.match(html, /data-share-native/);
+    assert.match(html, /data-share-copy/);
+    assert.match(html, /data-share-network="whatsapp"/);
+    assert.match(html, /data-share-network="facebook"/);
+    assert.match(html, /data-share-network="telegram"/);
+    assert.match(html, /aria-live="polite"/);
+  }
+  const module = readFileSync('src/paintcoder-pages.mjs', 'utf8');
+  assert.match(module, /data-share-native/);
+  assert.match(module, /data-share-copy/);
+});
