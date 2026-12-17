@@ -227,7 +227,7 @@ test('bilingual homepage tells the bold, voluntary story without hiding ordinary
   const es = readFileSync('es/index.html', 'utf8');
   const enHero = en.slice(en.indexOf('<header class="help-hero">'), en.indexOf('</header>'));
   const esHero = es.slice(es.indexOf('<header class="help-hero">'), es.indexOf('</header>'));
-  assert.match(enHero, /I paint houses\. I build software\. I'm taking my shot\./);
+  assert.match(enHero, /I paint houses. I build software. I want the world to help me live better./);
   assert.match(enHero, /a little cheeky/i);
   assert.match(enHero, /No sob story/i);
   assert.match(esHero, /Pinto casas\. Desarrollo software\. Voy a intentarlo a mi manera\./);
@@ -511,7 +511,7 @@ test('bilingual homepage hero is concise and the portrait/reality cards have com
   const esDeck = es.match(/class="hero-deck">([\s\S]*?)<\/p>/)?.[1] || '';
   assert.ok(enDeck.length < 650);
   assert.ok(esDeck.length < 650);
-  assert.match(en, /<h1>I paint houses\. I build software\. I'm taking my shot\.<\/h1>/);
+  assert.match(en, /<h1>I paint houses. I build software. I want the world to help me live better.<\/h1>/);
   assert.match(es, /<h1>Pinto casas\. Desarrollo software\. Voy a intentarlo a mi manera\.<\/h1>/);
   assert.match(enDeck, /build software on an Android phone/i);
   assert.match(esDeck, /desarrollo software desde un móvil Android/i);
