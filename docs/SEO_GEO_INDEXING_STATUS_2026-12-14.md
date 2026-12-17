@@ -1,3 +1,5 @@
+> **Historical implementation record — current continuation:** the release, canonical sitemap, Search Console sitemap submission and IndexNow submission described in the final sections below are completed. The initial “Next SEO/GEO actions” list is historical and is superseded by `docs/PAINTCODER_WORLDWIDE_VISIBILITY_PLAN.md`. Remaining monitoring items are fresh Search Console indexing coverage and verified Bing Webmaster Tools ownership/AI Performance access. Do not repeat the completed sitemap/IndexNow implementation or claim all sitemap URLs are indexed.
+
 # Paintcoder — SEO/GEO indexing check
 
 ## Verified Search Console state
