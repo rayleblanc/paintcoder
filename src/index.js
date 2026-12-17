@@ -533,9 +533,9 @@ export default {
       if (mediaMatch && request.method === 'GET') return await media(env, mediaMatch[1]);
       var postMatch = url.pathname.match(/^\/(?:es\/)?posts\/([a-z0-9-]+)\/?$/);
       if (postMatch && request.method === 'GET') return await renderPost(env, postMatch[1], url.pathname.startsWith('/es/') ? 'es' : 'en');
-      var editorialAssetPath = url.pathname === '/the-android-built-project' ? '/the-android-built-project.html' : (url.pathname === '/es/el-proyecto-construido-en-android' ? '/es/el-proyecto-construido-en-android.html' : null);
-      var assetRequest = editorialAssetPath ? new Request(new URL(editorialAssetPath, url), request) : request;
-      var assetResponse = await env.ASSETS.fetch(assetRequest);
+      // Let Workers Static Assets resolve extensionless HTML routes. Rewriting to .html here
+      // would trigger an automatic redirect back to the extensionless path and loop under run_worker_first.
+      var assetResponse = await env.ASSETS.fetch(request);
       var assetContentType = assetResponse.headers.get('content-type') || '';
       if (assetContentType.includes('text/html')) {
         var assetHeaders = new Headers(assetResponse.headers);
