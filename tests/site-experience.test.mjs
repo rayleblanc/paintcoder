@@ -658,3 +658,19 @@ test('privacy-conscious conversion tracking is wired only to approved actions an
   assert.doesNotMatch(script, /document\.cookie|navigator\.userAgent/);
   assert.doesNotMatch(migration, /\\b(?:email|ip_address|user_agent)\\s+(?:TEXT|INTEGER)\\b/i);
 });
+
+test('Worker-served home and editorial pages stay synchronized with canonical HTML files', () => {
+  const moduleSource = readFileSync('src/paintcoder-pages.mjs', 'utf8');
+  const worker = readFileSync('src/index.js', 'utf8');
+  const pages = [
+    ['PAINTCODER_HOME_EN', 'index.html'],
+    ['PAINTCODER_HOME_ES', 'es/index.html'],
+    ['ANDROID_PROJECT_EN', 'the-android-built-project.html'],
+    ['ANDROID_PROJECT_ES', 'es/el-proyecto-construido-en-android.html']
+  ];
+  for (const [exportName, filePath] of pages) {
+    const canonicalHtml = readFileSync(filePath, 'utf8');
+    assert.ok(moduleSource.includes('export const ' + exportName + ' = ' + JSON.stringify(canonicalHtml) + ';'), exportName + ' must match ' + filePath);
+    assert.ok(worker.includes(exportName), 'Worker must serve ' + exportName);
+  }
+});
