@@ -542,3 +542,32 @@ Before proposing copy, page structure, SEO, social content or conversion changes
 - Preparing an automated production deployment workflow using the repository Actions secret `CLOUDFLARE_API_TOKEN`, account `919c7a13484c984ae6f8d0c0ee0382b5`, and Wrangler 4. It will deploy on relevant pushes to main and then smoke-test both editorial pages and sitemap.
 - If the Cloudflare token secret is absent or lacks Workers Scripts Write permission, the deployment job will stop with an explicit setup error; no secret value will be exposed or committed.
 - Owner has explicitly authorized completion and production deployment. No merge or deploy has yet occurred at this point in the log.
+
+
+## Production completion — 2026-12-17
+
+This section supersedes the earlier deployment-preparation notes above.
+
+### Live experience
+- English and Spanish homepages lead with the direct request: “I want the world to help me live better” / “Quiero que el mundo me ayude a vivir mejor”, with practical support rather than applause as the explicit objective.
+- English and Spanish help pages now open with a direct support request and a CTA that jumps to the actionable money/support options (anchor: #money-options).
+- English and Spanish Android-built story pages present the direct ask, explain the practical needs, distinguish personal support from buying Bvelt, and state that Bvelt has no paying customers.
+- Public Bvelt copy no longer proposes Google Places/Maps APIs or paid Google Maps as a dependency. It prefers free/open data sources where they meet the need and rejects paid APIs that do not fit the project's access or budget constraints.
+- Home, help and story page titles/descriptions/social metadata now reflect the direct practical support request. Canonical URLs and reciprocal language alternates remain in place.
+- The sitemap returns HTTP 200 and contains 12 canonical URLs, including both language variants of the story and support pages.
+- IndexNow run 183 completed successfully after the final story metadata update.
+- Production route checks for the English/Spanish homepages, help pages, story pages and sitemap returned successfully with no fetch errors.
+
+### Deployment and validation
+- PR #90 is merged into main; no open pull requests remain.
+- The active Cloudflare Workers Builds GitHub connection watches main and runs npx wrangler deploy (all paths included). This is the production deployment path; a repository CLOUDFLARE_API_TOKEN secret is not required for this connected build integration. Earlier notes suggesting deployment was waiting for that secret are superseded.
+- Final observed Cloudflare deployment: source wrangler, deployment e48e9674-c14c-4c51-b121-32db01522036, version 85292ba7-b76a-4049-91c9-bc92b4eb31f9, 100% traffic. Workers Build 618445b4-3c8e-46cf-8e4e-f39c6a714cb0 completed successfully.
+- All existing production bindings were retained: AI, Assets, D1, Companion feature flag, encryption/session/rate-limit secrets and configured AI-provider secrets.
+- QA run 865 passed: Worker/browser syntax, deterministic tests, Wrangler config, complete local D1 migration history, local Worker start, Companion HTTP contract, bilingual route/sitemap smoke tests and Wrangler deploy dry-run.
+- The new direct-support page assertions and the open-data/no-paid-Google-Maps assertions are part of the test suite.
+- Social distribution and starter-pack documents were updated to match the direct support objective. Those are drafts only; no new social posts, profile edits or Pinterest changes were published in this continuation.
+
+### Remaining operating rules
+- Keep the direct material support request as the primary conversion. Do not replace it with admiration, engagement, a Bvelt sales pitch or a conventional founder/charity narrative.
+- Keep Bvelt as evidence of what has been built, not a promised income source. It has no paying customers; the US$49/month price is not a personal support mechanism.
+- Do not publish new social content or edit existing profiles/history without approval of the exact content, destination, media, timing and settings.
