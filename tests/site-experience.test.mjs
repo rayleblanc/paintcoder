@@ -718,3 +718,20 @@ test('Android-built story metadata makes the practical support request discovera
   assert.match(en, /asks directly for practical help to live better/i);
   assert.match(es, /pide ayuda práctica para vivir mejor/i);
 });
+
+
+test('navigation uses accessible labels and the story uses visual reading cards in both languages', () => {
+  const enHome = readFileSync('index.html', 'utf8');
+  const esHome = readFileSync('es/index.html', 'utf8');
+  const enStory = readFileSync('the-android-built-project.html', 'utf8');
+  const esStory = readFileSync('es/el-proyecto-construido-en-android.html', 'utf8');
+  const css = readFileSync('design-2026.css', 'utf8');
+  assert.match(enHome, /nav class="site-nav" aria-label="Main navigation"/);
+  assert.match(esHome, /nav class="site-nav" aria-label="Navegación principal"/);
+  assert.match(enStory, /class="editorial-grid"/);
+  assert.match(esStory, /class="editorial-grid"/);
+  assert.match(enStory, /No paying customers yet/);
+  assert.match(esStory, /Sin clientes de pago todavía/);
+  assert.match(css, /mobile horizontal chip rail/);
+  assert.match(css, /\.editorial-card/);
+});
