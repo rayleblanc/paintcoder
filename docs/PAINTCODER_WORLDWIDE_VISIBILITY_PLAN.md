@@ -362,14 +362,18 @@ The research baseline and source links are recorded in the 2026-12-16 research r
 - [x] Created isolated branch `worldwide-visibility-editorial`; no changes were made directly to production or the default branch.
 
 ### Current gate
-- [ ] Owner confirms the exact public project names/statuses, tools, approximate constraints, chronology and approved real photos/screenshots.
-- [ ] After confirmation, create English and Spanish pages, validate route/canonical/hreflang/sitemap/structured data and run QA.
-- [ ] Only after the site page is reviewed and released should platform posts be finalized and individually approved.
+- [x] Owner granted editorial discretion for the bilingual story and clarified that achievements must not be minimized while Bvelt's lack of paying customers remains explicit.
+- [x] English and Spanish Android-built project pages are implemented in the isolated branch, linked from both homepages and included in the Worker-generated sitemap.
+- [x] Route mapping, Wrangler asset routing, canonical/hreflang/x-default and Article structured data are implemented.
+- [x] The first QA run exposed one stale test assertion tied to the previous static-asset call. The assertion was updated to verify the new route-aware implementation; the next run passed syntax, browser JS, all deterministic tests and Wrangler JSON validation.
+- [ ] Complete the remaining local D1 migration, Worker HTTP smoke test and Wrangler dry-run from QA run 813.
+- [ ] Review the two pages in a mobile preview before merge/release.
 
 ### Explicitly not done
-- No website code, production routes, CSS, scripts, images or Cloudflare settings changed.
-- No posts, Pins, Reddit threads, Medium articles or LinkedIn updates published.
-- No existing social profiles, old Pins or historical posts edited or deleted.
+- No changes have been merged into `main` or deployed to production.
+- No social posts, Pins, Reddit threads, Medium articles or LinkedIn updates were published.
+- No social profiles, old Pins or historical posts were edited or deleted.
+- No live Cloudflare settings, secrets, DNS or production data were changed.
 
 
 ### Owner-approved editorial facts — 2026-12-16
@@ -391,3 +395,10 @@ The research baseline and source links are recorded in the 2026-12-16 research r
 - [x] Preserved explicit transparency: Bvelt has no paying customers; no paid-ad budget/card access; support uses are intentions, not guaranteed allocations; Places/Maps improve product data/features, not organic ranking.
 - [ ] Run branch CI through a temporary PR and inspect the route smoke checks. No merge or production deploy until validation and owner review.
 - [ ] Review the two pages on mobile preview and adjust any visual/accessibility defects found.
+
+
+### QA execution note — 2026-12-17
+- PR #90 is a temporary draft PR used only to trigger CI; it remains unmerged and is not a production release.
+- QA run 810 initially failed because an existing test asserted the old Worker asset-fetch expression. Worker syntax and browser JS syntax passed; 75 of 76 tests passed.
+- Updated the existing route test to assert the route-aware asset request and added a bilingual editorial-page test for language, canonical URLs, reciprocal hreflang, Article schema, Bvelt customer-status wording and Worker routing.
+- QA run 813: Worker syntax, browser JS syntax, deterministic test suite and Wrangler JSON validation all passed. Local D1 migrations, HTTP smoke test and Wrangler dry-run were still running at last inspection.
