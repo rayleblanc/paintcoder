@@ -441,3 +441,29 @@ Latest story-copy commits:
 These commits require workflow/production verification; do not claim tests or deployment passed until checked.
 
 The current need cards do not ask for a replacement phone: the Android phone is the device Rainer currently uses. The visible list now has eight cards: everyday essentials, flexible financial help, laptop/desktop, integrated solar power, internet/data, electric motorbike, modest home and small-business starter fund. All three groups are expanded by default. Open Graph/Twitter metadata was aligned with the new wording. Live verification and the latest QA run still need final confirmation.
+
+
+## Worldwide visibility plan — 2026-12-16 (current continuation point)
+
+The canonical new discovery/distribution plan is now [docs/PAINTCODER_WORLDWIDE_VISIBILITY_PLAN.md](PAINTCODER_WORLDWIDE_VISIBILITY_PLAN.md). Read it together with AGENTS.md. It consolidates the current strategy, records completed website/indexing work, separates outstanding account-owner decisions from implementation, lists available connectors and platform links, and defines the next phases. It supersedes older unfinished visibility/distribution checklists where they conflict; it does not replace AGENTS.md mission rules or the website experience plan.
+
+### Completed work recorded in the new plan
+- The bilingual story and help pages, visible needs, no-conditions/no-promises policy, canonical routes, structured metadata, sitemap and IndexNow baseline are treated as completed implementation, subject to rechecking only when a real defect or new change warrants it.
+- The documented Search Console state is a successful sitemap submission and indexed English homepage; the latest recorded coverage report was still processing. Do not describe all 10 URLs as indexed.
+- A five-post AI-image social test batch was published on 2026-12-16: 3 posts to Facebook Page “Things I Think” and 2 to Instagram @paint_coder. This is a completed test batch, not a recurring quota. The prior instruction not to publish further posts without exact approval remains.
+- Previous cold outreach is paused. Earlier handoff statements saying no one was contacted are historical and superseded by the later authorized outreach rounds recorded in the project conversation. Do not restart cold email without a new owner decision.
+
+### New work not yet implemented
+1. Create and owner-review the flagship editorial page “The Android-Built Project”.
+2. Build only distinct, evidence-rich bilingual search pages after query intent is mapped.
+3. Prepare Pinterest only after the owner approves profile/link cleanup; do not delete legacy Pins.
+4. Prepare original Medium and rule-compliant Reddit distribution; LinkedIn only after a destination is connected and approved.
+5. Verify actual account IDs and permissions in Windsor.ai and the other connected tools before publishing.
+6. Verify Bing Webmaster Tools ownership, sitemap and IndexNow visibility.
+7. Establish a low-burden measurement snapshot based on queries, referrals, qualified conversations and verified offers.
+
+### Connector baseline
+The new plan lists installed/connected ChatGPT tools (GitHub, Cloudflare, Windsor.ai, Canva, Leonardo.Ai, vidIQ, Firecrawl, TinyFish, Gmail and Resend) and notes Metricool is installed but must not be used for publishing because the owner has rejected that workflow. Pinterest, Reddit, Medium and Quora do not have a dedicated publishing connector confirmed in the latest plugin search. Windsor.ai can support selected Meta, Instagram, LinkedIn, Threads, YouTube and TikTok workflows when their exact accounts are authorized. An installed connector does not prove that the provider account or target Page is connected.
+
+### Safe continuation
+Do not edit production website content, profile identities, historical social posts, Pins or publish new content until the owner has approved the exact changes and destinations. Preserve the current live site and existing assets. Keep work in small batches that can be reviewed from Android and do not require large downloads.
