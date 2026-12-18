@@ -589,3 +589,31 @@ Remove apologetic and repeated defensive phrases. One short transparency line is
 - The homepage now needs to expose the direct ask, needs, BTC/USDT copy controls, goods route and contact within the first content sequence.
 - Physical Android acceptance remains an owner-side check; do not claim it was completed remotely.
 - Verify the actual Cloudflare active deployment and live English/Spanish routes after the commit. A GitHub commit alone is not deploy proof.
+
+
+## Social distribution execution — 2026-12-17 (owner-authorized)
+
+The owner gave standing authorization in this session to create and publish at least three pieces today, reuse suitable video across every connected video-capable destination, and use still images/carousels where video is unavailable. This authorization applies to the current campaign batch; it does not authorize unrelated profile edits, outreach, paid promotion or future indefinite posting.
+
+### Published and verified through Windsor.ai
+- Facebook Page “Things I Think”: 2 photo posts (one single-image, one two-image post), 2 Reels, and 1 video Story.
+- Instagram @paint_coder: 2 image feed posts, 2 Reels, and 1 video Story.
+- Pinterest @rainerblanco: 2 image Pins published to the existing public board “Paintcoder — Practical Help in Cuba”. Pins: https://www.pinterest.com/pin/677721443979306971/ and https://www.pinterest.com/pin/677721443979307014/.
+- YouTube: 1 public video uploaded: https://www.youtube.com/watch?v=mAwHaewvms0. A second upload was attempted but rejected by Windsor's daily team upload limit (1 upload/day); retry after the Pacific-time reset, not by upgrading.
+
+### Media and editorial safeguards
+- Two short vertical videos were generated with ZSky. Both prompts explicitly prohibited laptops, desktops, tablets and other computing devices; they show only an Android phone. The first video was published to Facebook, Instagram and YouTube. The second was published to Facebook and Instagram; YouTube was blocked by the daily upload limit.
+- Three Leonardo.Ai still illustrations were generated and distributed. All AI-created visuals are labelled in captions/metadata as illustrations, not documentary photographs. No generated image depicts Rainer already owning a laptop.
+- One YouTube upload was made public; no unsupported performance or audience results are claimed.
+
+### Platform limits and outstanding distribution
+- TikTok publishing was attempted using the generated MP4. TikTok rejected the ZSky media URL because its domain is not verified for Windsor's TikTok app. Do not retry the same URL. Manual upload through TikTok app/Studio is the available route unless the media is hosted on an approved verified domain.
+- No LinkedIn or Threads account is connected in Windsor.ai, so those destinations were not available for publishing.
+- Pinterest is image-only through the connected action used; use suitable stills there.
+- A second ZSky video finished generating after the first batch. Its result URL is https://zsky.ai/media/generations/0a0cef0f-404d-4111-957c-d5570d4a99e3.mp4. It has been published to Facebook and Instagram Reels and Stories; the YouTube attempt hit the daily limit.
+- No laptop, desktop or tablet is represented as currently owned. The visual direction is Android-only for present-tense working scenes; any laptop image must be explicitly conceptual/illustrative and framed as a need, not current equipment.
+
+### Next distribution actions
+1. After YouTube's Pacific-time upload quota resets, upload the second video as a public YouTube Short if it meets the platform's processing/format checks.
+2. Publish the generated MP4 manually to TikTok through the phone app/Studio, since the connected API rejects the current media host.
+3. Continue with a small number of distinct story angles, reusing strong video across connected video networks and using still images for Pinterest. Avoid repetitive overposting; prioritize useful, truthful variations and actual response quality.
