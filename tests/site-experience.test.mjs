@@ -662,7 +662,7 @@ test('privacy-conscious conversion tracking is wired only to approved actions an
   assert.ok(script.includes("var allowed=['help_cta','contact_click','payment_options_click','wallet_copy','contact_form_success']"));
   assert.ok(!script.includes('share_click'));
   assert.ok(worker.includes('[data-share-tools] button,[data-share-tools] a'));
-  assert.ok(worker.includes("track('share_click')"));
+  assert.ok(worker.includes('event:"share_click"'));
   assert.ok(migration.includes('share_click'));
   assert.ok(worker.includes('sameOrigin(request)'));
   assert.ok(worker.includes("rateLimit(env, request, 'comment_rate_limits', 60, 600, 'analytics-events')"));
