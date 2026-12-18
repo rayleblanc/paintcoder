@@ -579,8 +579,8 @@ test('larger personal ambitions remain explicitly exploratory and uncosted', () 
   const es = readFileSync('es/index.html', 'utf8');
   assert.match(en, /US\$5,000–10,000/);
   assert.match(es, /US\$5\.000–10\.000/);
-  assert.match(en, /not verified budgets or guaranteed outcomes/i);
-  assert.match(es, /no son presupuestos verificados ni resultados garantizados/i);
+  assert.match(en, /not a verified budget or a guaranteed outcome/i);
+  assert.match(es, /no un presupuesto verificado ni un resultado garantizado/i);
 
 });
 
@@ -842,9 +842,9 @@ test('personal support is framed as a voluntary gift, not an investment or oblig
 test('homepage welcomes voluntary gift support in both languages without repeating legal disclaimers', () => {
   const en = readFileSync('index.html', 'utf8');
   const es = readFileSync('es/index.html', 'utf8');
-  assert.ok(en.includes('This can be a gift, not an investment.'));
+  assert.ok(en.includes('A little help is still help.'));
   assert.ok(en.includes('href="/ways-to-help#personal-gift"'));
-  assert.ok(es.includes('Esto puede ser un regalo, no una inversión.'));
+  assert.ok(es.includes('Una pequeña ayuda también es ayuda.'));
   assert.ok(es.includes('href="/es/como-ayudar#regalo-personal"'));
   assert.ok(en.includes('basic personal items and dental care'));
   assert.ok(es.includes('artículos personales básicos y atención dental'));
