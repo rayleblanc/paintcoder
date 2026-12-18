@@ -31,7 +31,7 @@ Paintcoder is a personal project from Nueva Gerona, Isla de la Juventud, Cuba. R
 
 His goal is not unusual: to build a more stable life, eventually have a home of his own, start a family and have room to work, learn and plan for the future. He is actively working toward that future. Paintcoder is a way to explain the journey honestly, show real work and progress, make practical needs visible and invite voluntary participation from people anywhere.
 
-There are many ways to take part. Someone may contribute financially; someone else may arrange a local purchase of food, clothing or equipment already available in Cuba; another person may offer a laptop, a repair, professional advice, an introduction or a work opportunity. Sharing the story also helps. No one is expected to solve everything, and there is no minimum contribution.
+I am asking directly because I want to live better. A small contribution can help with food or an everyday expense today; a larger contribution could give me room to investigate bigger plans. People can also arrange a local purchase of food, clothing or equipment, offer a laptop or repair, share professional advice, make an introduction or point me toward a work opportunity. Sharing the story can help it reach someone who connects with it.
 
 Paintcoder is an individual personal-support project, not a registered charity or NGO. Contributions are not tax-deductible gifts. The site distinguishes confirmed money received, goods received, services delivered and offers still pending. It does not promise that support will guarantee a home, employment, income or any other outcome.
 
@@ -76,7 +76,7 @@ Paintcoder es un proyecto personal de apoyo, no una organización benéfica ni u
 - Paintcoder is not a registered charity, NGO, investment, loan or tax-deductible donation programme.
 - No donor count, contribution total, testimonial, partnership, delivery or outcome should be claimed unless independently confirmed and approved.
 - Only confirmed money, received goods and delivered services count as completed support. Offers and promises remain pending.
-- Do not publish private dental or medical details. Do not infer or add them.
+- The owner approved one general personal detail for the fuller story: he has very few teeth left. Use only that exact, non-diagnostic statement there; do not turn it into a medical emergency or fundraising claim. Do not infer diagnoses or add other private medical details.
 - Do not promise that any item, contribution or collaboration guarantees income, employment, a home or a particular life outcome.
 - Do not promise immediate personal replies. Rainer reads messages personally and replies when connection and time permit.
 
