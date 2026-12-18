@@ -571,3 +571,21 @@ This section supersedes the earlier deployment-preparation notes above.
 - Keep the direct material support request as the primary conversion. Do not replace it with admiration, engagement, a Bvelt sales pitch or a conventional founder/charity narrative.
 - Keep Bvelt as evidence of what has been built, not a promised income source. It has no paying customers; the US$49/month price is not a personal support mechanism.
 - Do not publish new social content or edit existing profiles/history without approval of the exact content, destination, media, timing and settings.
+
+
+## TOP PRIORITY — owner correction: direct ask, no more softening (2026-12-17)
+
+The controlling direction is in [AGENTS.md](../AGENTS.md), section **Ask strategy — TOP PRIORITY**. Read it before any further copy, design, social or conversion work. This directive overrides older defensive or conventional fundraising language.
+
+Paintcoder must openly say that Rainer paints houses, builds software from Android in Cuba and wants the world to help him live better. He asks because he wants to improve his life, not to perform desperation. The story includes approximate conditions (around three hours of electricity a day, internet sometimes around 200 kb/s) and the personal detail that he has very few teeth left; keep the latter in the fuller story, not as a pity hook or medical emergency claim.
+
+The page must show immediate needs (food/daily expenses, flexible money, clothes/shoes), work-enabling needs (laptop, reliable power/solar, internet/data) and motorina, plus a direct route for money, goods and contact. A small contribution can help with food now. US$5,000–10,000 is an aspiration to investigate either a buying-and-reselling business in Havana or a modest home; it is not a verified budget, a guarantee that either is achievable for that amount, or a profit forecast. Keep these options distinct and exploratory.
+
+Remove apologetic and repeated defensive phrases. One short transparency line is sufficient: personal project, not a registered charity, not tax-deductible. Do not judge audience or motivation. Curiosity, connection, following a real story, gratitude and optional recognition can all be human reasons to help, but no recognition, access, outcome or update is promised.
+
+**Never regress:** no pity campaign, no charity boilerplate, no “applause instead of help”, no buried wallets, no false urgency, no invented scarcity/supporters/receipts/progress, no private third-party payment details, no guaranteed results. Preserve real photos and labelled illustrative AI images. BTC = native Bitcoin; USDT = BNB Smart Chain (BEP-20) only. Keep EN/ES equivalent. Year-end note remains until 2026-12-31 and must be removed after.
+
+### This implementation batch
+- The homepage now needs to expose the direct ask, needs, BTC/USDT copy controls, goods route and contact within the first content sequence.
+- Physical Android acceptance remains an owner-side check; do not claim it was completed remotely.
+- Verify the actual Cloudflare active deployment and live English/Spanish routes after the commit. A GitHub commit alone is not deploy proof.
