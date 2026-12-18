@@ -25,6 +25,21 @@ Rainer lives in Nueva Gerona, Isla de la Juventud, Cuba. He paints houses to ear
 
 The laptop and portable power station are the primary work-enabling priorities. The homepage carries forward the previously published $2,000 first-stage target as an initial goal, not a supplier quote or verified full budget. Do not show raised amounts or a progress percentage without a current ledger record. Confirm specifications, delivery constraints and current prices before presenting itemized costs or recommending a purchase.
 
+## Current positioning: a better life, without apology
+
+The public-facing lead is deliberately fresh, candid and slightly cheeky:
+
+- English: **“I'm 36. I'd like a better life. Is that too much to ask?”**
+- Spanish: **“Tengo 36 años. Quiero vivir mejor. ¿Es mucho pedir?”**
+- Supporting thought: **“A little help is still help.” / “Una pequeña ayuda también es ayuda.”**
+- Closing line: **“I'm not asking for a miracle. Just a little help building a better life.” / “No estoy pidiendo un milagro. Solo un poco de ayuda para construir una vida mejor.”**
+
+The point is not to claim extreme poverty or compete over who suffers more. Rainer can say plainly that he has limited material conditions at 36 and wants more room to live, work and enjoy life. Invite visitors who have a little more breathing room to consider sharing a little, without implying that they owe him anything or that their own difficulties are insignificant.
+
+Make small contributions feel meaningful without promising that a specific amount buys a specific result. A few dollars may help with food or an everyday expense; larger support may open possibilities. Keep actual priorities flexible and evidence-based.
+
+Use emotionally resonant language—agency, fairness, kindness, purpose, possibility and human connection—without guilt, shame, manufactured urgency, inferred-wealth targeting or manipulative pressure. AI visuals may illustrate a possible future only when clearly labelled as illustrative; never present imagined possessions or living conditions as real.
+
 ## Narrative approach
 - Lead with the human situation and the concrete reason for the request.
 - Show the gap between current tools/conditions and what would make productive work possible.
