@@ -232,10 +232,10 @@ test('bilingual homepage tells the bold, voluntary story without hiding ordinary
   const es = readFileSync('es/index.html', 'utf8');
   const enHero = en.slice(en.indexOf('<header class="help-hero">'), en.indexOf('</header>'));
   const esHero = es.slice(es.indexOf('<header class="help-hero">'), es.indexOf('</header>'));
-  assert.match(enHero, /I paint houses. I build software. I want the world to help me live better./);
-  assert.match(enHero, /deliberately audacious request/i);
-  assert.match(esHero, /Pinto casas\. Desarrollo software\. Quiero que el mundo me ayude a vivir mejor\./);
-  assert.match(esHero, /petición deliberadamente atrevida/i);
+  assert.match(enHero, /I'm 36. I'd like a better life. Is that too much to ask?/);
+  assert.match(enHero, /I'm asking directly because I want better conditions/i);
+  assert.match(esHero, /Tengo 36 años\. Quiero vivir mejor\. ¿Es mucho pedir\?/);
+  assert.match(esHero, /Pido ayuda directamente porque quiero mejores condiciones/i);
   assert.match(en, /electricity that stays on/i);
   assert.match(es, /electricidad que no se vaya/i);
   assert.match(en, /A modest home of my own/i);
@@ -908,4 +908,17 @@ test('complete personal-support terms are centralized on the help pages', () => 
   assert.ok(esHelp.includes('no un préstamo, una inversión ni la compra de un resultado prometido'));
   assert.ok(enHelp.includes('See the personal-gift section above for the full terms'));
   assert.ok(esHelp.includes('Consulta la sección del regalo personal de arriba para conocer las condiciones completas'));
+});
+
+test('bilingual homepage uses the age-and-better-life positioning while keeping small help meaningful', () => {
+  const en = readFileSync('index.html', 'utf8');
+  const es = readFileSync('es/index.html', 'utf8');
+  assert.match(en, /I'm 36\. I'd like a better life\. Is that too much to ask\?/);
+  assert.match(es, /Tengo 36 años\. Quiero vivir mejor\. ¿Es mucho pedir\?/);
+  assert.match(en, /Even a small contribution can help with food or another everyday expense today/);
+  assert.match(es, /Incluso una aportación pequeña puede ayudar hoy con comida u otro gasto cotidiano/);
+  assert.match(en, /A little help is still help/);
+  assert.match(es, /Una pequeña ayuda también es ayuda/);
+  assert.match(en, /I paint houses to cover daily expenses/);
+  assert.match(es, /Pinto casas para cubrir los gastos diarios/);
 });
