@@ -338,3 +338,9 @@ Bvelt is only one example of what he has built. It has no paying customers. Neve
 ## Marketing system and execution plan
 
 For all marketing, content, social distribution, video, CRO, analytics, SEO/GEO, PR, outreach and recurring marketing operations, also follow **[docs/PAINTCODER_MARKETING_SYSTEM_AND_EXECUTION_PLAN.md](docs/PAINTCODER_MARKETING_SYSTEM_AND_EXECUTION_PLAN.md)**. It adapts the full Marketingskills catalogue to Paintcoder and defines the phased roadmap, evidence requirements, channel constraints, approval gates and completion criteria. It supplements this file and never overrides it. Update the plan when owner-approved goals, platform access, payment routes or operating constraints change.
+
+
+<!-- PAINTCODER_VIDEO_SYSTEM_LINK -->
+## Short-form video production reference
+
+For stock-media sourcing, connected video/voice tools, music licensing, captions, Reels/Shorts formats, costs, and the production QA workflow, read `docs/PAINTCODER_VIDEO_PRODUCTION_AND_STOCK_MEDIA.md` together with `docs/PAINTCODER_DAILY_CONTENT_ENGINE.md`. The new reference does not override mission, truth, rights, cost, or approval rules in this file.
