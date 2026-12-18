@@ -584,7 +584,7 @@ test('larger personal ambitions remain explicitly exploratory and uncosted', () 
   assert.match(en, /US\$5,000–10,000/);
   assert.match(es, /US\$5\.000–10\.000/);
   assert.match(en, /not a verified budget or a guaranteed result/i);
-  assert.match(es, /no es un presupuesto verificado ni un resultado garantizado/i);
+  assert.match(es, /no un presupuesto verificado ni un resultado garantizado/i);
 
 });
 
