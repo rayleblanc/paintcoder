@@ -633,7 +633,7 @@ This is the controlling editorial and conversion rule for the website. It supers
 
 - Added a first-screen “Message me directly” action to the English and Spanish homepages, linking to the real contact form section. The primary help CTA remains the main action.
 - Removed repeated power-cut/connectivity wording from the bilingual contact introductions without promising a response time.
-- Extended conversion tracking so direct email, Telegram, WhatsApp and the Spanish contact anchor are recorded as contact clicks. Wallet copy, help CTAs, payment-options clicks and successful form submissions remain separately tracked. Share clicks are recorded by the Worker response enhancer; do not add a second listener that double-counts them.
+- Extended conversion tracking so direct email, Telegram, WhatsApp and contact anchors are recorded as contact clicks. A valid contact-form submission is also recorded as `contact_click`; it is not counted as a successful delivery because the current Forminit flow has no verifiable success callback. Wallet copy, help CTAs and payment-options clicks are tracked by the browser script. Share clicks are recorded only by the Worker response enhancer; do not add a second listener that double-counts them.
 - Added regression tests for the direct contact actions, bilingual copy and contact-link tracking.
 - Confirmed that the tracking table currently contains no recorded conversion events. This does not mean there have been no visits; it means no supported conversion interaction has been recorded in that table. Cloudflare Web Analytics and Search Console measure different things.
 - Physical Android acceptance remains an owner-side check. Remote HTML inspection cannot certify how the live page feels on the owner's actual phone.
@@ -647,3 +647,12 @@ This is the controlling editorial and conversion rule for the website. It supers
 - [x] English and Spanish production homepages returned HTTP 200 and exposed the new first-screen direct-contact actions.
 - [x] Live conversion analytics script returned HTTP 200 and contains direct-contact event recognition.
 - [ ] Owner-side visual tap test on the actual Android phone remains optional; remote browser inspection cannot certify physical-device layout.
+
+
+## Search visibility status — 2026-12-18
+
+- Search Console inspection confirms the English homepage is indexed; the Spanish homepage and both help pages remain unknown to Google and un-crawled.
+- The 12-URL bilingual sitemap has been downloaded by Google but is still pending processing with zero errors and zero warnings.
+- Search Analytics has only a tiny initial sample: 2 impressions, 0 clicks in the returned 28-day data. The connector trial cannot provide a 90-day history.
+- IndexNow notification succeeded. This is not proof of indexing.
+- Exact inspection links, data limitations and owner-side next actions are recorded in docs/SEO_GEO_INDEXING_STATUS_2026-12-18.md.

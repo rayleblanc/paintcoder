@@ -665,3 +665,15 @@ The owner gave standing authorization in this session to create and publish at l
 - Important migration operations note: production D1 did not contain a `d1_migrations` history table before this change. The production migration was therefore applied directly and verified against the live schema. Do not run the entire historical Wrangler migration chain against production until its migration baseline is reconciled; CI continues to apply the complete chain to an isolated local D1 database.
 - No synthetic event was inserted and no contact form was submitted. Zero conversion events means no tracked action has yet been recorded; it is not a page-view or visitor count.
 - Remaining owner-side checks: tap the hero contact CTA and submit a real form only when desired, then verify the first real event in D1. Google still controls crawl/indexing: the Spanish homepage and both help pages remain unknown to Google, and the submitted sitemap is still pending with zero errors/warnings. The remote checks do not certify the exact Android-device layout.
+
+
+## Search, build and indexing closeout — 2026-12-18
+
+- Cloudflare Workers Builds now excludes documentation-only and test-only changes from both Production and Preview builds: `docs/*`, `.github/*`, `tests/*`, `scripts/*`, and `*.md`. All other paths remain included.
+- Google Search Console property: `https://paintcoder.raybg.workers.dev/`. The live sitemap has 12 canonical URLs across six English/Spanish pairs, reciprocal hreflang, zero errors and zero warnings. Google downloaded it but still reports it pending processing.
+- URL Inspection: English homepage is submitted and indexed; Spanish homepage, English help guide and Spanish help guide are unknown to Google and have never been crawled. Exact inspection links and query-data limits are in `docs/SEO_GEO_INDEXING_STATUS_2026-12-18.md`.
+- Search Analytics returned four daily rows (13–16 Dec): 2 impressions, 0 clicks. The page breakdown attributes both to the English homepage. One query row was visible (`site:workers.dev`, 1 impression); low-volume query suppression may hide other queries. A 90-day request is unavailable on the connected trial plan. This is not a visitor count.
+- IndexNow run `50212505358` succeeded for the canonical URL set. This notifies participating engines; it is not proof of indexing. Bing Webmaster Tools is not connected.
+- Latest verified QA run `50213016951`: success. Latest production deployment `3d47a731-7eb4-47cd-bf6e-28096e99cb25`, Worker version `dfd4fd81-b3d4-4ed5-879f-e6557df36080`, 100% traffic.
+- Current event semantics: a valid contact-form submit is recorded as `contact_click`, not a successful delivery. `contact_form_success` remains available for a future verified Forminit callback. Share clicks are tracked only by the Worker-injected handler. The D1 conversion table has zero real events; no synthetic events were inserted.
+- Remaining owner-side: physical Android visual/interaction acceptance; optional manual Google URL Inspection/live test/request-indexing; and explicit approval before changing social profile identities.
