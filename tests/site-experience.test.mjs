@@ -870,3 +870,20 @@ test('Worker Static Assets config contains only the canonical transparency route
   assert.ok(!routes.includes('/transparency'));
   assert.ok(!routes.includes('/transparency.html'));
 });
+
+
+test('optional-notes pages link to the complete support terms instead of repeating the legal disclaimer', () => {
+  const en = readFileSync('log.html', 'utf8');
+  const es = readFileSync('es/transparencia.html', 'utf8');
+  assert.ok(en.includes('href="/ways-to-help#personal-gift"'));
+  assert.ok(es.includes('href="/es/como-ayudar#regalo-personal"'));
+  assert.doesNotMatch(en, /not a registered charity|not tax-deductible/i);
+  assert.doesNotMatch(es, /no es una organización benéfica registrada|no son deducibles de impuestos/i);
+});
+
+test('detailed help pages include dental care as a practical everyday need', () => {
+  const en = readFileSync('ways-to-help.html', 'utf8');
+  const es = readFileSync('es/como-ayudar.html', 'utf8');
+  assert.ok(en.includes('personal essentials and dental care'));
+  assert.ok(es.includes('artículos personales o atención dental'));
+});

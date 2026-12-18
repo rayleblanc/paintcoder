@@ -62,3 +62,12 @@ Do not convert these tiny samples into a visitor count, meaningful ranking claim
 2. The owner may use the inspection links above to run a live test and request indexing in Search Console if the control is available.
 3. The actual Android-device visual and interaction test remains owner-side; remote HTML inspection cannot certify the exact mobile layout.
 4. Do not change Facebook/Pinterest account identities without explicit owner approval.
+
+
+## Latest production and Search Console verification — 2026-12-18
+
+- Release commit: `758cca3b8ce866e3c6ee775cd3fa16d4139dc98d`.
+- GitHub QA run `50222375783`: success. IndexNow run `50222375760`: success.
+- Cloudflare build `621db03b-18f4-40e5-96a3-b35a7a74844e`: success; Worker version `1ee00ece-6f72-4c92-9897-6103307dfbda`, deployment `dbef7369-bc94-4cab-b1bc-05b033e5603c`, 100% traffic.
+- Live Google Search Console URL Inspection returned **URL is unknown to Google / never crawled** for `/es/`, `/es/como-ayudar`, `/es/el-proyecto-construido-en-android` and `/es/transparencia`. The submitted sitemap remains pending with zero errors and zero warnings; its last recorded download is 2026-12-14.
+- This confirms a discovery/crawl delay, not a detected robots block or canonical conflict. The connector supports URL inspection and sitemap listing, not a Google indexing-request action. Do not claim the Spanish pages are indexed; the owner can request indexing manually from Search Console's URL Inspection interface if Google exposes that control.
