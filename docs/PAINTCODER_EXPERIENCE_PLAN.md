@@ -680,3 +680,10 @@ Historical Cloudflare builds from the earlier per-file commits were superseded o
 - The Spanish homepage is discovered but not indexed and has never been crawled. The English help page and Android-built story, plus the Spanish help page and Android-built story, remain unknown to Google and have never been crawled.
 - The sitemap is still pending, last downloaded 2026-12-14, with zero errors and zero warnings. IndexNow submission succeeded, but it does not guarantee Google crawling or indexing.
 - The connected Search Console integration supports URL inspection and sitemap listing, not a request-indexing or sitemap-submit action. Do not claim indexing is fixed or trigger unsupported API work. Keep canonical URLs, internal links, hreflang and sitemap accurate; monitor Google's crawl state.
+
+
+### Latest follow-up inspection after the 2026-12-18 production release
+
+- Google now reports the Spanish homepage `/es/` as **Discovered — currently not indexed** (still never crawled), rather than wholly unknown.
+- The Spanish help page `/es/como-ayudar`, Android story `/es/el-proyecto-construido-en-android` and optional-notes page `/es/transparencia` remain unknown and never crawled.
+- The sitemap remains pending, last downloaded 2026-12-14, with zero errors/warnings. The site is crawlable by its public robots policy; this is still a Google discovery/crawl state, not a confirmed code-side indexing defect.

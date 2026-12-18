@@ -71,3 +71,11 @@ Do not convert these tiny samples into a visitor count, meaningful ranking claim
 - Cloudflare build `621db03b-18f4-40e5-96a3-b35a7a74844e`: success; Worker version `1ee00ece-6f72-4c92-9897-6103307dfbda`, deployment `dbef7369-bc94-4cab-b1bc-05b033e5603c`, 100% traffic.
 - Live Google Search Console URL Inspection returned **URL is unknown to Google / never crawled** for `/es/`, `/es/como-ayudar`, `/es/el-proyecto-construido-en-android` and `/es/transparencia`. The submitted sitemap remains pending with zero errors and zero warnings; its last recorded download is 2026-12-14.
 - This confirms a discovery/crawl delay, not a detected robots block or canonical conflict. The connector supports URL inspection and sitemap listing, not a Google indexing-request action. Do not claim the Spanish pages are indexed; the owner can request indexing manually from Search Console's URL Inspection interface if Google exposes that control.
+
+
+## Search Console re-check after the latest content deployment — 2026-12-18
+
+- `/es/`: **Discovered — currently not indexed**, still never crawled.
+- `/es/como-ayudar`, `/es/el-proyecto-construido-en-android`, `/es/transparencia`: **URL is unknown to Google**, never crawled.
+- Sitemap remains pending; last downloaded 2026-12-14; zero errors and zero warnings.
+- The live sitemap was fetched directly and contains the canonical EN/ES URL pairs for the homepage, help page, Android story and optional-notes page. `robots.txt` allows public pages and references that sitemap.
