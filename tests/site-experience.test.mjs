@@ -579,8 +579,8 @@ test('larger personal ambitions remain explicitly exploratory and uncosted', () 
   const es = readFileSync('es/index.html', 'utf8');
   assert.match(en, /US\$5,000–10,000/);
   assert.match(es, /US\$5\.000–10\.000/);
-  assert.match(en, /not verified budgets or guaranteed outcomes/i);
-  assert.match(es, /no son presupuestos verificados ni resultados garantizados/i);
+  assert.match(en, /not a verified budget or a guaranteed result/i);
+  assert.match(es, /no es un presupuesto verificado ni un resultado garantizado/i);
 
 });
 
@@ -699,14 +699,14 @@ test('English and Spanish homepages lead with the direct practical support reque
   const en = readFileSync('index.html', 'utf8');
   const es = readFileSync('es/index.html', 'utf8');
   assert.ok(en.includes('I’m 36. I want a better life.'));
-  assert.ok(en.includes('money for food and everyday expenses, clothes and shoes'));
+  assert.ok(en.includes('Food and daily expenses, clothes and shoes'));
   assert.ok(en.includes('direct-support-panel'));
   assert.ok(en.includes('Copy BTC address'));
   assert.ok(en.includes('Copy USDT address'));
   assert.ok(en.includes('Bitcoin network · Native BTC'));
   assert.ok(en.includes('BNB Smart Chain · BEP-20'));
   assert.ok(es.includes('Tengo 36 años. Quiero vivir mejor.'));
-  assert.ok(es.includes('dinero para comida y gastos cotidianos, ropa y zapatos'));
+  assert.ok(es.includes('Comida y gastos diarios, ropa y zapatos'));
   assert.ok(es.includes('direct-support-panel'));
   assert.ok(es.includes('Copiar dirección BTC'));
   assert.ok(es.includes('Copiar dirección USDT'));
