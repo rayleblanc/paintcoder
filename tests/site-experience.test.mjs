@@ -187,8 +187,8 @@ test('Android-built project editorial pages are bilingual, indexable and explici
   assert.match(es, /Bvelt aún no tiene clientes que paguen/);
   assert.match(en, /I want the world to help me live better/);
   assert.match(es, /quiero que el mundo me ayude a vivir mejor/);
-  assert.match(en, /not applause/);
-  assert.match(es, /no aplausos/);
+  assert.match(en, /I'm asking directly for practical help/);
+  assert.match(es, /Pido ayuda práctica directamente/);
   assert.match(en, /Help me directly/);
   assert.match(es, /Ayúdame directamente/);
   assert.match(en, /\$49\/month/);
