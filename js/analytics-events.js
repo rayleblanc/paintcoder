@@ -22,6 +22,6 @@
     var href=target.getAttribute('href')||'';
     if(href==='/ways-to-help'||href==='/es/como-ayudar')track('help_cta');
     else if(href.indexOf('#money-options')!==-1)track('payment_options_click');
-    else if(href.indexOf('#contact')!==-1)track('contact_click');
+    else if(href.indexOf('#contact')!==-1||href.indexOf('#contacto')!==-1||/^(mailto:|tel:)/i.test(href)||/^https?:\/\/(?:t\.me|wa\.me)\//i.test(href))track('contact_click');
   });
 })();

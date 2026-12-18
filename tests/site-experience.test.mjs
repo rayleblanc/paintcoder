@@ -780,3 +780,24 @@ test('share controls appear on both homepages and both Android-built story pages
   assert.match(module, /data-share-native/);
   assert.match(module, /data-share-copy/);
 });
+
+
+test('bilingual homepage offers a direct contact action from the first screen', () => {
+  const en = readFileSync('index.html', 'utf8');
+  const es = readFileSync('es/index.html', 'utf8');
+  assert.match(en, /href="#contact">Message me directly<\/a>/);
+  assert.match(es, /href="#contacto">Escríbeme directamente<\/a>/);
+  assert.match(en, /connectivity is not always reliable/);
+  assert.match(es, /no siempre puedo conectarme con regularidad/);
+  assert.doesNotMatch(en, /Power cuts and connectivity can delay or prevent a response/);
+  assert.doesNotMatch(es, /los apagones y la conexión pueden retrasar o impedir una respuesta/);
+});
+
+test('conversion tracking includes direct email, Telegram and WhatsApp contact links', () => {
+  const tracking = readFileSync('js/analytics-events.js', 'utf8');
+  assert.match(tracking, /href\.indexOf\('#contacto'\)/);
+  assert.match(tracking, /mailto:/);
+  assert.match(tracking, /t\.me/);
+  assert.match(tracking, /wa\.me/);
+  assert.match(readFileSync('src/index.js', 'utf8'), /'share_click'/);
+});

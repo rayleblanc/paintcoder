@@ -617,3 +617,27 @@ The owner gave standing authorization in this session to create and publish at l
 1. After YouTube's Pacific-time upload quota resets, upload the second video as a public YouTube Short if it meets the platform's processing/format checks.
 2. Publish the generated MP4 manually to TikTok through the phone app/Studio, since the connected API rejects the current media host.
 3. Continue with a small number of distinct story angles, reusing strong video across connected video networks and using still images for Pinterest. Avoid repetitive overposting; prioritize useful, truthful variations and actual response quality.
+
+
+## Production audit and closeout — 2026-12-17
+
+### Live and search status
+- Read-only inspection of the live English/Spanish homepages and help routes completed. The four routes respond and the public contact form is present, connected to Forminit, and does not promise an immediate reply.
+- Google Search Console is connected for `https://paintcoder.raybg.workers.dev/`. The English homepage inspection returns PASS / Submitted and indexed, last crawled 2026-12-14, with matching Google and user canonicals and robots allowed. The Spanish homepage and both help pages are currently unknown to Google and have never been crawled.
+- The sitemap is submitted and has been downloaded by Google; Search Console reports it as pending with zero errors and zero warnings.
+- Search Analytics for the last 28 days returned one impression and zero clicks. This is Google organic-search data, not total traffic. No visitor or supporter counts are inferred from it.
+- Production D1 table `pc_conversion_events` currently has zero rows. This table records selected conversion actions, not page views. Cloudflare Web Analytics is the separate page-traffic source.
+
+### Changes in this closeout
+- Added first-screen direct contact links in English and Spanish, while keeping the primary help CTA unchanged.
+- Removed duplicate connectivity warning language from both contact introductions.
+- Extended `js/analytics-events.js` to count direct email, Telegram, WhatsApp and Spanish contact-anchor clicks as contact events. Existing wallet-copy, help CTA, payment-options and successful form-submission events remain.
+- Kept share-click tracking in the Worker response enhancer to avoid double-counting.
+- Added regression tests and synchronized generated homepage constants in `src/paintcoder-pages.mjs`.
+- No profile names, biographies, legacy pins or published posts were changed. Those still require approval of the exact changes.
+- No form was submitted and no artificial analytics event was written during this audit.
+
+### Remaining owner-side acceptance
+- Open the English and Spanish homepages on the actual Android phone and tap the first-screen “Message me directly” link; verify it lands at the form and that the form can be read without layout issues. Remote source/browser checks cannot certify the owner's exact device experience.
+- Monitor Google Search Console until the sitemap leaves pending and the Spanish/help URLs are crawled. The connected action set does not expose a direct indexing-request action.
+- Confirm social-profile name/bio changes only after reviewing the exact proposed changes and affected accounts.
