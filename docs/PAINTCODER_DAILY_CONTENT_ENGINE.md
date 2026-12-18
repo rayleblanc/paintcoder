@@ -218,3 +218,10 @@ A high-view post with no meaningful action is an awareness result, not a support
 - At day 14, decide whether 3–5 daily placements are sustainable and whether any platform is generating meaningful outcomes. Do not increase volume merely because credits or a scheduler are available.
 
 **Success condition:** a repeatable, low-cost content engine that keeps the direct practical request visible, preserves the owner's dignity and autonomy, and turns genuine attention into real conversations and voluntary help.
+
+
+<!-- PAINTCODER_VIDEO_SYSTEM_LINK -->
+
+## 13. Video production and stock-media system
+
+The detailed connector audit, stock-provider links and licensing, voice/music/caption workflow, broad-interest Reel formats, cost controls, and implementation sequence are maintained in [PAINTCODER_VIDEO_PRODUCTION_AND_STOCK_MEDIA.md](PAINTCODER_VIDEO_PRODUCTION_AND_STOCK_MEDIA.md). Read it before planning or editing short-form video. It does not override `AGENTS.md` or the owner-approval rules above.
