@@ -233,9 +233,9 @@ test('bilingual homepage tells the bold, voluntary story without hiding ordinary
   const enHero = en.slice(en.indexOf('<header class="help-hero">'), en.indexOf('</header>'));
   const esHero = es.slice(es.indexOf('<header class="help-hero">'), es.indexOf('</header>'));
   assert.match(enHero, /I'm 36. I'd like a better life. Is that too much to ask?/);
-  assert.match(enHero, /I'm asking directly because I want better conditions/i);
+  assert.match(enHero, /I want more than just getting through the day: better conditions/i);
   assert.match(esHero, /Tengo 36 años\. Quiero vivir mejor\. ¿Es mucho pedir\?/);
-  assert.match(esHero, /Pido ayuda directamente porque quiero mejores condiciones/i);
+  assert.match(esHero, /quiero algo más que llegar al final del día: mejores condiciones/i);
   assert.match(en, /electricity that stays on/i);
   assert.match(es, /electricidad que no se vaya/i);
   assert.match(en, /A modest home of my own/i);
@@ -718,12 +718,12 @@ test('English and Spanish homepages lead with the direct practical support reque
 test('English and Spanish help pages lead with a direct practical support request', () => {
   const en = readFileSync('ways-to-help.html', 'utf8');
   const es = readFileSync('es/como-ayudar.html', 'utf8');
-  assert.ok(en.includes('I want the world to help me live better. Here is how.'));
-  assert.ok(en.includes('A small contribution can help with food today.'));
+  assert.ok(en.includes("I'm 36. I'd like a better life. Here's how you can help."));
+  assert.ok(en.includes('A small contribution can help with food or an everyday expense today.'));
   assert.ok(en.includes('US$5,000–10,000'));
   assert.ok(en.includes('href="#money-options"'));
-  assert.ok(es.includes('Quiero que el mundo me ayude a vivir mejor. Así puedes hacerlo.'));
-  assert.ok(es.includes('Una pequeña aportación puede ayudarme con la comida hoy.'));
+  assert.ok(es.includes('Tengo 36 años. Quiero vivir mejor. Así puedes ayudar.'));
+  assert.ok(es.includes('Una pequeña aportación puede servirme hoy para comida u otro gasto cotidiano.'));
   assert.ok(es.includes('US$5.000–10.000'));
   assert.ok(es.includes('href="#money-options"'));
   assert.ok(en.includes('id="money-options"'));
