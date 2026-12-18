@@ -801,3 +801,12 @@ test('conversion tracking includes direct email, Telegram and WhatsApp contact l
   assert.ok(tracking.includes('wa\\.me'));
   assert.match(readFileSync('src/index.js', 'utf8'), /'share_click'/);
 });
+
+
+test('generated homepage module exactly mirrors canonical HTML', async () => {
+  const { PAINTCODER_HOME_EN, PAINTCODER_HOME_ES, ANDROID_PROJECT_EN, ANDROID_PROJECT_ES } = await import('../src/paintcoder-pages.mjs');
+  assert.equal(PAINTCODER_HOME_EN, readFileSync('index.html', 'utf8'));
+  assert.equal(PAINTCODER_HOME_ES, readFileSync('es/index.html', 'utf8'));
+  assert.equal(ANDROID_PROJECT_EN, readFileSync('the-android-built-project.html', 'utf8'));
+  assert.equal(ANDROID_PROJECT_ES, readFileSync('es/el-proyecto-construido-en-android.html', 'utf8'));
+});
