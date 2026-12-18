@@ -79,3 +79,11 @@ Do not convert these tiny samples into a visitor count, meaningful ranking claim
 - `/es/como-ayudar`, `/es/el-proyecto-construido-en-android`, `/es/transparencia`: **URL is unknown to Google**, never crawled.
 - Sitemap remains pending; last downloaded 2026-12-14; zero errors and zero warnings.
 - The live sitemap was fetched directly and contains the canonical EN/ES URL pairs for the homepage, help page, Android story and optional-notes page. `robots.txt` allows public pages and references that sitemap.
+
+
+## Final content release — 2026-12-18
+
+- Code commit `2dd4fce2a372f1984c69ee06f8bad9b513faa58b`; QA run `50223288389` success; IndexNow run `50223288314` success.
+- Cloudflare build `1246b5f4-c58f-4a62-ad51-377fac24ec2d` success; Worker version `f4db31a4-8e23-47a9-b526-ba04a52e9c10` at 100% traffic.
+- Live Search Console re-check: Spanish homepage is **Discovered — currently not indexed**, never crawled; Spanish help, Android story and optional-notes page remain **URL is unknown to Google**, never crawled.
+- Sitemap remains pending, last downloaded 2026-12-14, with zero errors and zero warnings. IndexNow acceptance does not guarantee Google crawl/indexing; no Search Console API action is available here to force indexing.

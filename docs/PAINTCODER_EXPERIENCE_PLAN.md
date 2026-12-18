@@ -687,3 +687,13 @@ Historical Cloudflare builds from the earlier per-file commits were superseded o
 - Google now reports the Spanish homepage `/es/` as **Discovered — currently not indexed** (still never crawled), rather than wholly unknown.
 - The Spanish help page `/es/como-ayudar`, Android story `/es/el-proyecto-construido-en-android` and optional-notes page `/es/transparencia` remain unknown and never crawled.
 - The sitemap remains pending, last downloaded 2026-12-14, with zero errors/warnings. The site is crawlable by its public robots policy; this is still a Google discovery/crawl state, not a confirmed code-side indexing defect.
+
+
+## W14 — final copy consolidation and production verification
+
+- [x] Remove repeated priority-control and optional-update wording from the home and Android-story pages; each now points to the complete terms on Ways to help.
+- [x] Reduce repeated explanations inside the help-page FAQs to short references to the personal-gift section; retain the complete declaration there.
+- [x] Final code commit: `2dd4fce2a372f1984c69ee06f8bad9b513faa58b`.
+- [x] GitHub QA run `50223288389`: success across syntax, Companion tests, Wrangler validation, isolated D1 migrations, local Worker smoke tests, bilingual routes/sitemap and build.
+- [x] IndexNow run `50223288314`: success after verifying production pages.
+- [x] Cloudflare build `1246b5f4-c58f-4a62-ad51-377fac24ec2d`: success; Worker version `f4db31a4-8e23-47a9-b526-ba04a52e9c10`, deployment `b119a2c7-a8a2-472d-a7d9-3ef883c19c16`, 100% traffic.
