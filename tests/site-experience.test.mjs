@@ -837,3 +837,36 @@ test('personal support is framed as a voluntary gift, not an investment or oblig
   assert.ok(es.includes('no un préstamo, una inversión ni la compra de un resultado prometido'));
   assert.ok(es.includes('No es un calendario de informes ni una condición de tu ayuda'));
 });
+
+
+test('homepage welcomes voluntary gift support in both languages without repeating legal disclaimers', () => {
+  const en = readFileSync('index.html', 'utf8');
+  const es = readFileSync('es/index.html', 'utf8');
+  assert.ok(en.includes('This can be a gift, not an investment.'));
+  assert.ok(en.includes('href="/ways-to-help#personal-gift"'));
+  assert.ok(es.includes('Esto puede ser un regalo, no una inversión.'));
+  assert.ok(es.includes('href="/es/como-ayudar#regalo-personal"'));
+  assert.ok(en.includes('basic personal items and dental care'));
+  assert.ok(es.includes('artículos personales básicos y atención dental'));
+  assert.doesNotMatch(en + es, /not a registered charity|not tax-deductible|no es una organización benéfica registrada|no son deducibles de impuestos/i);
+  assert.ok(en.includes('full terms of this personal support request'));
+  assert.ok(es.includes('condiciones completas de esta petición personal'));
+});
+
+test('Android-built stories keep personal details factual without using dental hardship as an emotional appeal', () => {
+  const en = readFileSync('the-android-built-project.html', 'utf8');
+  const es = readFileSync('es/el-proyecto-construido-en-android.html', 'utf8');
+  assert.doesNotMatch(en, /very few teeth/i);
+  assert.doesNotMatch(es, /muy pocos dientes/i);
+  assert.ok(en.includes('full terms of this personal support request') && en.includes('href="/ways-to-help#personal-gift"'));
+  assert.ok(es.includes('condiciones completas de esta petición personal') && es.includes('href="/es/como-ayudar#regalo-personal"'));
+});
+
+test('Worker Static Assets config contains only the canonical transparency route', () => {
+  const config = JSON.parse(readFileSync('wrangler.jsonc', 'utf8'));
+  const routes = config.assets.run_worker_first;
+  assert.ok(routes.includes('/log'));
+  assert.ok(routes.includes('/log.html'));
+  assert.ok(!routes.includes('/transparency'));
+  assert.ok(!routes.includes('/transparency.html'));
+});

@@ -337,6 +337,14 @@ html{scroll-behavior:smooth;scroll-padding-top:20px}body{background:var(--paper)
 .editorial .editorial-actions .button{min-height:48px}
 @media(max-width:760px){.editorial .editorial-grid{grid-template-columns:1fr;gap:11px}.editorial .editorial-card{padding:18px}.editorial h2{margin-top:42px}.editorial .fact{border-radius:15px}}
 
+/* Paintcoder homepage gift invitation — concise second entry point for personal support. */
+.gift-invitation{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:22px;margin:0 0 12px;padding:clamp(22px,3.5vw,38px);border:1px solid #cbd8ee;border-radius:22px;background:linear-gradient(115deg,#e4f9f5 0%,#edf2ff 62%,#f7f9fd 100%)}
+.gift-invitation .eyebrow{margin:0 0 8px}
+.gift-invitation h2{margin:0 0 8px;font-size:clamp(1.55rem,3.1vw,2.35rem);line-height:1.08;letter-spacing:-.045em}
+.gift-invitation p:not(.eyebrow){max-width:70ch;margin:0;color:#35445f;line-height:1.6}
+.gift-invitation .button{white-space:normal;text-align:center}
+@media(max-width:680px){.gift-invitation{grid-template-columns:1fr;gap:14px;border-radius:18px}.gift-invitation .button{width:100%;box-sizing:border-box}}
+
 /* Paintcoder direct-support panel — owner-approved 2026-12-17 */
 .direct-support-panel{margin:0 0 28px;padding:clamp(20px,3vw,32px);border:1px solid var(--line,#d9e1ee);border-radius:22px;background:var(--surface,#fff);color:var(--text,#17243b)}
 .direct-support-panel>h2{margin:.2rem 0 .6rem;font-size:clamp(1.55rem,3vw,2.2rem);line-height:1.08;letter-spacing:-.035em}
