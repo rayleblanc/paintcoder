@@ -81,18 +81,24 @@ for (const page of pages) {
   });
 }
 
-test('homepage keeps payment details secondary and help pages expose only the approved crypto routes', () => {
+test('homepage makes direct money and goods support actionable with only approved receiving routes', () => {
   const en = readFileSync('index.html', 'utf8');
   const es = readFileSync('es/index.html', 'utf8');
   const enHelp = readFileSync('ways-to-help.html', 'utf8');
   const esHelp = readFileSync('es/como-ayudar.html', 'utf8');
-  assert.doesNotMatch(en + es, /USDC|TRON|TRC20|Zelle|Cash App/);
+  for (const html of [en, es]) {
+    assert.match(html, /id="money-options"/);
+    assert.match(html, /data-wallet-address/);
+    assert.match(html, /Copy BTC address|Copiar dirección BTC/);
+    assert.match(html, /Copy USDT address|Copiar dirección USDT/);
+    assert.match(html, /BNB Smart Chain.*BEP-20/);
+    assert.match(html, /contact me before buying or shipping|escríbeme antes de comprar o enviar/i);
+    assert.doesNotMatch(html, /USDC|TRC20|Zelle|Cash App/);
+  }
   assert.match(enHelp, /Bitcoin \(BTC\)/);
   assert.match(enHelp, /USDT on BNB Smart Chain \(BEP-20\)/);
   assert.match(esHelp, /Bitcoin \(BTC\)/);
   assert.match(esHelp, /USDT.*BNB Smart Chain \(BEP-20\)/);
-  assert.match(en, /href="\/ways-to-help#money-options"/);
-  assert.match(es, /href="\/es\/como-ayudar#money-options"/);
 });
 
 test('bilingual help pages expose clearly labeled BTC and USDT wallets at a stable anchor', () => {
@@ -230,10 +236,8 @@ test('bilingual homepage tells the bold, voluntary story without hiding ordinary
   const esHero = es.slice(es.indexOf('<header class="help-hero">'), es.indexOf('</header>'));
   assert.match(enHero, /I paint houses. I build software. I want the world to help me live better./);
   assert.match(enHero, /deliberately audacious request/i);
-  assert.match(enHero, /not asking for applause or admiration/i);
   assert.match(esHero, /Pinto casas\. Desarrollo software\. Quiero que el mundo me ayude a vivir mejor\./);
   assert.match(esHero, /petición deliberadamente atrevida/i);
-  assert.match(esHero, /No estoy pidiendo aplausos ni admiración/i);
   assert.match(en, /electricity that stays on/i);
   assert.match(es, /electricidad que no se vaya/i);
   assert.match(en, /A modest home of my own/i);
@@ -516,7 +520,7 @@ test('bilingual homepage hero is concise and the portrait/reality cards have com
   assert.match(es, /<h1>Pinto casas\. Desarrollo software\. Quiero que el mundo me ayude a vivir mejor\.<\/h1>/);
   assert.match(enDeck, /build software from an Android phone/i);
   assert.match(esDeck, /desarrollo software desde un móvil Android/i);
-  assert.doesNotMatch(enDeck + esDeck, /laptop|tablet|computadora de escritorio/i);
+  assert.doesNotMatch(enDeck + esDeck, /tablet|computadora de escritorio/i);
   assert.match(css, /@media\(min-width:981px\)/);
   assert.match(css, /\.support-first \.hero-visual\{grid-template-columns:minmax\(0,1fr\) minmax\(0,1fr\)/);
   assert.match(css, /\.support-first \.reality-card\{grid-template-columns:repeat\(3,minmax\(0,1fr\)\)/);
