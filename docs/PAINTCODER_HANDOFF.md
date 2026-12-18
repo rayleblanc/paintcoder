@@ -641,3 +641,15 @@ The owner gave standing authorization in this session to create and publish at l
 - Open the English and Spanish homepages on the actual Android phone and tap the first-screen “Message me directly” link; verify it lands at the form and that the form can be read without layout issues. Remote source/browser checks cannot certify the owner's exact device experience.
 - Monitor Google Search Console until the sitemap leaves pending and the Spanish/help URLs are crawled. The connected action set does not expose a direct indexing-request action.
 - Confirm social-profile name/bio changes only after reviewing the exact proposed changes and affected accounts.
+
+
+## Deployment verified — 2026-12-18
+
+- The first contact/conversion commit exposed a generated-module synchronization failure: `src/paintcoder-pages.mjs` had malformed quoting because HTML was edited inside a serialized JavaScript string. Two Cloudflare builds failed at that syntax error; the previous production version remained active.
+- Corrective action: regenerated all four exported HTML constants from their canonical HTML files using JSON string serialization. Added a regression test asserting the generated module matches all four canonical files byte-for-byte. This prevents hand-edited serialized HTML from drifting again.
+- Latest source commit: `a45a53e4a8950a8f56425c746ee02773442ebe21`.
+- GitHub Paintcoder QA run `50210469526`: **success**. Worker syntax, browser JavaScript syntax, deterministic tests, Wrangler configuration, D1 migration history, local Worker startup, Companion HTTP contract, bilingual editorial routes, sitemap checks and Wrangler dry-run all passed.
+- Cloudflare Build `100112d8-c735-4530-b230-f5280a805f70`: **success**. Deployed Worker version `3cc6759c-721d-4ec2-baea-5921abc36fd9`, 100% traffic. Production deployment record `6369fd24-80a9-4a8e-8dc0-fd3bf88e0176`.
+- Live production smoke checks: English homepage HTTP 200 and contains “Message me directly” in the hero; Spanish homepage HTTP 200 and contains “Escríbeme directamente” in the hero. Both link to their respective contact anchors. The live `/js/analytics-events.js` asset returns HTTP 200 and tracks help CTAs, contact anchors, email, Telegram, WhatsApp, payment options and wallet-copy events. The live English homepage includes the analytics script.
+- This is a verified deployment and content smoke check, not a claim of human traffic, search ranking, messages or support received.
+- Still owner-side: visually tap the two hero contact links on the actual Android phone when convenient. Remote HTML checks cannot certify the exact mobile layout or the form's usability on the owner's device.

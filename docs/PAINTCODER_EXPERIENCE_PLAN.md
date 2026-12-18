@@ -637,3 +637,13 @@ This is the controlling editorial and conversion rule for the website. It supers
 - Added regression tests for the direct contact actions, bilingual copy and contact-link tracking.
 - Confirmed that the tracking table currently contains no recorded conversion events. This does not mean there have been no visits; it means no supported conversion interaction has been recorded in that table. Cloudflare Web Analytics and Search Console measure different things.
 - Physical Android acceptance remains an owner-side check. Remote HTML inspection cannot certify how the live page feels on the owner's actual phone.
+
+
+## Final deployment verification — 2026-12-18
+
+- [x] Generated HTML module rebuilt from all four canonical page files; equality regression test added.
+- [x] GitHub QA passed for the final code commit.
+- [x] Cloudflare build and production deployment succeeded; new version received 100% traffic.
+- [x] English and Spanish production homepages returned HTTP 200 and exposed the new first-screen direct-contact actions.
+- [x] Live conversion analytics script returned HTTP 200 and contains direct-contact event recognition.
+- [ ] Owner-side visual tap test on the actual Android phone remains optional; remote browser inspection cannot certify physical-device layout.
