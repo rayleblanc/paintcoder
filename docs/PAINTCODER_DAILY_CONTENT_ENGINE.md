@@ -6,7 +6,9 @@
 
 ## 1. The campaign in one sentence
 
-**I paint houses. I build software. I want the world to help me live better.**
+**I'm 36. I'd like a better life. Is that too much to ask?**
+
+Supporting line: **A little help is still help.** The story remains grounded in the real work: painting houses and building software from Android.
 
 Paintcoder is a direct, audacious and voluntary personal invitation. The story is not entertainment, a charity performance, an art/design identity, a startup pitch or a Bvelt sales funnel. The desired outcome is practical support and useful opportunities—not applause, likes or compliments.
 
@@ -47,9 +49,22 @@ A single Reel can be published to Instagram and Facebook, and to TikTok when its
 
 Do not force five pieces when there is no new evidence. Reuse a real story from the asset library with a different angle, but do not repeat the same caption, hook and image on consecutive days.
 
+## 3A. Better-life message and emotional guardrails
+
+Use the tension between an ordinary human wish and a direct ask:
+
+- “I'm not asking for a miracle. Just a little help building a better life.”
+- “You don't have to fund an entire future. A few dollars can still matter today.”
+- “Maybe you have a little more breathing room than I do. If you choose to share a little, it can help.”
+- Spanish equivalents must sound natural, not mechanically translated.
+
+The audience is invited, never accused. Do not say or imply that someone is rich based on their profile, that their life is easy, or that they are morally obliged to donate. Avoid comparisons of suffering, poverty theatre, false scarcity, fake countdowns, fabricated needs, and invented outcomes.
+
+Aspirational AI images can show what a more comfortable life might look like—an orderly home, practical tools, reliable power or a small workspace—only with a visible or caption disclosure that they are illustrative concepts. Do not depict a specific AI-generated future as something Rainer already owns or has achieved. Keep real owner-supplied photos as documentary evidence.
+
 ## 4. Reel structure
 
-Default length: 15–30 seconds. Vertical 9:16. Keep the first frame readable without sound.
+Default length: 20–35 seconds; never under 15 seconds unless the owner explicitly asks for a shorter format. Vertical 9:16. Keep the first frame readable without sound.
 
 | Time | Purpose | Example |
 |---|---|---|
@@ -77,7 +92,7 @@ Repeat the themes, not the same copy. The exact story changes with real evidence
 | 2 | Android workflow | “This is the computer I have: my phone.” | Safe screen recording / real phone photo |
 | 3 | What has actually been built | “I didn't wait for perfect conditions to start.” | Genuine project screenshot; label unfinished work honestly |
 | 4 | Practical needs | “A better tool changes what work is possible.” | Clear text-led card about computer, power and connectivity |
-| 5 | The audacious invitation | “I'm asking the world to help me live better.” | Real portrait; direct help-page CTA |
+| 5 | The audacious invitation | “I'm 36. I'd like a better life. Is that too much to ask?” | Real portrait; direct help-page CTA |
 | 6 | The person behind the work | “The painting job pays today's bills. The code is another path I'm building.” | Real workday photos; no invented chronology |
 | 7 | Honest weekly recap | “Here's what was real this week.” | Only actual events, replies, work or progress; no invented metrics |
 
