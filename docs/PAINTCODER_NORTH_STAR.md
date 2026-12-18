@@ -31,6 +31,19 @@ Bvelt is one factual example of software he has built. It has launched but has n
 - Recognize varied human motivations—kindness, empathy, purpose, satisfaction, belonging, reciprocity or practical interest—without exploiting vulnerabilities or targeting inferred wealth.
 - Never invent supporters, testimonials, donations, receipts, costs, results, partnerships, sponsorships or social proof.
 
+### Public voice and emotional positioning
+
+The current homepage and help-page lead is intentionally bold, fresh and slightly cheeky:
+
+- **“I'm 36. I'd like a better life. Is that too much to ask?”**
+- **“Tengo 36 años. Quiero vivir mejor. ¿Es mucho pedir?”**
+
+The supporting idea is that small help still counts. Rainer is not claiming extreme poverty, asking visitors to feel guilty, or suggesting that their own problems are trivial. He is openly saying that at 36 he wants better material conditions, more options and a life he can enjoy.
+
+Invite people who have a little more breathing room to consider sharing a little, while preserving a genuinely voluntary choice. Explain that a small contribution may help with an everyday expense; never assign guaranteed outcomes to dollar amounts. Keep the ask direct, confident, human and occasionally cheeky—not apologetic, institutional or melodramatic.
+
+Use aspirational AI illustrations only as clearly labelled concepts, never as documentary proof of possessions, housing, work or achievements that do not yet exist.
+
 ## 4. Realistic routes forward
 
 Keep these as possible routes, not competing campaigns or guaranteed outcomes:
