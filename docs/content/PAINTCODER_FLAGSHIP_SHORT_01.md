@@ -110,3 +110,44 @@ A viewer who shares the story with the right person may be more valuable than a 
 - [ ] Owner approves the exact file, captions and publishing destinations.
 
 **Current state:** script and storyboard only. No footage has been collected, no video has been generated or exported, and nothing has been published.
+
+
+## Low-bandwidth / no-upload production workflow — 2026-12-18
+
+**Owner constraint:** the available connection is currently below 100 KB/s through VPN. Uploading even a small video may take days; therefore, do not request video uploads to ChatGPT or any remote editor. The owner works primarily from Android and may have intermittent electricity. All source media and editing should stay on the phone.
+
+### Production mode A — local video (preferred when practical)
+
+Create the complete edit locally on Android. Use an already-installed, free editor or the phone's built-in video/slideshow editor. Do not install a large app or create an account just for this task. Do not use CapCut. If the editor requires a paid export, watermark removal purchase, cloud upload or a subscription, stop and use mode B.
+
+Capture only three short, genuine clips:
+1. **Painting:** 4–6 seconds of a brush, roller, paint or real work in progress. No staged hardship.
+2. **Software:** 5–7 seconds of the actual Android phone displaying a real project. Hide names, tokens, messages, account IDs and private data.
+3. **Person:** 5–7 seconds of a natural portrait or the owner speaking directly to camera.
+
+Keep each clip local. Record the voiceover separately in the phone's recorder if that is easier. Use the approved script, not improvised claims. If power or time is limited, capture one clip per session; there is no deadline pressure.
+
+### Production mode B — photo-led vertical short (fallback)
+
+If video capture or editing is too demanding, use three genuine still photos: painting/work tools, the real phone/project screen, and a portrait. Build a 9:16 sequence locally with slow simple motion or hard cuts, the same approved voiceover, and burned-in captions. Do not use AI images to impersonate the owner or document real conditions. A simple, honest photo-led short is preferable to waiting weeks for a media upload.
+
+### Mobile edit recipe
+
+- Canvas: vertical 9:16.
+- Target duration: 30–40 seconds; never pad with empty scenes.
+- Order: painting → Android/software → work conditions → real project → owner/closing.
+- Use direct cuts; avoid templates, transitions and effects that obscure the evidence.
+- Place high-contrast captions in the central safe area, not at the very bottom where platform controls cover them.
+- Voice must be intelligible. Music is optional; silence is better than unlicensed or distracting audio.
+- Export one clean local master at 720p, 24 or 30 fps if selectable. Avoid 4K and oversized files. Keep the original source clips on the phone.
+- Do not send the export to ChatGPT. The owner can review it locally against the checklist below and provide text-only feedback (e.g. duration, whether captions fit, and any line that needs changing).
+
+### Text-only remote review
+
+ChatGPT can review and improve the script, captions, scene order, title, thumbnail text, descriptions and publishing checklist without receiving the media. The owner reports only non-sensitive observations from the local preview. Never ask for private screens or account details.
+
+### Minimum viable first capture
+
+If only one brief recording session is possible, capture the painting clip and software clip first. A portrait can be a still photo already on the phone. The three visuals are enough to assemble the story; no new equipment is required.
+
+**State:** this workflow is documented, not yet executed. No footage, export or publication is claimed.
