@@ -726,3 +726,40 @@ Phase 3 is complete only when:
 - Results and lessons are recorded with platform, post URL, date and measurement window.
 
 A script or storyboard alone does not complete Phase 3.
+
+
+## 18. Offline-first content production amendment — 2026-12-18
+
+### Hard constraint and decision
+
+The owner reports an effective connection below 100 KB/s while using VPN, with a small video potentially taking close to a week to upload. ChatGPT must not request video uploads, large photo batches or other media transfers as a prerequisite for creative review. The content pipeline is therefore **local-first, text-coordinated and upload-minimal**.
+
+This supersedes any earlier workflow assumption that the owner can send raw footage to ChatGPT or a cloud editor. It does not change the truth, approval or quality requirements elsewhere in this plan.
+
+### Operating rules
+
+1. Keep source photos, screen recordings, voiceover and editing on the owner's Android phone.
+2. ChatGPT supplies scripts, shot lists, timing, captions, overlays, platform copy, title/description, quality gates and text-only revision.
+3. Use an already available free local editor or native phone tools first. Do not require installation of large apps, account creation, cloud rendering or a paid export.
+4. Do not use CapCut. Stop if an editor requires payment, a subscription, paid watermark removal or cloud upload.
+5. Capture only the minimum real material required. One clip can be captured per electricity window; there is no artificial deadline.
+6. If video editing is impractical, produce a photo-led 9:16 short from three authentic stills, with local voiceover and captions. A truthful still-led piece is preferable to a delayed or fabricated video.
+7. Export a modest 720p file locally where supported. Do not send the export to ChatGPT. The owner can report duration, readability and any text issue for remote review.
+8. Do not treat any script, shot list or workflow as a finished video. Production and publication remain separate acceptance states.
+
+### Revised Phase 3 execution sequence
+
+- **3A — Creative pack:** script, shot list, on-screen text, voiceover, platform copy and factual checklist. Existing flagship brief is the starting point.
+- **3B — Minimum local capture:** painting/work clip, actual Android/project clip, and owner portrait (video or still). Keep all media on-device.
+- **3C — Local assembly:** create one 30–40 second 9:16 master, preferably 720p, using simple cuts and readable captions. Photo-led fallback is explicitly allowed.
+- **3D — Text-only quality review:** owner checks the local preview; ChatGPT revises copy and timing based on textual observations only. No media upload needed.
+- **3E — Owner approval:** approve the exact local master, platform-specific captions, destinations and settings.
+- **3F — Publish and verify:** publish only after explicit approval; record the live URL/status and review platform-native metrics separately.
+
+### Revised acceptance criteria
+
+Phase 3 remains open until a complete owner-approved master exists locally, platform adaptations are ready, the owner explicitly approves publication, and at least one approved distribution test is verified. Documentation alone is not completion. No upload to ChatGPT is required at any stage.
+
+### Immediate next action
+
+Prepare and capture the minimum three visuals locally on Android. Ask the owner only for text confirmation of which assets are already available and whether local editing is possible; do not ask them to upload the assets.
