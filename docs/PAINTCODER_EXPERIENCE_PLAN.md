@@ -662,3 +662,21 @@ This is the controlling editorial and conversion rule for the website. It supers
 
 
 - [x] **W11 — unconditional personal-support framing (EN/ES):** added a dedicated section to both help pages explaining that voluntary personal support can be a gift rather than an investment, loan or purchase of a promised outcome. It states that Rainer retains discretion over priorities, with no repayment, ownership, control or milestone obligation; genuine updates may be shared as a courtesy, not as a reporting duty. The copy avoids targeting presumed wealthy people, guilt, guarantees or a relocation narrative. Added a regression test for both language versions.
+
+
+## W12 — concise gift entry point and route cleanup
+
+- [x] Add a bilingual homepage invitation that gives voluntary personal support a clear entry point without displacing practical needs or cryptocurrency options.
+- [x] Keep the full legal/voluntary-support explanation on the canonical Ways to help pages; other public story/home pages use one concise link to those terms.
+- [x] Remove dental hardship from the identity narrative and list dental care with practical everyday needs.
+- [x] Remove the nonexistent `/transparency` aliases from Wrangler's `run_worker_first` list; `/log` remains the canonical English transparency page.
+- [x] Verify automated QA and Cloudflare production deployment for code commit `758cca3b8ce866e3c6ee775cd3fa16d4139dc98d`: all QA steps passed and Worker version `1ee00ece-6f72-4c92-9897-6103307dfbda` deployed at 100% traffic. IndexNow verified the bilingual production pages and accepted the canonical URL submission.
+
+Historical Cloudflare builds from the earlier per-file commits were superseded or skipped as newer commits arrived. The release fixes were assembled as one atomic Git commit; historical commit history was left intact rather than rewritten.
+
+## W13 — post-release Google Search Console check (2026-12-18)
+
+- The English homepage remains indexed (last crawl 2026-12-14; canonical matches; robots allowed; fetch successful).
+- The Spanish homepage is discovered but not indexed and has never been crawled. The English help page and Android-built story, plus the Spanish help page and Android-built story, remain unknown to Google and have never been crawled.
+- The sitemap is still pending, last downloaded 2026-12-14, with zero errors and zero warnings. IndexNow submission succeeded, but it does not guarantee Google crawling or indexing.
+- The connected Search Console integration supports URL inspection and sitemap listing, not a request-indexing or sitemap-submit action. Do not claim indexing is fixed or trigger unsupported API work. Keep canonical URLs, internal links, hreflang and sitemap accurate; monitor Google's crawl state.
