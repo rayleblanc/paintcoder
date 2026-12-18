@@ -825,3 +825,15 @@ test('generated homepage module exactly mirrors canonical HTML', async () => {
   assert.equal(ANDROID_PROJECT_EN, readFileSync('the-android-built-project.html', 'utf8'));
   assert.equal(ANDROID_PROJECT_ES, readFileSync('es/el-proyecto-construido-en-android.html', 'utf8'));
 });
+
+
+test('personal support is framed as a voluntary gift, not an investment or obligation', () => {
+  const en = readFileSync('ways-to-help.html', 'utf8');
+  const es = readFileSync('es/como-ayudar.html', 'utf8');
+  assert.ok(en.includes('id="personal-gift"'));
+  assert.ok(en.includes('not a loan, investment or purchase of a promised result'));
+  assert.ok(en.includes('not a reporting schedule or a condition of your help'));
+  assert.ok(es.includes('id="regalo-personal"'));
+  assert.ok(es.includes('no es un préstamo, una inversión ni la compra de un resultado prometido'));
+  assert.ok(es.includes('No es un calendario de informes ni una condición de tu ayuda'));
+});
