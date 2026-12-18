@@ -2,6 +2,37 @@
 
 **Read this first before changing Paintcoder.** This file is the canonical source of truth for mission, voice, audience, ethical boundaries and active work. Read the linked strategy and Companion specification only for the relevant work. Do not revive superseded plans or repeat completed implementation.
 
+
+## Ask strategy — TOP PRIORITY (owner directive, 2026-12-17)
+
+This section governs all public copy, page hierarchy, social content and future agent decisions. It overrides older tone guidance wherever the two conflict. If a future assistant starts softening the ask, re-read this section before editing anything.
+
+**Central proposition:** Rainer paints houses, builds software from an Android phone in Cuba, and openly asks the world to help him live better. Paintcoder is deliberately direct, audacious and personal. Do not turn it into a conventional charity appeal, a polished founder biography, a startup pitch or a pity campaign. The ask is the objective; the story is the evidence and context that makes the ask meaningful.
+
+### What the page must say
+- Tell the real first-person story: Rainer lives in Nueva Gerona, Isla de la Juventud, Cuba; paints houses; builds software from Android; electricity is available for roughly three hours a day and internet can be around 200 kb/s, both approximate and variable. He has very few teeth left. The dental detail belongs in the fuller story, not as a manipulative homepage hook or an invented medical emergency.
+- Say plainly that he wants to live better and is asking for help because he wants to. Never frame him as being in extreme poverty or asking out of desperation.
+- Do not apologize for asking. Do not use defensive boilerplate such as “no one is expected…”, “take part only if you choose”, “I'm not claiming…”, “not presenting it as a tragedy”, or repeated variations. Keep one concise transparency statement in the footer or transparency page: Paintcoder is a personal project, not a registered charity; contributions are not tax-deductible.
+- Name practical needs clearly: flexible money for food and daily living, clothes and shoes, a suitable laptop/computer, reliable electricity/solar power, internet/data, a motorina, and larger personal ambitions. Show useful ways to contribute money, goods, direct purchases and practical help.
+- Small contributions matter now: they can help with food or another current expense. Never imply that only large contributions matter.
+- Rainer's current larger idea is to investigate a buying-and-reselling business in Havana or a modest home. US$5,000–10,000 is an aspiration for exploring these possibilities, **not a verified budget, a claim that either option can definitely be bought for that amount, or a promise of profit**. Keep the business and home as distinct possibilities; do not invent property prices, business costs or a complete budget.
+- Use first-person plans (“my plan is…”, “I would investigate…”, “I want to try…”), never promises. A computer, power, connectivity or a motorina may create options, not guaranteed income. No promised return, repayment, employment, business success, relocation or fixed use of funds.
+- Do not judge visitors by presumed wealth, country, age or motive. Someone may connect through curiosity, personal interest, the chance to follow a real person's story, optional recognition, gratitude or the satisfaction of making a tangible difference. Do not promise recognition, access, influence or updates in exchange for support.
+- Keep the tone frank, confident, human and occasionally cheeky. Do not sanitize the request into nonprofit language or soften it into “if you would like to help me move forward”.
+
+### Hard factual boundaries
+Never lie or exaggerate; invent scarcity, urgency, testimonials, supporters, donations, progress, prices, budgets, partnerships or ownership; claim poverty or wealth that is not true; promise returns; publish private identifying/payment data belonging to others; or pressure visitors with guilt. Preserve evidence labels and distinguish aspirations from verified facts. Keep all payment network labels exact. Current public routes: BTC on native Bitcoin; USDT on BNB Smart Chain (BEP-20) only.
+
+### Conversion requirements
+- The homepage must state the ask and list the practical needs near the top.
+- Money routes must be visible on the homepage or reachable in one clear tap; copy-address controls must work on mobile.
+- Goods/direct purchases and contact must be equally easy to find. Ask visitors to contact Rainer before buying or shipping so model, stock, payment and last-mile delivery can be checked.
+- Give small and large support paths equal clarity. Keep the larger US$5,000–10,000 idea explicitly exploratory and uncosted; never show an unverified progress bar or balance.
+- Preserve the full story, authentic photographs and approved conceptual illustrations. Every AI/product concept that could be mistaken for documentary evidence must visibly say “Illustrative image” / “Imagen ilustrativa”.
+- Keep English and Spanish equivalent in meaning and actionability. Retain the temporary year-end note through 2026-12-31, then remove it after that date.
+
+When any older instruction conflicts with this section, this section wins except for the hard factual boundaries above. Do not ask the owner to restate this direction.
+
 ## 1. Mission — absolute and non-negotiable
 
 Paintcoder is Rainer's personal story and a direct, honest invitation for people who are willing and able to help him live better. Its purpose is **not to sell Bvelt, sell software services, pitch a startup, promise a future success story, or present Rainer as a charity case**.
