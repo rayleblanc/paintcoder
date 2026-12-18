@@ -656,3 +656,6 @@ This is the controlling editorial and conversion rule for the website. It supers
 - Search Analytics has only a tiny initial sample: 2 impressions, 0 clicks in the returned 28-day data. The connector trial cannot provide a 90-day history.
 - IndexNow notification succeeded. This is not proof of indexing.
 - Exact inspection links, data limitations and owner-side next actions are recorded in docs/SEO_GEO_INDEXING_STATUS_2026-12-18.md.
+
+
+- [x] **W10 — conversion clarity and domain-gift path:** the English and Spanish homepages now surface non-crypto support routes (direct purchases, useful items, mobile-data top-ups and private contact) before the wallet section, with explicit recipient/arrangement verification. Both help pages now explain how someone can gift a domain while keeping registration ownership, renewal costs and maintainability under Rainer's control. The copy does not promise traffic or rankings. Existing detailed wallet/network warnings remain intact. Alt-text review found the English homepage's so-called generic illustration alts are in fact descriptive (subject and illustrative status are visible in nearby captions); no blanket replacement was needed. Repository-history cleanup and the oversized handoff document were not changed because they do not improve the visitor journey and carry a higher risk of losing useful operational context.
