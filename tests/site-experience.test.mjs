@@ -571,14 +571,17 @@ test('public housing story does not publish unverified price estimates or market
   assert.doesNotMatch(en + es + llms, /November 2026|noviembre de 2026|409,400|662,124|409\.400|662\.124/);
 });
 
-test('small business is an honest possibility, not a promised investment return', () => {
+test('larger personal ambitions remain explicitly exploratory and uncosted', () => {
   const en = readFileSync('index.html', 'utf8');
   const es = readFileSync('es/index.html', 'utf8');
+  assert.match(en, /US\$5,000–10,000/);
+  assert.match(es, /US\$5\.000–10\.000/);
+  assert.match(en, /not verified budgets or guaranteed outcomes/i);
+  assert.match(es, /no son presupuestos verificados ni resultados garantizados/i);
   assert.match(en, /There is no operating business or polished business plan yet/i);
   assert.match(es, /No hay un negocio funcionando ni un plan empresarial impecable/i);
   assert.match(en, /not an investment someone buys/i);
   assert.match(es, /no una inversión que alguien compra/i);
-  assert.doesNotMatch(en + es, /US\$5,000|5\.000 USD|guaranteed profit|beneficios garantizados/i);
 });
 
 test('bilingual support-note pages explain that entries are optional', () => {
@@ -681,11 +684,19 @@ test('English and Spanish homepages lead with the direct practical support reque
   const en = readFileSync('index.html', 'utf8');
   const es = readFileSync('es/index.html', 'utf8');
   assert.ok(en.includes('I want the world to help me live better'));
-  assert.ok(en.includes('I am not asking for applause or admiration'));
-  assert.ok(en.includes('Help me directly'));
+  assert.ok(en.includes('money for food and everyday expenses, clothes and shoes'));
+  assert.ok(en.includes('direct-support-panel'));
+  assert.ok(en.includes('Copy BTC address'));
+  assert.ok(en.includes('Copy USDT address'));
+  assert.ok(en.includes('Bitcoin network · Native BTC'));
+  assert.ok(en.includes('BNB Smart Chain · BEP-20'));
   assert.ok(es.includes('Quiero que el mundo me ayude a vivir mejor'));
-  assert.ok(es.includes('No estoy pidiendo aplausos ni admiración'));
-  assert.ok(es.includes('Ayúdame directamente'));
+  assert.ok(es.includes('dinero para comida y gastos cotidianos, ropa y zapatos'));
+  assert.ok(es.includes('direct-support-panel'));
+  assert.ok(es.includes('Copiar dirección BTC'));
+  assert.ok(es.includes('Copiar dirección USDT'));
+  assert.ok(es.includes('Red Bitcoin · BTC nativo'));
+  assert.ok(es.includes('BNB Smart Chain · BEP-20'));
 });
 
 
@@ -693,10 +704,12 @@ test('English and Spanish help pages lead with a direct practical support reques
   const en = readFileSync('ways-to-help.html', 'utf8');
   const es = readFileSync('es/como-ayudar.html', 'utf8');
   assert.ok(en.includes('I want the world to help me live better. Here is how.'));
-  assert.ok(en.includes("I'm not asking for applause or admiration."));
+  assert.ok(en.includes('A small contribution can help with food today.'));
+  assert.ok(en.includes('US$5,000–10,000'));
   assert.ok(en.includes('href="#money-options"'));
   assert.ok(es.includes('Quiero que el mundo me ayude a vivir mejor. Así puedes hacerlo.'));
-  assert.ok(es.includes('No estoy pidiendo aplausos ni admiración.'));
+  assert.ok(es.includes('Una pequeña aportación puede ayudarme con la comida hoy.'));
+  assert.ok(es.includes('US$5.000–10.000'));
   assert.ok(es.includes('href="#money-options"'));
   assert.ok(en.includes('id="money-options"'));
   assert.ok(es.includes('id="money-options"'));
