@@ -834,6 +834,6 @@ test('personal support is framed as a voluntary gift, not an investment or oblig
   assert.ok(en.includes('not a loan, investment or purchase of a promised result'));
   assert.ok(en.includes('not a reporting schedule or a condition of your help'));
   assert.ok(es.includes('id="regalo-personal"'));
-  assert.ok(es.includes('no es un préstamo, una inversión ni la compra de un resultado prometido'));
+  assert.ok(es.includes('no un préstamo, una inversión ni la compra de un resultado prometido'));
   assert.ok(es.includes('No es un calendario de informes ni una condición de tu ayuda'));
 });
