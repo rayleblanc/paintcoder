@@ -659,8 +659,8 @@ test('privacy-conscious conversion tracking is wired only to approved actions an
   assert.match(worker, /rateLimit\(env, request, 'comment_rate_limits', 60, 600, 'analytics-events'\)/);
   assert.match(migration, /source_host/);
   assert.match(migration, /country_code/);
-  assert.match(migration, /INSERT INTO pc_conversion_events_new[\\s\\S]*SELECT[\\s\\S]*FROM pc_conversion_events/);
-  assert.doesNotMatch(migration, /CHECK\\s*\\(\\s*page_path/i);
+  assert.match(migration, /INSERT INTO pc_conversion_events_new[\s\S]*SELECT[\s\S]*FROM pc_conversion_events/);
+  assert.doesNotMatch(migration, /CHECK\s*\(\s*page_path/i);
   assert.doesNotMatch(script, /document\.cookie|navigator\.userAgent/);
   assert.doesNotMatch(migration, /\\b(?:email|ip_address|user_agent)\\s+(?:TEXT|INTEGER)\\b/i);
 });
