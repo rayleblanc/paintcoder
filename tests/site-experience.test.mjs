@@ -529,7 +529,8 @@ test('bilingual homepage hero is concise and the portrait/reality cards have com
 test('Spanish homepage and help navigation stays on Spanish routes', () => {
   const home = readFileSync('es/index.html', 'utf8');
   const help = readFileSync('es/como-ayudar.html', 'utf8');
-  for (const href of ['/es/como-ayudar', '/es/como-ayudar#money-options', '/es/novedades', '/es/transparencia']) assert.ok(home.includes('href="' + href + '"'));
+  for (const href of ['/es/como-ayudar', '/es/novedades', '/es/transparencia']) assert.ok(home.includes('href="' + href + '"'));
+  assert.match(home, /id="money-options"/);
   for (const wrong of ['href="/ways-to-help"', 'href="/wall"', 'href="/log"']) assert.ok(!home.includes(wrong));
   assert.ok(help.includes('href="/es/#contacto"'));
   assert.ok(help.includes('href="/es/transparencia"'));
