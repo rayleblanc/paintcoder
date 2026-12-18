@@ -612,8 +612,8 @@ Do not mark work complete because a draft exists, a connector call returned succ
 2. Inspect existing marketing documents for overlap and designate canonical vs historical; do not delete useful context blindly.
 3. Build the claim/evidence register and compact marketing context.
 4. Start Phase 1: verify the remaining real conversion events, without synthetic production traffic.
-5. Start Phase 2 only after measurement baseline is documented; fix channel identity before increasing output.
-6. Then build the reusable video/content workflow and run a small, measurable organic test.
+5. Defer profile naming and cosmetic channel identity work; do not block content on it.
+6. Start Phase 3 now: build and approve the flagship short and reusable content workflow while Phase 1 conversion verification remains open.
 
 ## 16. Upstream references
 
