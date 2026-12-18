@@ -887,3 +887,25 @@ test('detailed help pages include dental care as a practical everyday need', () 
   assert.ok(en.includes('personal essentials and dental care'));
   assert.ok(es.includes('artículos personales o atención dental'));
 });
+
+
+test('complete personal-support terms are centralized on the help pages', () => {
+  const enHome = readFileSync('index.html', 'utf8');
+  const esHome = readFileSync('es/index.html', 'utf8');
+  const enStory = readFileSync('the-android-built-project.html', 'utf8');
+  const esStory = readFileSync('es/el-proyecto-construido-en-android.html', 'utf8');
+  const enHelp = readFileSync('ways-to-help.html', 'utf8');
+  const esHelp = readFileSync('es/como-ayudar.html', 'utf8');
+  assert.doesNotMatch(enHome + enStory, /My priorities may change|I decide my priorities|not a registered charity|not tax-deductible/i);
+  assert.doesNotMatch(esHome + esStory, /Mis prioridades pueden cambiar|Yo decido mis prioridades|no es una organización benéfica registrada|no son deducibles de impuestos/i);
+  assert.ok(enHome.includes('href="/ways-to-help#personal-gift"'));
+  assert.ok(esHome.includes('href="/es/como-ayudar#regalo-personal"'));
+  assert.ok(enStory.includes('href="/ways-to-help#personal-gift"'));
+  assert.ok(esStory.includes('href="/es/como-ayudar#regalo-personal"'));
+  assert.ok(enHelp.includes('I will decide my priorities'));
+  assert.ok(esHelp.includes('Yo decido mis prioridades'));
+  assert.ok(enHelp.includes('not a loan, investment or purchase of a promised result'));
+  assert.ok(esHelp.includes('no un préstamo, una inversión ni la compra de un resultado prometido'));
+  assert.ok(enHelp.includes('See the personal-gift section above for the full terms'));
+  assert.ok(esHelp.includes('Consulta la sección del regalo personal de arriba para conocer las condiciones completas'));
+});
