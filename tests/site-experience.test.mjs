@@ -236,6 +236,8 @@ test('bilingual homepage tells the bold, voluntary story without hiding ordinary
   assert.match(enHero, /I’m asking plainly—no apology/i);
   assert.match(esHero, /Tengo 36 años\. Quiero vivir mejor\. ¿Es mucho pedir\?/);
   assert.match(esHero, /Lo pido directamente, sin disculparme/i);
+  assert.match(enHero, /If your life has a little more breathing room than mine/i);
+  assert.match(esHero, /un poco más de margen que la mía/i);
   assert.match(enHero, /A small contribution can ease a real expense today/i);
   assert.match(esHero, /Una pequeña aportación puede aliviar un gasto real hoy/i);
   assert.match(en, /electricity that stays on/i);
