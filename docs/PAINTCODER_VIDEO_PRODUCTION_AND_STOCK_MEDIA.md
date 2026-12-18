@@ -291,3 +291,13 @@ Do not use fake “NASA facts”, fake athlete quotes, invented science claims o
 - vidIQ: https://vidiq.com/
 - Paintcoder: https://paintcoder.raybg.workers.dev/
 - Contact: https://t.me/Rainer90 · brainer397@gmail.com
+
+
+## 15. Live InVideo stock-library check — 2026-12-18
+
+A read-only stock search was performed inside the existing project [Paintcoder — Photo Story 01](https://invideo.io/@ray-952417/paintcoder-photo-story-01-i-paint-houses-i-build-software). Search and preview did not spend credits.
+
+- Search `stock_video: space stars galaxy nebula vertical` returned a 12-second, 3840×2160 “Space nebula” result priced at **0.5 credits** to add. Other space results included items priced at 0.5 credits or one iStock license.
+- Search `stock_music: cinematic ambient atmospheric instrumental no vocals` returned several tracks priced at **0.5 credits** to add.
+- The InVideo account is on Free with **0 generation credits**. Therefore the stock is discoverable but not currently addable without a credit balance or paid stock entitlement. No stock item was added, no credit was spent and no purchase is recommended.
+- This confirms that the existing InVideo connection can search and preview stock, but its built-in stock library is not a zero-cost production path for this account today.
