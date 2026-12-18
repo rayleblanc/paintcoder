@@ -1,6 +1,6 @@
 (function(){
   'use strict';
-  var allowed=['help_cta','contact_click','payment_options_click','wallet_copy','contact_form_success'];
+  var allowed=['help_cta','contact_click','payment_options_click','wallet_copy'];
   function track(eventType){
     if(allowed.indexOf(eventType)===-1)return;
     var pagePath=location.pathname==='/es'?'/es/':location.pathname;
@@ -15,6 +15,10 @@
     }).catch(function(){});
   }
   window.paintcoderTrack=track;
+  document.addEventListener('submit',function(event){
+    var form=event.target;
+    if(form&&form.id==='contact-form')track('contact_click');
+  });
   document.addEventListener('click',function(event){
     var target=event.target.closest('a,button');
     if(!target)return;

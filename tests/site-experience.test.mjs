@@ -801,7 +801,7 @@ test('conversion tracking includes direct email, Telegram and WhatsApp contact l
   assert.match(tracking, /mailto:/);
   assert.ok(tracking.includes('t\\.me'));
   assert.ok(tracking.includes('wa\\.me'));
-  assert.match(readFileSync('src/index.js', 'utf8'), /'share_click'/);
+  assert.doesNotMatch(readFileSync('src/index.js', 'utf8'), /'share_click'/);
 });
 
 
