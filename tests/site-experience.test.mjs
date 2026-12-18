@@ -797,7 +797,7 @@ test('conversion tracking includes direct email, Telegram and WhatsApp contact l
   const tracking = readFileSync('js/analytics-events.js', 'utf8');
   assert.match(tracking, /href\.indexOf\('#contacto'\)/);
   assert.match(tracking, /mailto:/);
-  assert.match(tracking, /t\.me/);
-  assert.match(tracking, /wa\.me/);
+  assert.ok(tracking.includes('t\\.me'));
+  assert.ok(tracking.includes('wa\\.me'));
   assert.match(readFileSync('src/index.js', 'utf8'), /'share_click'/);
 });
