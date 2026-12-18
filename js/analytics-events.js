@@ -1,6 +1,6 @@
 (function(){
   'use strict';
-  var allowed=['help_cta','contact_click','payment_options_click','wallet_copy','contact_form_success'];
+  var allowed=['help_cta','contact_click','payment_options_click','wallet_copy','contact_form_success','share_click'];
   function track(eventType){
     if(allowed.indexOf(eventType)===-1)return;
     var pagePath=location.pathname==='/es'?'/es/':location.pathname;
