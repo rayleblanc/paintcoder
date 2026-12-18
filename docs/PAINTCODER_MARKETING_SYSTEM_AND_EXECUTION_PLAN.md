@@ -383,7 +383,7 @@ Output: visibility delta, factual corrections, source targets. No automatic outr
 
 ## 12. Full Marketingskills coverage — what to adopt, defer or exclude
 
-The upstream repository contains 52 skill areas. The table below accounts for the full catalogue and maps every area to Paintcoder. “Adopt” means adapt the method, not copy/install upstream code. “Conditional” means use only when the stated trigger exists. “Defer/skip” means deliberately not spending scarce time now.
+The upstream repository contains 53 skill areas. The table below accounts for the full catalogue and maps every area to Paintcoder. “Adopt” means adapt the method, not copy/install upstream code. “Conditional” means use only when the stated trigger exists. “Defer/skip” means deliberately not spending scarce time now.
 
 | Upstream skill | Paintcoder disposition | Application / reason |
 |---|---|---|
@@ -439,7 +439,6 @@ The upstream repository contains 52 skill areas. The table below accounts for th
 | `revops` | DEFER / minimal | Maintain a simple private status log for inquiries/offers; no CRM complexity. |
 | `sales-enablement` | CONDITIONAL | A factual one-page media/intro brief can help a representative or warm contact understand the ask. |
 | `aso` | NOT APPLICABLE | No Paintcoder mobile app-store listing. |
-| `directory-submissions` | CONDITIONAL | Covered above; do not submit blindly. |
 | `referrals` | ORGANIC ONLY | Covered above; no affiliate payout structure. |
 
 **Catalogue note:** the upstream catalogue has 52 directories/skill folders, with some skills designed for SaaS or ecommerce. The table intentionally marks those as inapplicable rather than forcing them into a personal-support project. This is how we avoid leaving useful concepts unconsidered while protecting the mission.
