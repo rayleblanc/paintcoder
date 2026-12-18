@@ -333,3 +333,8 @@ The owner has explicitly clarified the core purpose: Paintcoder is a deliberatel
 Lead with the request. Make the practical needs and ways to help easy to find. The owner wants people to understand that with a suitable laptop/computer, reliable electricity and connectivity, and AI tools, he could improve existing work and continue creating entirely new projects as ideas arise. Do not artificially narrow his future to Bvelt.
 
 Bvelt is only one example of what he has built. It has no paying customers. Never imply that its US$49/month price is a realistic source of personal support or that buying a subscription is a way to finance his living needs. Keep personal support separate from product purchases. Preserve the owner's audacity and directness; do not repeatedly sanitize it into conventional fundraising or startup language. This instruction takes precedence over older copy that makes the biography or product pitch more prominent than the actual request.
+
+
+## Marketing system and execution plan
+
+For all marketing, content, social distribution, video, CRO, analytics, SEO/GEO, PR, outreach and recurring marketing operations, also follow **[docs/PAINTCODER_MARKETING_SYSTEM_AND_EXECUTION_PLAN.md](docs/PAINTCODER_MARKETING_SYSTEM_AND_EXECUTION_PLAN.md)**. It adapts the full Marketingskills catalogue to Paintcoder and defines the phased roadmap, evidence requirements, channel constraints, approval gates and completion criteria. It supplements this file and never overrides it. Update the plan when owner-approved goals, platform access, payment routes or operating constraints change.
