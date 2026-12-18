@@ -648,21 +648,30 @@ test('privacy-conscious conversion tracking is wired only to approved actions an
   const script = readFileSync('js/analytics-events.js', 'utf8');
   const migration = readFileSync('migrations/0006_expand_conversion_event_coverage.sql', 'utf8');
   for (const path of ['index.html', 'es/index.html', 'ways-to-help.html', 'es/como-ayudar.html']) {
-    assert.match(readFileSync(path, 'utf8'), /\/js\/analytics-events\.js/);
+    assert.ok(readFileSync(path, 'utf8').includes('/js/analytics-events.js'));
   }
-  for (const event of ['help_cta', 'contact_click', 'payment_options_click', 'wallet_copy', 'contact_form_success', 'share_click']) {
-    assert.ok(script.includes(event) || event === 'share_click');
+  for (const event of ['help_cta', 'contact_click', 'payment_options_click', 'wallet_copy', 'share_click']) {
+    assert.ok(script.includes(event));
     assert.ok(worker.includes(event));
     assert.ok(migration.includes(event));
   }
-  assert.match(worker, /sameOrigin\(request\)/);
-  assert.match(worker, /rateLimit\(env, request, 'comment_rate_limits', 60, 600, 'analytics-events'\)/);
-  assert.match(migration, /source_host/);
-  assert.match(migration, /country_code/);
-  assert.match(migration, /INSERT INTO pc_conversion_events_new[\s\S]*SELECT[\s\S]*FROM pc_conversion_events/);
-  assert.doesNotMatch(migration, /CHECK\s*\(\s*page_path/i);
-  assert.doesNotMatch(script, /document\.cookie|navigator\.userAgent/);
-  assert.doesNotMatch(migration, /\\b(?:email|ip_address|user_agent)\\s+(?:TEXT|INTEGER)\\b/i);
+  assert.ok(worker.includes('contact_form_success'));
+  assert.ok(migration.includes('contact_form_success'));
+  assert.ok(!script.includes('contact_form_success'));
+  assert.ok(script.includes("form.id==='contact-form'"));
+  assert.ok(script.includes("target.closest('[data-share-network],[data-share-native],[data-share-copy]')"));
+  assert.ok(worker.includes('sameOrigin(request)'));
+  assert.ok(worker.includes("rateLimit(env, request, 'comment_rate_limits', 60, 600, 'analytics-events')"));
+  assert.ok(migration.includes('source_host'));
+  assert.ok(migration.includes('country_code'));
+  assert.ok(migration.includes('INSERT INTO pc_conversion_events_new'));
+  assert.ok(migration.includes('FROM pc_conversion_events;'));
+  assert.ok(!migration.includes('page_path TEXT NOT NULL CHECK'));
+  assert.ok(!script.includes('document.cookie'));
+  assert.ok(!script.includes('navigator.userAgent'));
+  assert.ok(!migration.includes('email TEXT'));
+  assert.ok(!migration.includes('ip_address TEXT'));
+  assert.ok(!migration.includes('user_agent TEXT'));
 });
 
 test('Worker-served home and editorial pages stay synchronized with canonical HTML files', () => {
@@ -801,7 +810,7 @@ test('conversion tracking includes direct email, Telegram and WhatsApp contact l
   assert.match(tracking, /mailto:/);
   assert.ok(tracking.includes('t\\.me'));
   assert.ok(tracking.includes('wa\\.me'));
-  assert.doesNotMatch(readFileSync('src/index.js', 'utf8'), /'share_click'/);
+  assert.ok(readFileSync('src/index.js', 'utf8').includes("'share_click'"));
 });
 
 

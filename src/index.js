@@ -470,7 +470,7 @@ async function analyticsEvent(request, env) {
   var body;
   try { body = JSON.parse(raw); } catch (_) { return json({ error: 'Invalid request' }, 400); }
   var eventType = String(body.event || '');
-  var allowedEvents = ['help_cta', 'contact_click', 'payment_options_click', 'wallet_copy', 'contact_form_success'];
+  var allowedEvents = ['help_cta', 'contact_click', 'payment_options_click', 'wallet_copy', 'contact_form_success', 'share_click'];
   if (allowedEvents.indexOf(eventType) === -1) return json({ error: 'Unknown event' }, 400);
   var pagePath = String(body.pagePath || '');
   if (pagePath === '/es') pagePath = '/es/';

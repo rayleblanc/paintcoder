@@ -22,6 +22,7 @@
   document.addEventListener('click',function(event){
     var target=event.target.closest('a,button');
     if(!target)return;
+    if(target.closest('[data-share-network],[data-share-native],[data-share-copy]')){track('share_click');return;}
     if(target.classList.contains('wallet-copy')){track('wallet_copy');return;}
     var href=target.getAttribute('href')||'';
     if(href==='/ways-to-help'||href==='/es/como-ayudar')track('help_cta');
