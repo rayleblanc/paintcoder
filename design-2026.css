@@ -336,3 +336,15 @@ html{scroll-behavior:smooth;scroll-padding-top:20px}body{background:var(--paper)
 .editorial .editorial-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:30px 0}
 .editorial .editorial-actions .button{min-height:48px}
 @media(max-width:760px){.editorial .editorial-grid{grid-template-columns:1fr;gap:11px}.editorial .editorial-card{padding:18px}.editorial h2{margin-top:42px}.editorial .fact{border-radius:15px}}
+
+/* Paintcoder direct-support panel — owner-approved 2026-12-17 */
+.direct-support-panel{margin:0 0 28px;padding:clamp(20px,3vw,32px);border:1px solid var(--line,#d9e1ee);border-radius:22px;background:var(--surface,#fff);color:var(--text,#17243b)}
+.direct-support-panel>h2{margin:.2rem 0 .6rem;font-size:clamp(1.55rem,3vw,2.2rem);line-height:1.08;letter-spacing:-.035em}
+.direct-support-panel>p:not(.eyebrow){max-width:78ch;line-height:1.65}
+.direct-support-panel .wallet-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0}
+.direct-support-panel .wallet-card{min-width:0}
+.direct-support-panel .wallet-address{display:block;overflow-wrap:anywhere;word-break:break-word}
+.direct-support-actions{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
+.direct-support-panel .wallet-warning{margin:12px 0;padding:12px 14px;border-radius:12px;background:rgba(36,91,255,.07);line-height:1.5}
+.support-transparency-note{margin:12px 0 24px;font-size:.82rem;line-height:1.5;color:var(--muted,#65738b)}
+@media(max-width:640px){.direct-support-panel .wallet-grid{grid-template-columns:1fr}.direct-support-actions{flex-direction:column;align-items:stretch}.direct-support-actions .button{text-align:center}}
