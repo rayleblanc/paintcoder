@@ -577,10 +577,10 @@ test('public housing story does not publish unverified price estimates or market
 test('larger personal ambitions remain explicitly exploratory and uncosted', () => {
   const en = readFileSync('index.html', 'utf8');
   const es = readFileSync('es/index.html', 'utf8');
-  assert.match(en, /US\$5,000–10,000/);
-  assert.match(es, /US\$5\.000–10\.000/);
-  assert.match(en, /not a verified budget or a guaranteed outcome/i);
-  assert.match(es, /no un presupuesto verificado ni un resultado garantizado/i);
+  assert.match(readFileSync('ways-to-help.html', 'utf8'), /US\$5,000–10,000/);
+  assert.match(readFileSync('es/como-ayudar.html', 'utf8'), /US\$5\.000–10\.000/);
+  assert.match(readFileSync('ways-to-help.html', 'utf8'), /not a verified budget or a guaranteed outcome/i);
+  assert.match(readFileSync('es/como-ayudar.html', 'utf8'), /no un presupuesto verificado ni un resultado garantizado/i);
 
 });
 
