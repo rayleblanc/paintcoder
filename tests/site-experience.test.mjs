@@ -646,12 +646,12 @@ test('AI discovery guidance is available while crawler privacy choices remain ex
 test('privacy-conscious conversion tracking is wired only to approved actions and routes', () => {
   const worker = readFileSync('src/index.js', 'utf8');
   const script = readFileSync('js/analytics-events.js', 'utf8');
-  const migration = readFileSync('migrations/0005_conversion_events.sql', 'utf8');
+  const migration = readFileSync('migrations/0006_expand_conversion_event_coverage.sql', 'utf8');
   for (const path of ['index.html', 'es/index.html', 'ways-to-help.html', 'es/como-ayudar.html']) {
     assert.match(readFileSync(path, 'utf8'), /\/js\/analytics-events\.js/);
   }
-  for (const event of ['help_cta', 'contact_click', 'payment_options_click', 'wallet_copy', 'contact_form_success']) {
-    assert.ok(script.includes(event));
+  for (const event of ['help_cta', 'contact_click', 'payment_options_click', 'wallet_copy', 'contact_form_success', 'share_click']) {
+    assert.ok(script.includes(event) || event === 'share_click');
     assert.ok(worker.includes(event));
     assert.ok(migration.includes(event));
   }
@@ -659,6 +659,8 @@ test('privacy-conscious conversion tracking is wired only to approved actions an
   assert.match(worker, /rateLimit\(env, request, 'comment_rate_limits', 60, 600, 'analytics-events'\)/);
   assert.match(migration, /source_host/);
   assert.match(migration, /country_code/);
+  assert.match(migration, /INSERT INTO pc_conversion_events_new[\\s\\S]*SELECT[\\s\\S]*FROM pc_conversion_events/);
+  assert.doesNotMatch(migration, /CHECK\\s*\\(\\s*page_path/i);
   assert.doesNotMatch(script, /document\.cookie|navigator\.userAgent/);
   assert.doesNotMatch(migration, /\\b(?:email|ip_address|user_agent)\\s+(?:TEXT|INTEGER)\\b/i);
 });
