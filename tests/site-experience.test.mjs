@@ -232,10 +232,10 @@ test('bilingual homepage tells the bold, voluntary story without hiding ordinary
   const es = readFileSync('es/index.html', 'utf8');
   const enHero = en.slice(en.indexOf('<header class="help-hero">'), en.indexOf('</header>'));
   const esHero = es.slice(es.indexOf('<header class="help-hero">'), es.indexOf('</header>'));
-  assert.match(enHero, /I paint houses. I build software. I want the world to help me live better./);
-  assert.match(enHero, /deliberately audacious request/i);
-  assert.match(esHero, /Pinto casas\. Desarrollo software\. Quiero que el mundo me ayude a vivir mejor\./);
-  assert.match(esHero, /petición deliberadamente atrevida/i);
+  assert.match(enHero, /I'm 36. I'd like a better life. Is that too much to ask?/);
+  assert.match(enHero, /I want more than just getting through the day: better conditions/i);
+  assert.match(esHero, /Tengo 36 años\. Quiero vivir mejor\. ¿Es mucho pedir\?/);
+  assert.match(esHero, /quiero algo más que llegar al final del día: mejores condiciones/i);
   assert.match(en, /electricity that stays on/i);
   assert.match(es, /electricidad que no se vaya/i);
   assert.match(en, /A modest home of my own/i);
@@ -514,8 +514,8 @@ test('bilingual homepage hero is concise and the portrait/reality cards have com
   const esDeck = es.match(/class="hero-deck">([\s\S]*?)<\/p>/)?.[1] || '';
   assert.ok(enDeck.length < 650);
   assert.ok(esDeck.length < 650);
-  assert.match(en, /<h1>I paint houses. I build software. I want the world to help me live better.<\/h1>/);
-  assert.match(es, /<h1>Pinto casas\. Desarrollo software\. Quiero que el mundo me ayude a vivir mejor\.<\/h1>/);
+  assert.match(en, /<h1>I'm 36. I'd like a better life. Is that too much to ask\?<\/h1>/);
+  assert.match(es, /<h1>Tengo 36 años\. Quiero vivir mejor\. ¿Es mucho pedir\?<\/h1>/);
   assert.match(enDeck, /build software from an Android phone/i);
   assert.match(esDeck, /desarrollo software desde un móvil Android/i);
   assert.doesNotMatch(enDeck + esDeck, /tablet|computadora de escritorio/i);
@@ -579,8 +579,8 @@ test('larger personal ambitions remain explicitly exploratory and uncosted', () 
   const es = readFileSync('es/index.html', 'utf8');
   assert.match(en, /US\$5,000–10,000/);
   assert.match(es, /US\$5\.000–10\.000/);
-  assert.match(en, /not verified budgets or guaranteed outcomes/i);
-  assert.match(es, /no son presupuestos verificados ni resultados garantizados/i);
+  assert.match(en, /not a verified budget or a guaranteed outcome/i);
+  assert.match(es, /no un presupuesto verificado ni un resultado garantizado/i);
 
 });
 
@@ -698,15 +698,15 @@ test('Worker-served home and editorial pages stay synchronized with canonical HT
 test('English and Spanish homepages lead with the direct practical support request', () => {
   const en = readFileSync('index.html', 'utf8');
   const es = readFileSync('es/index.html', 'utf8');
-  assert.ok(en.includes('I want the world to help me live better'));
-  assert.ok(en.includes('money for food and everyday expenses, clothes and shoes'));
+  assert.ok(en.includes("I'm 36. I'd like a better life. Is that too much to ask?"));
+  assert.ok(en.includes('Even a small contribution can help with food or an everyday expense today'));
   assert.ok(en.includes('direct-support-panel'));
   assert.ok(en.includes('Copy BTC address'));
   assert.ok(en.includes('Copy USDT address'));
   assert.ok(en.includes('Bitcoin network · Native BTC'));
   assert.ok(en.includes('BNB Smart Chain · BEP-20'));
-  assert.ok(es.includes('Quiero que el mundo me ayude a vivir mejor'));
-  assert.ok(es.includes('dinero para comida y gastos cotidianos, ropa y zapatos'));
+  assert.ok(es.includes('Tengo 36 años. Quiero vivir mejor. ¿Es mucho pedir?'));
+  assert.ok(es.includes('Incluso una aportación pequeña puede ayudar hoy con comida u otro gasto cotidiano'));
   assert.ok(es.includes('direct-support-panel'));
   assert.ok(es.includes('Copiar dirección BTC'));
   assert.ok(es.includes('Copiar dirección USDT'));
@@ -718,12 +718,12 @@ test('English and Spanish homepages lead with the direct practical support reque
 test('English and Spanish help pages lead with a direct practical support request', () => {
   const en = readFileSync('ways-to-help.html', 'utf8');
   const es = readFileSync('es/como-ayudar.html', 'utf8');
-  assert.ok(en.includes('I want the world to help me live better. Here is how.'));
-  assert.ok(en.includes('A small contribution can help with food today.'));
+  assert.ok(en.includes("I'm 36. I'd like a better life. Here's how you can help."));
+  assert.ok(en.includes('A small contribution can help with food or an everyday expense today.'));
   assert.ok(en.includes('US$5,000–10,000'));
   assert.ok(en.includes('href="#money-options"'));
-  assert.ok(es.includes('Quiero que el mundo me ayude a vivir mejor. Así puedes hacerlo.'));
-  assert.ok(es.includes('Una pequeña aportación puede ayudarme con la comida hoy.'));
+  assert.ok(es.includes('Tengo 36 años. Quiero vivir mejor. Así puedes ayudar.'));
+  assert.ok(es.includes('Una pequeña aportación puede servirme hoy para comida u otro gasto cotidiano.'));
   assert.ok(es.includes('US$5.000–10.000'));
   assert.ok(es.includes('href="#money-options"'));
   assert.ok(en.includes('id="money-options"'));
@@ -842,9 +842,9 @@ test('personal support is framed as a voluntary gift, not an investment or oblig
 test('homepage welcomes voluntary gift support in both languages without repeating legal disclaimers', () => {
   const en = readFileSync('index.html', 'utf8');
   const es = readFileSync('es/index.html', 'utf8');
-  assert.ok(en.includes('This can be a gift, not an investment.'));
+  assert.ok(en.includes('A little help is still help.'));
   assert.ok(en.includes('href="/ways-to-help#personal-gift"'));
-  assert.ok(es.includes('Esto puede ser un regalo, no una inversión.'));
+  assert.ok(es.includes('Una pequeña ayuda también es ayuda.'));
   assert.ok(es.includes('href="/es/como-ayudar#regalo-personal"'));
   assert.ok(en.includes('basic personal items and dental care'));
   assert.ok(es.includes('artículos personales básicos y atención dental'));
@@ -908,4 +908,17 @@ test('complete personal-support terms are centralized on the help pages', () => 
   assert.ok(esHelp.includes('no un préstamo, una inversión ni la compra de un resultado prometido'));
   assert.ok(enHelp.includes('See the personal-gift section above for the full terms'));
   assert.ok(esHelp.includes('Consulta la sección del regalo personal de arriba para conocer las condiciones completas'));
+});
+
+test('bilingual homepage uses the age-and-better-life positioning while keeping small help meaningful', () => {
+  const en = readFileSync('index.html', 'utf8');
+  const es = readFileSync('es/index.html', 'utf8');
+  assert.match(en, /I'm 36\. I'd like a better life\. Is that too much to ask\?/);
+  assert.match(es, /Tengo 36 años\. Quiero vivir mejor\. ¿Es mucho pedir\?/);
+  assert.match(en, /Even a small contribution can help with food or an everyday expense today/);
+  assert.match(es, /Incluso una aportación pequeña puede ayudar hoy con comida u otro gasto cotidiano/);
+  assert.match(en, /A little help is still help/);
+  assert.match(es, /Una pequeña ayuda también es ayuda/);
+  assert.match(en, /I paint houses to cover daily expenses/);
+  assert.match(es, /Pinto casas para cubrir los gastos diarios/);
 });
