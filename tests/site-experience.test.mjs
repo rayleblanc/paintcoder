@@ -719,11 +719,11 @@ test('English and Spanish help pages lead with a direct practical support reques
   const en = readFileSync('ways-to-help.html', 'utf8');
   const es = readFileSync('es/como-ayudar.html', 'utf8');
   assert.ok(en.includes('I’m 36. I want a better life. Here’s how you can help.'));
-  assert.ok(en.includes('A small contribution can help with food today.'));
+  assert.ok(en.includes('Small help counts: even a modest contribution can ease a real expense today.'));
   assert.ok(en.includes('US$5,000–10,000'));
   assert.ok(en.includes('href="#money-options"'));
   assert.ok(es.includes('Tengo 36 años. Quiero vivir mejor. Así puedes ayudarme.'));
-  assert.ok(es.includes('Una pequeña aportación puede ayudarme con la comida hoy.'));
+  assert.ok(es.includes('La ayuda pequeña también cuenta: una aportación modesta puede aliviar un gasto real hoy.'));
   assert.ok(es.includes('US$5.000–10.000'));
   assert.ok(es.includes('href="#money-options"'));
   assert.ok(en.includes('id="money-options"'));
