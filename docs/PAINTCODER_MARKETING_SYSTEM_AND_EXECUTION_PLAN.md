@@ -638,3 +638,91 @@ Do not mark work complete because a draft exists, a connector call returned succ
 - [License](https://github.com/coreyhaines31/marketingskills/blob/main/LICENSE)
 
 **Maintenance rule:** Review this plan whenever the owner changes a core goal, channel, payment route, platform access or operating constraint. Update the facts and evidence; do not silently overwrite history.
+
+
+## 17. Owner decision and execution update — 2026-12-18
+
+### Priority correction: content before profile naming
+
+The owner explicitly deprioritized profile names, handles and channel renaming. Treat profile naming and cosmetic identity cleanup as deferred maintenance, not a prerequisite for growth. Do not block content production or distribution while these remain unchanged. The priority is to create excellent, truthful content and reach relevant people. Revisit profile naming only when it materially improves discoverability or conversion and the owner asks for it.
+
+### Phase 3 is the active execution priority
+
+Move directly into Phase 3's reusable content system while Phase 1 conversion verification remains open. Do not wait for every analytics event to be verified before producing a first approved creative. Do not mark Phase 1 complete until real contact and successful form events are observed.
+
+The content system must optimize for:
+1. A stranger understanding the story in the first two seconds.
+2. A real human connection, not pity, guilt, fabricated urgency or a generic charity appeal.
+3. Proof through authentic footage and verifiable work.
+4. A clear next step: learn the story, share it with a relevant person, or explore practical ways to help.
+5. Reach among English-speaking audiences in the US, Canada, UK, Australia and selected European markets, without pretending that organic distribution can be geo-targeted precisely.
+
+### Audience hypotheses to test
+
+These are hypotheses, not proven audience segments:
+- People who respond to resourceful, first-person stories about building and making things under difficult constraints.
+- Independent developers, makers, AI builders and technology communities who understand the practical difference between a phone-only workflow and a computer-equipped workflow.
+- People interested in practical mutual aid, direct help and transparent personal stories.
+- English-speaking viewers who may not donate but can share the story with a relevant person, creator, community or organization.
+
+Do not infer viewer wealth, political views, religion, health, ethnicity or other sensitive attributes. Do not target people based on vulnerability.
+
+### Editorial system
+
+Keep one idea per short-form video. Build a small series rather than forcing every subject into one long appeal:
+
+- **The person:** “I paint houses. I build software.” The human story and what a better life means.
+- **The constraint:** working from Android, unreliable electricity and limited connectivity; show the practical friction without exaggeration.
+- **The work:** real screens, real projects and honest demonstrations. Bvelt and Radar are examples of work built, not proof of revenue or commercial success.
+- **The practical difference:** explain what a computer, reliable power or connectivity would change in the workday; do not promise outcomes.
+- **Ways to help:** one concrete route or need per piece, with current availability checked before publication.
+- **Progress and transparency:** only verified changes, purchases, offers or outcomes. No invented testimonials, donations, followers or milestones.
+
+### First flagship short — creative brief
+
+- Working title: **I Paint Houses. I Build Software.**
+- Primary language: English; create a separately adapted Spanish version where appropriate, not machine-translated subtitles pasted onto every channel.
+- Format: vertical 9:16, approximately 35–45 seconds, with a strong first frame and burned-in readable captions.
+- Core idea: a real person with two kinds of work is asking for practical help to live better and continue building.
+- Visual priority: owner's own footage and photos first — hands painting, tools/worksite details, the actual Android phone, actual software screens, and a real portrait. Do not fabricate documentary footage. Any generated illustrative scene must be clearly treated as illustration and must not imply it is footage of the owner.
+- Sound: clear natural voice first; subtle licensed or original instrumental music below it. No stock emotional manipulation or dramatic poverty imagery.
+- CTA: invite viewers to learn the story and share it with someone who may genuinely care; the help page is a secondary direct route.
+- No greeting, logo intro, fake urgency, donation counter, unsupported claims or generic “please save me” language.
+
+### Creative quality gate
+
+Before approving a post, check:
+- Can a stranger understand the first frame with sound off?
+- Does the first spoken line create a specific question or contrast?
+- Does each shot prove, explain or deepen the one idea?
+- Are all personal and project claims current and supportable?
+- Is any AI-generated imagery clearly illustrative rather than presented as documentary evidence?
+- Are captions legible on a phone and do not cover the face or important action?
+- Is the CTA singular, clear and proportionate?
+- Does the destination page match the promise made in the video?
+- Is the final cut free of platform watermarks and unlicensed music?
+
+### Distribution test
+
+Do not promise a publishing cadence. Run a bounded organic test after the owner approves the first creative:
+- Produce one master short and platform-specific opening/caption adaptations for Instagram Reels, Facebook Reels, TikTok and YouTube Shorts.
+- Test two genuinely different opening hooks while keeping the core story and destination stable.
+- Publish only after owner approval of the exact final video, copy and destinations.
+- Review each platform separately after a comparable observation window. Track reach/views, average watch time or retention where available, shares, saves, comments, profile visits, follows and attributable website actions. Do not pool unlike metrics or infer audience quality from view count alone.
+- Promote only the creative mechanisms that show meaningful attention and sharing; stop formats that repeatedly lose viewers early.
+- Avoid paid promotion, paid creator placements and paid AI generation unless the owner separately approves a specific cost.
+
+### Measurement constraint observed on 2026-12-18
+
+Windsor.ai social data reads are currently blocked by the connected-account quota: 13 accounts/data sources are connected while the Free plan allows 1 account. The connector returned this as the reason no new social performance pulls could run. Do not recommend upgrading as a default. Existing historical figures remain historical only; do not present them as current. Resume current Windsor reads only if the owner chooses to disconnect unused sources using the provider's own account-management flow or otherwise changes the plan. Use native platform insights and verified first-party website events where available in the meantime.
+
+### Phase 3 completion criteria
+
+Phase 3 is complete only when:
+- A reusable creative brief and quality gate are documented.
+- At least one complete, owner-approved flagship short exists in a deliverable format.
+- Platform adaptations and captions are prepared.
+- The first distribution test has been published with explicit owner approval.
+- Results and lessons are recorded with platform, post URL, date and measurement window.
+
+A script or storyboard alone does not complete Phase 3.
