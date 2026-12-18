@@ -514,8 +514,8 @@ test('bilingual homepage hero is concise and the portrait/reality cards have com
   const esDeck = es.match(/class="hero-deck">([\s\S]*?)<\/p>/)?.[1] || '';
   assert.ok(enDeck.length < 650);
   assert.ok(esDeck.length < 650);
-  assert.match(en, /<h1>I paint houses. I build software. I want the world to help me live better.<\/h1>/);
-  assert.match(es, /<h1>Pinto casas\. Desarrollo software\. Quiero que el mundo me ayude a vivir mejor\.<\/h1>/);
+  assert.match(en, /<h1>I'm 36. I'd like a better life. Is that too much to ask\?<\/h1>/);
+  assert.match(es, /<h1>Tengo 36 años\. Quiero vivir mejor\. ¿Es mucho pedir\?<\/h1>/);
   assert.match(enDeck, /build software from an Android phone/i);
   assert.match(esDeck, /desarrollo software desde un móvil Android/i);
   assert.doesNotMatch(enDeck + esDeck, /tablet|computadora de escritorio/i);
@@ -698,15 +698,15 @@ test('Worker-served home and editorial pages stay synchronized with canonical HT
 test('English and Spanish homepages lead with the direct practical support request', () => {
   const en = readFileSync('index.html', 'utf8');
   const es = readFileSync('es/index.html', 'utf8');
-  assert.ok(en.includes('I want the world to help me live better'));
-  assert.ok(en.includes('money for food and everyday expenses, clothes and shoes'));
+  assert.ok(en.includes("I'm 36. I'd like a better life. Is that too much to ask?"));
+  assert.ok(en.includes('Even a small contribution can help with food or an everyday expense today'));
   assert.ok(en.includes('direct-support-panel'));
   assert.ok(en.includes('Copy BTC address'));
   assert.ok(en.includes('Copy USDT address'));
   assert.ok(en.includes('Bitcoin network · Native BTC'));
   assert.ok(en.includes('BNB Smart Chain · BEP-20'));
-  assert.ok(es.includes('Quiero que el mundo me ayude a vivir mejor'));
-  assert.ok(es.includes('dinero para comida y gastos cotidianos, ropa y zapatos'));
+  assert.ok(es.includes('Tengo 36 años. Quiero vivir mejor. ¿Es mucho pedir?'));
+  assert.ok(es.includes('Incluso una aportación pequeña puede ayudar hoy con comida u otro gasto cotidiano'));
   assert.ok(es.includes('direct-support-panel'));
   assert.ok(es.includes('Copiar dirección BTC'));
   assert.ok(es.includes('Copiar dirección USDT'));
