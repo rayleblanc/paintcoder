@@ -174,3 +174,8 @@ The work already created is the credibility/context for the ask: he has demonstr
 - Do not imply a registered charity, tax-deductible donation, investment, equity, repayment, guaranteed outcome or obligation.
 
 Before proposing copy, page structure, SEO, social content or conversion changes, check this directive. If the proposed work makes the story more admirable but the actual support ask less visible or less actionable, it is moving in the wrong direction.
+
+
+## Owner-requested daily distribution engine — 2026-12-17
+
+The owner has requested a sustained short-form publishing system: at least one Reel per day and a target of 3–5 useful daily content placements when the available assets support it. This updates the earlier low-frequency/no-daily-burden preference. The cadence must be built from 1–3 distinct source assets, not repetitive filler or five near-identical feed posts. Preserve all mission, consent, factuality, privacy and channel-readiness rules above. The operating plan, verified connector inventory, generation-credit limits, platform publishing constraints, media export/archive workflow, keyword bank and 14-day test are documented in [docs/PAINTCODER_DAILY_CONTENT_ENGINE.md](PAINTCODER_DAILY_CONTENT_ENGINE.md).
