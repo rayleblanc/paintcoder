@@ -135,7 +135,7 @@ The Story, The Journey and Make It Happen remain useful navigation areas, but th
 - Rainer paints houses and teaches himself software development.
 - Bvelt has launched but has no paying customers; do not imply revenue or proven results.
 - Paintcoder is an individual personal-support project, not a registered charity or NGO. Do not imply tax deductibility.
-- Do not publish private medical/dental details, street address, passwords, API keys, payment credentials or other sensitive information.
+- The owner explicitly approved one personal detail for the fuller public story: he has very few teeth left. That exact general statement may appear only in the full story; do not add diagnoses, treatment details, images, or medical fundraising claims. Do not publish any other private medical/dental details, street address, passwords, API keys, payment credentials or other sensitive information.
 - Offers are not receipts. Distinguish money received, goods received, services delivered, opportunities pending and outcomes verified. Protect supporter privacy.
 
 ## 10. Technical source of truth
