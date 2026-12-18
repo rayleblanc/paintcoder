@@ -607,3 +607,21 @@ This section supersedes the earlier deployment-preparation notes above.
 - Keep the direct material support request as the primary conversion. Do not replace it with admiration, engagement, a Bvelt sales pitch or a conventional founder/charity narrative.
 - Keep Bvelt as evidence of what has been built, not a promised income source. It has no paying customers; the US$49/month price is not a personal support mechanism.
 - Do not publish new social content or edit existing profiles/history without approval of the exact content, destination, media, timing and settings.
+
+
+## Owner directive — direct, audacious personal ask (TOP PRIORITY · 2026-12-17)
+
+This is the controlling editorial and conversion rule for the website. It supersedes older copy that made Paintcoder sound apologetic, defensive, charity-like or more interested in being admired than receiving practical help. Read the matching **Ask strategy — TOP PRIORITY** section in [AGENTS.md](../AGENTS.md) before proposing copy or implementation.
+
+- Core line: **“I paint houses. I build software. I want the world to help me live better.”** State the ask plainly. Rainer asks because he wants a better life, not because the page should portray desperation or extreme poverty.
+- Facts for the story: Nueva Gerona, Cuba; house painting; software built mainly from Android; electricity roughly three hours a day and internet sometimes around 200 kb/s (approximate and variable); very few teeth left (keep this in the fuller story, not as a homepage hook or medical emergency appeal).
+- Remove repeated defensive language and apologies. One concise transparency statement is enough: personal project, not a registered charity, not tax-deductible.
+- Put immediate needs in view: food and daily expenses, flexible money, clothes and shoes, laptop/computer, reliable electricity/solar power, internet/data and motorina. Include direct money, goods and contact paths near the top.
+- Small help can make a difference today by helping with food or an everyday expense. A larger US$5,000–10,000 aspiration could allow Rainer to investigate a small buying-and-reselling business in Havana or a modest home. This is not a verified budget or proof that either option can be completed for that amount; keep both possibilities exploratory and separate.
+- Use first-person intentions, not guarantees. No promised income, profit, employment, property purchase, relocation, repayment or fixed allocation.
+- Do not stereotype visitors or presume their ability or motive. Curiosity, personal connection, gratitude and optional recognition may be valid motivations, but no benefit or recognition is promised.
+- Preserve the full history, documentary photos and approved Leonardo illustrations. Keep visible “Illustrative image” / “Imagen ilustrativa” labels.
+- English and Spanish must offer the same needs and working actions. The temporary year-end note stays through 2026-12-31 and must be removed after that date.
+- Acceptance: homepage communicates the direct ask and actual needs; BTC/Bitcoin and USDT/BNB Smart Chain (BEP-20) instructions are correct; wallet copy works; item/contact paths work; no fabricated target/progress; mobile and desktop routes are checked; production deployment is independently verified.
+
+**Anti-regression rule:** Never “improve” Paintcoder by making the request softer, burying payment options, replacing material support with applause/shares, or adding repeated disclaimers. If a proposed change makes the story more polished but the actual ask less visible or actionable, reject it.
