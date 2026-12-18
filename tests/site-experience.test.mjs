@@ -233,9 +233,9 @@ test('bilingual homepage tells the bold, voluntary story without hiding ordinary
   const enHero = en.slice(en.indexOf('<header class="help-hero">'), en.indexOf('</header>'));
   const esHero = es.slice(es.indexOf('<header class="help-hero">'), es.indexOf('</header>'));
   assert.match(enHero, /I’m 36\. I want a better life\. That’s not too much to ask\./);
-  assert.match(enHero, /deliberately audacious request/i);
+  assert.match(enHero, /I’m asking plainly—no apology/i);
   assert.match(esHero, /Tengo 36 años\. Quiero vivir mejor\. ¿Es mucho pedir\?/);
-  assert.match(esHero, /petición deliberadamente atrevida/i);
+  assert.match(esHero, /Lo pido directamente, sin disculparme/i);
   assert.match(en, /electricity that stays on/i);
   assert.match(es, /electricidad que no se vaya/i);
   assert.match(en, /A modest home of my own/i);
