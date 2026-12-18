@@ -534,7 +534,7 @@ test('Spanish homepage and help navigation stays on Spanish routes', () => {
   for (const wrong of ['href="/ways-to-help"', 'href="/wall"', 'href="/log"']) assert.ok(!home.includes(wrong));
   assert.ok(help.includes('href="/es/#contacto"'));
   assert.ok(help.includes('href="/es/transparencia"'));
-  assert.ok(!help.includes('href="/ways-to-help"'));
+  assert.ok(help.includes('href="/ways-to-help" hreflang="en"'));
   assert.ok(!help.includes('href="/es/#contact"'));
 });
 
