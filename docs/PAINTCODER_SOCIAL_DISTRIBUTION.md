@@ -88,3 +88,14 @@ The primary purpose is to ask the world directly for practical help to live bett
 - Do not use pity, guilt, false urgency, exaggerated claims or engagement bait. Do not hide the ask behind a long founder story.
 - AI-generated imagery must be clearly illustrative, never presented as documentary evidence.
 - These are editorial rules and drafts only. They do not authorize publishing, profile edits, pin deletion, account changes or scheduling. Get approval for the actual content, destination, media, timing and settings before publication.
+
+
+## Connector re-audit and owner-requested daily cadence — 2026-12-17/18
+
+A fresh Windsor.ai connected-account check now confirms active Paintcoder destinations: Facebook Page `Things I Think`, Instagram `paint_coder`, TikTok `paintcoder`, Pinterest `rainerblanco`, and a YouTube channel. This supersedes older notes that TikTok was only available through vidIQ or that the current publishing connection was unverified. LinkedIn and Threads still do not appear as connected destinations.
+
+The owner now requests at least one Reel per day and a target of 3–5 useful daily placements when source material supports them. This supersedes the earlier preference against a daily content cadence, but not the rule against generic bulk posting. Build each day's distribution from 1–3 distinct source assets and adapt the copy/format to the destination. One master Reel may be adapted to Instagram, Facebook and TikTok; supporting photos/Stories should add a distinct fact or angle.
+
+Use Windsor.ai's direct publishing actions, not Metricool. Instagram video and Facebook Reel actions publish immediately; TikTok also publishes immediately and requires a video URL from a domain/prefix accepted by Windsor's TikTok app. YouTube upload supports a public video URL up to 100 MB and can schedule publication. Pinterest's available organic action is image-Pin creation only; keep the account paused for Paintcoder until its legacy website link and unrelated Pins are reviewed and the owner approves the cleanup.
+
+The verified generation/export inventory, daily editorial rotation, keywords, hashtags and media archive plan are in [PAINTCODER_DAILY_CONTENT_ENGINE.md](PAINTCODER_DAILY_CONTENT_ENGINE.md). These are operating instructions, not blanket permission to publish. Continue to show the exact draft, media, destination, timing and settings and obtain the owner's approval before each post or approved batch.
