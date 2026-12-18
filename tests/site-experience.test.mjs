@@ -915,7 +915,7 @@ test('bilingual homepage uses the age-and-better-life positioning while keeping 
   const es = readFileSync('es/index.html', 'utf8');
   assert.match(en, /I'm 36\. I'd like a better life\. Is that too much to ask\?/);
   assert.match(es, /Tengo 36 años\. Quiero vivir mejor\. ¿Es mucho pedir\?/);
-  assert.match(en, /Even a small contribution can help with food or another everyday expense today/);
+  assert.match(en, /Even a small contribution can help with food or an everyday expense today/);
   assert.match(es, /Incluso una aportación pequeña puede ayudar hoy con comida u otro gasto cotidiano/);
   assert.match(en, /A little help is still help/);
   assert.match(es, /Una pequeña ayuda también es ayuda/);
