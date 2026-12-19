@@ -33,12 +33,13 @@ The sixth story chapter on both / and /es/ now explains the CUP/international-co
 
 ## QA and production status
 
-- Latest main commit: `8d4af2381f66ad477e28a5af957907bf0613ed28` (“Fix mobile contrast and responsive layout safeguards”).
-- QA run `49701498561` passed.
-- Cloudflare's live Worker API confirms deployment `865a4689-7b06-4709-8931-566c3717cd79`, Worker version `21082e76-5823-4ee4-8d50-6e71a3389c86` (#282), at 100% traffic, created 2026-12-16 02:26:57 UTC. It was created 46 seconds after the latest CSS commit and is the active production deployment.
-- The GitHub Actions deploy wrapper completed with its deploy step skipped because GitHub secrets were not configured. This was a limitation of that workflow only; it did not prevent the separate Wrangler/Cloudflare production deployment.
-- Live production checks from the earlier release confirmed responsive safeguards. The former 10,000 USDT relocation module has since been removed from the current Ways to Help HTML; dormant JS/JSON/CSS assets remain and are legacy code, not an active public goal.
-- Live English and Spanish help pages present immediate support and the exploratory US$5,000–10,000 business/home idea without a verified budget. The English/Spanish home, wall/updates and transparency routes were also fetched successfully; the bilingual access/Shopify story is present.
+- Latest recorded source commit: `a45a53e4a8950a8f56425c746ee02773442ebe21`.
+- Latest verified QA run: `50213016951` — success.
+- Latest production deployment after conversion-schema closeout: `3d47a731-7eb4-47cd-bf6e-28096e99cb25`, Worker version `dfd4fd81-b3d4-4ed5-879f-e6557df36080`, serving 100% of production traffic. Production D1 migration 0006 was applied and its table/indexes verified separately.
+- The conversion tracker is deployed, but the production D1 conversion table still has zero real events. No synthetic events were inserted. A valid form submission currently records `contact_click`; do not claim successful delivery or `contact_form_success` without a verified callback.
+- Google Search Console has a 12-URL bilingual sitemap with zero errors/warnings but still reports it pending. The English homepage is indexed; Spanish homepage and both help pages were still unknown/not crawled at the latest inspection. Visible Search Analytics returned 2 impressions and 0 clicks over four days; this is not a visitor count.
+- The current Ways to Help pages present immediate support and the exploratory US$5,000–10,000 business/home idea. The old 10,000 USDT relocation module is removed from public HTML; dormant JS/JSON/CSS assets remain legacy code and should be cleaned only after reference checks and regression QA.
+- Later documentation-only commits do not require a Worker deployment; Cloudflare Workers Builds excludes docs and Markdown paths. Physical Android acceptance remains owner-side. The English/Spanish home, wall/updates and transparency routes were also fetched successfully; the bilingual access/Shopify story is present.
 - The CSS patch did not alter the existing photo focal-point declarations. Do not replace or regenerate approved real photographs or illustrations.
 - No further deployment is required for the current main commit. Physical Android acceptance remains for the owner; remote checks cannot claim that on-device step is complete.
 
