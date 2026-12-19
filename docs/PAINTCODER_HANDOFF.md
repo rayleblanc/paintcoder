@@ -680,17 +680,16 @@ The owner gave standing authorization in this session to create and publish at l
 
 ## Current social execution closeout — 2026-12-18
 
-The owner authorized the defined three-Reel batch across the connected social destinations. Current verified status after Metricool refresh: **10 platform publications confirmed and 3 pending**. Confirmed: X 1, Instagram 3, Facebook 3, TikTok 2, YouTube Shorts 1. Pending: YouTube Reel 01, TikTok Reel 03 and YouTube Reel 03. Pinterest was not included because this batch had no approved still-image asset. Exact URLs, Metricool record IDs and duplicate-draft IDs are in PAINTCODER_REELS_CREATIVE_BATCH_2026-12-19.md. Do not recreate duplicates or count pending as published.
+The owner authorized the defined three-Reel batch across the connected social destinations. Latest Metricool refresh confirms **13 platform publications across five destinations**: X 1, Instagram 3, Facebook 3, TikTok 3 and YouTube Shorts 3. The former three pending placements have now all published: Reel 01 YouTube https://www.youtube.com/shorts/CuGpq1sYsuk; Reel 03 TikTok https://www.tiktok.com/@paintcoder/video/7720817527978315026; Reel 03 YouTube https://www.youtube.com/shorts/7jRizZa-Py4. Pinterest was not included because this video batch had no approved still-image asset. Exact URLs, Metricool record IDs and duplicate-draft IDs are in PAINTCODER_REELS_CREATIVE_BATCH_2026-12-19.md. Do not recreate duplicates or count pending as published.
 
 Windsor remains the primary direct publisher where supported. Metricool is a proven fallback for a specifically owner-authorized campaign when Windsor cannot publish the target network. This is not a blanket authorization for future batches, profile changes, outreach or paid spend.
 
 ### Remaining operational work
-1. Recheck the three pending Metricool provider statuses and record their public URLs only after confirmation.
-2. Prepare a distinct still-image Pin for Pinterest; verify the current Paintcoder board and destination before publishing. Do not edit legacy Pins or profile details without separate approval.
-3. Review real post analytics after sufficient time: retention/watch time, shares, saves, profile visits and external visits. Do not equate impressions with support.
-4. Complete owner-side physical Android visual/tap acceptance of the live bilingual site.
-5. Verify the first-party D1 conversion events with real owner-initiated actions and confirm a genuine external Forminit inquiry only when one occurs. Do not create synthetic production traffic or fake leads.
-6. Keep public prospecting separate from campaign publishing. The next research leads and their limitations are listed in the current marketing closeout; no new cold outreach or application was sent by this batch.
+1. Prepare a distinct still-image Pin for Pinterest; verify the current Paintcoder board and destination before publishing. Do not edit legacy Pins or profile details without separate approval.
+2. Review real post analytics after sufficient time: retention/watch time, shares, saves, profile visits and external visits. Do not equate impressions with support.
+3. Complete owner-side Android visual/tap acceptance of the live bilingual site.
+4. Verify first-party D1 conversion events with genuine owner-initiated actions and confirm an external Forminit inquiry only if one occurs. Do not create synthetic production traffic or fake leads.
+5. Keep public prospecting separate from campaign publishing. The next research leads and their limitations are listed in the current marketing closeout; no cold outreach or application was sent by this batch.
 
 ### New opportunity screening — 2026-12-18
 - 16VC Founder Grants 2027 advertises up to US$10,000, non-dilutive, and describes the programme as global. The public page still does not fully establish country/payment eligibility; the application window was advertised through 2027-01-04 but may close earlier. Treat as a conditional Bvelt-only startup opportunity, not Paintcoder personal support. Verify Cuba eligibility and award-payment feasibility before applying: https://16vc.notion.site/16VC-Founder-Grants-2027-42c2d0512c558059b9fdc73642605f02
