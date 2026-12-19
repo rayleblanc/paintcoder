@@ -330,3 +330,11 @@ The owner's reflection: people who feel entitled to ask often move faster than p
 6. Does it include the right project/contact route without becoming spam?
 
 This doctrine supplements the existing Ask strategy and hard factual boundaries. Truth and consent always outrank conversion.
+
+
+## 2026-12-19 — Paintcoder QA incident closed
+- Canonical bilingual HTML and the four Worker-served exports were regenerated together; `src/paintcoder-pages.mjs` now mirrors `index.html`, `es/index.html`, `the-android-built-project.html` and `es/el-proyecto-construido-en-android.html` byte-for-byte.
+- Main commit `c7455ce2626978b0a5478dd794f0c8af28f657f6` passed Paintcoder QA #1055 (`50424452729`): all workflow steps succeeded, deterministic tests 96/96, isolated D1 migrations, local Worker HTTP contract, bilingual editorial/sitemap smoke, Wrangler validation and build/dry-run. This is not a production deploy.
+- Paintcoder IndexNow #259 (`50424323154`) also succeeded and submitted canonical URLs after its production wait.
+- Gmail's eight failure emails from 00:28–01:16 UTC correspond to earlier commits before the repair. CodeRabbit PR comments #91–#94 are not CI failures; automatic reviews are disabled below 10 repository stars and Verify requests a billing update. Do not buy/upgrade or treat those comments as code failures.
+- Non-blocking maintenance warning: GitHub actions/checkout@v4 and actions/setup-node@v4 are running under forced Node 24 because Node 20 is deprecated; upgrade action majors after compatibility check. npm/Node deprecation warnings for node-domexception and punycode remain non-blocking.
