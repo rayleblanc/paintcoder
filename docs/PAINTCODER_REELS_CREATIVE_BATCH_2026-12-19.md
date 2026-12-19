@@ -112,3 +112,41 @@ Windsor analytics reads remain blocked:
 - When caption length and platform allow, include Telegram: https://t.me/Rainer90 and email: brainer397@gmail.com.
 - Do not describe Pexels B-roll as footage of Ray. Keep the personal story factual and label synthetic narration/illustrative stock where disclosure is useful.
 - Do not promise virality. The goal is a stronger hook, retention structure, visual variety, readable captions, and a repeatable creative system.
+
+
+## Publishing execution — 2026-12-18
+
+The batch is no longer draft-only. Publishing was executed across the connected channels as follows.
+
+### Confirmed published
+
+- **X / @Ray_Bvelt** — Reel 01 attached to the post. Status: completed.
+  - https://x.com/i/status/2134090722282193252
+  - vidIQ publication completed; 40 credits used for the video post.
+- **Instagram / @paint_coder** — all three Reels published:
+  - Reel 01: https://www.instagram.com/reel/DhHFuJBzIZJ/
+  - Reel 02: https://www.instagram.com/reel/DhHFuT6hEzm/
+  - Reel 03: https://www.instagram.com/reel/DhHFuXHMe-T/
+- **Facebook Page / Things I Think** — all three Reels published through Windsor.ai:
+  - Reel 01 post ID: 847820485088678_122157327921160573
+  - Reel 02 post ID: 847820485088678_122157328077160573
+  - Reel 03 post ID: 847820485088678_122157328263160573
+
+### Scheduled through Metricool
+
+- **TikTok / @paintcoder** — first Reel scheduled at 21:05 Atlantic/Bermuda; Reels 02 and 03 are included in cross-platform scheduled posts at 21:10 and 21:15.
+- **YouTube Shorts** — Reel 01 scheduled at 21:20; Reels 02 and 03 are included in cross-platform scheduled posts at 21:10 and 21:15.
+- Posts are configured for automatic publication, public visibility, not made for kids, with AI-generated narration/content disclosures enabled where the platform supports them.
+- Metricool copied the signed source MP4s into its own planner media storage. These scheduled posts are separate from the rejected Windsor direct uploads.
+
+### Duplicate prevention
+
+An initial multi-network scheduling attempt partially created posts before the call returned a safety interruption. The resulting duplicate TikTok-only and YouTube-only copies for Reels 02 and 03 were converted to drafts in Metricool. The intended cross-platform copies remain scheduled. Do not republish those drafts.
+
+### Platform constraints
+
+- Windsor direct Facebook publishing initially rejected InVideo's signed export URLs (403); vidIQ's signed Google Cloud Storage URLs worked, and all three Facebook Reels were published.
+- Windsor's YouTube uploader reported its daily team upload quota was exhausted. Metricool accepted the scheduled YouTube Shorts, so no paid upgrade was made.
+- **Pinterest not published in this video batch:** the connected Pinterest pin action is image-only and requires a board ID. This video-only batch has no approved still-image assets to pin. Do not pretend that a video pin was published. Use a separate approved image creative and the existing or a newly created public board for Pinterest.
+- No paid ads or upgrades were created.
+- The X post is a direct ask for paid remote work, small grants, mentorship or introductions; it does not claim any grant or donation has been awarded.
