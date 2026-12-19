@@ -1,0 +1,114 @@
+# Paintcoder — Creative Reels Batch (2026-12-19)
+
+## Status
+
+- Three distinct vertical Reels created and exported in InVideo.
+- They are **draft assets, not published posts**.
+- No InVideo generation credits or paid stock credits were consumed. Editing and export plan reported `credits_new: 0`.
+- Three HeyGen voiceovers were generated with the connected Voice service.
+- Four Pexels stock clips and one Mixkit electronic track were used.
+- All three exports passed InVideo structural timeline checks with no findings.
+
+## Project and exports
+
+Project: https://invideo.io/@ray-952417/paintcoder-reels-02-motion-voice-electronic
+
+| Reel | Concept | Preview / export |
+|---|---|---|
+| 01 — Two Toolkits | Paint by day, software on Android | https://invideo.io/@ray-952417/paintcoder-reels-02-motion-voice-electronic/notebook/seq-12.1 |
+| 02 — Phone Is My Studio | The phone is the workstation | https://invideo.io/@ray-952417/paintcoder-reels-02-motion-voice-electronic/notebook/seq-13.1 |
+| 03 — Small Setup, Big Ambition | The contrast between manual work and software building | https://invideo.io/@ray-952417/paintcoder-reels-02-motion-voice-electronic/notebook/seq-14.1 |
+
+Editable timelines:
+- Reel 01: https://invideo.io/@ray-952417/paintcoder-reels-02-motion-voice-electronic/tree/main/seq-9.1
+- Reel 02: https://invideo.io/@ray-952417/paintcoder-reels-02-motion-voice-electronic/tree/main/seq-10.1
+- Reel 03: https://invideo.io/@ray-952417/paintcoder-reels-02-motion-voice-electronic/tree/main/seq-11.1
+
+## Creative direction
+
+### 01 — Two Toolkits
+Hook: **PAINT BY DAY. CODE BY NIGHT.**
+
+Voiceover:
+> I paint houses by day. I build software from an Android phone. Two completely different worlds. One person, two toolkits, and no intention of staying in one lane. This is Paintcoder.
+
+Sequence: paint roller → phone in hand → RGB coding → neon motion → paint texture reprise. Cyan word-highlight captions. End CTA: `paintcoder.raybg.workers.dev`.
+
+### 02 — Phone Is My Studio
+Hook: **MY WHOLE STUDIO FITS IN MY HAND.**
+
+Voiceover:
+> This is not a laptop. It's my phone. From this screen, I plan, code, debug, and ship software. Small setup. Big ambition. Watch me build.
+
+Sequence: phone close-up → RGB keyboard → phone close-up → neon motion → RGB detail. Magenta word-highlight captions. End CTA: `paintcoder.raybg.workers.dev`.
+
+### 03 — Small Setup, Big Ambition
+Hook: **SMALL SETUP. BIG AMBITION.**
+
+Voiceover:
+> Don't confuse a small setup with a small ambition. One hand knows the paint roller. The other builds software on Android. I'm building my next chapter in public. Follow the journey.
+
+Sequence: painting → neon motion → phone close-up → RGB coding → neon finish. Lime word-highlight captions. End CTA: `paintcoder.raybg.workers.dev`.
+
+All three use a synthetic English voice called **Weathered Sage** (HeyGen Voice), a punchy delivery, kinetic hook text, beat-led cuts, and an electronic music bed. The synthetic voice is not represented as Ray's own voice.
+
+## Technical QA
+
+All three final MP4 exports:
+- 1080 × 1920 (9:16)
+- 30 fps
+- 17 seconds
+- H.264 video, AAC stereo audio, 48 kHz
+- Loudness normalized close to -14 LUFS
+- File sizes approximately 14.9–16.4 MB
+- InVideo timeline check: no structural findings
+- No paid generation calls or new generation credits in the InVideo plan
+
+## Stock footage and licenses
+
+Pexels footage was used as illustrative B-roll, not as documentary footage of Ray:
+
+1. Tima Miroshnichenko — painting a wall with a roller, Pexels video 6473949: https://www.pexels.com/video/a-person-painting-a-wall-with-a-paint-roller-6473949/
+2. Ron Lach — hands texting on a smartphone, Pexels video 9898435: https://www.pexels.com/video/person-using-a-smartphone-to-text-9898435/
+3. Azhaan Bashmil — hands typing on RGB keyboard, Pexels video 35281906: https://www.pexels.com/video/hands-typing-on-rgb-keyboard-in-low-light-35281906/
+4. Niki Goncharuk — neon-lit dance performance, Pexels video 34803640: https://www.pexels.com/video/energetic-dance-performance-with-neon-lights-34803640/
+
+Pexels license: https://www.pexels.com/license/
+Pexels terms: https://www.pexels.com/terms-of-service/
+
+Music:
+- **Techno Fest Vibes** — Alejandro Magaña (A. M.), Mixkit EDM library; listed at 2:14, with an energetic house/EDM profile. Audio analysis detected a 125 BPM pulse.
+- Mixkit EDM catalogue: https://mixkit.co/free-stock-music/edm/
+- Mixkit free music license: https://mixkit.co/license/modal/musicFree/
+
+The music is mixed beneath the voice and ducks during narration. Keep the track's Mixkit source and license reference with future repurposing. Re-check the current license terms before use in a new campaign or paid ad.
+
+## TikTok / Windsor.ai diagnosis
+
+Verified connector state:
+- Windsor connector: `tiktok_organic`
+- Connected account: `paintcoder`
+- Available write action: `create_video_post` (publishes immediately; TikTok API has no scheduled publishing).
+- The action requires the **TikTok Organic v2 sign-in**.
+- TikTok only downloads a video from a domain or URL prefix verified for Windsor's TikTok app. It refuses unverified external media URLs. InVideo export URLs are not yet confirmed as an allowed host.
+- Official Windsor authorization URL returned for TikTok Organic: https://onboard.windsor.ai/connect?connector=tiktok_organic&next=/tiktok_organic/authorize&user=MjE0ODkzNzg1Mg.n3HKDn3HSLxd_IMOW_t9u4GWhj4
+
+Windsor analytics reads remain blocked:
+- Current plan: Free
+- Connected accounts: 13
+- Included account limit: 1
+- The connector is visible and the `paintcoder` account is present, but `get_data` refuses analytics reads until the account limit is resolved.
+- Do not disconnect accounts, upgrade, or remove data sources without Ray's explicit approval.
+
+**No TikTok post was published in this batch.** Before publishing:
+1. Ray must complete the TikTok Organic v2 authorization above if Windsor still requests it.
+2. Verify the allowed media URL host/prefix for the Windsor TikTok app. Do not retry InVideo or vidIQ URLs blindly.
+3. Only then use `create_video_post` with the exact exported video URL and approved caption.
+
+## Publishing / CTA rules
+
+- These are drafts. Do not publish without explicit approval for this batch.
+- Use the website as the primary CTA: https://paintcoder.raybg.workers.dev/
+- When caption length and platform allow, include Telegram: https://t.me/Rainer90 and email: brainer397@gmail.com.
+- Do not describe Pexels B-roll as footage of Ray. Keep the personal story factual and label synthetic narration/illustrative stock where disclosure is useful.
+- Do not promise virality. The goal is a stronger hook, retention structure, visual variety, readable captions, and a repeatable creative system.
