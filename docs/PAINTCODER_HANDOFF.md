@@ -730,3 +730,9 @@ A third vidIQ X search targeted public offers of practical financial help, gifts
 - GitHub notification emails from CodeRabbit on PRs #91–#94 are not code failures: the bot says automatic reviews are disabled for repositories under 10 stars; its Verify feature separately requests a billing update. No paid plan or billing change is authorized or needed for the current repair.
 
 - Minor non-blocking runner warnings on QA #1055: Node.js 20 is deprecated for `actions/checkout@v4` and `actions/setup-node@v4` (the runner forced Node 24); npm also reports `node-domexception@1.0.0` deprecated and Node logs `punycode` deprecation. Track compatible action upgrades and dependency cleanup separately; none failed QA.
+
+
+### Follow-up status correction — 2026-12-19 01:25 UTC
+- The documentation-only handoff commit after the repair created QA run #1054 (`50424402927`), which was later **cancelled**, not failed.
+- The subsequent documentation commit `c7455ce2626978b0a5478dd794f0c8af28f657f6` completed Paintcoder QA run **#1055 (`50424452729`) SUCCESS**. All 16 workflow steps passed, including the 96/96 deterministic site tests, isolated D1 migrations, local Worker HTTP smoke, bilingual routes/sitemap, and Wrangler build/deploy dry-run. No production deployment was performed by this QA workflow.
+- Gmail still shows only the eight earlier repeated failure notifications; no newer failed QA email appeared after #1055 passed. Those notifications are stale and resolved by the source synchronization repair.
