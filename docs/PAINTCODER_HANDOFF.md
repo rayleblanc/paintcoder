@@ -828,3 +828,12 @@ A third vidIQ X search targeted public offers of practical financial help, gifts
 3. Review Medium and DEV drafts in their own accounts; do not publish until the final copy and platform rules are checked.
 4. Continue Phase 1 only through real visitor actions; wait for a genuine successful Forminit submission to verify `contact_form_success`.
 5. Keep the six Metricool drafts inactive and do not create another Reel batch until the current campaign has had a fair measurement window.
+
+
+### Early cross-platform performance snapshot — 2026-12-19 02:35 UTC
+- Instagram's latest owned-Reels read includes both the 24-second typographic batch and the later 17-second B-roll/AI-voice batch. The six Reels in those two batches had 0–7 views each at this early checkpoint; the three newest 17-second Reels had 0, 2 and 0 views. This is not a final comparison.
+- Earlier Instagram content provides a small directional signal only: the 15-second “My office has flexible hours… Still building” Reel had 256 views, 2 likes, 7.0 seconds average watch and 29.8% skip rate; two 6-second Reels had 115 and 93 views. Samples are small and age differs, so do not claim that shorter videos are proven winners. Preserve the first-second hook and review comparable age windows before changing the target duration.
+- The connected YouTube channel returned by vidIQ is named **Klix** / `@klixbg`, not Paintcoder. The channel contains the published Paintcoder Shorts. At the 02:35 UTC read, the latest 17–18 second Shorts had 0, 2 and 15 views; the 24-second first-batch Short had 19 views. These are early lifetime counters. Confirm the channel identity is intentional before future YouTube publishing.
+- TikTok's three 17-second Reels remained at 0 views/likes/comments/shares at 02:32 UTC. No conclusion about distribution can be drawn from the first ~1–2 hours.
+- vidIQ currently exposes TikTok, X, Instagram and YouTube publishing accounts only. Facebook and Pinterest publishing must be checked through their respective connected services; absence from vidIQ is not evidence that those accounts are disconnected.
+- The early data supports a hold, not another batch: no new Reel or duplicate publication until the existing posts have a fair 24–48 hour measurement window.
