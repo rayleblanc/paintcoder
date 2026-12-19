@@ -3,7 +3,7 @@
 ## Status
 
 - Three distinct vertical Reels created and exported in InVideo.
-- They are **draft assets, not published posts**.
+- At creation time these were draft assets. The owner subsequently authorized this exact three-Reel batch for cross-platform publication; the final verified publication state is recorded below.
 - No InVideo generation credits or paid stock credits were consumed. Editing and export plan reported `credits_new: 0`.
 - Three HeyGen voiceovers were generated with the connected Voice service.
 - Four Pexels stock clips and one Mixkit electronic track were used.
@@ -100,14 +100,11 @@ Windsor analytics reads remain blocked:
 - The connector is visible and the `paintcoder` account is present, but `get_data` refuses analytics reads until the account limit is resolved.
 - Do not disconnect accounts, upgrade, or remove data sources without Ray's explicit approval.
 
-**No TikTok post was published in this batch.** Before publishing:
-1. Ray must complete the TikTok Organic v2 authorization above if Windsor still requests it.
-2. Verify the allowed media URL host/prefix for the Windsor TikTok app. Do not retry InVideo or vidIQ URLs blindly.
-3. Only then use `create_video_post` with the exact exported video URL and approved caption.
+**Windsor's direct TikTok path did not publish this batch.** The blocker was bypassed using Metricool's accepted planner-media workflow, which successfully published Reels 01 and 02 to TikTok. Reel 03 remains pending. Do not retry Windsor with unverified media hosts; the direct Windsor limitation remains a connector constraint, not a failure of the final Metricool route.
 
 ## Publishing / CTA rules
 
-- These are drafts. Do not publish without explicit approval for this batch.
+- This batch was explicitly authorized by the owner and has been published/scheduled as recorded below. This authorization applies only to these three named Reels and the connected destinations in this batch; it does not authorize future batches, profile edits, personal outreach, paid spend or account-setting changes.
 - Use the website as the primary CTA: https://paintcoder.raybg.workers.dev/
 - When caption length and platform allow, include Telegram: https://t.me/Rainer90 and email: brainer397@gmail.com.
 - Do not describe Pexels B-roll as footage of Ray. Keep the personal story factual and label synthetic narration/illustrative stock where disclosure is useful.
@@ -150,3 +147,28 @@ An initial multi-network scheduling attempt partially created posts before the c
 - **Pinterest not published in this video batch:** the connected Pinterest pin action is image-only and requires a board ID. This video-only batch has no approved still-image assets to pin. Do not pretend that a video pin was published. Use a separate approved image creative and the existing or a newly created public board for Pinterest.
 - No paid ads or upgrades were created.
 - The X post is a direct ask for paid remote work, small grants, mentorship or introductions; it does not claim any grant or donation has been awarded.
+
+
+## Final platform verification — 2026-12-18, Metricool refresh
+
+Metricool was refreshed after the scheduled publication windows. The verified status for this three-Reel batch is:
+
+| Platform | Reel 01 — Two Toolkits | Reel 02 — Phone Is My Studio | Reel 03 — Small Setup |
+|---|---|---|---|
+| X / @Ray_Bvelt | Published: https://x.com/i/status/2134090722282193252 | — | — |
+| Instagram / @paint_coder | Published: https://www.instagram.com/reel/DhHFuJBzIZJ/ | Published: https://www.instagram.com/reel/DhHFuT6hEzm/ | Published: https://www.instagram.com/reel/DhHFuXHMe-T/ |
+| Facebook / Things I Think | Published; post ID 847820485088678_122157327921160573 | Published; post ID 847820485088678_122157328077160573 | Published; post ID 847820485088678_122157328263160573 |
+| TikTok / @paintcoder | Published: https://www.tiktok.com/@paintcoder/video/7720815052558716166 | Published: https://www.tiktok.com/@paintcoder/video/7720816357767400705 | Pending in Metricool |
+| YouTube Shorts | Pending in Metricool | Published: https://www.youtube.com/shorts/Fo_dUTBJzpQ | Pending in Metricool |
+
+**Count for this batch: 10 platform publications confirmed; 3 platform publications remain pending** (Reel 01 on YouTube Shorts; Reel 03 on TikTok and YouTube Shorts). These counts are platform placements, not unique creative assets. Do not count pending posts as published.
+
+The four duplicate single-network copies for Reels 02 and 03 remain drafts and must not be republished: Metricool IDs 475351061, 475351089, 475351112, 475351133. The intended cross-platform Reel 02 post and Reel 03 pending post are the records to monitor. Reel 01 YouTube is its own pending record 475350700.
+
+The verified active Metricool records at refresh:
+- Reel 01 TikTok: 475350508 — PUBLISHED.
+- Reel 01 YouTube Shorts: 475350700 — PENDING.
+- Reel 02 TikTok + YouTube Shorts: 475350397 — both PUBLISHED.
+- Reel 03 TikTok + YouTube Shorts: 475350431 — both PENDING.
+
+Pinterest remains unpublished for this video batch because the current Pinterest action is image-Pin oriented and no separate approved still creative was produced. No paid spend or upgrade was used.
