@@ -118,3 +118,18 @@ Email: brainer397@gmail.com
 - Antes de publicar Pinterest hay que confirmar/seleccionar un board del perfil. No crear un board público nuevo sin verificar el board existente y la decisión editorial.
 - No publicar ni programar automáticamente hasta confirmar el calendario/slot y revisar el resultado visual final en las cuentas.
 - Comparar las fotos con los Reels usando alcance, impresiones, guardados, compartidos, clics salientes y visitas al perfil. No comparar vistas de vídeo directamente con impresiones de imagen.
+
+
+## Publication status update — 2026-12-18
+- Facebook Page **Things I Think**: all four image posts published successfully:
+  - Ocean/horizon: `847820485088678_122157325257160573`
+  - Android/software workspace: `847820485088678_122157325395160573`
+  - Green shoot/concrete: `847820485088678_122157325521160573`
+  - City sunrise: `847820485088678_122157325689160573`
+- Pinterest `rainerblanco`: public board **Paintcoder — Building a Better Life** created (board ID `677721512615895833`) and all four Pins published:
+  - https://www.pinterest.com/pin/677721443979320532/
+  - https://www.pinterest.com/pin/677721443979320533/
+  - https://www.pinterest.com/pin/677721443979320535/
+  - https://www.pinterest.com/pin/677721443979320536/
+- Instagram remains pending. Leonardo originals are 1024×1536 (2:3), outside Instagram feed's accepted 4:5–1.91:1 range. Prepare valid 4:5 variants before publishing; set the Instagram AI-generated label on every image post.
+- All four captions/alt texts identify the artwork as AI-generated/symbolic; no claim that these are documentary founder photos.
