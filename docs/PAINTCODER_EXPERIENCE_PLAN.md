@@ -306,7 +306,7 @@ Do not make Bvelt the center of Paintcoder; make “vibecoder” the public iden
 
 **Release caveat:** QA passed on commit 19a05aa58ca190f829b8c04466d9cd03a9f79504 (run 49692604344). The GitHub deploy wrapper skipped its actual deploy step because its Cloudflare credentials are not configured. Cloudflare's latest observed production deployment predates this content commit. The new story must not be described as live until the full static-assets deployment is independently verified.
 
-## 13. Immediate help and the secondary 10,000 USDT possibility
+## 13. Historical implementation — 10,000 USDT relocation goal (superseded 2026-12-18)
 
 The owner clarified that the page must not make a long-term objective a prerequisite for receiving help. A small contribution can help with food or another immediate need now. That is a meaningful outcome in itself, even if it does not buy equipment or permanently change the owner's circumstances. Recurring support may also provide breathing room to keep developing software or pursuing another workable path, without assuming Bvelt will succeed. Keep immediate support visible and welcoming; do not suggest that only large contributions matter.
 
@@ -423,7 +423,7 @@ Do not frame the invitation as a transaction where a supporter receives a financ
 
 The distinctive opening remains the true combination of painting houses in Cuba and developing software from an Android phone. It is the human hook, not a claim that every visitor must be interested in technology.
 
-The help experience must still make room for immediate everyday needs, work-enabling tools and longer-term possibilities. Do not make a laptop or the 10,000 USDT aspiration the only meaningful form of help. Conversely, do not turn the homepage into a list of basic necessities or erase the technology/work story. The story attracts attention; the help page explains the range of practical choices.
+The help experience must still make room for immediate everyday needs, work-enabling tools and longer-term possibilities. Do not make a laptop or any single aspiration the only meaningful form of help. Conversely, do not turn the homepage into a list of basic necessities or erase the technology/work story. The story attracts attention; the help page explains the range of practical choices.
 
 ### Measure the path, not vanity metrics
 
@@ -450,7 +450,7 @@ The next work is not another redesign or another large generic posting batch. Co
 
 **Completion standard:** the page communicates a clear ask; contact and payment instructions have been tested; meaningful actions can be measured; profile identity is coherent where approved; and at least one real-world distribution experiment has been evaluated using actual responses rather than assumed audience behavior.
 
-This stage does not reopen W0–W7 or require a broad redesign. Keep the 10,000 USDT goal secondary and unverified until the wallet history is reconciled. Keep all work within the zero-cost/no-card constraint.
+This stage does not reopen W0–W7 or require a broad redesign. The former 10,000 USDT relocation target is removed from the public page and must not be revived. Keep all work within the zero-cost/no-card constraint.
 
 
 ## 16. AI accessibility and conversion readiness — 2026-12-16
@@ -463,7 +463,7 @@ Forminit's live status check: Paintcoder Contact is active/public, no domain res
 
 Payment instructions were checked in repository source: BTC uses Bitcoin; USDT uses BNB Smart Chain (BEP-20) only. No transfer or ownership verification was performed. Zelle, Cash App and remittance are private inquiry options, not configured payment buttons.
 
-The next stage is narrowed: preserve the expanded audience scope (US, Canada, UK, Australia, Europe broadly, and open discovery in Asia), finish AI discoverability checks, measure meaningful conversions, review the social profile mismatch only with explicit owner approval, and run controlled distribution experiments. Do not redesign the site or create another generic batch. The 10,000 USDT goal remains secondary and unpublished until reconciliation.
+The next stage is narrowed: preserve the expanded audience scope (US, Canada, UK, Australia, Europe broadly, and open discovery in Asia), finish AI discoverability checks, measure meaningful conversions, review the social profile mismatch only with explicit owner approval, and run controlled distribution experiments. Do not redesign the site or create another generic batch. The former 10,000 USDT relocation target has been removed and must not be revived.
 
 ### Measurement limitation discovered — 2026-12-16
 
