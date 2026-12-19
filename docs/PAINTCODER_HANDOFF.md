@@ -66,13 +66,13 @@ The sixth story chapter on both / and /es/ now explains the CUP/international-co
 
 The owner clarified that small contributions must remain meaningful in their own right: a modest USDT contribution may help with food or another immediate need today. Recurring support may also give him breathing room to keep developing software or pursuing another workable path, without assuming Bvelt will succeed. Do not make help conditional on buying equipment, reaching a large target or funding a future plan. Keep the existing homepage and wallet options as the main entry points.
 
-A secondary, collapsed section on the English and Spanish Ways to Help pages may present an aspirational **10,000 USDT** goal to explore leaving Cuba and establishing himself somewhere with reliable electricity, internet and normal access to international payment services. It is not a verified migration budget or a guarantee of legal eligibility, visa, employment or successful relocation. Research destination, lawful route, documents, travel, initial housing and living costs before making concrete claims. The goal must not become the homepage headline or central identity.
+The earlier 10,000 USDT relocation goal has been superseded and removed from the current public Ways to Help page. Do not revive it as a target or CTA. The current public framing keeps immediate needs visible and treats the US$5,000–10,000 business/home idea as exploratory, uncosted and not a verified budget.
 
 The existing USDT wallet is shared by general support and long-term-designated contributions. A transfer counts toward the long-term goal only after the contributor privately supplies its transaction hash and explicitly designates it for that goal. Unspecified transfers remain general support. Use USDT on BNB Smart Chain (BEP-20) only for the goal. Do not publish a zero, percentage or progress bar until the wallet history is reconciled and a verified baseline exists. Publish only confirmed, explicitly designated aggregate contributions; protect supporter privacy. Never imply separate custody while the same address is used.
 
 ## Current implementation batch
 
-The bilingual Ways to Help pages now explain that small contributions can help with food or other immediate needs and include a discreet expandable section for the 10,000 USDT long-term possibility. The section explains the uncertainty of relocation, the USDT BEP-20 requirement, transaction-hash attribution and the rule against publishing an unverified starting balance. Existing BTC/USDT wallet addresses, approved photos, Leonardo website illustrations, homepages, needs catalogue, payment alternatives and transparency ledger are to remain intact.
+The bilingual Ways to Help pages explain that small contributions can help with food or another immediate need and present the exploratory US$5,000–10,000 business/home idea without claiming a verified budget. The older 10,000 USDT relocation section is not part of the current public page. Dormant legacy JS/JSON/CSS assets remain in the repository and should be removed only after a reference check and regression QA.
 
 Remaining before release: reconcile the wallet history with the owner before showing any progress figure; run repository QA and review the full diff; deploy the complete Static Assets bundle through an authorized Cloudflare path; verify the live EN/ES pages and active Worker version; physical Android acceptance remains with the owner. A green GitHub workflow wrapper alone is not deployment proof.
 
@@ -677,3 +677,24 @@ The owner gave standing authorization in this session to create and publish at l
 - Latest verified QA run `50213016951`: success. Latest production deployment `3d47a731-7eb4-47cd-bf6e-28096e99cb25`, Worker version `dfd4fd81-b3d4-4ed5-879f-e6557df36080`, 100% traffic.
 - Current event semantics: a valid contact-form submit is recorded as `contact_click`, not a successful delivery. `contact_form_success` remains available for a future verified Forminit callback. Share clicks are tracked only by the Worker-injected handler. The D1 conversion table has zero real events; no synthetic events were inserted.
 - Remaining owner-side: physical Android visual/interaction acceptance; optional manual Google URL Inspection/live test/request-indexing; and explicit approval before changing social profile identities.
+
+
+## Current social execution closeout — 2026-12-18
+
+The owner authorized the defined three-Reel batch across the connected social destinations. Current verified status after Metricool refresh: **10 platform publications confirmed and 3 pending**. Confirmed: X 1, Instagram 3, Facebook 3, TikTok 2, YouTube Shorts 1. Pending: YouTube Reel 01, TikTok Reel 03 and YouTube Reel 03. Pinterest was not included because this batch had no approved still-image asset. Exact URLs, Metricool record IDs and duplicate-draft IDs are in PAINTCODER_REELS_CREATIVE_BATCH_2026-12-19.md. Do not recreate duplicates or count pending as published.
+
+Windsor remains the primary direct publisher where supported. Metricool is a proven fallback for a specifically owner-authorized campaign when Windsor cannot publish the target network. This is not a blanket authorization for future batches, profile changes, outreach or paid spend.
+
+### Remaining operational work
+1. Recheck the three pending Metricool provider statuses and record their public URLs only after confirmation.
+2. Prepare a distinct still-image Pin for Pinterest; verify the current Paintcoder board and destination before publishing. Do not edit legacy Pins or profile details without separate approval.
+3. Review real post analytics after sufficient time: retention/watch time, shares, saves, profile visits and external visits. Do not equate impressions with support.
+4. Complete owner-side physical Android visual/tap acceptance of the live bilingual site.
+5. Verify the first-party D1 conversion events with real owner-initiated actions and confirm a genuine external Forminit inquiry only when one occurs. Do not create synthetic production traffic or fake leads.
+6. Keep public prospecting separate from campaign publishing. The next research leads and their limitations are listed in the current marketing closeout; no new cold outreach or application was sent by this batch.
+
+### New opportunity screening — 2026-12-18
+- 16VC Founder Grants 2027 advertises up to US$10,000, non-dilutive, and describes the programme as global. The public page still does not fully establish country/payment eligibility; the application window was advertised through 2027-01-04 but may close earlier. Treat as a conditional Bvelt-only startup opportunity, not Paintcoder personal support. Verify Cuba eligibility and award-payment feasibility before applying: https://16vc.notion.site/16VC-Founder-Grants-2027-42c2d0512c558059b9fdc73642605f02
+- Jonathan Dahan (@strubulus) publicly invited ambitious founders to show live products for a possible US$300,000 investment; a later public post states a Dec 24 close. This is investment, not a donation, and terms/eligibility are not established by the post. Potentially relevant only to Bvelt if a truthful live demo and product metrics are ready: https://x.com/strubulus/status/2133650715734167715
+- 886 Launchpad advertises US$100,000 for 8% through a SAFE, with a 10-week in-person Taipei programme. It welcomes international and solo founders but expects attendance in Taipei; first-round acceptances end Dec 19. Low priority unless in-person participation and equity terms are genuinely feasible: https://www.886studios.com/launchpad
+- Existing story-first outreach shortlist remains Brandon Stanton / Humans of New York and Simon Squibb / HelpBnk. These are editorial/story contacts, not confirmed donors. No outreach was sent as part of this publishing batch.
