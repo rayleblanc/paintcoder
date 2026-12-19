@@ -100,7 +100,7 @@ Windsor analytics reads remain blocked:
 - The connector is visible and the `paintcoder` account is present, but `get_data` refuses analytics reads until the account limit is resolved.
 - Do not disconnect accounts, upgrade, or remove data sources without Ray's explicit approval.
 
-**Windsor's direct TikTok path did not publish this batch.** The blocker was bypassed using Metricool's accepted planner-media workflow, which successfully published Reels 01 and 02 to TikTok. Reel 03 remains pending. Do not retry Windsor with unverified media hosts; the direct Windsor limitation remains a connector constraint, not a failure of the final Metricool route.
+**Windsor's direct TikTok path did not publish this batch.** The blocker was bypassed using Metricool's accepted planner-media workflow, which published all three Reels to TikTok. Do not retry Windsor with unverified media hosts; the direct Windsor limitation remains a connector constraint, not a failure of the final Metricool route.
 
 ## Publishing / CTA rules
 
@@ -158,17 +158,27 @@ Metricool was refreshed after the scheduled publication windows. The verified st
 | X / @Ray_Bvelt | Published: https://x.com/i/status/2134090722282193252 | — | — |
 | Instagram / @paint_coder | Published: https://www.instagram.com/reel/DhHFuJBzIZJ/ | Published: https://www.instagram.com/reel/DhHFuT6hEzm/ | Published: https://www.instagram.com/reel/DhHFuXHMe-T/ |
 | Facebook / Things I Think | Published; post ID 847820485088678_122157327921160573 | Published; post ID 847820485088678_122157328077160573 | Published; post ID 847820485088678_122157328263160573 |
-| TikTok / @paintcoder | Published: https://www.tiktok.com/@paintcoder/video/7720815052558716166 | Published: https://www.tiktok.com/@paintcoder/video/7720816357767400705 | Pending in Metricool |
-| YouTube Shorts | Pending in Metricool | Published: https://www.youtube.com/shorts/Fo_dUTBJzpQ | Pending in Metricool |
+| TikTok / @paintcoder | Published: https://www.tiktok.com/@paintcoder/video/7720815052558716166 | Published: https://www.tiktok.com/@paintcoder/video/7720816357767400705 | Published: https://www.tiktok.com/@paintcoder/video/7720817527978315026 |
+| YouTube Shorts | Published: https://www.youtube.com/shorts/CuGpq1sYsuk | Published: https://www.youtube.com/shorts/Fo_dUTBJzpQ | Published: https://www.youtube.com/shorts/7jRizZa-Py4 |
 
-**Count for this batch: 10 platform publications confirmed; 3 platform publications remain pending** (Reel 01 on YouTube Shorts; Reel 03 on TikTok and YouTube Shorts). These counts are platform placements, not unique creative assets. Do not count pending posts as published.
+**Final verified count for this batch: 13 platform publications confirmed; 0 pending** across X (1), Instagram (3), Facebook (3), TikTok (3) and YouTube Shorts (3). These counts are platform placements, not unique creative assets.
 
-The four duplicate single-network copies for Reels 02 and 03 remain drafts and must not be republished: Metricool IDs 475351061, 475351089, 475351112, 475351133. The intended cross-platform Reel 02 post and Reel 03 pending post are the records to monitor. Reel 01 YouTube is its own pending record 475350700.
+The four duplicate single-network copies for Reels 02 and 03 remain drafts and must not be republished: Metricool IDs 475351061, 475351089, 475351112, 475351133. The four duplicate single-network copies remain drafts and must not be republished. The intended cross-platform records for Reels 02 and 03 and Reel 01 YouTube are now published.
 
 The verified active Metricool records at refresh:
 - Reel 01 TikTok: 475350508 — PUBLISHED.
-- Reel 01 YouTube Shorts: 475350700 — PENDING.
+- Reel 01 YouTube Shorts: 475350700 — PUBLISHED: https://www.youtube.com/shorts/CuGpq1sYsuk.
 - Reel 02 TikTok + YouTube Shorts: 475350397 — both PUBLISHED.
-- Reel 03 TikTok + YouTube Shorts: 475350431 — both PENDING.
+- Reel 03 TikTok + YouTube Shorts: 475350431 — both PUBLISHED (TikTok https://www.tiktok.com/@paintcoder/video/7720817527978315026; YouTube https://www.youtube.com/shorts/7jRizZa-Py4).
 
 Pinterest remains unpublished for this video batch because the current Pinterest action is image-Pin oriented and no separate approved still creative was produced. No paid spend or upgrade was used.
+
+
+## Final refresh correction — 2026-12-19 UTC
+
+A later Metricool refresh confirms the three formerly pending placements have all published:
+- Reel 01 YouTube Shorts, record 475350700: https://www.youtube.com/shorts/CuGpq1sYsuk
+- Reel 03 TikTok, within record 475350431: https://www.tiktok.com/@paintcoder/video/7720817527978315026
+- Reel 03 YouTube Shorts, within record 475350431: https://www.youtube.com/shorts/7jRizZa-Py4
+
+Final count is **13 published placements, 0 pending**. The duplicate TikTok-only/YouTube-only records 475351061, 475351089, 475351112 and 475351133 remain drafts; do not republish them. Pinterest remains the only network not covered by this video batch because it requires a still image and verified board ID.
