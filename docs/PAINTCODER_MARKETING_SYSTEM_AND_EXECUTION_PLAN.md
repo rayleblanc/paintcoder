@@ -59,7 +59,7 @@ The following are observations from connected tools and repository checks availa
 - LinkedIn and Threads are not currently confirmed as authorized publishing accounts. Do not assume they are publishable.
 - The connected Windsor social integration has different read/write capabilities per platform. Check actual connector capability before promising an action.
 - Existing channel metrics are small and uneven. Instagram has a few Reel views and watch-time samples; Facebook has shown some daily Reel activity; YouTube activity is low; TikTok and recent Pinterest content had no meaningful measurable traction in the inspected period. Samples are too small for confident platform rankings.
-- Follow current `AGENTS.md` channel instructions. Where it says not to use Metricool, do not quietly make it a dependency. Prefer direct platform data and Windsor where available; use another source only if the owner explicitly changes that rule.
+- Follow current `AGENTS.md` channel instructions. Windsor is the preferred direct publisher where supported; Metricool is an approved fallback for a specifically owner-authorized batch when Windsor is blocked or lacks quota. Do not treat the fallback as blanket permission for unrelated campaigns.
 
 ### Production constraints
 
