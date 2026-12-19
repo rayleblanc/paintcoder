@@ -762,3 +762,23 @@ A third vidIQ X search targeted public offers of practical financial help, gifts
 - Metricool analytics remain preliminary. The available range query returned Facebook's two Reels published and three interactions on 2026-12-18; the other queried network metrics were null/zero or unavailable at this early stage. Do not interpret this as final campaign performance.
 - The 13 campaign placements remain confirmed as published. Do not repost or duplicate them.
 - Android visual/functional acceptance of the bilingual public site remains a user-device check. External web fetch did not provide a reliable page rendering, so do not claim visual QA is complete.
+
+
+## Follow-up verification — 2026-12-18 22:01 Atlantic time
+
+### Documentation QA closeout
+- Documentation commit `8305fa0ee3c8534d4cd2642aabe3ffdf9ac60a05` completed Paintcoder QA #1066, run `50428055724`: **SUCCESS**. The single job completed all 16 substantive steps, including Worker/browser syntax, deterministic Companion tests, Wrangler validation, full isolated D1 migration replay, local Worker startup and HTTP smoke tests, bilingual editorial routes/sitemap, and Worker + Static Assets build/dry-run.
+- This workflow is a dry-run and did not deploy production. The QA checkpoint validates the handoff documentation commit; it does not change the active Cloudflare deployment.
+
+### Social analytics recheck — 2026-12-18
+- Queried Metricool for the Dec 18 Atlantic-time window across Instagram Reels, Facebook Reels, TikTok videos, YouTube evolution, X posts and Pinterest evolution.
+- Instagram Reels: zero rows returned for the window. TikTok videos: zero rows. X posts: zero rows. These are missing rows from this Metricool query, not proof of zero views or zero engagement on the platforms.
+- Facebook Reels: two rows returned. One reports 2 video views, 1 like and 0 actions; the other reports 203 video views, 2 likes and 0 actions. The corresponding reach field is 0 on both rows, so do not treat it as a reliable reach measurement. The reported average watch times are 8 seconds and 3 seconds; total watch times are 8 and 714 seconds respectively. These two rows are not sufficient to attribute campaign performance to all three new Reels.
+- YouTube evolution returned one video published in the Dec 18 range. On the Dec 19 daily row, the published-video view, like, comment and share metrics returned 0 at query time. The per-video legacy connector fields are deprecated; do not use them. This does not establish final performance for all three Shorts.
+- Pinterest evolution returned 0 pins and 0 impressions/interactions/clicks/saves on the Dec 19 daily row. No new Pin has been published in this pass.
+- Interpretation: the 13 published placements remain confirmed, but Metricool's per-platform/per-content analytics are not yet complete or fully synchronized. Recheck after a longer reporting delay; do not spend vidIQ credits to compensate for missing Metricool rows, and do not equate views/impressions with real-world support.
+
+### Remaining owner input and bounded next steps
+- Pinterest publication remains blocked only by destination selection: the exact public board name for `rainerblanco` is still needed. The connected Metricool tools do not expose a board-list action, and Windsor's Pinterest organic account is not currently present in the connected-account inventory. Do not create a new board or guess an existing board ID without the owner's choice.
+- Leonardo image generation remains paused: the one-image quote was 20 credits and the available read tools did not expose the current personal balance. No image was generated and no credits were spent.
+- Continue with analytics recheck after 24–48 hours, verify the Pinterest board when supplied, and retain the owner-side Android acceptance task. Do not republish the existing 13 placements.
