@@ -72,7 +72,7 @@ This update supersedes older channel readiness notes above where they conflict:
 - Pinterest remains paused until the owner approves the profile/link cleanup. The old Pins must not be deleted or edited without separate approval.
 - LinkedIn and Threads are not confirmed as connected destinations.
 - YouTube remains low priority. TikTok is available through vidIQ but not part of the five-post batch.
-- Use Windsor.ai for supported publishing workflows when the exact provider account and destination are authorized. Do not use Metricool for publishing; the owner has explicitly rejected that workflow.
+- Windsor.ai is the preferred direct route when supported. Metricool is an approved fallback only for a specifically owner-authorized batch when Windsor cannot publish the target network. This does not authorize future batches or unrelated account changes.
 - New worldwide search/community/visual-discovery strategy is in `docs/PAINTCODER_WORLDWIDE_VISIBILITY_PLAN.md`.
 
 
@@ -96,7 +96,7 @@ A fresh Windsor.ai connected-account check now confirms active Paintcoder destin
 
 The owner now requests at least one Reel per day and a target of 3–5 useful daily placements when source material supports them. This supersedes the earlier preference against a daily content cadence, but not the rule against generic bulk posting. Build each day's distribution from 1–3 distinct source assets and adapt the copy/format to the destination. One master Reel may be adapted to Instagram, Facebook and TikTok; supporting photos/Stories should add a distinct fact or angle.
 
-Use Windsor.ai's direct publishing actions, not Metricool. Instagram video and Facebook Reel actions publish immediately; TikTok also publishes immediately and requires a video URL from a domain/prefix accepted by Windsor's TikTok app. YouTube upload supports a public video URL up to 100 MB and can schedule publication. Pinterest's available organic action is image-Pin creation only; keep the account paused for Paintcoder until its legacy website link and unrelated Pins are reviewed and the owner approves the cleanup.
+Use Windsor.ai's direct publishing actions when they work. Instagram video and Facebook Reel actions publish immediately; TikTok direct publishing requires a video URL from a domain/prefix accepted by Windsor's TikTok app. YouTube direct upload supports a public video URL up to 100 MB. If Windsor is blocked or out of quota, Metricool may be used as a fallback for a specifically owner-authorized batch; verify provider status and avoid duplicate records. Pinterest's available organic action is image-Pin creation only; keep the account paused for Paintcoder until its legacy website link and unrelated Pins are reviewed and the owner approves the cleanup.
 
 The verified generation/export inventory, daily editorial rotation, keywords, hashtags and media archive plan are in [PAINTCODER_DAILY_CONTENT_ENGINE.md](PAINTCODER_DAILY_CONTENT_ENGINE.md). These are operating instructions, not blanket permission to publish. Continue to show the exact draft, media, destination, timing and settings and obtain the owner's approval before each post or approved batch.
 
