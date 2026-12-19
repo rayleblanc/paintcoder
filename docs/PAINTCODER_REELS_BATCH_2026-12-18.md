@@ -95,3 +95,12 @@ Email: brainer397@gmail.com
 1. Resolve TikTok's publishing path without bypassing domain verification; use TikTok's native app/Studio if necessary.
 2. Ask the owner whether YouTube uploads should be public or unlisted and whether these videos are made for children (expected audience declaration must come from the owner).
 3. Verify native post URLs and first-day performance when a permitted analytics path is available; do not infer reach or engagement from a successful publish response.
+
+
+## Follow-up authorization — public TikTok / YouTube
+
+The owner confirmed public visibility, comments enabled, and that the videos are not made for children. The videos contain no music or third-party audio.
+
+- **YouTube:** Reel 1 uploaded successfully as public: https://www.youtube.com/watch?v=8srijLc0h7E (video ID `8srijLc0h7E`). YouTube connector then rejected Reels 2 and 3 because the Free team has a daily limit of one upload; quota resets at midnight Pacific Time. No paid upgrade was made.
+- **TikTok:** still blocked. Windsor's TikTok publishing action requires a video URL hosted on a domain or URL prefix verified for Windsor's TikTok app. Both InVideo export URLs and vidIQ's Google Storage URLs were rejected. Do not retry the same URLs or bypass the verification. The TikTok account remains connected; publication requires a supported verified media-hosting route or native TikTok upload.
+- No other account settings were changed.
