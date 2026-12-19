@@ -104,3 +104,14 @@ The verified generation/export inventory, daily editorial rotation, keywords, ha
 ## First three-Reel batch — 2026-12-18
 
 The first owner-authorized three-Reel batch was produced as 24-second, 9:16 text-first motion graphics and published to Instagram `@paint_coder` (3/3) and Facebook Page `Things I Think` (3/3). TikTok was blocked by Windsor's domain-verification rule; YouTube awaits the owner's audience/privacy declarations; Pinterest remains paused. Full concepts, exact captions, post IDs, blockers and QA are recorded in [docs/PAINTCODER_REELS_BATCH_2026-12-18.md](PAINTCODER_REELS_BATCH_2026-12-18.md).
+
+
+## Owner-authorized three-Reel campaign — execution correction, 2026-12-18
+
+The owner explicitly authorized the exact three-Reel batch documented in PAINTCODER_REELS_CREATIVE_BATCH_2026-12-19.md, including publication across the connected accounts. This batch-level authorization superseded the older per-post approval hold for these named assets only. It does not authorize unrelated future campaigns, profile edits, historical-post edits, personal/organizational outreach or paid spend.
+
+The direct Windsor path remains the preferred publisher where its provider and media requirements are satisfied. For this authorized batch, Windsor's TikTok media-host restriction and YouTube daily upload quota prevented complete direct publishing; Metricool was used as a fallback for TikTok and YouTube. It successfully published TikTok Reel 01, TikTok Reel 02 and YouTube Short Reel 02. Reel 01 YouTube and both Reel 03 destinations remained pending at the latest refresh. Do not count pending as published or recreate duplicates. Exact post URLs, Metricool IDs and duplicate-draft IDs are recorded in the creative batch document.
+
+Verified batch total at the latest Metricool refresh: **10 platform publications confirmed, 3 pending** across X, Instagram, Facebook, TikTok and YouTube Shorts. Pinterest was not part of this video batch. A new still-image asset and a verified board/destination are required before Pinterest publishing; existing profile/legacy Pins must not be edited without separate approval.
+
+**Publisher rule going forward:** Windsor remains the primary route when it works. Metricool is an approved fallback only for a specifically owner-authorized campaign when the primary connector cannot publish the target network. Preserve exact disclosures and settings, prevent duplicate posts, and verify each provider's final status and public URL before reporting success.
