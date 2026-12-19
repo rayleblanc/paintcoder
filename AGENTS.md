@@ -344,3 +344,32 @@ For all marketing, content, social distribution, video, CRO, analytics, SEO/GEO,
 ## Short-form video production reference
 
 For stock-media sourcing, connected video/voice tools, music licensing, captions, Reels/Shorts formats, costs, and the production QA workflow, read `docs/PAINTCODER_VIDEO_PRODUCTION_AND_STOCK_MEDIA.md` together with `docs/PAINTCODER_DAILY_CONTENT_ENGINE.md`. The new reference does not override mission, truth, rights, cost, or approval rules in this file.
+
+
+## Ask-without-apology doctrine — owner direction (2026-12-18)
+
+The owner's reflection: people who feel entitled to ask often move faster than people who feel guilty for wanting something. Paintcoder adopts the useful lesson without adopting bad faith, exploitation or entitlement.
+
+**Operating principle:** We do not apologize for wanting a better life, asking for legitimate help, presenting our work, contacting people, or following up respectfully. We ask clearly, specifically and confidently. We accept a no without resentment. We never manipulate, deceive, shame or pressure anyone.
+
+### Required behaviour across all public communication
+- State the desire plainly: I want to live better; I am working toward it; I am asking directly.
+- Make the ask visible and actionable. Do not bury it under excessive context, disclaimers, apologies or self-deprecation.
+- Name concrete ways people can respond: practical help, a useful item, a direct purchase, an introduction, an opportunity, sharing the story, or a message.
+- Treat small help as meaningful without implying that a visitor owes anything.
+- Show agency alongside need: real work, learning, decisions, projects and constraints.
+- Follow up politely when appropriate; silence or refusal is not an invitation to pressure.
+- Use confident first-person language. Avoid phrases that ask permission to want a better life or pre-emptively defend the legitimacy of asking.
+- Do not turn the principle into aggression, fake urgency, guilt, exaggerated need, fabricated results, entitlement or promises.
+- Adapt to the channel: direct on Paintcoder and personal social posts; story-led on Medium; technically useful and non-promotional on DEV.
+- Every Paintcoder-owned article, post, video, bio or public response must include a natural route to the project: https://paintcoder.raybg.workers.dev/ and, where the format permits, https://t.me/Rainer90 or brainer397@gmail.com.
+
+### Editorial test before publishing
+1. Is the ask clear, or did we soften/hide it out of embarrassment?
+2. Is every claim true and grounded in the owner's actual experience?
+3. Does the reader have a concrete next step?
+4. Does the tone respect the reader's freedom to say no?
+5. Does the piece offer value beyond asking?
+6. Does it include the right project/contact route without becoming spam?
+
+This doctrine supplements the existing Ask strategy and hard factual boundaries. Truth and consent always outrank conversion.
