@@ -738,3 +738,11 @@ A third vidIQ X search targeted public offers of practical financial help, gifts
 - Gmail still shows only the eight earlier repeated failure notifications; no newer failed QA email appeared after #1055 passed. Those notifications are stale and resolved by the source synchronization repair.
 
 - Independent Cloudflare read after the QA run: Paintcoder Worker version **#445** is the latest deployment and receives **100% traffic** (deployment `3d704985-2cd6-4d49-b0ac-03cf99b77fd8`, 2026-12-19 01:19:12 UTC). This confirms a production Worker deployment exists after the page-sync repair. Cloudflare's version metadata does not expose the source commit SHA, so do not claim exact SHA attribution solely from this deployment record. The QA workflow itself remains a dry-run; the Cloudflare deployment is a separate record.
+
+
+### Earlier December 18 copy-test notifications — resolved
+
+- The older Paintcoder QA emails from 2026-12-18 were not all the same failure as the later generated-module drift. Representative logs show isolated stale bilingual copy assertions: one expected the exact Spanish phrase `no es un préstamo, una inversión ni la compra de un resultado prometido`; another expected the Spanish exploratory-budget disclaimer `no es un presupuesto verificado ni un resultado garantizado`. The 14:40–14:42 UTC branch runs also failed the latter single assertion. These were content/test synchronization issues during copy iteration; the current canonical EN/ES HTML and generated exports are synchronized, and the current deterministic suite passes 96/96.
+- The 2026-12-19 00:28–01:16 UTC eight main-branch notifications were the later generated-page export mismatch (94/96), fixed in `75ae22e4...`. Do not collapse these two historical clusters into one root cause.
+- Latest docs-only main commit `465531472d77277569c9f5d42c97d9955c6ddc0b` passed Paintcoder QA #1061 (`50425963641`): all 14 substantive steps succeeded and the deterministic suite reports 96 pass / 0 fail. QA #1060 (`50425959026`) was cancelled due to a superseding run; not a code failure.
+- Gmail search after the successful runs found no newer GitHub failure email. No recent Resend, Stripe or Cloudflare failure/undelivered email was returned by the targeted 7-day search.
