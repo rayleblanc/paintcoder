@@ -697,3 +697,8 @@ Historical Cloudflare builds from the earlier per-file commits were superseded o
 - [x] GitHub QA run `50223288389`: success across syntax, Companion tests, Wrangler validation, isolated D1 migrations, local Worker smoke tests, bilingual routes/sitemap and build.
 - [x] IndexNow run `50223288314`: success after verifying production pages.
 - [x] Cloudflare build `1246b5f4-c58f-4a62-ad51-377fac24ec2d`: success; Worker version `f4db31a4-8e23-47a9-b526-ba04a52e9c10`, deployment `b119a2c7-a8a2-472d-a7d9-3ef883c19c16`, 100% traffic.
+
+
+## Owner correction — superseded 10,000 USDT relocation target, 2026-12-18
+
+Earlier sections of this plan that describe a public 10,000 USDT relocation goal are historical and superseded. The current public Ways to Help page does not display that target. Do not reintroduce it. The live HTML instead describes immediate practical support and the exploratory US$5,000–10,000 range for investigating either a small buying/reselling business in Havana or a modest home; this is not a verified budget or guaranteed outcome. The old long-term-goal JS/JSON/CSS assets remain dormant legacy code and must not be updated or rendered; clean them up only after a complete reference check and regression QA.
