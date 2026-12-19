@@ -69,13 +69,16 @@ Para cada plataforma calcular:
 
 No declarar ganador con una sola publicación ni con métricas incompletas. La meta inmediata es identificar señales repetibles, no inflar números.
 
-## 7. Publicaciones de imagen — estado
+## 7. Leonardo.Ai — lote fotográfico creado después del corte de métricas
 
-- Leonardo.Ai conectado, pero el modelo FLUX Schnell rechaza la generación en el plan actual: exige upgrade.
-- El modelo Auto Image está disponible, pero el cálculo previo indicó **20 créditos por imagen** (80 créditos para cuatro). No se gastó ningún crédito porque el coste no estaba justificado sin confirmar el saldo y el presupuesto de créditos.
-- No se generaron ni publicaron imágenes en esta revisión.
-- Siguiente opción: confirmar saldo/coste y autorizar el gasto, o usar un generador alternativo disponible sin coste adicional.
-- Toda imagen generada debe tratarse como ilustración conceptual de IA, nunca como fotografía documental del fundador.
+- La cuenta conectada está en workspace **Personal**; no hay equipos asociados.
+- El catálogo muestra muchos modelos, pero la guía de acceso personal indica que la cuenta solo puede generar con modelos **Auto**. FLUX Schnell está listado, pero el intento de generación directa fue rechazado por requerir upgrade. Leonardo Agent tampoco está incluido en el plan.
+- Se generaron **4 imágenes reales con Auto Image** (1024×1536), cada una en una petición independiente. Las cuatro terminaron en estado COMPLETE.
+- Coste devuelto por Leonardo: **13 créditos por imagen, 52 créditos total**. El conector no expone el saldo remanente.
+- No hubo upgrade ni compra de plan.
+- Las imágenes son ilustraciones conceptuales de IA, no fotografías documentales del fundador.
+- Los cuatro activos y sus URLs, captions adaptados a Instagram/Facebook/Pinterest y reglas de declaración IA están registrados en [PAINTCODER_PHOTO_CONTENT_BATCH_2026-12-18.md](PAINTCODER_PHOTO_CONTENT_BATCH_2026-12-18.md).
+- Las imágenes y copys están preparados; **no se publicaron** en esta revisión. Pinterest requiere elegir un board existente antes de crear Pins.
 
 ## 8. Referencias operativas
 
