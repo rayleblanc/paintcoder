@@ -98,7 +98,7 @@ Current channel constraints:
 - TikTok is connected through vidIQ; publishing requires a specific reviewed draft/media/settings approval.
 - Pinterest **rainerblanco** contains legacy unrelated pins and links to tutieasy.com. Pause new Paintcoder Pins until profile/link cleanup is explicitly approved. Do not edit old Pins, bio or website link without permission.
 - YouTube is not a priority until a reliable video workflow and evidence of value exist.
-- Do not use Metricool.
+- Windsor is the preferred direct publisher where supported. Metricool is an approved fallback only for a specifically owner-authorized batch when Windsor is blocked or lacks quota; verify publication state and prevent duplicates.
 
 A recent five-post AI-image batch was published to Facebook (3) and Instagram (2) on 2026-12-16 with illustrative disclosures. Treat this as a completed test batch, not a standing instruction to repeat it. No TikTok Reel or Pinterest Pin was published in that batch.
 
