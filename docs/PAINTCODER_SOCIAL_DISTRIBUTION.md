@@ -99,3 +99,8 @@ The owner now requests at least one Reel per day and a target of 3–5 useful da
 Use Windsor.ai's direct publishing actions, not Metricool. Instagram video and Facebook Reel actions publish immediately; TikTok also publishes immediately and requires a video URL from a domain/prefix accepted by Windsor's TikTok app. YouTube upload supports a public video URL up to 100 MB and can schedule publication. Pinterest's available organic action is image-Pin creation only; keep the account paused for Paintcoder until its legacy website link and unrelated Pins are reviewed and the owner approves the cleanup.
 
 The verified generation/export inventory, daily editorial rotation, keywords, hashtags and media archive plan are in [PAINTCODER_DAILY_CONTENT_ENGINE.md](PAINTCODER_DAILY_CONTENT_ENGINE.md). These are operating instructions, not blanket permission to publish. Continue to show the exact draft, media, destination, timing and settings and obtain the owner's approval before each post or approved batch.
+
+
+## First three-Reel batch — 2026-12-18
+
+The first owner-authorized three-Reel batch was produced as 24-second, 9:16 text-first motion graphics and published to Instagram `@paint_coder` (3/3) and Facebook Page `Things I Think` (3/3). TikTok was blocked by Windsor's domain-verification rule; YouTube awaits the owner's audience/privacy declarations; Pinterest remains paused. Full concepts, exact captions, post IDs, blockers and QA are recorded in [docs/PAINTCODER_REELS_BATCH_2026-12-18.md](PAINTCODER_REELS_BATCH_2026-12-18.md).
