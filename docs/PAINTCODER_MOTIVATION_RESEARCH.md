@@ -126,7 +126,7 @@ Use one clear action at each level of intent:
 - Do not hide everyday essentials. Do not make the laptop the only legitimate contribution. The work tools and daily stability are complementary, not competing causes.
 - Keep the laptop as the first work-enabling priority because it is the largest missing tool for software work. Keep food, clothing, shoes and basic daily needs visible as valid immediate support.
 - Keep the integrated power-station + compatible solar system described as one coordinated setup.
-- Keep the 10,000 USDT long-term aspiration collapsed/secondary and the public verified total null until transaction-level reconciliation and owner designation are complete.
+- The former 10,000 USDT relocation target has been removed from the public page. Do not revive it; the old goal-tracking assets are dormant legacy code pending cleanup.
 - Keep real documentary photos as the primary human evidence. AI-generated images must remain labelled illustrative and should not substitute for the owner's face or real work.
 - Keep Bvelt factual and secondary; it is a launched project without paying customers, not the ask.
 - Keep English and Spanish page metadata aligned with the distinctive personal story. This release updates title/description/social preview text in both languages accordingly.
