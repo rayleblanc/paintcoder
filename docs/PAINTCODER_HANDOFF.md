@@ -37,8 +37,8 @@ The sixth story chapter on both / and /es/ now explains the CUP/international-co
 - QA run `49701498561` passed.
 - Cloudflare's live Worker API confirms deployment `865a4689-7b06-4709-8931-566c3717cd79`, Worker version `21082e76-5823-4ee4-8d50-6e71a3389c86` (#282), at 100% traffic, created 2026-12-16 02:26:57 UTC. It was created 46 seconds after the latest CSS commit and is the active production deployment.
 - The GitHub Actions deploy wrapper completed with its deploy step skipped because GitHub secrets were not configured. This was a limitation of that workflow only; it did not prevent the separate Wrangler/Cloudflare production deployment.
-- Live production confirms the latest CSS contrast and mobile safeguards, the proportional hero portrait rule, and the existing long-term-goal JS/JSON. The JSON still has `verifiedTotal: null`; no false zero or progress meter is shown.
-- Live English and Spanish help pages contain the long-term-goal copy and immediate/occasional-support explanation. The English/Spanish home, wall/updates and transparency routes were also fetched successfully; the bilingual access/Shopify story is present.
+- Live production checks from the earlier release confirmed responsive safeguards. The former 10,000 USDT relocation module has since been removed from the current Ways to Help HTML; dormant JS/JSON/CSS assets remain and are legacy code, not an active public goal.
+- Live English and Spanish help pages present immediate support and the exploratory US$5,000–10,000 business/home idea without a verified budget. The English/Spanish home, wall/updates and transparency routes were also fetched successfully; the bilingual access/Shopify story is present.
 - The CSS patch did not alter the existing photo focal-point declarations. Do not replace or regenerate approved real photographs or illustrations.
 - No further deployment is required for the current main commit. Physical Android acceptance remains for the owner; remote checks cannot claim that on-device step is complete.
 
@@ -59,25 +59,23 @@ The sixth story chapter on both / and /es/ now explains the CUP/international-co
 ## Next actions
 
 1. Owner performs final physical Android acceptance of the deployed mobile layout.
-2. Keep the long-term-goal total unpublished until the existing wallet history is reconciled and explicitly designated transfers are verified.
+2. Do not revive the former 10,000 USDT relocation target. Remove its dormant JS/JSON/CSS assets only after a complete reference check and regression QA.
 3. For future releases, verify Cloudflare's active Worker version and fetch the affected live assets; do not treat a skipped GitHub Actions deploy step as proof that Cloudflare was not updated.
 
-## Newly authorized direction — immediate support plus a discreet long-term goal
+## Owner clarification — immediate support and current public framing
 
-The owner clarified that small contributions must remain meaningful in their own right: a modest USDT contribution may help with food or another immediate need today. Recurring support may also give him breathing room to keep developing software or pursuing another workable path, without assuming Bvelt will succeed. Do not make help conditional on buying equipment, reaching a large target or funding a future plan. Keep the existing homepage and wallet options as the main entry points.
+Small contributions remain meaningful for food or another everyday expense. Recurring support may provide breathing room to continue developing software or explore another workable path, without assuming Bvelt will succeed. Help is not conditional on equipment, a large target or a future plan.
 
-The earlier 10,000 USDT relocation goal has been superseded and removed from the current public Ways to Help page. Do not revive it as a target or CTA. The current public framing keeps immediate needs visible and treats the US$5,000–10,000 business/home idea as exploratory, uncosted and not a verified budget.
-
-The existing USDT wallet is shared by general support and long-term-designated contributions. A transfer counts toward the long-term goal only after the contributor privately supplies its transaction hash and explicitly designates it for that goal. Unspecified transfers remain general support. Use USDT on BNB Smart Chain (BEP-20) only for the goal. Do not publish a zero, percentage or progress bar until the wallet history is reconciled and a verified baseline exists. Publish only confirmed, explicitly designated aggregate contributions; protect supporter privacy. Never imply separate custody while the same address is used.
+The former 10,000 USDT relocation goal and its public progress module have been removed from the current Ways to Help page. Do not revive the target, wallet attribution workflow or progress display. The current page presents everyday needs and an exploratory US$5,000–10,000 range for investigating a small buying/reselling business or a modest home; neither is a verified budget or promised outcome.
 
 ## Current implementation batch
 
 The bilingual Ways to Help pages explain that small contributions can help with food or another immediate need and present the exploratory US$5,000–10,000 business/home idea without claiming a verified budget. The older 10,000 USDT relocation section is not part of the current public page. Dormant legacy JS/JSON/CSS assets remain in the repository and should be removed only after a reference check and regression QA.
 
-Remaining before release: reconcile the wallet history with the owner before showing any progress figure; run repository QA and review the full diff; deploy the complete Static Assets bundle through an authorized Cloudflare path; verify the live EN/ES pages and active Worker version; physical Android acceptance remains with the owner. A green GitHub workflow wrapper alone is not deployment proof.
+The earlier wallet-reconciliation and progress-display task is no longer active because the relocation target was removed. Do not reconcile or publish a progress figure for that retired target. Current owner-side acceptance remains physical Android review; future code cleanup must first prove the legacy assets are unused.
 
 
-The long-term goal's public progress is now driven by `data/long-term-goal.json` and rendered by `js/long-term-goal.js` on both help pages. Its initial `verifiedTotal` is null, so no false zero or percentage is shown. After the existing wallet history is reconciled, future updates require a confirmed BNB Smart Chain transaction plus the contributor's explicit private designation; update the aggregate and verification date only after checking the transfer.
+The former `data/long-term-goal.json` and `js/long-term-goal.js` progress implementation is dormant legacy code. Do not update its target or display it. Remove it only after checking all HTML, JS, tests and deployment references and running regression QA.
 
 
 ## Release status — 2026-12-16 (verified)
@@ -85,7 +83,7 @@ The long-term goal's public progress is now driven by `data/long-term-goal.json`
 - Current main commit: `8d4af2381f66ad477e28a5af957907bf0613ed28`.
 - Latest QA run: `49701498561` — passed.
 - Active Cloudflare production deployment: `865a4689-7b06-4709-8931-566c3717cd79`; Worker version `21082e76-5823-4ee4-8d50-6e71a3389c86` (#282), 100% traffic, created 2026-12-16 02:26:57 UTC.
-- The active deployment followed the latest CSS commit by 46 seconds. Live fetches confirm the mobile contrast/responsive patch, long-term-goal renderer and JSON, bilingual help pages, home/story, wall/updates and transparency routes.
+- The active deployment followed the latest CSS commit by 46 seconds. Live fetches confirm the mobile contrast/responsive patch, bilingual help pages, home/story, wall/updates and transparency routes. Any older long-term-goal renderer/JSON reference is historical and no longer describes the public page.
 - GitHub Actions' deploy step was skipped because its repository secrets were not configured. This does not describe the actual Cloudflare state: the separate Wrangler deployment is live and verified.
 - The earlier bilingual long-term-goal and recurring-support changes are also live. The shared USDT address attribution rules remain in place; `verifiedTotal` and `updatedAt` are null, so no unverified progress is shown.
 - No new deploy is needed for this release. Do not upload a partial manifest or alter the asset bundle unnecessarily.
@@ -146,7 +144,7 @@ Do not redesign the site or publish another generic batch just to create activit
 5. Run a small number of distinct, truthful, zero-cost distribution experiments; respect community rules and avoid mass outreach or unsolicited DMs.
 6. Evaluate actual conversations, useful offers, introductions, opportunities and confirmed help—not impressions alone.
 
-No fixed audience taxonomy, demographic targeting or further synthetic persona exercise is required. The assumptions remain testable. The 10,000 USDT goal remains secondary and unpublished as progress until wallet reconciliation is complete. This work supplements W0–W7 and does not reopen completed implementation phases.
+No fixed audience taxonomy, demographic targeting or further synthetic persona exercise is required. The assumptions remain testable. The former 10,000 USDT relocation target has been removed from the public page and must not be revived. This work supplements W0–W7 and does not reopen completed implementation phases.
 
 
 ## Owner decision — primary markets and future brand collaborations
@@ -377,7 +375,7 @@ The hero/profile photograph `assets/photos/03-paint-shirt.jpg` remains unchanged
 - Five AI-generated illustrative photo posts were published on 2026-12-16: three to Facebook Page `Things I Think` and two to Instagram `paint_coder`. Captions included disclosure that images were illustrative.
 - No TikTok Reel or Pinterest Pin was published as part of that batch.
 - Do not repeat a bulk batch automatically. Resolve the Facebook Page identity mismatch and review Instagram positioning before scaling. Pinterest cleanup (including the legacy tutieasy.com link and unrelated pins) requires explicit owner approval. Do not edit profiles, old posts or old Pins without that approval.
-- Do not use Metricool. Do not spend more Leonardo credits until the available balance is verified or the owner explicitly approves another generation batch.
+- Windsor is the preferred direct publishing route. Metricool is an approved fallback only for a specifically owner-authorized campaign when Windsor cannot publish the target network. Check Leonardo's live credit balance before any new generation and avoid low-value repetitive assets.
 
 ### Canonical objective and strategy
 
@@ -463,7 +461,7 @@ The canonical new discovery/distribution plan is now [docs/PAINTCODER_WORLDWIDE_
 7. Establish a low-burden measurement snapshot based on queries, referrals, qualified conversations and verified offers.
 
 ### Connector baseline
-The new plan lists installed/connected ChatGPT tools (GitHub, Cloudflare, Windsor.ai, Canva, Leonardo.Ai, vidIQ, Firecrawl, TinyFish, Gmail and Resend) and notes Metricool is installed but must not be used for publishing because the owner has rejected that workflow. Pinterest, Reddit, Medium and Quora do not have a dedicated publishing connector confirmed in the latest plugin search. Windsor.ai can support selected Meta, Instagram, LinkedIn, Threads, YouTube and TikTok workflows when their exact accounts are authorized. An installed connector does not prove that the provider account or target Page is connected.
+The new plan lists installed/connected ChatGPT tools (GitHub, Cloudflare, Windsor.ai, Canva, Leonardo.Ai, vidIQ, Firecrawl, TinyFish, Gmail and Resend) and records Metricool as an approved fallback for specifically owner-authorized batches when direct Windsor publishing is blocked. Pinterest, Reddit, Medium and Quora do not have a dedicated publishing connector confirmed in the latest plugin search. Windsor.ai can support selected Meta, Instagram, LinkedIn, Threads, YouTube and TikTok workflows when their exact accounts are authorized. An installed connector does not prove that the provider account or target Page is connected.
 
 ### Safe continuation
 Do not edit production website content, profile identities, historical social posts, Pins or publish new content until the owner has approved the exact changes and destinations. Preserve the current live site and existing assets. Keep work in small batches that can be reviewed from Android and do not require large downloads.
@@ -698,3 +696,17 @@ Windsor remains the primary direct publisher where supported. Metricool is a pro
 - Jonathan Dahan (@strubulus) publicly invited ambitious founders to show live products for a possible US$300,000 investment; a later public post states a Dec 24 close. This is investment, not a donation, and terms/eligibility are not established by the post. Potentially relevant only to Bvelt if a truthful live demo and product metrics are ready: https://x.com/strubulus/status/2133650715734167715
 - 886 Launchpad advertises US$100,000 for 8% through a SAFE, with a 10-week in-person Taipei programme. It welcomes international and solo founders but expects attendance in Taipei; first-round acceptances end Dec 19. Low priority unless in-person participation and equity terms are genuinely feasible: https://www.886studios.com/launchpad
 - Existing story-first outreach shortlist remains Brandon Stanton / Humans of New York and Simon Squibb / HelpBnk. These are editorial/story contacts, not confirmed donors. No outreach was sent as part of this publishing batch.
+
+
+## X discovery and first-post baseline — 2026-12-19 UTC
+
+vidIQ X account read: @Ray_Bvelt, 184 followers, 215 following, 327 posts. The new Paintcoder Reel post 2134090722282193252 had 11 impressions and 0 likes/replies/reposts at the first early check (2026-12-19 01:13 UTC). This is too early to judge; recheck after 24–48 hours.
+
+Two vidIQ X searches (English posts only, last 90 days, over 10,000 views and over 1% engagement) surfaced opportunities to qualify, not confirmed donors:
+- 16VC Founder Grants 2027: up to US$10,000, non-dilutive, global programme language. Verify Cuba/payment eligibility; use only for Bvelt product milestones, not Paintcoder personal support. https://16vc.notion.site/16VC-Founder-Grants-2027-42c2d0512c558059b9fdc73642605f02
+- Jonathan Dahan / @strubulus: possible US$300,000 investment for founders showing live products; a public post mentions a Dec 24 close. Investment, not donation; terms and eligibility unverified. https://x.com/strubulus/status/2133650715734167715
+- Chris Saum / @christophersaum: public post seeking 1–2 pre-seed companies before year-end. Unqualified investor lead; verify status and terms before contact. https://x.com/christophersaum/status/2122035384657854609
+- 886 Launchpad: US$100,000 for 8% via SAFE, 10-week in-person Taipei programme; international and solo founders welcome but attendance expected. Low priority unless travel and equity terms are feasible. https://www.886studios.com/launchpad
+- US$500 grant posts by @anupamrjp and @BenSyne appeared in search, but current availability, identity, terms and eligibility are unverified. Do not act before qualification.
+
+The vidIQ search excludes lower-view posts, posts under 1% engagement, non-English posts and the newest few hours. It is not a complete donor search. No outreach or applications were sent. vidIQ balance after the searches and analytics reads: 50 credits.
