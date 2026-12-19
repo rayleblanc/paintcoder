@@ -790,3 +790,40 @@ A third vidIQ X search targeted public offers of practical financial help, gifts
 - Owner clarified that the exact board name was not important and authorized using any suitable destination. Created public board **Paintcoder — Work, Creativity & New Opportunities**, board ID `677721512615895852`.
 - Published the first Pin successfully: **Paint Houses. Build Software. Create a Better Life.** Pin ID `677721443979321728`, URL https://www.pinterest.com/pin/677721443979321728/ . It uses the existing public Paintcoder Open Graph cover image `https://paintcoder.raybg.workers.dev/assets/photos/og.jpg`, links to https://paintcoder.raybg.workers.dev/, and includes the truthful painter + Android software developer story with contact/share invitation.
 - No Leonardo credits or paid resources were used. Do not republish this Pin. Next: check public visibility and Pinterest analytics after indexing/reporting delay; consider a distinct vertical creative only when a no-cost image asset is available.
+
+
+## Fresh operational verification — 2026-12-19 02:35 UTC
+
+### Website, Worker and QA
+- Current main commit at this check: `5759decbdc1969b92db6ef4f446fdaf21526a0cc`.
+- Paintcoder QA #1071, run `50431358178`: SUCCESS. Paintcoder IndexNow #262, run `50431358190`: SUCCESS.
+- Cloudflare's latest listed Paintcoder deployment is `d8e8c031-e4aa-498c-8733-18bcff02492b`, created 2026-12-19 02:25:34 UTC, Worker version `2be1e262-96cc-4708-85bd-e3a6dffc88e0`, receiving 100% traffic.
+- The earlier eight QA failure notifications (00:28–01:16 UTC) were the generated-page synchronization regression, not eight independent defects. Current main's four generated page exports exactly match the four canonical HTML files; latest QA is green. Do not reopen this issue unless a later run fails again.
+
+### Conversion measurement
+- Production D1 `paintcoder-content` / `pc_conversion_events` now contains exactly two real events:
+  - `help_cta`: 1, 2026-12-18T18:58:39.561Z.
+  - `contact_click`: 1, 2026-12-18T20:04:54.756Z.
+  - `contact_form_success`: 0.
+- The form's `js/contact.js` calls `paintcoderTrack('contact_form_success')` only after Forminit returns a valid `hashId`. Do not inject test events or create a fake inquiry. Phase 1 remains open until a legitimate successful submission is observed.
+
+### Three-Reel campaign and distribution
+- The owner-authorized three-Reel batch remains closed at 13/13 confirmed platform placements: X 1, Instagram 3, Facebook 3, TikTok 3 and YouTube Shorts 3. Do not republish or create duplicates.
+- Fresh exact Instagram insights at 2026-12-19 02:31 UTC show all three Reels are 17 seconds. At this very early snapshot they had 0, 2 and 0 views respectively, with no likes/comments/shares/saves. The Reel with 2 views had 686 ms average watch time and 100% skip rate. This is too early for a performance conclusion; recheck after a comparable 24–48 hour window.
+- Fresh TikTok exact-ID insights at 02:32 UTC show the three 17-second videos at 0 views, likes, comments and shares. This is also an early snapshot, not a final result.
+- Metricool's Instagram Reels and Pinterest Pin queries returned no rows for the selected window; Facebook returned older Reel rows and not a complete set of the three campaign placements. Treat missing rows as connector/reporting lag, not proof that posts were not published. YouTube's daily evolution data is not sufficient to attribute results to each new Short.
+- Metricool currently exposes six `draft=true` records in the checked window: older drafts `474509578` and `474509724`, plus duplicate single-network drafts `475351061`, `475351089`, `475351112`, `475351133`. They are not published placements and must remain inactive; do not publish or delete them. The current connector has no supported delete-draft action.
+- One separate Pinterest Pin was published on the public board **Paintcoder — Work, Creativity & New Opportunities**: https://www.pinterest.com/pin/677721443979321728/ . It uses the existing approved OG photograph and links to the Paintcoder homepage. Do not republish it; check public visibility and analytics after Pinterest's reporting delay.
+
+### Other content assets and pending work
+- HeyGen video **Paintcoder — Between the Windows of Power** is completed (video ID `648ef94904c0430d836ab49c85df26bc`, duration 22.64 seconds). It remains an unreviewed/unpublished asset; review the finished cut and its factual/visual treatment before deciding whether it adds something distinct. Do not regenerate it just to inspect status.
+- Medium draft **I Paint Houses and Build Software From an Android Phone in Cuba** and DEV draft **Software Development When Your Main Computer Is an Android Phone** remain unpublished. The actual account-side drafts were not available for review through the current authenticated tools. They need manual review in their respective accounts; DEV must remain genuinely technical and non-promotional, with no fundraising CTA.
+- Instagram's three Reels are live, but the separate four-image Instagram feed adaptation remains a previously recorded format issue; do not upload incompatible 2:3 images as 4:5 feed posts without adapting them.
+- Keep profile naming/cosmetic edits deferred. Do not assume vidIQ has every connected account: current vidIQ publishing list includes TikTok, X, Instagram and YouTube only; Metricool/Windsor remain the source of truth for Facebook and Pinterest publishing where connected.
+
+### Next bounded actions
+1. Recheck Instagram, Facebook, TikTok, YouTube and Pinterest post-level metrics after 24–48 hours; preserve per-platform denominators and do not compare unlike metrics.
+2. Review the completed HeyGen video without generating a replacement; decide whether it is distinct enough to use after the current 13-placement batch.
+3. Review Medium and DEV drafts in their own accounts; do not publish until the final copy and platform rules are checked.
+4. Continue Phase 1 only through real visitor actions; wait for a genuine successful Forminit submission to verify `contact_form_success`.
+5. Keep the six Metricool drafts inactive and do not create another Reel batch until the current campaign has had a fair measurement window.
