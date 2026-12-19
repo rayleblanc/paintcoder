@@ -152,18 +152,19 @@ The Story, The Journey and Make It Happen remain useful navigation areas, but th
 
 ## 11. Current implementation and release state
 
-The previously completed W0–W7 website work remains closed. The latest responsive/contrast patch is also deployed. Preserve the bilingual structure, real-photo assets and focal points, approved Leonardo website illustrations, integrated solar-power presentation, motorina wording, needs hierarchy, transparency states and existing routes.
+The W0–W7 website implementation remains closed. The current public experience is bilingual and help-first; do not reopen a broad redesign without evidence of a specific defect.
 
-The latest main commit is `8d4af2381f66ad477e28a5af957907bf0613ed28` (“Fix mobile contrast and responsive layout safeguards”). QA run `49701498561` passed. Cloudflare's live Worker API confirms deployment `865a4689-7b06-4709-8931-566c3717cd79`, version `21082e76-5823-4ee4-8d50-6e71a3389c86` (#282), at 100% traffic, created 2026-12-16 02:26:57 UTC — 46 seconds after the CSS commit. The deployment source is Wrangler. The GitHub Actions deploy wrapper's deploy step was skipped because GitHub repository secrets were not configured; that did not block the separate Cloudflare deployment.
+Latest verified code/release state (2026-12-18):
+- Latest recorded source commit: `a45a53e4a8950a8f56425c746ee02773442ebe21`.
+- Latest verified QA run: `50213016951` — success. It covers Worker/browser syntax, deterministic tests, Wrangler validation, full local D1 migration history, local Worker startup, Companion HTTP smoke test, bilingual editorial/sitemap checks and Wrangler dry-run.
+- Latest production deployment after the conversion-schema closeout: `3d47a731-7eb4-47cd-bf6e-28096e99cb25`, Worker version `dfd4fd81-b3d4-4ed5-879f-e6557df36080`, serving 100% of production traffic. Production D1 migration 0006 was applied and its table/indexes verified separately.
+- The contact/conversion changes are deployed. First-party event tracking covers help CTA, contact, payment-options, wallet-copy and share events. The production D1 conversion table still has zero real events; no synthetic event was inserted. A valid contact-form submission currently records `contact_click`; do not claim verified delivery or `contact_form_success` until a real callback proves it.
+- Google Search Console has a 12-URL bilingual sitemap with zero errors/warnings, but it remains pending processing. The English homepage is indexed; the Spanish homepage and both help pages were still unknown/not crawled at the latest inspection. Search Analytics showed only 2 impressions and 0 clicks for the four-day visible range; this is not a visitor count.
+- The live English and Spanish Ways to Help pages show immediate practical support and the exploratory US$5,000–10,000 business/home idea, not the retired 10,000 USDT relocation target. Dormant legacy goal JS/JSON/CSS must not be revived; clean it up only after a complete reference check and regression QA.
+- The source commit and production deployment above are code/release evidence. Later documentation-only commits do not require a Worker deployment; the build configuration excludes docs and Markdown files.
+- Physical Android visual/tap acceptance remains owner-side. Remote checks cannot claim that step is complete.
 
-Live production checks confirm:
-- `design-2026.css` contains the mobile contrast override, proportional hero-portrait sizing and shared narrow-screen overflow/wrapping safeguards from the latest commit.
-- Existing image `object-position`/focal-point rules were not changed by that patch.
-- Legacy `js/long-term-goal.js`, `design-2026.css` selectors and `data/long-term-goal.json` remain in the repository, but the current Ways to Help HTML no longer renders the old relocation-goal module. Treat these assets as dormant legacy code pending a reference check and safe cleanup; do not revive them.
-- The current Ways to Help page presents immediate practical support and the exploratory US$5,000–10,000 idea for investigating either a small buying/reselling business or a modest home. It is not a verified budget or a promised outcome.
-- The live English/Spanish home, updates/wall and transparency routes were fetched successfully; the bilingual Shopify/access story and the previously approved content are present.
-
-Do not claim the GitHub Actions deploy step published production. The verified production release is the Cloudflare deployment above. No additional deployment is required for the current main commit. The owner must still perform physical Android acceptance; remote checks cannot claim that on-device step is complete.
+Do not claim a GitHub Actions deploy wrapper published production. Verify the active Cloudflare deployment and live assets for future code releases. The existing main-to-Cloudflare Workers Builds path is the production route; do not request or add redundant repository deployment secrets.
 
 ## 12. Execution and consent rules
 
