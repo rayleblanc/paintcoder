@@ -100,7 +100,7 @@ English is the primary international version. Spanish remains a complete natural
 
 ## 6. Platform plan and current account readiness
 
-Publishing is through the connected Windsor.ai actions, not Metricool. The connected-account check on 2026-12-18 returned these active Paintcoder destinations:
+Windsor.ai is the preferred direct publishing route when its provider and media-host requirements are satisfied. Metricool is an approved fallback for a specifically owner-authorized batch when Windsor cannot publish a target network; the 2026-12-18 campaign verified this route for TikTok and YouTube. The connected-account check on 2026-12-18 returned these active Paintcoder destinations:
 
 | Platform | Connected destination | Format/action | Decision |
 |---|---|---|---|
@@ -117,7 +117,7 @@ Publishing constraints:
 - TikTok video posts publish immediately, and TikTok refuses media URLs outside domains/prefixes verified for Windsor's TikTok app.
 - YouTube can upload from a public URL, up to 100 MB; it supports a scheduled publish time on a private upload.
 - Pinterest's available organic action creates image Pins and needs a public board ID. It is not a substitute for Reels.
-- Do not use Metricool for publishing. Do not retry CapCut login or use CapCut.
+- Use Metricool only as the documented fallback for an owner-authorized campaign when the primary direct connector is blocked or lacks quota. Prevent duplicate records and verify provider status after scheduled times. Do not retry CapCut login or use CapCut.
 
 ## 7. Connected creative tools — verified access and practical role
 
@@ -131,7 +131,7 @@ Publishing constraints:
 | **Pika** | Connected personal workspace; 0 credits. | Not available for generation until credits change. |
 | **Runway** | Authenticated; 125 workspace credits; image models available, but no video-generation model is available in this workspace. Video generation is plan-gated. | Image generation/editing only; do not plan free video production around it. |
 | **Canva** | Connector responds, but no Brand Kits were returned. AI video generation can consume a significant portion or all of the monthly AI limit and requires a separate warning/approval. | Optional layout/template editing. Do not use as the daily video generator unless the user explicitly approves the AI-limit warning. |
-| **Metricool** | A brand record exists, but the owner/project strategy explicitly excludes it for publishing. | Do not use for publishing or scheduling. |
+| **Metricool** | Connected brand CARPE DIEM 24; accepted exported MP4s into planner storage and published TikTok/YouTube placements in the owner-authorized 2026-12-18 batch. | Fallback scheduler/publisher when direct Windsor publishing is blocked; use only within an explicitly authorized campaign and verify final provider statuses. |
 
 ### Sustainable production order
 
@@ -225,3 +225,10 @@ A high-view post with no meaningful action is an awareness result, not a support
 ## 13. Video production and stock-media system
 
 The detailed connector audit, stock-provider links and licensing, voice/music/caption workflow, broad-interest Reel formats, cost controls, and implementation sequence are maintained in [PAINTCODER_VIDEO_PRODUCTION_AND_STOCK_MEDIA.md](PAINTCODER_VIDEO_PRODUCTION_AND_STOCK_MEDIA.md). Read it before planning or editing short-form video. It does not override `AGENTS.md` or the owner-approval rules above.
+
+
+## Verified execution exception — 2026-12-18
+
+The owner authorized a defined batch of three Reels for cross-platform publication. The batch used InVideo timeline exports and was published through vidIQ, Windsor.ai and Metricool according to each connector's actual capabilities. Latest verified status: 10 platform placements published (X 1, Instagram 3, Facebook 3, TikTok 2, YouTube Shorts 1); 3 remain pending (YouTube Reel 01, TikTok Reel 03, YouTube Reel 03). Pinterest was not included. See PAINTCODER_REELS_CREATIVE_BATCH_2026-12-19.md for the exact public URLs, IDs, pending records and duplicate prevention.
+
+This execution supersedes the older blanket prohibition on Metricool for this approved batch and proves it as a fallback—not as a mandatory default. It does not grant approval for future content batches or unrelated account actions.
