@@ -711,3 +711,8 @@ Two vidIQ X searches (English posts only, last 90 days, over 10,000 views and ov
 - US$500 grant posts by @anupamrjp and @BenSyne appeared in search, but current availability, identity, terms and eligibility are unverified. Do not act before qualification.
 
 The vidIQ search excludes lower-view posts, posts under 1% engagement, non-English posts and the newest few hours. It is not a complete donor search. No outreach or applications were sent. vidIQ balance after the searches and analytics reads: 50 credits.
+
+
+### Direct-support X search filter — 2026-12-19 UTC
+
+A third vidIQ X search targeted public offers of practical financial help, gifts and sponsorship for individuals. The result set was noisy: old giveaways, crypto/betting promotion, vague financial-assistance claims and posts without enough evidence to establish a real open opportunity. These were not added as qualified leads and should not be approached until independently verified. Keep the research priority on identifiable people with a public history of helping individuals, explicit current offers, clear terms and a safe, lawful way to participate. No replies or DMs were sent.
