@@ -159,8 +159,8 @@ The latest main commit is `8d4af2381f66ad477e28a5af957907bf0613ed28` (“Fix mob
 Live production checks confirm:
 - `design-2026.css` contains the mobile contrast override, proportional hero-portrait sizing and shared narrow-screen overflow/wrapping safeguards from the latest commit.
 - Existing image `object-position`/focal-point rules were not changed by that patch.
-- `js/long-term-goal.js` and `data/long-term-goal.json` are served; the data remains `verifiedTotal: null` and `updatedAt: null`, so no unverified balance or progress is displayed.
-- The English and Spanish Ways to Help pages contain the secondary 10,000 USDT section and the explanation that small and occasional support can help with immediate needs and continued work.
+- Legacy `js/long-term-goal.js`, `design-2026.css` selectors and `data/long-term-goal.json` remain in the repository, but the current Ways to Help HTML no longer renders the old relocation-goal module. Treat these assets as dormant legacy code pending a reference check and safe cleanup; do not revive them.
+- The current Ways to Help page presents immediate practical support and the exploratory US$5,000–10,000 idea for investigating either a small buying/reselling business or a modest home. It is not a verified budget or a promised outcome.
 - The live English/Spanish home, updates/wall and transparency routes were fetched successfully; the bilingual Shopify/access story and the previously approved content are present.
 
 Do not claim the GitHub Actions deploy step published production. The verified production release is the Cloudflare deployment above. No additional deployment is required for the current main commit. The owner must still perform physical Android acceptance; remote checks cannot claim that on-device step is complete.
@@ -174,55 +174,11 @@ Do not claim the GitHub Actions deploy step published production. The verified p
 - For owner-approved Paintcoder changes, work directly on main as explicitly requested; do not ask for tokens/secrets or introduce a PR/branch workflow. Run relevant QA and verify Cloudflare's actual active deployment and live content. A green GitHub wrapper is not deployment proof. Keep documentation aligned with reality.
 - When the owner corrects a fact or direction, treat the correction as authoritative immediately and remove contradictory instructions from all canonical docs.
 
-## 13. Immediate support and the discreet long-term USDT goal
+## 13. Superseded relocation-goal implementation — legacy note
 
-The owner clarified that small, immediate help must never be subordinated to a large future goal. A modest contribution may help with food, clothing, footwear or another current need; it is valuable even when it does not buy equipment or change the owner's long-term circumstances. Recurring small support may also give him some breathing room to keep developing software or pursue another workable path, without assuming Bvelt will succeed. Do not imply that a small contribution is insignificant or that visitors must wait for a large target to be useful.
+The earlier 10,000 USDT relocation-goal section and its public progress module are superseded by the later owner-approved public framing in this file and the current Experience Plan. Do not present 10,000 USDT as a current public target, request, relocation budget or CTA. The live Ways to Help HTML now uses the exploratory US$5,000–10,000 range only to investigate either a small buying/reselling business in Havana or a modest home; neither is a verified budget or guaranteed outcome. Immediate needs and flexible personal support remain valid without any larger target.
 
-A secondary, intentionally discreet section may present an aspirational **10,000 USDT** long-term goal to explore leaving Cuba and establishing himself somewhere with reliable electricity, internet and normal access to international payment services. This is not the site's central message, not a verified relocation budget, and not a promise of eligibility, visa, employment or successful relocation. Legal routes, destination, documents, travel, initial housing and living costs must be researched before any concrete plan is claimed. Keep the section collapsed/secondary on the Ways to Help page; do not put the number in the homepage hero or make it the primary CTA.
-
-The existing public USDT address is shared by general personal support and any explicitly designated long-term contributions. Do not infer a transfer's purpose from the address alone. A supporter who wants an incoming USDT transfer counted toward the long-term goal must privately provide the transaction hash and explicitly designate it for that goal. Otherwise it remains general support and is not counted toward the goal. Long-term goal contributions use USDT on BNB Smart Chain (BEP-20) only. Keep BTC and other routes available for general support as currently documented.
-
-Do not publish a zero balance or a progress percentage until the incoming wallet history has been reconciled and a verified baseline established. Publish only the aggregate of confirmed, explicitly designated contributions; update it after verification; protect supporter identity; never count pledges, unconfirmed transfers or ambiguous incoming funds. If the total cannot be reconciled, show that progress is not yet verified rather than inventing a number. General support and long-term-goal funds must be described separately. Do not claim the two are legally or technically segregated when they use the same wallet address.
-
-The page must preserve both truths at once: a small contribution can make a difference today, and people who prefer to participate in a larger shared goal can help build a longer-term possibility. No guilt, pressure, fake urgency, donor leaderboard, reward, investment return or guaranteed outcome.
-
-
-### Verified progress implementation
-
-The expandable long-term-goal section reads its public aggregate from `/data/long-term-goal.json` through `/js/long-term-goal.js`. The initial `verifiedTotal: null` intentionally displays “not yet published”; it is not zero. After reconciling wallet history and receiving explicit transaction-hash designations, update only `verifiedTotal` and `updatedAt` with the verified aggregate/date. Keep the target at 10000 unless the owner approves a change. Never add unconfirmed or ambiguous transfers. The script renders a progress bar only when the total is a verified number.
-
-
-## Latest owner-approved direction — clear invitation and human motivation
-
-The owner has clarified that Paintcoder must be persuasive as well as honest. Do not confuse ethical communication with timid communication. The page should make a clear, confident invitation to participate, without apology, guilt, pity theatre, false urgency or promises.
-
-- The core hook should identify both real roles immediately: Rainer paints houses in Cuba and also develops software using his Android phone. Do not imply he works at night unless confirmed.
-- The main call to action must clearly communicate how to help. Do not bury the ask beneath navigation cards, a long biography or repeated disclaimers.
-- Remove defensive/apologetic phrasing such as “no one is expected to fix my life” when it weakens the invitation. Do not repeatedly explain what the page is not. State what Rainer does, what he is trying to improve, what would help and how someone can participate.
-- **Practical ask structure:** (1) identify Rainer and the real combination of house painting in Cuba + software development from Android; (2) state the life/work improvement he is trying to make in plain terms; (3) name concrete useful forms of participation, including modest immediate help, appropriate goods or purchases, work-enabling tools, advice, introductions, opportunities and sharing; (4) explain how to contact or help using verified routes; (5) leave the decision entirely voluntary. Lead with what matters, not a long disclaimer. Never imply that a small contribution is too small, that a visitor owes help, or that support guarantees a result.
-- Human motivations are legitimate and varied: empathy, curiosity, satisfaction, identity, purpose, recognition, belonging, interest or simply wanting to make a tangible difference. Do not judge motives or write as if only altruism counts. Never exploit vulnerabilities or manufacture emotional pressure.
-- Shorten the homepage by removing duplicated navigation and prioritizing the ask. Do not delete the full story, owner-confirmed facts, real photographs, approved Leonardo product/concept illustrations, or useful details. Keep deeper history accessible in its existing chapters or a clearly linked story route.
-- Keep all approved Leonardo illustrations. Label them visibly as illustrative/product-reference images; never present them as photos of owned equipment or completed purchases.
-- Keep the temporary year-end note in its existing lower-page position while relevant. It must remain a temporary module and must not become the permanent hero or define the site's overall purpose. Remove or update it after its stated expiry.
-- Evaluate the real rendered experience at narrow mobile, tablet and desktop widths. Check text contrast, image crop/focal points, CTA visibility, overlap, overflow, spacing and bilingual parity. Remote checks do not replace the owner's physical Android acceptance.
-
-
-## Release record — help-first homepage implementation
-
-The owner-approved first implementation batch is committed to `main`.
-
-- Main implementation commit: `031cb3031be7427fc84db2855348aab6192f94ca` (final bilingual hero-test alignment; preceding homepage and CSS commits: `12adce2709b882ae71c647eae0a1c167c1b5fddd`, `ac3af2f0542d85d1a2ceaed19946e96bc2786caa`, `66bbf4d7ef6b8f4eefd9a5a839216d619d31f26c`).
-- Updated English and Spanish hooks to state that Rainer paints houses in Cuba and also develops software from his Android phone. The primary CTA leads directly to ways to help; the secondary link leads to the story.
-- Moved the existing seven-need section directly below the hero and removed only the redundant three-card orientation strip. The story chapters, real-photo gallery, Bvelt context, temporary holiday note and all need details remain.
-- Added visible bilingual labels to all 12 Leonardo illustration occurrences per homepage. Original image URLs, alt text and image focal-point rules remain unchanged.
-- Preserved all seven existing personal-photo references per homepage, including existing gallery/story repetitions. No personal photo or approved Leonardo asset was deleted, regenerated or replaced.
-- Updated `tests/site-experience.test.mjs` to validate help-first order, preserved story navigation, new hero copy and visible illustration labels.
-- GitHub Actions QA run `49709528269` completed successfully: browser/Worker syntax, deterministic tests, Wrangler validation, full D1 migration application, local Worker startup, Companion HTTP smoke test and static-assets build/dry-run all passed.
-- Cloudflare deployment history independently confirms the current active deployment is `f13f98a9-96fc-48ce-9697-fb47217cc44b`, Worker version `5ea53a67-5481-4b79-bb01-1880b4fd5757` (#296), with 100% traffic. Earlier rollout of the batch began at deployment #291; subsequent Wrangler deployments #292–#296 are recorded in Cloudflare history.
-- Latest GitHub Actions QA run `49709985437` completed successfully after the documentation and test alignment. The earlier stale run `49709409617` failed because it executed before the updated assertions landed; it is superseded by the successful latest run.
-- A fresh production extraction of both `/` and `/es/` confirms the updated bilingual hero, primary “See ways to help” / “Mira cómo puedes ayudarme” CTA, and practical-needs section immediately after the hero. The live stylesheet includes the illustrative-image label styling and mobile (≤680px), tablet (681–980px), and desktop (≥981px) breakpoint rules.
-- Source and live-content checks are complete. Rendered screenshot inspection at narrow mobile, tablet and desktop viewport sizes has not been completed with the available non-metered tooling, and physical Android acceptance remains with the owner. Do not claim either visual step is complete until actually inspected and confirmed.
-
+The old progress implementation files (`js/long-term-goal.js`, `data/long-term-goal.json` and related CSS) are dormant legacy assets. Do not update their target or publish a progress figure. Remove them only after a complete reference check and regression QA in a separate cleanup change.
 
 ## 14. Audience hypotheses and conversion learning — owner-approved clarification
 
