@@ -782,3 +782,11 @@ A third vidIQ X search targeted public offers of practical financial help, gifts
 - Pinterest publication remains blocked only by destination selection: the exact public board name for `rainerblanco` is still needed. The connected Metricool tools do not expose a board-list action, and Windsor's Pinterest organic account is not currently present in the connected-account inventory. Do not create a new board or guess an existing board ID without the owner's choice.
 - Leonardo image generation remains paused: the one-image quote was 20 credits and the available read tools did not expose the current personal balance. No image was generated and no credits were spent.
 - Continue with analytics recheck after 24–48 hours, verify the Pinterest board when supplied, and retain the owner-side Android acceptance task. Do not republish the existing 13 placements.
+
+
+## Pinterest visibility launch — 2026-12-19
+
+- Confirmed Windsor.ai Pinterest Organic account `rainerblanco` is connected. The available connector exposes board creation and Pin publication but no board-list/read action, so existing board names could not be enumerated.
+- Owner clarified that the exact board name was not important and authorized using any suitable destination. Created public board **Paintcoder — Work, Creativity & New Opportunities**, board ID `677721512615895852`.
+- Published the first Pin successfully: **Paint Houses. Build Software. Create a Better Life.** Pin ID `677721443979321728`, URL https://www.pinterest.com/pin/677721443979321728/ . It uses the existing public Paintcoder Open Graph cover image `https://paintcoder.raybg.workers.dev/assets/photos/og.jpg`, links to https://paintcoder.raybg.workers.dev/, and includes the truthful painter + Android software developer story with contact/share invitation.
+- No Leonardo credits or paid resources were used. Do not republish this Pin. Next: check public visibility and Pinterest analytics after indexing/reporting delay; consider a distinct vertical creative only when a no-cost image asset is available.
