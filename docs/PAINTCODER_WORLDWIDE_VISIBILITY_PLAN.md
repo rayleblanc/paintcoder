@@ -216,7 +216,7 @@ Impressions, likes, follower counts and AI citations are diagnostic, not the goa
 | GitHub | Connected | Read/edit repository, docs, QA, commits and workflows | [GitHub](https://github.com/) |
 | Cloudflare | Connected | Worker, deployment, DNS/analytics where supported | [Cloudflare Dashboard](https://dash.cloudflare.com/) |
 | Windsor.ai | Installed; account authorization must be checked per source | GSC/GA4 reporting; Facebook/Instagram/LinkedIn/Threads/YouTube/TikTok publishing and analytics where supported | [Windsor.ai](https://windsor.ai/) |
-| Metricool | Installed; owner has said not to use it for publishing | Optional comparison only; do not route publishing through it | [Metricool](https://metricool.com/) |
+| Metricool | Installed and verified for the owner-authorized 2026-12-18 batch | Approved fallback only when Windsor is blocked or lacks quota, and only within a specifically authorized campaign; verify final provider status and prevent duplicates | [Metricool](https://metricool.com/) |
 | Canva | Connected | Editable social creative, Pinterest templates and campaign assets | [Canva](https://www.canva.com/) |
 | Leonardo.Ai | Connected tool available | Generate illustrative social/Pinterest images; conserve credits and disclose illustrations | [Leonardo.Ai](https://app.leonardo.ai/) |
 | vidIQ | Installed/connected | YouTube/TikTok research and channel optimization; not a reason to force video | [vidIQ](https://vidiq.com/) |
