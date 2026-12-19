@@ -745,3 +745,20 @@ A third vidIQ X search targeted public offers of practical financial help, gifts
 - The 2026-12-19 00:28–01:16 UTC eight main-branch notifications were the later generated-page export mismatch (94/96), fixed in `75ae22e4...`. Do not collapse these two historical clusters into one root cause.
 - Latest docs-only main commit `465531472d77277569c9f5d42c97d9955c6ddc0b` passed Paintcoder QA #1061 (`50425963641`): all 14 substantive steps succeeded and the deterministic suite reports 96 pass / 0 fail. QA #1060 (`50425959026`) was cancelled due to a superseding run; not a code failure.
 - Gmail search after the successful runs found no newer GitHub failure email. No recent Resend, Stripe or Cloudflare failure/undelivered email was returned by the targeted 7-day search.
+
+### Operational continuation — 2026-12-19 UTC
+
+#### QA notification burst and resolution
+- Eight GitHub Actions failure notifications arrived between 2026-12-19 00:28 and 01:16 UTC for main commits. Representative first and last runs (50418232108 and 50424005299) both failed only at Test deterministic Companion behavior.
+- The exact root cause was stale generated homepage exports: PAINTCODER_HOME_EN and PAINTCODER_HOME_ES no longer matched the canonical index.html and es/index.html. The English mismatch was caused by the newer “A DIRECT ASK · NO APOLOGY” section; the rest of the deterministic suite passed (94/96).
+- This was repaired by commit 75ae22e4c5293773e2060c064d57911dc70ae4ff, regenerating src/paintcoder-pages.mjs from the canonical HTML. Its QA run 50424323300 succeeded. Later main QA run 50426497271 also succeeded with all 16 workflow steps, including 96/96 deterministic tests, isolated D1 migrations, local Worker HTTP smoke, bilingual routes/sitemap, and Wrangler build/dry-run.
+- The eight emails are historical notifications from before the repair, not eight current independent defects. Do not reopen the page-sync fix unless a later run reproduces it.
+- The targeted Gmail check found no matching new Cloudflare, Resend, or Stripe failure emails in the searched period.
+
+#### Metricool and Pinterest follow-up
+- A fresh Metricool scheduled-post read for 2026-12-18 through 2026-12-26 found six records with draft=true: older drafts 474509578 and 474509724, plus duplicate drafts 475351061, 475351089, 475351112, and 475351133. These are drafts, not auto-publishing scheduled posts. Do not publish them. The available Metricool connector exposes no delete-draft action; do not attempt destructive workarounds.
+- Metricool confirms the Pinterest account rainerblanco is linked to the brand, but no board-list/read action is available through the current connector. Windsor's connected-account inventory does not include a Pinterest organic account, although Pinterest board/Pin actions exist in its tool catalog. Metricool can schedule Pinterest Pins when a board is specified. Next blocker: obtain the exact public board name or connect Pinterest organic in Windsor; do not guess a board ID.
+- Leonardo Personal workspace is connected with no team selected. Leonardo Auto Image pricing returned 20 credits for one image. The current Personal credit balance is not exposed by the available read tools, so no generation was submitted and no credits were spent. Resume only when the free-credit balance is known or the user explicitly authorizes the 20-credit operation.
+- Metricool analytics remain preliminary. The available range query returned Facebook's two Reels published and three interactions on 2026-12-18; the other queried network metrics were null/zero or unavailable at this early stage. Do not interpret this as final campaign performance.
+- The 13 campaign placements remain confirmed as published. Do not repost or duplicate them.
+- Android visual/functional acceptance of the bilingual public site remains a user-device check. External web fetch did not provide a reliable page rendering, so do not claim visual QA is complete.
